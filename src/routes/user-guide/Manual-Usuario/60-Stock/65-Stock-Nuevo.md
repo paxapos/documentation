@@ -49,17 +49,23 @@ En la compu, la barra de navegación está a la izquierda. En el celular está a
 
 ### Los tres números de arriba
 
+<div id="los-tres-numeros-de-arriba"></div>
+
 Son las **mercaderías** que controlás, las que están **bajo el mínimo** y las que están **sin stock**.
 
 Además de informar, **sirven de filtro**: tocá uno y la lista muestra solo esas mercaderías. Tocá de nuevo para volver a ver todo.
 
 ### El buscador
 
+<div id="el-buscador"></div>
+
 Escribí parte del nombre o el **código de barras**. Si tenés un lector de códigos USB o Bluetooth, apuntalo y listo: se comporta como un teclado.
 
 En algunos celulares aparece además un botón de **cámara** para escanear. Solo se muestra donde el navegador lo permite. Si no lo ves, usá el buscador.
 
 ### Los filtros
+
+<div id="los-filtros"></div>
 
 - **Depósitos**: mirá solo lo que hay en un depósito.
 - **Rubros**: mirá solo un rubro, por ejemplo *Vinos*.
@@ -68,6 +74,8 @@ En algunos celulares aparece además un botón de **cámara** para escanear. Sol
 Los filtros se pueden combinar con el buscador y con los tres números.
 
 ### Los colores de estado
+
+<div id="los-colores-de-estado"></div>
 
 Cada mercadería tiene un color y, al lado, el texto que lo explica:
 
@@ -79,6 +87,8 @@ Cada mercadería tiene un color y, al lado, el texto que lo explica:
 | Gris | **Sin mínimo cargado** | Todavía no le pusiste un aviso. Mirá el [Paso 4](#paso-4-avisarme-cuando-baje-de). |
 
 ### El total "Vale"
+
+<div id="el-total-vale"></div>
 
 Arriba de la lista ves **Vale $** con un total. Es lo que valen las mercaderías **que estás viendo**, con el costo que tengan cargado. Si filtrás por un depósito, el total cambia.
 
@@ -106,6 +116,8 @@ Se guarda en el momento y la fila se actualiza sin recargar la pantalla. Te avis
 Si te equivocaste, **contá de nuevo**. Un conteo no se deshace: se corrige con otro conteo.
 
 ### Sumar una mercadería que todavía no controlás
+
+<div id="sumar-una-mercaderia-que-todavia-no-controlas"></div>
 
 1. En el listado, tocá **Sumar al stock**.
 2. Buscá la mercadería en el catálogo.
@@ -137,6 +149,8 @@ En la compu, **Contar todo** es una **planilla**: escribís la cantidad en la mi
 
 ### Lo contado se guarda en tu equipo
 
+<div id="lo-contado-se-guarda-en-tu-equipo"></div>
+
 Mientras contás, lo que anotaste **se guarda en el equipo**. El stock **no cambia** hasta que confirmás.
 
 - Si se corta internet con la pantalla ya abierta, podés seguir contando.
@@ -145,6 +159,8 @@ Mientras contás, lo que anotaste **se guarda en el equipo**. El stock **no camb
 - La pantalla tiene que estar abierta antes de que se corte internet. Si la abrís ya sin conexión, no carga.
 
 ### Revisá antes de confirmar
+
+<div id="revisa-antes-de-confirmar"></div>
 
 Antes de tocar nada ves un resumen:
 
@@ -162,6 +178,8 @@ Mirá bien los faltantes y sobrantes. Si algo no te cierra, tocá **Seguir conta
 **Lo que no contaste no se toca.** Si contaste solo el depósito de bebidas, el resto del stock queda como estaba.
 
 ### Confirmá
+
+<div id="confirma"></div>
 
 1. Tocá **Confirmar ajuste**.
 2. El sistema te pregunta si estás seguro. Desde acá no se puede deshacer, así que revisá bien.
@@ -200,6 +218,8 @@ Los tres están en la hoja de cada mercadería. Después de guardar, la fila y l
 
 ### Entró / Salió
 
+<div id="entro-salio"></div>
+
 Usalo para sumar o restar a mano algo que no pasó por una compra ni por una venta. Por ejemplo: una devolución, un regalo del proveedor o un error de carga.
 
 1. Tocá la mercadería y después **Entró / Salió**.
@@ -214,6 +234,8 @@ Esto **no toca los insumos** de las recetas. Solo suma o resta esa mercadería.
 
 ### Merma
 
+<div id="merma"></div>
+
 Una merma es lo que perdés: se venció, se rompió, se usó en la casa.
 
 1. Tocá la mercadería y después **Merma**.
@@ -224,6 +246,8 @@ Una merma es lo que perdés: se venció, se rompió, se usó en la casa.
 ![Pantalla de Merma con los motivos Vencido, Roto, Consumo interno, Regalo y Otro, y la cantidad](images/manual/60-stock/65-11-merma.png)
 
 ### Hice… (producción de un elaborado)
+
+<div id="hice-produccion-de-un-elaborado"></div>
 
 Lo ves solo en los **elaborados que tienen receta** (mirá [Subproductos / Elaborados](/user-guide/subproductos-elaborados) y [Recetas](/user-guide/recetas)). Sirve para anotar lo que cocinaste o preparaste.
 
@@ -250,6 +274,8 @@ Cada renglón dice qué pasó, de qué mercadería, en qué depósito y cuánto.
 
 ### Filtros
 
+<div id="filtros"></div>
+
 - **Buscador**: por nombre de mercadería.
 - **Tipo**: *Todos*, *Ventas*, *Compras*, *Conteos*, *Mermas*, *Producción* y *A mano*.
 - **Período**: *Hoy*, *7 días*, *30 días* o *Todo*.
@@ -260,6 +286,8 @@ Desde la hoja de una mercadería, **Ver todos** abre Movimientos ya filtrado por
 El botón **Descargar Excel (todos)** baja **todos** los movimientos. No respeta los filtros de esta pantalla.
 
 ### Deshacer
+
+<div id="deshacer"></div>
 
 Si algo se anotó mal, podés deshacerlo. No se borra nada: el sistema hace el movimiento contrario y deja el original marcado como **Deshecho**.
 
@@ -300,11 +328,15 @@ Ves cuántas mercaderías tiene cada depósito y cuántas están **sin depósito
 
 ### Crear un depósito
 
+<div id="crear-un-deposito"></div>
+
 1. Tocá **Nuevo depósito**.
 2. Escribí el nombre. Por ejemplo: *Cámara de frío*.
 3. Tocá **Crear**.
 
 ### Cambiar el nombre o borrar
+
+<div id="cambiar-el-nombre-o-borrar"></div>
 
 1. Tocá los tres puntitos del depósito.
 2. Elegí **Cambiar el nombre** o **Borrar**.
@@ -312,6 +344,8 @@ Ves cuántas mercaderías tiene cada depósito y cuántas están **sin depósito
 Solo se puede **borrar un depósito vacío**. Si todavía tiene mercaderías, el sistema te avisa cuántas son. Pasalas a otro depósito y probá de nuevo.
 
 ### Cambiar una mercadería de depósito
+
+<div id="cambiar-una-mercaderia-de-deposito"></div>
 
 1. Tocá la mercadería.
 2. Tocá **Más opciones** → **Cambiar de depósito**.
@@ -324,6 +358,8 @@ La fila cambia al instante. Si esa mercadería (o el mismo producto con otra pre
 > **Algo para saber sobre el historial.** Después de cambiar una mercadería de depósito, **su historial muestra lo que pasó desde su último conteo**. Lo anterior no se pierde: lo ves en **Movimientos**, sin filtrar por esa mercadería.
 
 ### Dejar de controlar
+
+<div id="dejar-de-controlar"></div>
 
 Sirve para sacar del stock algo que ya no querés controlar.
 
@@ -351,6 +387,8 @@ Te dice qué conviene pedir según lo que vendiste y lo que tenés. Entrá desde
 
 ### Cambiar cómo se calcula
 
+<div id="cambiar-como-se-calcula"></div>
+
 Tocá **Cambiar cómo se calcula** para ajustar:
 
 - cuántos días hacia atrás mirar las ventas,
@@ -361,14 +399,18 @@ Tus elecciones quedan guardadas en ese equipo. **Actualizar** vuelve a calcular.
 
 ### Hacer el pedido
 
+<div id="hacer-el-pedido"></div>
+
 1. Marcá las mercaderías que querés pedir. Podés usar **Elegir todas** o **Ninguna**.
 2. Ajustá la cantidad si hace falta. Se pide en la unidad de compra.
 3. Tocá **Pedir**.
 4. Confirmá.
 
-El sistema crea **solicitudes de compra pendientes**. **No le manda nada al proveedor.** La orden de compra la armás después desde Compras, en [Crear Orden de Compra](/user-guide/crear-orden-compra). Desde el aviso de listo tocá **Ver las solicitudes** para encontrarlas.
+El sistema crea **solicitudes de compra pendientes**. **No le manda nada al proveedor.** La orden de compra la armás después en [Solicitudes de compra](/user-guide/solicitudes-de-compra). Desde el aviso de listo tocá **Ver las solicitudes** para encontrarlas.
 
 ### Con ayuda de la IA (opcional)
+
+<div id="con-ayuda-de-la-ia-opcional"></div>
 
 El botón **Pedirle un análisis a la IA** suma una segunda opinión. Puede tardar hasta un minuto.
 
@@ -419,11 +461,15 @@ Los permisos se asignan por rol en [Permisos por Rol](/user-guide/permisos-por-r
 
 ### Tema claro u oscuro
 
+<div id="tema-claro-u-oscuro"></div>
+
 La pantalla usa el tema que elegiste en el salón. Podés cambiarlo en **Más**, en **Tema**: *Sistema*, *Claro* u *Oscuro*.
 
 ![Listado de Stock en el celular con el tema oscuro](images/manual/60-stock/65-20-listado-oscuro.png)
 
 ### El menú Más
+
+<div id="el-menu-mas"></div>
 
 ![Pantalla Más con Depósitos, Sugerencias de compra, el selector de tema y el enlace a la pantalla de siempre](images/manual/60-stock/65-19-mas.png)
 

@@ -231,4 +231,6 @@ Si sos dueño o administrador del comercio, podés pedirle al asistente que te m
 
 ## 📞 ¿Necesitás ayuda?
 
+<div id="necesitas-ayuda"></div>
+
 - 📱 **Soporte Directo WhatsApp**: <a href="{{WHATSAPP_URL}}?" target="_blank">{{WHATSAPP_DISPLAY}}</a>
