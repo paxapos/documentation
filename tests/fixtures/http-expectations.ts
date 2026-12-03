@@ -14,6 +14,10 @@ export const MANUAL_REDIRECT_CASES: ReadonlyArray<readonly [string, string]> = [
 	['/user-guide/historial-de-facturas', '/user-guide/gastos'],
 	['/user-guide/pagos', '/user-guide/pagos-hechos'],
 	['/user-guide/resumen-de-deuda', '/user-guide/deuda-con-proveedores'],
+	['/user-guide/todas-las-ordenes-compra', '/user-guide/ordenes-de-compra'],
+	['/user-guide/crear-orden-compra', '/user-guide/nueva-orden-de-compra'],
+	['/user-guide/ordenes-a-aprobar', '/user-guide/para-autorizar'],
+	['/user-guide/historial-de-compras', '/user-guide/precios-de-compra'],
 	[
 		'/user-guide/06-faq-cajero-ingreso-egreso-cajon',
 		'/user-guide/faq-cajero-ingreso-egreso-cajon',

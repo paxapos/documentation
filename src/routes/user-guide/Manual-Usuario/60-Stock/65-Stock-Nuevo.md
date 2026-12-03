@@ -406,7 +406,7 @@ Tus elecciones quedan guardadas en ese equipo. **Actualizar** vuelve a calcular.
 3. Tocá **Pedir**.
 4. Confirmá.
 
-El sistema crea **solicitudes de compra pendientes**. **No le manda nada al proveedor.** La orden de compra la armás después desde Compras, en [Crear Orden de Compra](/user-guide/crear-orden-compra). Desde el aviso de listo tocá **Ver las solicitudes** para encontrarlas.
+El sistema crea **solicitudes de compra pendientes**. **No le manda nada al proveedor.** La orden de compra la armás después en [Solicitudes de compra](/user-guide/solicitudes-de-compra). Desde el aviso de listo tocá **Ver las solicitudes** para encontrarlas.
 
 ### Con ayuda de la IA (opcional)
 

@@ -38,6 +38,21 @@ describe('manualRedirect', () => {
 		expect(manualRedirect('/user-guide/gastos')).toBeNull();
 		expect(manualRedirect('/user-guide/pagos-hechos')).toBeNull();
 		expect(manualRedirect('/user-guide/deuda-con-proveedores')).toBeNull();
+		// Ni los de Compras 3.18+.
+		for (const slug of [
+			'mis-pendientes',
+			'solicitar-una-compra',
+			'solicitudes-de-compra',
+			'ordenes-de-compra',
+			'nueva-orden-de-compra',
+			'para-autorizar',
+			'recibir-mercaderia',
+			'mercaderias',
+			'proveedores',
+			'precios-de-compra',
+		]) {
+			expect(manualRedirect(`/user-guide/${slug}`)).toBeNull();
+		}
 	});
 });
 

@@ -50,7 +50,7 @@
 
 - **El remito de la mesa (la cuenta)**: lo que imprimís al cerrar la mesa para que el cliente vea cuánto debe. Dice "Documento no válido como factura". Mirá [Salón de Ventas](/user-guide/salon-de-ventas#paso-6-cerra-la-mesa-e-imprimi-el-remito).
 - **Remito R**: el comprobante para trasladar mercadería, con su propio punto de venta y CAI. Se configura en [Configuración General](/user-guide/configuracion-general#fiscal-y-arca).
-- **El remito del proveedor**: el papel que trae el proveedor con la mercadería. Se adjunta en la orden de compra con **Subir Remito**. Mirá [Crear Orden de Compra](/user-guide/crear-orden-compra).
+- **El remito del proveedor**: el papel que trae el proveedor con la mercadería. Se adjunta en el campo **Remito del proveedor** al editar una orden de compra ya guardada. Mirá [Órdenes de compra](/user-guide/ordenes-de-compra).
 
 ---
 

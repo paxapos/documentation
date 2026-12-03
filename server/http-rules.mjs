@@ -53,6 +53,13 @@ export const MANUAL_REDIRECTS = Object.freeze([
 	[/^\/user-guide\/pagos\/?$/, '/user-guide/pagos-hechos'],
 	[/^\/user-guide\/resumen-de-deuda\/?$/, '/user-guide/deuda-con-proveedores'],
 
+	// Compras de PaxaPOS 3.18+: las pantallas de órdenes de compra cambiaron de nombre y el
+	// historial de compras pasó a Reportes → Precios de compra.
+	[/^\/user-guide\/todas-las-ordenes-compra\/?$/, '/user-guide/ordenes-de-compra'],
+	[/^\/user-guide\/crear-orden-compra\/?$/, '/user-guide/nueva-orden-de-compra'],
+	[/^\/user-guide\/ordenes-a-aprobar\/?$/, '/user-guide/para-autorizar'],
+	[/^\/user-guide\/historial-de-compras\/?$/, '/user-guide/precios-de-compra'],
+
 	// FAQ e IA: antes el slug conservaba el sub-número (06-faq-…, 01-ia-…) y Google además
 	// rastreó la forma con el prefijo de carpeta (151-06-faq-…). `$1` = el slug actual.
 	[/^\/user-guide\/(?:151-)?\d+-(faq-[a-z0-9-]+?)\/?$/, '/user-guide/$1'],

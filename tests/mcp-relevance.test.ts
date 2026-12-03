@@ -29,7 +29,7 @@ const CASES: ReadonlyArray<readonly [string, readonly string[]]> = [
 	['impresora no imprime', ['impresoras']],
 	['manual desde asistente', ['ia-manual-por-mcp']],
 	['dar de alta un empleado', ['empleados']],
-	['cargar una compra', ['crear-orden-compra', 'cargar-gasto', 'historial-de-compras']],
+	['cargar una compra', ['nueva-orden-de-compra', 'cargar-gasto', 'precios-de-compra']],
 	['stock', ['stock-mercaderias', 'stock-subproductos', 'movimientos-de-stock']],
 	['cambiar el precio de un producto', ['menu#paso-3', 'maestro-de-productos']],
 	['abrir turno', ['arqueos-de-caja']],
@@ -51,6 +51,12 @@ const CASES: ReadonlyArray<readonly [string, readonly string[]]> = [
 	['cargar gasto', ['cargar-gasto']],
 	['pagar a un proveedor', ['pagar', 'pagos-hechos']],
 	['cuánto le debo a los proveedores', ['deuda-con-proveedores']],
+	// Compras de PaxaPOS 3.18+: cada pantalla del menú tiene su artículo.
+	['cómo pedirle mercadería a un proveedor', ['nueva-orden-de-compra']],
+	['recibir mercadería', ['recibir-mercaderia']],
+	['solicitar una compra', ['solicitar-una-compra']],
+	['qué tengo pendiente de compras', ['mis-pendientes']],
+	['autorizar una orden de compra', ['para-autorizar']],
 ];
 
 /** Consultas cuya respuesta tiene que ser el primer resultado, no solo estar en el top 3. */
@@ -58,6 +64,10 @@ const FIRST: ReadonlyArray<readonly [string, string]> = [
 	['cómo cargar una factura de un proveedor', 'manual:cargar-gasto'],
 	['subir factura de proveedor', 'manual:cargar-gasto'],
 	['cargar gasto', 'manual:cargar-gasto'],
+	['cómo pedirle mercadería a un proveedor', 'manual:nueva-orden-de-compra'],
+	['recibir mercadería', 'manual:recibir-mercaderia'],
+	['solicitar una compra', 'manual:solicitar-una-compra'],
+	['qué tengo pendiente de compras', 'manual:mis-pendientes'],
 ];
 
 /** Consultas de configuración: ahí la sección grande de Configuración general sí puede salir. */

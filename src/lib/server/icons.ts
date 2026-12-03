@@ -68,14 +68,19 @@ export const moduleIcons: Record<string, string> = {
 
 	// 50-Compras
 	'flujo-de-compras': 'lucide:git-pull-request',
-	'todas-las-ordenes-compra': 'lucide:clipboard-list',
-	'crear-orden-compra': 'lucide:file-plus-2',
+	'mis-pendientes': 'lucide:inbox',
+	'solicitar-una-compra': 'lucide:plus-circle',
+	'solicitudes-de-compra': 'lucide:list-checks',
+	'ordenes-de-compra': 'lucide:clipboard-list',
+	'nueva-orden-de-compra': 'lucide:file-plus-2',
+	'para-autorizar': 'lucide:check-circle',
+	'recibir-mercaderia': 'lucide:package-check',
 	'pedir-mercaderia': 'lucide:truck',
 	'pendientes-de-compra': 'lucide:clock',
 	mercaderias: 'lucide:package-search',
 	'mercaderias-sin-rubro': 'lucide:circle-help',
 	proveedores: 'lucide:building-2',
-	'historial-de-compras': 'lucide:history',
+	'precios-de-compra': 'lucide:history',
 
 	// 60-Stock
 	'resumen-de-stock': 'lucide:pie-chart',

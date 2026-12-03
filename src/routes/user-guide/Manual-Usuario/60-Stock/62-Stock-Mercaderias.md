@@ -201,6 +201,6 @@ Hacelo cuando contás la mercadería a mano y el número no coincide con el sist
 |---|---|---|
 | **La mercadería no aparece en la lista para stockear** | No está cargada en Compras. | Cargala en [Mercaderías](/user-guide/mercaderias) y volvé a tocar **Stockear Mercaderia**. |
 | **La mercadería aparece dos veces** | Se stockeó dos veces. | Mirá cuál tiene los movimientos con **Ver** y cerrá la otra con **Acciones** → **Cerrar**. |
-| **La cantidad en stock está en negativo** | Se vendió o se usó antes de cargar la compra. | Recibí la compra en [Órdenes de Compra](/user-guide/todas-las-ordenes-compra) o contá y usá **Reinicializar**. |
+| **La cantidad en stock está en negativo** | Se vendió o se usó antes de cargar la compra. | Recibí la compra en [Recibir mercadería](/user-guide/recibir-mercaderia) o contá y usá **Reinicializar**. |
 | **El stock sube 25 veces más de lo que compré** | La equivalencia entre la unidad de compra y la de stock está mal. | Revisá **Comprás por**, **Contás por** y **Equivalencia** en [Mercaderías](/user-guide/mercaderias). |
 | **La lista está vacía** | Todavía no controlás ninguna mercadería, o la búsqueda es muy estricta. | Borrá lo escrito en el buscador y tocá **Buscar**. Si sigue vacía, usá **Stockear Mercaderia**. |
