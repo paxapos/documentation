@@ -20,6 +20,7 @@ export const categoryIcons: Record<string, string> = {
 	Omnibot: 'lucide:message-circle',
 	'Biblioteca de Drivers': 'lucide:printer',
 	Extra: 'lucide:sparkles',
+	'Errores Comunes': 'lucide:life-buoy',
 	Otros: 'lucide:folder-open',
 };
 
@@ -184,6 +185,17 @@ export const moduleIcons: Record<string, string> = {
 	'ia-conectar-chatgpt': 'lucide:plug',
 	'ia-conectar-gemini': 'lucide:plug',
 	'ia-pedidos-desde-asistentes': 'lucide:shopping-bag',
+
+	// 160-Errores-Comunes
+	'no-imprime-nada': 'lucide:printer',
+	'no-imprime-el-cierre-de-caja': 'lucide:receipt-text',
+	'no-imprime-la-factura': 'lucide:file-warning',
+	'no-imprime-comandas-ni-remitos': 'lucide:chef-hat',
+	'la-caja-no-cierra': 'lucide:calculator',
+	'como-mandar-fotos-a-soporte': 'lucide:camera',
+	'imprime-en-la-impresora-equivocada': 'lucide:shuffle',
+	'no-se-abre-el-cajon': 'lucide:archive',
+	'no-puedo-abrir-la-caja': 'lucide:lock',
 };
 
 const svgCache = new Map<string, string>();
