@@ -1,4 +1,4 @@
-# Arqueos de Caja
+# Cómo abrir y cerrar la caja (Arqueos de caja)
 
 <div id="arqueos-de-caja"></div>
 
@@ -225,7 +225,7 @@ En un turno ya cerrado, en vez de **Cerrar** aparece **Reabrir**.
 
 ---
 
-## 🔒 Paso 8: Cerrá un arqueo
+## 🔒 Paso 8: Cerrá la caja (cerrá el arqueo)
 
 <div id="paso-8-cerra-un-arqueo"></div>
 

@@ -61,6 +61,7 @@ const CASES: ReadonlyArray<readonly [string, readonly string[]]> = [
 
 /** Consultas cuya respuesta tiene que ser el primer resultado, no solo estar en el top 3. */
 const FIRST: ReadonlyArray<readonly [string, string]> = [
+	['cómo cierro la caja', 'manual:arqueos-de-caja'],
 	['cómo cargar una factura de un proveedor', 'manual:cargar-gasto'],
 	['subir factura de proveedor', 'manual:cargar-gasto'],
 	['cargar gasto', 'manual:cargar-gasto'],
