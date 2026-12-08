@@ -161,7 +161,7 @@ describe.skipIf(!hasBuild)('MCP en /mcp (server.js contra build/)', () => {
 			arguments: { id: 'manual:arqueos-de-caja' },
 		});
 		const article = textJson(whole).data;
-		expect(String(article.text)).toMatch(/^# Arqueos de Caja/);
+		expect(String(article.text)).toMatch(/^# Cómo abrir y cerrar la caja \(Arqueos de caja\)/);
 		expect(article.metadata).toMatchObject({ categoria: 'Finanzas' });
 	});
 

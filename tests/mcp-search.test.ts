@@ -197,8 +197,8 @@ describe('fetch', () => {
 	it('artículo completo en markdown con metadata', () => {
 		const out = fetchDocument(index, 'manual:arqueos-de-caja');
 		if (!out.ok) throw new Error(out.error);
-		expect(out.document.title).toBe('Arqueos de Caja');
-		expect(out.document.text.startsWith('# Arqueos de Caja')).toBe(true);
+		expect(out.document.title).toBe('Cómo abrir y cerrar la caja (Arqueos de caja)');
+		expect(out.document.text.startsWith('# Cómo abrir y cerrar la caja (Arqueos de caja)')).toBe(true);
 		expect(out.document.url).toBe('https://doc.paxapos.com/user-guide/arqueos-de-caja');
 		expect(out.document.metadata.categoria).toBe('Finanzas');
 		expect(out.document.metadata.secciones.length).toBeGreaterThan(3);
