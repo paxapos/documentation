@@ -18,7 +18,7 @@
 <div id="antes-de-empezar"></div>
 
 - Tu usuario tiene que tener el permiso de **Reportes premium** en [Permisos por Rol](/user-guide/permisos-por-rol).
-- Tiene que haber órdenes de compra **recepcionadas**. Mirá [Todas las Órdenes de Compra](/user-guide/todas-las-ordenes-compra).
+- Tiene que haber órdenes de compra **recepcionadas**. Mirá [Recibir mercadería](/user-guide/recibir-mercaderia).
 - Solo se cuentan las compras que tienen precio cargado.
 
 ---
