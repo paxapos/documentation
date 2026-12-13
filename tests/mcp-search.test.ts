@@ -64,6 +64,14 @@ describe('normalización y términos', () => {
 		expect(queryTerms('de la')).toEqual(['de', 'la']);
 		expect(queryTerms('  ¿?  ')).toEqual([]);
 	});
+
+	it('consulta enorme: hasta 24 palabras y la búsqueda no se cuelga', () => {
+		const huge = Array.from({ length: 60_000 }, (_, i) => `pal${i}`).join(' ');
+		expect(queryTerms(huge)).toHaveLength(24);
+		const t = Date.now();
+		search(units, huge);
+		expect(Date.now() - t).toBeLessThan(1000);
+	});
 });
 
 describe('search (manual real)', () => {

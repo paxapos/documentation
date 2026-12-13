@@ -179,6 +179,8 @@ describe.skipIf(!hasBuild)('MCP en /mcp (server.js contra build/)', () => {
 				match: /no tiene la sección/,
 			},
 			{ name: 'search', arguments: {}, match: /Falta "query"/ },
+			{ name: 'search', arguments: { query: 'a'.repeat(2001) }, match: /demasiado larga/ },
+			{ name: 'fetch', arguments: { id: 'x'.repeat(501) }, match: /demasiado largo/ },
 		];
 		for (const c of cases) {
 			const result = await client.callTool({ name: c.name, arguments: c.arguments });

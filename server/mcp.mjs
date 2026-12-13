@@ -20,7 +20,13 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { StreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/streamableHttp.js';
 import { z } from 'zod';
-import { buildSearchUnits, fetchDocument, MAX_RESULTS, search } from './mcp-search.mjs';
+import {
+	buildSearchUnits,
+	fetchDocument,
+	MAX_QUERY_CHARS,
+	MAX_RESULTS,
+	search,
+} from './mcp-search.mjs';
 
 /** @typedef {import('./mcp-index.mjs').McpIndex} McpIndex */
 /** @typedef {import('node:http').IncomingMessage} IncomingMessage */
@@ -31,6 +37,9 @@ export const MCP_PATH = '/mcp';
 
 /** Tamaño máximo del body de un POST. */
 export const MAX_BODY_BYTES = 1024 * 1024;
+
+/** Más que esto se rechaza; entre MAX_QUERY_CHARS y esto, la búsqueda usa solo el principio. */
+const MAX_QUERY_INPUT_CHARS = 2000;
 
 export const SERVER_NAME = 'paxapos-manual';
 export const SERVER_TITLE = 'Manual de PaxaPos';
@@ -66,6 +75,9 @@ const READ_ONLY = Object.freeze({
 const searchInput = {
 	query: z
 		.string({ error: 'Falta "query": el texto a buscar en el manual.' })
+		.max(MAX_QUERY_INPUT_CHARS, {
+			error: `La búsqueda es demasiado larga: usá unas pocas palabras (hasta ${MAX_QUERY_CHARS} caracteres).`,
+		})
 		.describe('Palabras a buscar en el manual, por ejemplo "arqueo de caja".'),
 };
 
@@ -85,6 +97,7 @@ const searchOutput = {
 const fetchInput = {
 	id: z
 		.string({ error: 'Falta "id": el id que devuelve search, el slug o la URL del artículo.' })
+		.max(500, { error: 'El "id" es demasiado largo: pasá el id que devuelve search.' })
 		.describe(
 			'Id que devuelve search (manual:<slug> o manual:<slug>#<ancla>), el slug del artículo ' +
 				'o su URL https://doc.paxapos.com/user-guide/<slug>.',

@@ -14,6 +14,13 @@ import { manualRedirect } from './http-rules.mjs';
 /** Máximo de resultados de `search`. */
 export const MAX_RESULTS = 10;
 
+/**
+ * Tope del texto de búsqueda y de palabras distintas que se usan. Sin tope, una consulta de 1 MB
+ * con palabras distintas bloquea el proceso casi un minuto (el costo crece con cada palabra).
+ */
+export const MAX_QUERY_CHARS = 500;
+export const MAX_QUERY_TERMS = 24;
+
 /** Máximo de resultados de un mismo artículo (para que no tape a los demás). */
 const MAX_PER_ARTICLE = 3;
 
@@ -139,9 +146,9 @@ function words(text) {
  * @returns {string[]}
  */
 export function queryTerms(query) {
-	const all = [...new Set(words(query))];
+	const all = [...new Set(words(query.slice(0, MAX_QUERY_CHARS)))];
 	const useful = all.filter((w) => !STOPWORDS.has(w));
-	return useful.length ? useful : all;
+	return (useful.length ? useful : all).slice(0, MAX_QUERY_TERMS);
 }
 
 /**
