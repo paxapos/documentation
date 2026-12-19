@@ -85,7 +85,7 @@ Dale acceso a mozos, cajeros y encargados creando sus usuarios (o PIN, para un i
 1. Abrí el turno con el monto inicial de efectivo en **Finanzas** → **Arqueos de Caja**.
 2. Registrá tu primera venta desde **Ventas** → **Salón de Ventas** (o **Caja Rápida** si es mostrador). En el salón, cada mesa sigue este recorrido: abrir mesa → cargar productos → **Comandar** → **Cerrar** → **Cobrar** → **Emitir** factura (si hace falta) → **Checkout**.
 
-> 💡 Antes de abrir la primera mesa, creá tus **mozos** en **Configuración** → **Tablas maestras** → **Mozos** (ver [Salón de Ventas](/user-guide/salon-de-ventas#antes-de-empezar-configurar-los-mozos)).
+> 💡 Antes de abrir la primera mesa, creá tus **mozos** en **Configuración** → **Tablas del Sistema** → **Mozos** (ver [Salón de Ventas](/user-guide/salon-de-ventas#antes-de-empezar-configurar-los-mozos)).
 
 > 🔗 Guías completas: [Arqueos de Caja](/user-guide/arqueos-de-caja) · [Salón de Ventas](/user-guide/salon-de-ventas) · [Caja Rápida](/user-guide/caja-rapida)
 
