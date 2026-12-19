@@ -87,7 +87,7 @@
 
 - **Mozo (Opcional):** el mozo que los va a atender.
 
-> ℹ️ Si tu comercio usa el mapa del salón, también vas a ver **Mesa Salón (Opcional)** para elegir la mesa. Si tiene el asistente de IA, vas a ver el botón **Consultar a la IA si conviene**.
+> ℹ️ Si tu organización usa el mapa del salón, también vas a ver **Mesa Salón (Opcional)** para elegir la mesa. Si tiene el asistente de IA, vas a ver el botón **Consultar a la IA si conviene**.
 
 ---
 
@@ -128,5 +128,5 @@ Aparece si el cliente es nuevo y no cargaste teléfono, mail ni DNI. Todavía no
 |---|---|---|
 | **"No se pudo procesar la reserva en este momento"** | Dos personas quisieron reservar la misma mesa al mismo tiempo. | Esperá unos segundos y probá de nuevo. |
 | **Aviso de choque con otra reserva** | Ya hay otra reserva para esa misma mesa en un horario muy cercano. | Elegí otro horario u otra mesa. |
-| **No aparece Mesa Salón** | Tu comercio no usa el mapa del salón. | Dejalo así. Si querés, escribí el número de mesa en **Número (Opcional)**. |
+| **No aparece Mesa Salón** | Tu organización no usa el mapa del salón. | Dejalo así. Si querés, escribí el número de mesa en **Número (Opcional)**. |
 | **Aparece "Cliente sin datos de contacto"** | El cliente es nuevo y no tiene teléfono, mail ni DNI. | Tocá **Volver y completar** y cargá al menos uno. |

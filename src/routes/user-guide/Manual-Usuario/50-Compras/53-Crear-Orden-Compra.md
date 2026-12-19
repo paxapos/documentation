@@ -87,7 +87,7 @@ Para sumar otra mercadería, tocá **Agregar otro Mercadería**, abajo de todo.
 <div id="paso-3-guarda-la-orden"></div>
 
 1. Tocá el botón azul **Guardar Orden de Compra**, arriba de todo.
-2. Si tu comercio pide aprobar las compras, la orden queda **a aprobar**. Mirá [Órdenes a aprobar](/user-guide/ordenes-a-aprobar).
+2. Si tu organización pide aprobar las compras, la orden queda **a aprobar**. Mirá [Órdenes a aprobar](/user-guide/ordenes-a-aprobar).
 
 ### Si escribiste una mercadería nueva
 

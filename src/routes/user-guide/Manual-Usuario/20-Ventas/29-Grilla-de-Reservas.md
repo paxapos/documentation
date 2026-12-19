@@ -188,7 +188,7 @@ En esta pantalla vas a ver:
 
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
-| **No aparece Grilla de Reservas en el menú** | El comercio no tiene activas las reservas hoteleras. | Pedile al administrador que las active. |
+| **No aparece Grilla de Reservas en el menú** | La organización no tiene activas las reservas hoteleras. | Pedile al administrador que las active. |
 | **Una reserva no aparece en la grilla** | No tiene habitación asignada, o es de otra semana. | Buscala en el [Listado de Reservas](/user-guide/listado-de-reservas) o tocá **›** para avanzar. |
 | **Aparece "Ya hay una reserva en esas fechas"** | Esa habitación ya está ocupada esos días. | Elegí otros días u otra habitación. |
 | **No veo una habitación** | La habitación está desactivada o no la puede ver tu usuario. | Revisala en [Mozos](/user-guide/mozos). |

@@ -6,7 +6,7 @@
 > **¿Quién lo usa?:** Administradores y encargados de compras o costos
 
 > 🎯 **¿Para qué sirve esto?**
-> Es la lista de **todos** los productos del comercio: los que vendés, los que comprás y los que preparás vos.
+> Es la lista de **todos** los productos de la organización: los que vendés, los que comprás y los que preparás vos.
 > Desde acá los buscás, los creás, les cambiás el nombre y mirás su ficha completa.
 
 > 💡 **Consejo útil:** si estás cargando tu carta por primera vez, no empieces por acá. Los productos que vendés se cargan desde el [Menú](/user-guide/menu), con su categoría y su precio. El **Menú** tiene solo lo que vendés; el **Maestro** tiene todo.

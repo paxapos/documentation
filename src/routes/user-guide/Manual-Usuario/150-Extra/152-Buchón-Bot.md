@@ -3,7 +3,7 @@
 <div id="buchon-bot"></div>
 
 > **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Sistema** → **Inteligencia Artificial** (solapa **Buchón Bot**)  
-> **¿Quién lo usa?:** Propietario / Administrador del Comercio
+> **¿Quién lo usa?:** Propietario / Administrador de la organización
 
 > 🎯 **¿Para qué sirve esto?**  
 > Es tu "espía digital" que te avisa por Telegram cuando pasa algo raro en tu negocio. Desde que se acaba el stock hasta si alguien hace movimientos sospechosos. ¡Tus ojos cuando no estás!

@@ -6,7 +6,7 @@
 > **¿Quién lo usa?:** Dueños, administradores y contadores
 
 > 🎯 **¿Para qué sirve esto?**
-> El punto de venta es el número que ARCA le da a tu comercio para hacer facturas electrónicas.
+> El punto de venta es el número que ARCA le da a tu organización para hacer facturas electrónicas.
 > Acá lo cargás en PaxaPOS. Sin un punto de venta cargado, no podés facturar.
 
 ---
@@ -55,7 +55,7 @@ Cuando ya hay puntos de venta, cada uno es un renglón. Las columnas dicen:
 1. Tocá **Agregar Punto de Venta**.
 2. Se abre la pantalla **Punto de Venta**. Completala con los datos del PDF de ARCA.
 
-> 💡 **Consejo útil:** si el comercio ya tiene sus datos fiscales cargados, algunos casilleros ya vienen completos.
+> 💡 **Consejo útil:** si la organización ya tiene sus datos fiscales cargados, algunos casilleros ya vienen completos.
 
 ![Parte de arriba de la pantalla Punto de Venta: el aviso Relación fiscal y los casilleros Nombre, CUIT, Razón Social, Domicilio Fiscal, Responsabilidad IVA, Nombre Fantasia, Concepto de la Factura, Ingresos brutos y Fecha de inicio de actividades](images/manual/70-finanzas/83-02-formulario-parte-1.png)
 
@@ -65,9 +65,9 @@ El primer casillero es el nombre. Después vienen los **Datos de la Empresa**:
 
 - **Nombre (solo para uso interno)**: un nombre para reconocerlo vos. Por ejemplo: *Caja del frente*. No sale en la factura.
 - **CUIT**: los 11 números, sin guiones. Por ejemplo: *20111111112*.
-- **Razón Social**: el nombre legal del comercio, como figura en ARCA.
+- **Razón Social**: el nombre legal de la organización, como figura en ARCA.
 - **Domicilio Fiscal**: el domicilio fiscal, como figura en ARCA.
-- **Responsabilidad IVA**: tu condición frente al IVA. Si ya está cargada en los datos del comercio, aparece gris y no se cambia acá. Mirá [Información Fiscal del Comercio](/user-guide/configuracion-general#fiscal-y-arca).
+- **Responsabilidad IVA**: tu condición frente al IVA. Si ya está cargada en los datos de la organización, aparece gris y no se cambia acá. Mirá [Información Fiscal de la Organización](/user-guide/configuracion-general#fiscal-y-arca).
 - **Nombre Fantasia**: el nombre de fantasía que figura en el PDF.
 - **Concepto de la Factura**: **Productos**, **Servicios**, **Productos y Servicios** u **Otro**. Si tenés dudas, preguntale a tu contador.
 - **Ingresos brutos**: tu número de Ingresos Brutos.
@@ -108,7 +108,7 @@ No existe un botón para borrar un punto de venta. Para dejar de usarlo, destild
 
 <div id="paso-4-revisa-la-relacion-fiscal"></div>
 
-Para facturar, tu comercio tiene que estar relacionado con PaxaPOS en ARCA. La pantalla lo controla por vos:
+Para facturar, tu organización tiene que estar relacionada con PaxaPOS en ARCA. La pantalla lo controla por vos:
 
 - **Todo bien:** debajo de **Número de Punto de Venta** aparece la lista **PDV disponibles en ARCA** con tu número.
 - **Falta algo:** arriba aparece el aviso rojo **Relación fiscal**, con el texto **No hay Puntos de Venta disponibles para el CUIT** y tu número de CUIT.
@@ -117,7 +117,7 @@ Si ves el aviso, revisá que hayas hecho los tres pasos del trámite en ARCA. Es
 
 - **WhatsApp:** <a href="{{WHATSAPP_URL}}?text=Hola!%20Ya%20cargu%C3%A9%20mi%20punto%20de%20venta%20en%20PaxaPOS.%20Mi%20CUIT%20es:%20__%20y%20el%20punto%20de%20venta%20es:%20__" target="_blank">{{WHATSAPP_DISPLAY}}</a>
 
-Mandanos el **CUIT** del comercio y el **número de punto de venta**.
+Mandanos el **CUIT** de la organización y el **número de punto de venta**.
 
 ---
 
@@ -127,7 +127,7 @@ Mandanos el **CUIT** del comercio y el **número de punto de venta**.
 
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
-| **Aparece el aviso Relación fiscal** | La relación de tu comercio con PaxaPOS en ARCA todavía no está confirmada. | Revisá el [trámite en ARCA](/user-guide/punto-de-venta#tramite-en-arca) y avisá a soporte (Paso 4). |
+| **Aparece el aviso Relación fiscal** | La relación de tu organización con PaxaPOS en ARCA todavía no está confirmada. | Revisá el [trámite en ARCA](/user-guide/punto-de-venta#tramite-en-arca) y avisá a soporte (Paso 4). |
 | **Mi número no aparece en PDV disponibles en ARCA** | En ARCA el punto de venta se creó con otro sistema, o todavía no está confirmado. | Revisá el **Sistema** en el PDF: tiene que ser de **Web Services**. Consultá a soporte. |
 | **No me deja guardar** | Falta un dato obligatorio. | Completá **CUIT**, **Razón Social**, **Domicilio Fiscal** y **Número de Punto de Venta**. |
 | **No puedo cambiar el CUIT ni la Razón Social** | Una vez guardado el punto de venta, esos datos quedan bloqueados. | Pedile ayuda a soporte. |

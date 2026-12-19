@@ -6,7 +6,7 @@
 > **¿Quién lo usa?:** Recursos Humanos, encargados y administradores.
 
 > 🎯 **¿Para qué sirve esto?**
-> Acá está la lista de todas las personas que trabajan en tu comercio.
+> Acá está la lista de todas las personas que trabajan en tu organización.
 > Podés dar de alta a un empleado nuevo, ver su ficha, corregir sus datos y darlo de baja cuando se va.
 
 ---
@@ -126,7 +126,7 @@ Lo ves solo con el permiso de Recursos Humanos.
 - **Situación**: dejá **Activo (sin especificar)** para un empleado que trabaja. Otras opciones lo dan de baja (Paso 6).
 - **Convenio**, **Obra Social** y **Adicional**: elegí uno de cada lista, si corresponde.
 
-> 💡 **Consejo útil:** si el comercio tiene un lector de DNI conectado, al pasar el documento se completan solos el nombre, el apellido y el DNI.
+> 💡 **Consejo útil:** si la organización tiene un lector de DNI conectado, al pasar el documento se completan solos el nombre, el apellido y el DNI.
 
 ---
 

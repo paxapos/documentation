@@ -3,7 +3,7 @@
 <div id="usuarios-con-pin"></div>
 
 > **¿Dónde está en el sistema?:** Menú principal → **Configuración** → debajo del título **Acceso y Seguridad** → **Usuarios con PIN**
-> **¿Quién lo usa?:** El dueño y los encargados del comercio.
+> **¿Quién lo usa?:** El dueño y los encargados de la organización.
 
 > 🎯 **¿Para qué sirve esto?**
 > Los usuarios con PIN sirven para dispositivos compartidos, como la tele de cocina, la PC del salón o una tablet. Se entra con un código de 4 dígitos, sin email ni contraseña.
@@ -56,7 +56,7 @@ Si todavía no hay ningún acceso, la pantalla muestra el botón **Crear Primer 
 - **Nombre de usuario**: cómo se llama el acceso. Por ejemplo: *Cocina*, *Salón* o *Barra*.
 - **Rol**: qué puede hacer este acceso. Elegí uno de la lista.
 - **PIN de Acceso**: escribí 4 números. Cada acceso necesita un PIN distinto.
-- **Perfil de Impresión**: a qué impresoras imprime. Si no elegís, usa el del comercio. **Gestionar Perfiles** te lleva a [Perfiles de Impresión](/user-guide/perfiles-de-impresion).
+- **Perfil de Impresión**: a qué impresoras imprime. Si no elegís, usa el de la organización. **Gestionar Perfiles** te lleva a [Perfiles de Impresión](/user-guide/perfiles-de-impresion).
 - **Volver**: sale sin guardar nada.
 
 > 💡 **Consejo útil:** elegí un PIN fácil de recordar para el equipo. No uses el mismo PIN de una tarjeta o clave personal.
@@ -73,7 +73,7 @@ Si todavía no hay ningún acceso, la pantalla muestra el botón **Crear Primer 
 
 Desde ese momento, quien escriba ese PIN en el dispositivo entra con ese rol.
 
-> 💡 **Consejo útil:** la solapa **PIN rápido** de la pantalla de ingreso aparece solo si el comercio tiene al menos un acceso con PIN. Si todavía no creaste ninguno, al entrar se ve solamente usuario y contraseña (ver [Cómo Iniciar Sesión](/user-guide/iniciar-sesion)).
+> 💡 **Consejo útil:** la solapa **PIN rápido** de la pantalla de ingreso aparece solo si la organización tiene al menos un acceso con PIN. Si todavía no creaste ninguno, al entrar se ve solamente usuario y contraseña (ver [Cómo Iniciar Sesión](/user-guide/iniciar-sesion)).
 
 ---
 
@@ -99,6 +99,6 @@ En cada tarjeta de la lista del Paso 1 hay dos botones juntos, a la derecha:
 | El sistema dice que el PIN ya existe. | Otro acceso usa esos mismos 4 números. | Elegí otra combinación de 4 dígitos. |
 | El PIN no se guarda. | Tiene menos o más de 4 números. | Escribí exactamente 4 dígitos. |
 | El dispositivo no deja entrar con el PIN. | El acceso fue eliminado o el PIN se cambió. | Revisá la lista. Editá el acceso y confirmá el PIN. |
-| En la pantalla de ingreso no aparece la solapa **PIN rápido**. | El comercio no tiene ningún acceso con PIN. | Creá uno (Paso 2). La solapa aparece desde ese momento. |
+| En la pantalla de ingreso no aparece la solapa **PIN rápido**. | La organización no tiene ningún acceso con PIN. | Creá uno (Paso 2). La solapa aparece desde ese momento. |
 | Un empleado necesita entrar con su email. | Ese acceso es compartido, no personal. | Creale un usuario en [Usuarios del Sistema](/user-guide/usuarios-del-sistema). |
 | No me deja elegir el rol que quiero. | El rol no existe o no tenés permiso. | Revisá los roles en [Permisos por Rol](/user-guide/permisos-por-rol). |

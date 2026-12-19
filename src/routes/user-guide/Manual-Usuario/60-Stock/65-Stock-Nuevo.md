@@ -25,7 +25,7 @@
 
 <div id="como-se-prende"></div>
 
-Es una opción **por comercio**. Viene apagada.
+Es una opción **por organización**. Viene apagada.
 
 1. Entrá a **Configuración**.
 2. Buscá el grupo **Compras y stock**.

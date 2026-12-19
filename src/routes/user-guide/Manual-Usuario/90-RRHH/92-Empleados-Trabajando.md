@@ -6,7 +6,7 @@
 > **¿Quién lo usa?:** Encargados, jefes de turno y recursos humanos.
 
 > 🎯 **¿Para qué sirve esto?**
-> Muestra quién está trabajando ahora mismo en tu comercio: todos los que marcaron el ingreso y todavía no marcaron la salida.
+> Muestra quién está trabajando ahora mismo en tu organización: todos los que marcaron el ingreso y todavía no marcaron la salida.
 > Desde acá también podés fichar un ingreso, marcar una salida o cerrar la jornada de todos juntos.
 
 ---

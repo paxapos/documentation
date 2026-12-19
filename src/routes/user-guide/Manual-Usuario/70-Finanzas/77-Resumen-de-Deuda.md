@@ -57,7 +57,7 @@ Así se ve la pantalla. Arriba, al lado del título, está la deuda total. Por e
 
 ![Recuadro Deuda por PDV / Centro de costo con un casillero por cada local y el monto de deuda de cada uno](images/manual/70-finanzas/77-03-deuda-por-centro-de-costo.png)
 
-Este recuadro aparece si tu comercio usa **PDV / Centro de costo**. Muestra cuánto se debe en cada uno.
+Este recuadro aparece si tu organización usa **PDV / Centro de costo**. Muestra cuánto se debe en cada uno.
 
 - Tocá un nombre para ver la tabla solo de ese local.
 - **Sin centro** junta las facturas que no tienen local asignado.

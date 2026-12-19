@@ -17,7 +17,7 @@
 
 <div id="antes-de-empezar"></div>
 
-- Si no ves **RRHH** en el menú, el módulo no está activo en tu comercio. Pedíselo a soporte.
+- Si no ves **RRHH** en el menú, el módulo no está activo en tu organización. Pedíselo a soporte.
 - Tu usuario necesita el permiso de fichaje. Mirá [Permisos por Rol](/user-guide/permisos-por-rol).
 - Primero creás los turnos. Después se los asignás a cada persona en su ficha de [Empleados](/user-guide/empleados).
 

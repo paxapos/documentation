@@ -3,7 +3,7 @@
 <div id="configuracion-de-procesadores-de-pago"></div>
 
 > **¿Dónde está en el sistema?:** Menú principal → **Medios de Pago** → **Configuración de Procesadores**
-> **¿Quién lo usa?:** Dueños y administradores del comercio
+> **¿Quién lo usa?:** Dueños y administradores de la organización
 
 > 🎯 **¿Para qué sirve esto?**
 > Acá elegís con qué empresa cobrás cuando el cliente paga con QR, con un link o con una terminal de tarjetas.
@@ -80,7 +80,7 @@ Así se ve la pantalla. Arriba hay tres tarjetas, una por cada forma de cobrar.
 
 <div id="paso-5-guarda-lo-que-elegiste"></div>
 
-> ⚠️ **Atención:** al guardar cambia la forma de cobrar de todo el comercio. Revisá bien las tres tarjetas antes.
+> ⚠️ **Atención:** al guardar cambia la forma de cobrar de toda la organización. Revisá bien las tres tarjetas antes.
 
 ![Pantalla con el botón azul Guardar Configuración marcado en rojo, debajo de las tarjetas](images/manual/30-medios-de-pago/31-05-donde-esta-boton-guardar-configuracion.png)
 

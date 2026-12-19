@@ -11,7 +11,7 @@
 
 <div id="que-es"></div>
 
-**Omnibot** es el módulo de PaxaPOS que atiende el WhatsApp de tu comercio. Un bot con inteligencia artificial responde a tus clientes las 24 horas con la información de tu negocio, y cuando hace falta le pasa la conversación a una persona de tu equipo.
+**Omnibot** es el módulo de PaxaPOS que atiende el WhatsApp de tu organización. Un bot con inteligencia artificial responde a tus clientes las 24 horas con la información de tu negocio, y cuando hace falta le pasa la conversación a una persona de tu equipo.
 
 Con Omnibot podés:
 
@@ -28,7 +28,7 @@ Con Omnibot podés:
 
 <div id="el-camino-completo"></div>
 
-Omnibot **viene apagado**: ningún comercio lo ve hasta que se instala. Son seis pasos y los cinco primeros se hacen una sola vez.
+Omnibot **viene apagado**: ninguna organización lo ve hasta que se instala. Son seis pasos y los cinco primeros se hacen una sola vez.
 
 | Paso | Qué hacés                                               | Dónde se explica                                                                |
 | ---- | ------------------------------------------------------- | ------------------------------------------------------------------------------- |
@@ -53,7 +53,7 @@ Omnibot es una **app instalable** de PaxaPOS, igual que Fichaje, el Comandero o 
 
 ![App Store de PaxaPOS con la app Omnibot (WhatsApp) y su botón Instalar, entre las apps Week y Reservas](images/manual/120-omnibot/121-04-app-store-instalar-omnibot.png)
 
-> ⚠️ **Importante:** el App Store lo ven y lo usan solo los administradores de la plataforma PaxaPOS. Si en tu usuario no aparece, o si preferís que lo hagamos nosotros, escribinos por [WhatsApp]({{WHATSAPP_URL}}) y te instalamos Omnibot en tu comercio.
+> ⚠️ **Importante:** el App Store lo ven y lo usan solo los administradores de la plataforma PaxaPOS. Si en tu usuario no aparece, o si preferís que lo hagamos nosotros, escribinos por [WhatsApp]({{WHATSAPP_URL}}) y te instalamos Omnibot en tu organización.
 
 > 💡 **Consejo útil:** instalar la app no enciende la inteligencia artificial ni te genera ningún cargo. Eso se decide después, en el paso 3.
 
@@ -66,16 +66,16 @@ Omnibot es una **app instalable** de PaxaPOS, igual que Fichaje, el Comandero o 
 Apenas Omnibot está instalada, en la pantalla de inicio de PaxaPOS aparece la tarjeta **Omnibot (WhatsApp)**.
 
 1. Iniciá sesión en PaxaPOS como siempre.
-2. En la pantalla de inicio, en **Aplicaciones del Comercio**, hacé clic en la tarjeta **Omnibot (WhatsApp)** (lleva la etiqueta **Externa**, porque se abre en otra pestaña).
+2. En la pantalla de inicio, en **Aplicaciones de la organización**, hacé clic en la tarjeta **Omnibot (WhatsApp)** (lleva la etiqueta **Externa**, porque se abre en otra pestaña).
 3. Se abre Omnibot en una pestaña nueva, **ya con tu usuario**: no tenés que crear otra cuenta ni recordar otra contraseña.
 
 ![Cuadro Aplicaciones del Comercio de PaxaPOS con las tarjetas Compras, Recomendaciones IA, Delivery App y Omnibot (WhatsApp)](images/manual/120-omnibot/121-02-tarjeta-omnibot.png)
 
-> 💡 **Consejo útil:** la primera vez tiene que entrar el **dueño** o un **administrador** del comercio. Con ese primer ingreso el comercio queda dado de alta en Omnibot. Después, el resto del equipo entra de la misma manera y queda como operador de la bandeja.
+> 💡 **Consejo útil:** la primera vez tiene que entrar el **dueño** o un **administrador** de la organización. Con ese primer ingreso la organización queda dada de alta en Omnibot. Después, el resto del equipo entra de la misma manera y queda como operador de la bandeja.
 
-Si trabajás en más de un comercio, Omnibot te pregunta con cuál querés entrar.
+Si trabajás en más de una organización, Omnibot te pregunta con cuál querés entrar.
 
-**¿No ves la tarjeta?** Hay dos motivos posibles: la app todavía **no está instalada** en tu comercio (paso 1), o tu usuario no tiene permiso. La ven los usuarios con permiso de **Configuración del sistema**, de **Bot** o de **Campañas**; pedile al dueño que te lo habilite en **Configuración → Usuarios y Roles**.
+**¿No ves la tarjeta?** Hay dos motivos posibles: la app todavía **no está instalada** en tu organización (paso 1), o tu usuario no tiene permiso. La ven los usuarios con permiso de **Configuración del sistema**, de **Bot** o de **Campañas**; pedile al dueño que te lo habilite en **Configuración → Usuarios y Roles**.
 
 ---
 
@@ -83,7 +83,7 @@ Si trabajás en más de un comercio, Omnibot te pregunta con cuál querés entra
 
 <div id="paso-3-encende-omnibot"></div>
 
-El bot piensa con inteligencia artificial, y esa inteligencia artificial tiene que estar encendida en tu comercio. Si todavía no lo está, la primera vez que hacés clic en la tarjeta, PaxaPOS te muestra la pantalla **Encendé Omnibot**, que explica **Qué hace por vos** y **Cómo se cobra**:
+El bot piensa con inteligencia artificial, y esa inteligencia artificial tiene que estar encendida en tu organización. Si todavía no lo está, la primera vez que hacés clic en la tarjeta, PaxaPOS te muestra la pantalla **Encendé Omnibot**, que explica **Qué hace por vos** y **Cómo se cobra**:
 
 1. Leé el cuadro **Cómo se cobra**. Omnibot **no tiene abono**: solo se cobra lo que el bot usa de inteligencia artificial, y ese importe se suma a tu liquidación mensual de PaxaPOS (la que se paga con el link de MercadoPago). El mes en que la encendés se cobra prorrateado.
 2. Leé los **términos de uso y facturación de la Inteligencia Artificial**: se muestran en un recuadro que se desplaza hacia abajo.
@@ -92,7 +92,7 @@ El bot piensa con inteligencia artificial, y esa inteligencia artificial tiene q
 
 ![Pantalla Encendé Omnibot con los cuadros Qué hace por vos y Cómo se cobra, los términos de uso y facturación de la Inteligencia Artificial, la casilla de aceptación y los botones Ahora no, entrar igual y Encender Omnibot](images/manual/120-omnibot/121-03-encende-omnibot.png)
 
-Listo: quedó encendida la inteligencia artificial de tu comercio y entrás a Omnibot. Si todavía no querés encenderla, tocá **Ahora no, entrar igual**: entrás a Omnibot sin encender nada, pero el bot no va a poder responder hasta que la enciendas.
+Listo: quedó encendida la inteligencia artificial de tu organización y entrás a Omnibot. Si todavía no querés encenderla, tocá **Ahora no, entrar igual**: entrás a Omnibot sin encender nada, pero el bot no va a poder responder hasta que la enciendas.
 
 > 💡 **Consejo útil:** es el mismo interruptor que está en **Configuración → Inteligencia artificial**. Si ya lo habías encendido para otra función de PaxaPOS (por ejemplo, leer facturas por foto), esta pantalla no aparece y entrás directo.
 
@@ -116,7 +116,7 @@ En el menú de la izquierda tenés:
 | ----------------------------- | -------------------------------------------------------------------------------- |
 | **Facturación e IA**          | Ver si la inteligencia artificial está encendida, cómo se cobra y dónde se paga. |
 | **Bots**                      | Crear el bot, conectarle el número de WhatsApp y enseñarle a atender.            |
-| **Datos del tenant y Gemini** | El nombre del comercio y la clave de Gemini que usan los bots para responder.    |
+| **Datos del tenant y Gemini** | El nombre de la organización y la clave de Gemini que usan los bots para responder.    |
 | **Respuestas rápidas**        | Textos guardados para que tu equipo responda con un clic.                        |
 | **Equipo y áreas**            | Quiénes atienden la bandeja y a qué áreas se derivan las conversaciones.         |
 | **Integraciones**             | La clave para que PaxaPOS u otro sistema envíe avisos por WhatsApp.              |
@@ -131,9 +131,9 @@ Si todavía no tenés ningún bot, arriba aparece el aviso **"Para empezar: cre�
 
 | ¿Qué te pasa?                                                    | ¿Por qué puede ser?                                                                                     | ¿Cómo se soluciona?                                                                                                                                         |
 | ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| No veo la tarjeta **Omnibot (WhatsApp)**.                        | La app no está instalada en tu comercio, o tu usuario no tiene ninguno de los permisos que la muestran. | Pedí que instalen Omnibot desde el **App Store** (paso 1) y, si ya está instalada, pedile al dueño el permiso de Bot, Campañas o Configuración del sistema. |
-| Dice **"Omnibot no está instalado en este comercio."**           | Entraste por un link guardado, pero la app no está instalada.                                           | Instalala desde el **App Store** (paso 1).                                                                                                                  |
-| Dice **"Tu comercio todavía no abrió Omnibot"**.                 | Nadie con rol de dueño o administrador entró todavía.                                                   | Que entre primero el dueño o un administrador desde la tarjeta de PaxaPOS.                                                                                  |
+| No veo la tarjeta **Omnibot (WhatsApp)**.                        | La app no está instalada en tu organización, o tu usuario no tiene ninguno de los permisos que la muestran. | Pedí que instalen Omnibot desde el **App Store** (paso 1) y, si ya está instalada, pedile al dueño el permiso de Bot, Campañas o Configuración del sistema. |
+| Dice **"Omnibot no está instalado en esta organización."**           | Entraste por un link guardado, pero la app no está instalada.                                           | Instalala desde el **App Store** (paso 1).                                                                                                                  |
+| Dice **"Tu organización todavía no abrió Omnibot"**.                 | Nadie con rol de dueño o administrador entró todavía.                                                   | Que entre primero el dueño o un administrador desde la tarjeta de PaxaPOS.                                                                                  |
 | No aparece la pantalla **Encendé Omnibot** y el bot no responde. | Tu usuario no puede editar la configuración, así que entró sin encenderla.                              | Que el dueño entre a Omnibot desde PaxaPOS, o que la encienda en **Configuración → Inteligencia artificial**.                                               |
 | Dice **"No hay términos de IA publicados."**                     | Falta publicar el documento de términos en la plataforma.                                               | Escribinos por [WhatsApp]({{WHATSAPP_URL}}) y lo resolvemos.                                                                                                |
 | Entré a bot.paxapos.com directo y me pide usuario y contraseña.  | Entraste sin pasar por PaxaPOS.                                                                         | Entrá desde la tarjeta **Omnibot (WhatsApp)** de PaxaPOS: te lleva ya con tu sesión.                                                                        |

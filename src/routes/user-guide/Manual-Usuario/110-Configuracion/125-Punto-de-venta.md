@@ -222,7 +222,7 @@ _Formulario completo para crear punto de venta_
 
 <div id="notificar-soporte"></div>
 
-**🔹 IMPORTANTE:** **Una vez completadas la Parte 1 y la Parte 2**, deberás **notificarnos inmediatamente** para que podamos configurar el PVD (Punto de Venta) en tu comercio.
+**🔹 IMPORTANTE:** **Una vez completadas la Parte 1 y la Parte 2**, deberás **notificarnos inmediatamente** para que podamos configurar el PVD (Punto de Venta) en tu organización.
 
 ### **📧 ¿Cómo notificar?**
 
@@ -234,7 +234,7 @@ _Formulario completo para crear punto de venta_
 
 <div id="informacion-que-debes-proporcionar"></div>
 
-- ✅ **CUIT del comercio**
+- ✅ **CUIT de la organización**
 - ✅ **Número del punto de venta creado** (ej: 3)
 - ✅ **Nombre fantasía asignado** (ej: "Factura Electrónica")
 - ✅ **Tipo de sistema seleccionado** (Monotributo/Responsable Inscripto/Exportación)

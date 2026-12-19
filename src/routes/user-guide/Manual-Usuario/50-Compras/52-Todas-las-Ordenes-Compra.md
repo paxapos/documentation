@@ -56,7 +56,7 @@ Por ejemplo:
 - **Falta pagar**: las órdenes que tienen una factura con plata sin pagar.
 - **Pagadas (últimos 30 días)**: las órdenes que terminaste de pagar en el último mes. Cuenta también las que cerraste a mano y después pagaste. Al tocarlo, la lista muestra primero la que pagaste más recién.
 
-> 💡 **Consejo útil:** los números que ves dependen de cómo trabaja tu comercio. Por ejemplo, **Falta recibir** aparece si recibís la mercadería a mano.
+> 💡 **Consejo útil:** los números que ves dependen de cómo trabaja tu organización. Por ejemplo, **Falta recibir** aparece si recibís la mercadería a mano.
 
 ---
 
@@ -77,7 +77,7 @@ En el recuadro de filtros podés completar:
 
 1. Completá lo que necesites y tocá **Buscar**.
 
-> 💡 **Consejo útil:** si tu comercio trabaja con RAFAM, el número principal de la orden es el **N° de RAFAM**. Lo ves así en el detalle, en la lista, en el portal del proveedor y en los mails. El número de PaxaPos queda al lado, como referencia.
+> 💡 **Consejo útil:** si tu organización trabaja con RAFAM, el número principal de la orden es el **N° de RAFAM**. Lo ves así en el detalle, en la lista, en el portal del proveedor y en los mails. El número de PaxaPos queda al lado, como referencia.
 
 ---
 

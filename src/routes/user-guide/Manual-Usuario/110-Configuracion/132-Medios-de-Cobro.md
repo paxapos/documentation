@@ -160,7 +160,7 @@ Cambiar de pestaña solo filtra lo que ves. No guarda nada.
 
 <div id="mercadopago-se-conecta-una-vez-en-la-cuenta-de-facturacion"></div>
 
-> ⚡ **¿Para quién está pensado?** Para el **Dueño** del comercio. Solo el Dueño conecta, desconecta y confirma cuentas de MercadoPago. Los demás usuarios solo eligen, en cada sucursal, con cuál cobrar.
+> ⚡ **¿Para quién está pensado?** Para el **Dueño** de la organización. Solo el Dueño conecta, desconecta y confirma cuentas de MercadoPago. Los demás usuarios solo eligen, en cada sucursal, con cuál cobrar.
 
 La plata de los cobros por QR, link de pago y terminal Point va a **una cuenta de MercadoPago**. Para que nadie cambie a dónde va el dinero sin que te enteres, esa cuenta **se conecta una sola vez, en la cuenta de facturación**, y no desde cada sucursal. Después, cada sucursal elige con cuál cobrar.
 
@@ -177,19 +177,19 @@ La plata de los cobros por QR, link de pago y terminal Point va a **una cuenta d
 ![Pantalla Conectar MercadoPago con la pregunta Qué sucursales van a cobrar con esta cuenta y tres sucursales tildadas](images/manual/110-configuracion/132-11-elegir-sucursales.png)
 
 4. En **¿Qué sucursales van a cobrar con esta cuenta?** dejá tildadas las sucursales que van a cobrar con ella y destildá las demás. Viene todo tildado.
-5. Tocá **Seguir a MercadoPago**. Te llevamos a MercadoPago a autorizar. **Iniciá sesión con la cuenta que va a recibir la plata**: la del titular de tu comercio.
+5. Tocá **Seguir a MercadoPago**. Te llevamos a MercadoPago a autorizar. **Iniciá sesión con la cuenta que va a recibir la plata**: la del titular de tu organización.
 6. Al volver, la cuenta queda conectada y las sucursales que elegiste ya cobran con ella.
 
 > ⚠️ **Atención:** la plata de las ventas de esas sucursales va a ir a la cuenta de MercadoPago que autorices. Verificá con qué usuario entraste a MercadoPago antes de aceptar.
 
-### ❓ ¿Y si el titular no coincide con mi comercio?
+### ❓ ¿Y si el titular no coincide con mi organización?
 
 <div id="y-si-el-titular-no-coincide-con-mi-comercio"></div>
 
-Al volver de MercadoPago, comparamos el CUIT del titular de esa cuenta con el CUIT de tu comercio.
+Al volver de MercadoPago, comparamos el CUIT del titular de esa cuenta con el CUIT de tu organización.
 
 - **Si coincide:** la cuenta se conecta sola y queda **Verificada**.
-- **Si no coincide, o MercadoPago no informó el CUIT:** no te bloqueamos, pero te pedimos que confirmes. Se abre la pantalla **Confirmá la cuenta de MercadoPago**. Dice, por ejemplo: _Esta cuenta de MercadoPago está a nombre de Julio Ferrari, CUIT 20-12345678-6, y no coincide con el CUIT de tu comercio. La plata de tus ventas va a ir a esa cuenta._ Si MercadoPago no informó el CUIT, dice en cambio: _MercadoPago no nos informó el CUIT del titular de esta cuenta (…). La plata de tus ventas va a ir a esa cuenta._ Abajo muestra las sucursales que van a cobrar con ella.
+- **Si no coincide, o MercadoPago no informó el CUIT:** no te bloqueamos, pero te pedimos que confirmes. Se abre la pantalla **Confirmá la cuenta de MercadoPago**. Dice, por ejemplo: _Esta cuenta de MercadoPago está a nombre de Julio Ferrari, CUIT 20-12345678-6, y no coincide con el CUIT de tu organización. La plata de tus ventas va a ir a esa cuenta._ Si MercadoPago no informó el CUIT, dice en cambio: _MercadoPago no nos informó el CUIT del titular de esta cuenta (…). La plata de tus ventas va a ir a esa cuenta._ Abajo muestra las sucursales que van a cobrar con ella.
 
 1. Leé el nombre y el CUIT. Fijate que sea la cuenta que querías conectar.
 2. Si es correcta, tildá **Entiendo y quiero cobrar con esta cuenta** y tocá **Conectar esta cuenta**. Queda **Confirmada por el dueño**.
@@ -207,7 +207,7 @@ Cada cuenta conectada es un renglón con **Titular**, **CUIT / DNI**, **Usuario 
 
 | Estado                      | Qué significa                                                                                                                                                                                                                                                                                           |
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Verificada**              | El CUIT del titular de MercadoPago coincide con el de tu comercio.                                                                                                                                                                                                                                      |
+| **Verificada**              | El CUIT del titular de MercadoPago coincide con el de tu organización.                                                                                                                                                                                                                                      |
 | **Confirmada por el dueño** | El CUIT no coincidía y el Dueño confirmó a mano que quiere cobrar con esa cuenta.                                                                                                                                                                                                                       |
 | **Sin verificar**           | Es una cuenta que ya cobraba antes de este sistema y todavía nadie confirmó que es del titular. Sigue cobrando igual en la sucursal donde ya estaba, pero **no aparece como opción para otras sucursales** hasta que un Dueño la confirme. Arriba aparece un aviso amarillo con el botón **Confirmar**. |
 | **Cargada por PaxaPOS**     | La cargó el equipo de PaxaPOS. No pasó por la autorización de MercadoPago.                                                                                                                                                                                                                              |
@@ -248,7 +248,7 @@ Cada vez que se **conecta** o **desconecta** una cuenta, o una sucursal **pasa a
 - En la **campanita** de cada sucursal de la cuenta, a **todos los Dueños** y a los responsables de la cuenta de facturación.
 - Por **mail** a la dirección de facturación de la cuenta.
 
-Es a propósito: si alguien cambia a dónde va la plata, **todos los dueños lo ven**. El aviso dice quién hizo el cambio y, si el CUIT no coincide con el de tu comercio, lo marca con _No coincide con el CUIT de tu comercio_.
+Es a propósito: si alguien cambia a dónde va la plata, **todos los dueños lo ven**. El aviso dice quién hizo el cambio y, si el CUIT no coincide con el de tu organización, lo marca con _No coincide con el CUIT de tu organización_.
 
 ### 🚫 Desconectá una cuenta que no reconocés
 

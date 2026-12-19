@@ -91,7 +91,7 @@ Así Fiscalberry se abre solo cada vez que prendés la computadora.
 
 ¡Listo! La próxima vez que prendas la computadora, Fiscalberry se va a abrir solo.
 
-### Paso 5: Vinculá Fiscalberry con tu comercio
+### Paso 5: Vinculá Fiscalberry con tu organización
 
 <div id="paso-5-vincula-fiscalberry-con-tu-comercio"></div>
 
@@ -103,7 +103,7 @@ La primera vez, hay que decirle a PaxaPOS que esta computadora es la que imprime
 3. Si te pide **Inicio de sesión requerido**, tocá **Iniciar Sesión** y entrá con tu usuario y contraseña de PaxaPOS.
 4. En **Alias para identificar el servidor de impresión**, escribí un nombre que te ayude a reconocer la computadora (ejemplo: *PC Cajero 1*).
 <!-- FOTO: 147-12-campo-alias -->
-5. En **Seleccione el sitio**, elegí tu comercio.
+5. En **Seleccione el sitio**, elegí tu organización.
 6. Tocá **Adoptar Servidor de Impresión**.
 <!-- FOTO: 147-13-boton-adoptar -->
 
