@@ -4,7 +4,7 @@ Empleados Trabajando
 ¿Dónde está en el sistema?: Menú principal → RRHH → Empleados Trabajando
 ¿Quién lo usa?: Encargados, jefes de turno y recursos humanos.
 🎯 ¿Para qué sirve esto?
-Muestra quién está trabajando ahora mismo en tu comercio: todos los que marcaron el ingreso y todavía no marcaron la salida.
+Muestra quién está trabajando ahora mismo en tu organización: todos los que marcaron el ingreso y todavía no marcaron la salida.
 Desde acá también podés fichar un ingreso, marcar una salida o cerrar la jornada de todos juntos.
 ---
 🔑 Antes de empezar
@@ -15,6 +15,7 @@ Desde acá también podés fichar un ingreso, marcar una salida o cerrar la jorn
 • Los empleados tienen que estar cargados en Empleados. Ellos marcan su ingreso con la app de fichaje o lo carga el encargado.
 ---
 👀 Paso 1: Mirá quién está presente
+!Tarjetas de los empleados presentes con su hora de ingreso y el botón Egreso
 Arriba a la izquierda ves un título grande. Por ejemplo: 8 Presentes. Ese número son las personas con ingreso y sin salida.
 Cada persona aparece en una tarjeta. La tarjeta muestra:
 • El departamento, arriba.

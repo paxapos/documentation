@@ -2,7 +2,7 @@
 
 Omnibot: conectar tu WhatsApp con Meta
 ¿Dónde está en el sistema?: Omnibot → Configuración → Bots → tu bot → pestaña WhatsApp.
-¿Quién lo usa?: Dueño o administrador del comercio. Necesitás una cuenta de Facebook y el teléfono del número que vas a conectar a mano.
+¿Quién lo usa?: Dueño o administrador de la organización. Necesitás una cuenta de Facebook y el teléfono del número que vas a conectar a mano.
 🎯 ¿Para qué sirve esto?
 Para que el bot atienda por tu número de WhatsApp. WhatsApp es de Meta (la empresa de Facebook), así que la conexión se hace con una ventana de Facebook. En esa misma ventana se crea todo lo que Meta pide, incluida tu cuenta de WhatsApp Business (WABA). No tenés que copiar ningún dato a mano.
 ---
@@ -19,7 +19,7 @@ Con el botón Conectar con Facebook, Omnibot crea (o reutiliza) las tres cosas y
 • Una cuenta de Facebook personal, tuya o de quien administra el negocio. Meta la usa para saber quién sos; tus clientes no la ven.
 • Los datos del negocio: nombre legal, dirección, sitio web o página de Facebook o Instagram, y rubro.
 • Un número de teléfono que pueda recibir un SMS o una llamada en el momento. Puede ser celular o fijo.
-• El nombre visible con el que querés aparecer en WhatsApp. Tiene que parecerse al nombre real de tu comercio: Meta lo revisa.
+• El nombre visible con el que querés aparecer en WhatsApp. Tiene que parecerse al nombre real de tu organización: Meta lo revisa.
 💡 ¿El número ya lo usás en la app WhatsApp Business del celular? Podés conectarlo igual y seguir usando la app. El bot contesta por el mismo número, y lo que vos respondas desde el celular también queda en la Bandeja. Está explicado en Conectar el número que ya usás en el celular.
 ⚠️ Importante: esto vale para la app WhatsApp Business. Si el número está en el WhatsApp común (el personal), primero pasalo a WhatsApp Business desde el celular, o usá un número nuevo para el bot.
 ---
@@ -44,7 +44,7 @@ La ventana se cierra sola y Omnibot hace el resto: guarda el número, lo registr
 💡 Consejo útil: si al tocar el botón no aparece nada, tu navegador bloqueó la ventana emergente. Permití las ventanas emergentes para bot.paxapos.com y volvé a tocar el botón.
 ---
 📱 Conectar el número que ya usás en el celular
-Si tu comercio ya atiende por la app WhatsApp Business, no hace falta cambiar de número ni perder los chats. El número queda en los dos lados a la vez: el bot responde solo, y vos seguís viendo y contestando todo desde el celular.
+Si tu organización ya atiende por la app WhatsApp Business, no hace falta cambiar de número ni perder los chats. El número queda en los dos lados a la vez: el bot responde solo, y vos seguís viendo y contestando todo desde el celular.
 Qué necesitás: el celular con la app WhatsApp Business actualizada y a mano, porque parte del trámite se hace desde el teléfono.
 1. En Omnibot, tocá Conectar con Facebook como en el paso anterior.
 2. En la ventana de Facebook, cuando te pida el número, escribí el número que usás en la app. Meta detecta que ya está en WhatsApp Business y te ofrece conectar tu cuenta existente.
@@ -95,7 +95,7 @@ Abajo del todo está el botón Enviar mensaje de prueba: manda un WhatsApp real 
 ---
 🏢 Después de conectar: lo que conviene hacer en Meta
 Con lo anterior el bot ya atiende. Estas tres cosas se hacen en Meta y te sacan los límites de una cuenta nueva:
-1. Verificá tu negocio. En business.facebook.com → Configuración → Centro de seguridad → Verificación del negocio. Meta pide documentación (constancia de CUIT, un servicio a nombre del comercio). Mientras no esté verificado, Meta limita cuántas conversaciones iniciadas por vos podés mandar por día. Responderle a quien te escribe no tiene ese límite.
+1. Verificá tu negocio. En business.facebook.com → Configuración → Centro de seguridad → Verificación del negocio. Meta pide documentación (constancia de CUIT, un servicio a nombre de la organización). Mientras no esté verificado, Meta limita cuántas conversaciones iniciadas por vos podés mandar por día. Responderle a quien te escribe no tiene ese límite.
 2. Cargá un medio de pago en Meta si vas a mandar avisos o campañas. Responder dentro de las 24 horas desde que el cliente te escribió es gratis para Meta. Los mensajes que iniciás vos (plantillas de avisos y de marketing) los cobra Meta, aparte de PaxaPOS, al medio de pago que cargues en el Administrador de WhatsApp → Configuración de pagos.
 3. Revisá el nombre visible. En el Administrador de WhatsApp → Números de teléfono, fijate que el nombre figure como Aprobado.
 ¿Dónde veo mi WABA ID? En business.facebook.com → Configuración → Cuentas → Cuentas de WhatsApp: al elegir tu cuenta, el identificador aparece debajo del nombre. En Omnibot lo ves en la pestaña WhatsApp del bot, dentro de Carga manual (avanzado).

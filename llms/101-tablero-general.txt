@@ -28,18 +28,18 @@ Debajo del título hay dos botones juntos.
 ---
 🗂️ Paso 3: Elegí un centro de costo (si tenés)
 !Pestañas Global, Administrativo - General, CASER, corralon, desarrollo, obras publicas, Otro, salud y seguridad
-Estas pestañas solo aparecen si tu comercio tiene centros de costo.
-1. Global muestra todo el comercio junto.
+Estas pestañas solo aparecen si tu organización tiene centros de costo.
+1. Global muestra toda la organización junta.
 2. Tocá el nombre de un centro para ver solo lo suyo.
 3. La pantalla se recarga y aparece un aviso arriba.
-💡 Consejo útil: en un centro, las ventas, los cobros y los métodos de pago son del centro. Los gastos, el IVA y la facturación siguen siendo los de todo el comercio.
+💡 Consejo útil: en un centro, las ventas, los cobros y los métodos de pago son del centro. Los gastos, el IVA y la facturación siguen siendo los de toda la organización.
 ---
 📅 Paso 4: Elegí las fechas
 !Panel Rango de Fechas con los casilleros Desde y Hasta y el botón azul Actualizar Datos
 • Desde: el primer día que querés mirar.
 • Hasta: el último día.
 • Actualizar Datos: tocalo para ver los números de esas fechas.
-• El cartel celeste te recuerda que cada día se cuenta desde una hora fija (por ejemplo 06:00) hasta la misma hora del día siguiente. Esa hora se configura en tu comercio.
+• El cartel celeste te recuerda que cada día se cuenta desde una hora fija (por ejemplo 06:00) hasta la misma hora del día siguiente. Esa hora se configura en tu organización.
 💡 Consejo útil: los gráficos se dibujan si el rango es de menos de 180 días. Con más días ves los números, pero no los gráficos. El máximo es de unos 2 años.
 ---
 📊 Paso 5: Leé el resumen de arriba
@@ -58,7 +58,7 @@ Las tarjetas azules cuentan cosas del período:
 • Cubiertos: cuántas personas comieron.
 • Tickets Fiscales: cuántas facturas electrónicas o tickets fiscales emitiste. Si no facturás con el sistema, da 0.
 • Días Analizados: cuántos días abarcan las fechas que elegiste.
-Los nombres Mesas y Cubiertos pueden cambiar según cómo configuraste tu comercio.
+Los nombres Mesas y Cubiertos pueden cambiar según cómo configuraste tu organización.
 ---
 💰 Paso 6: Leé ventas y gastos
 !Paneles Resumen de Ventas, con total, descuentos, cobros y promedio, y Resumen de Gastos, con gastos totales, pagos, gastos fiscales e IVA compras
@@ -91,11 +91,11 @@ Es una cuenta de izquierda a derecha, de las ventas al resultado:
 • Contribución Marginal: lo que sobra después de pagar esos costos. Entre paréntesis está el porcentaje sobre las ventas. Sirve para pagar los costos fijos.
 • Costos Fijos y otros: gastos que pagás venda o no venda, como el alquiler, más los gastos sin clasificar.
 • Resultado Operativo: lo que queda al final. Es el mismo número del Saldo Operativo.
-Si tu comercio cobra Ingresos Brutos, abajo aparece una línea con el impuesto estimado y el resultado después de pagarlo.
+Si tu organización cobra Ingresos Brutos, abajo aparece una línea con el impuesto estimado y el resultado después de pagarlo.
 ⚠️ Atención: para que esta cuenta funcione, tenés que marcar cada clasificación de gastos como costo fijo o variable. Si no, en lugar de la cuenta ves un aviso celeste con un enlace a Clasificaciones. Ahí elegís el Tipo de costo de cada una.
 ---
 🧾 Paso 9: Facturación Electrónica y Métricas Operativas
-Estos dos paneles aparecen solo si emitiste facturas electrónicas o cierres Z en las fechas elegidas. Si no, no se muestran. En el comercio de prueba no había facturas, por eso no hay foto.
+Estos dos paneles aparecen solo si emitiste facturas electrónicas o cierres Z en las fechas elegidas. Si no, no se muestran. En la organización de prueba no había facturas, por eso no hay foto.
 Facturación Electrónica:
 • Total Fiscal: todo lo que facturaste, con IVA.
 • Neto Fiscal: lo facturado sin el IVA.

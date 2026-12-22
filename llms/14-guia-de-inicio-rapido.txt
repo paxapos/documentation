@@ -7,7 +7,7 @@ Si acabás de recibir tu cuenta de PaxaPOS, esta es la hoja de ruta con lo princ
 Entrá a www.paxapos.com con el usuario y contraseña que te dieron.
 🔗 Guía completa: Cómo Iniciar Sesión
 ---
-🧾 Paso 2: Cargar los datos fiscales del comercio
+🧾 Paso 2: Cargar los datos fiscales de la organización
 Para poder facturar necesitás tus datos fiscales y un punto de venta de ARCA cargados en PaxaPOS:
 1. Cargá el CUIT, la razón social y el domicilio fiscal en Configuración → Fiscal y ARCA.
 2. Hacé el trámite en ARCA y creá tu punto de venta: Trámite en ARCA.
@@ -15,7 +15,7 @@ Para poder facturar necesitás tus datos fiscales y un punto de venta de ARCA ca
 🔗 Guías completas: Puntos de Venta · Fiscal y ARCA
 ---
 🍔 Paso 3: Cargar tu menú (categorías y productos)
-Tu comercio ya arranca con un menú creado: solo tenés que cargarle los productos.
+Tu organización ya arranca con un menú creado: solo tenés que cargarle los productos.
 1. Creá tus categorías (ej: Entradas, Platos, Bebidas) en Productos → Categorías.
 2. Si algún producto tiene opciones (ej: gustos de helado), creá sus variantes en Productos → Variantes. No importa si hacés primero las categorías o las variantes.
 3. Cargá cada producto en Productos → Menú: ahí le elegís la categoría, el precio, las variantes y la impresora por donde sale la comanda.
@@ -39,5 +39,5 @@ Dale acceso a mozos, cajeros y encargados creando sus usuarios (o PIN, para un i
 🛎️ Paso 7: Abrir la caja y hacer tu primera venta
 1. Abrí el turno con el monto inicial de efectivo en Finanzas → Arqueos de Caja.
 2. Registrá tu primera venta desde Ventas → Salón de Ventas (o Caja Rápida si es mostrador). En el salón, cada mesa sigue este recorrido: abrir mesa → cargar productos → Comandar → Cerrar → Cobrar → Emitir factura (si hace falta) → Checkout.
-💡 Antes de abrir la primera mesa, creá tus mozos en Configuración → Tablas maestras → Mozos (ver Salón de Ventas).
+💡 Antes de abrir la primera mesa, creá tus mozos en Configuración → Tablas del Sistema → Mozos (ver Salón de Ventas).
 🔗 Guías completas: Arqueos de Caja · Salón de Ventas · Caja Rápida

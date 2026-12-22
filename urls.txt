@@ -41,6 +41,7 @@ https://doc.paxapos.com/user-guide/ia-conectar-chatgpt
 https://doc.paxapos.com/user-guide/ia-conectar-gemini
 https://doc.paxapos.com/user-guide/ia-pedidos-desde-asistentes
 https://doc.paxapos.com/user-guide/ia-cargar-y-reorganizar-el-menu
+https://doc.paxapos.com/user-guide/novedades
 https://doc.paxapos.com/user-guide/salon-de-ventas
 https://doc.paxapos.com/user-guide/caja-rapida
 https://doc.paxapos.com/user-guide/mozos
@@ -129,6 +130,7 @@ https://doc.paxapos.com/llms/156-02-ia-conectar-chatgpt.txt
 https://doc.paxapos.com/llms/156-03-ia-conectar-gemini.txt
 https://doc.paxapos.com/llms/156-04-ia-pedidos-desde-asistentes.txt
 https://doc.paxapos.com/llms/156-06-ia-cargar-y-reorganizar-el-menu.txt
+https://doc.paxapos.com/llms/161-novedades.txt
 https://doc.paxapos.com/llms/21-salon-de-ventas.txt
 https://doc.paxapos.com/llms/22-caja-rapida.txt
 https://doc.paxapos.com/llms/24-mozos.txt

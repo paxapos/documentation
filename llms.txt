@@ -1,5 +1,5 @@
 # PaxaPOS LLM Index
-# Updated: 2026-12-22T12:50:02.395Z
+# Updated: 2026-12-22T20:04:14.326Z
 https://doc.paxapos.com/llms/index.txt
 https://doc.paxapos.com/llms/glosario-del-dominio.txt
 https://doc.paxapos.com/llms/11-introduccion.txt
@@ -43,6 +43,7 @@ https://doc.paxapos.com/llms/156-02-ia-conectar-chatgpt.txt
 https://doc.paxapos.com/llms/156-03-ia-conectar-gemini.txt
 https://doc.paxapos.com/llms/156-04-ia-pedidos-desde-asistentes.txt
 https://doc.paxapos.com/llms/156-06-ia-cargar-y-reorganizar-el-menu.txt
+https://doc.paxapos.com/llms/161-novedades.txt
 https://doc.paxapos.com/llms/21-salon-de-ventas.txt
 https://doc.paxapos.com/llms/22-caja-rapida.txt
 https://doc.paxapos.com/llms/24-mozos.txt

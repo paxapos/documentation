@@ -15,6 +15,7 @@ Sirve para controlar la asistencia y preparar la liquidación de sueldos.
 • Cada empleado tiene que tener cargadas sus Horas Semanales y sus turnos. Se cargan en Empleados. Sin eso, no hay horas esperadas ni puntualidad.
 ---
 📅 Paso 1: Elegí el mes
+!Reporte mensual de fichaje por empleado
 Al entrar, el reporte abre el mes en curso.
 • El título grande muestra el mes y los días que tiene. Por ejemplo: septiembre 2026 (30 días).
 • Si el mes todavía no terminó, debajo aparece Transcurridos 29 de 30 días. Con ese dato se calculan las horas esperadas hasta hoy.

@@ -2,7 +2,7 @@
 
 Configuración de Procesadores de Pago
 ¿Dónde está en el sistema?: Menú principal → Medios de Pago → Configuración de Procesadores
-¿Quién lo usa?: Dueños y administradores del comercio
+¿Quién lo usa?: Dueños y administradores de la organización
 🎯 ¿Para qué sirve esto?
 Acá elegís con qué empresa cobrás cuando el cliente paga con QR, con un link o con una terminal de tarjetas.
 Esa empresa se llama "procesador". Por ejemplo: MercadoPago, Payway o MacroClick.
@@ -40,7 +40,7 @@ Así se ve la pantalla. Arriba hay tres tarjetas, una por cada forma de cobrar.
 3. Tocá la empresa de tu terminal, o Deshabilitado si no tenés una.
 ---
 💾 Paso 5: Guardá lo que elegiste
-⚠️ Atención: al guardar cambia la forma de cobrar de todo el comercio. Revisá bien las tres tarjetas antes.
+⚠️ Atención: al guardar cambia la forma de cobrar de toda la organización. Revisá bien las tres tarjetas antes.
 !Pantalla con el botón azul Guardar Configuración marcado en rojo, debajo de las tarjetas
 1. Tocá el botón azul Guardar Configuración. Está debajo de las tres tarjetas.
 2. La pantalla se vuelve a cargar con lo que elegiste.

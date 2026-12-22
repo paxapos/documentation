@@ -2,10 +2,10 @@
 
 IA: Conectar PaxaPos con Claude
 ¿Dónde está en el sistema?: En Claude (claude.ai o la app de escritorio) → Settings (Configuración) → Connectors (Conectores)
-¿Quién lo usa?: Propietario / Administrador del Comercio (o cualquier usuario de PaxaPos que quiera consultar su comercio desde Claude)
+¿Quién lo usa?: Propietario / Administrador de la organización (o cualquier usuario de PaxaPos que quiera consultar su organización desde Claude)
 ---
 🎯 ¿Qué es y para qué sirve esta guía?
-PaxaPos tiene un servidor MCP: una "puerta" que permite que asistentes de inteligencia artificial como Claude lean y operen los datos de tu comercio (ventas, stock, compras, caja, etc.).
+PaxaPos tiene un servidor MCP: una "puerta" que permite que asistentes de inteligencia artificial como Claude lean y operen los datos de tu organización (ventas, stock, compras, caja, etc.).
 Una vez conectado, podés pedirle a Claude cosas como _"¿cuánto vendí ayer?"_ o _"¿qué mercaderías están por agotarse?"_ y te responde con los datos reales de PaxaPos.
 PaxaPos tiene un conector por área (salón, clientes, caja, compras, finanzas, RRHH, etc.) y uno con todo. Elegí el que corresponde en Conectores por área. El que tiene todo es:
 ``
@@ -38,8 +38,8 @@ Claude te redirige a la pantalla de login de PaxaPos:
 1. Ingresá el Email y la Contraseña con los que entrás a PaxaPos.
 2. Tocá Iniciar sesión y autorizar.
 !Pantalla de login de PaxaPos pidiendo email y contraseña con el botón Iniciar sesión y autorizar
-✅ ¡Listo! PaxaPos queda conectado a Claude. Ya podés abrir un chat nuevo y preguntarle sobre tu comercio.
-🔒 Tranquilo: Claude solo puede operar sobre los comercios y con los permisos que tu usuario ya tiene en PaxaPos. Si tu usuario no puede ver la caja, Claude tampoco.
+✅ ¡Listo! PaxaPos queda conectado a Claude. Ya podés abrir un chat nuevo y preguntarle sobre tu organización.
+🔒 Tranquilo: Claude solo puede operar sobre las organizaciones y con los permisos que tu usuario ya tiene en PaxaPos. Si tu usuario no puede ver la caja, Claude tampoco.
 ---
 🧩 Conectores por área
 PaxaPos no tiene un solo conector: tiene uno por trabajo, con las herramientas de esa tarea. Así Claude elige mejor qué hacer y cada conversación carga solo lo que necesita.
@@ -54,7 +54,7 @@ PaxaPos no tiene un solo conector: tiene uno por trabajo, con las herramientas d
 | Finanzas | https://api.paxapos.com/mcp/finanzas | Gastos y facturas de proveedor, deudas, pagos y cierres contables. |
 | Catálogo | https://api.paxapos.com/mcp/catalogo | Productos, categorías, precios (también en lote), descuentos, cupones, sectores y salones. |
 | RRHH | https://api.paxapos.com/mcp/rrhh | Empleados, fichajes, liquidación de sueldos, vacaciones y licencias. |
-| Administración | https://api.paxapos.com/mcp/admin | Datos del comercio, usuarios, roles y permisos, solo para consultar. |
+| Administración | https://api.paxapos.com/mcp/admin | Datos de la organización, usuarios, roles y permisos, solo para consultar. |
 | Todo | https://api.paxapos.com/mcp | Lo de todos los días en un solo conector; busca y usa el resto de las herramientas cuando se lo pedís. |
 ¿Cuál elijo?
 • Si no sabés cuál, usá el de Todo (https://api.paxapos.com/mcp). Trae las herramientas de uso diario (ventas del día, mesas abiertas, caja, compras, gastos, proveedores, stock, menú, clientes y quién está trabajando) y, cuando le pedís algo que no está a mano, Claude lo busca en el resto de PaxaPos y lo usa: las consultas, directamente; los cambios, después de pedirte confirmación.
@@ -71,7 +71,7 @@ Las direcciones de siempre (/mcp, /mcp/salon, /mcp/caja, /mcp/compras, /mcp/cata
 • Si usabas Todo (/mcp) para pagar facturas de proveedor, aprobar cobros o generar links de pago, sumá Finanzas (pagos a proveedores y anticipos), Caja (aprobar y sincronizar cobros) o Salón (link de pago de una mesa). Todo sigue con el resto.
 • Si usabas Salón para reservas, pedidos online o clientes, sumá Clientes.
 • Si usabas Salón para reabrir o corregir una mesa ya cobrada, sumá Caja.
-• Administración pasó a ser de consulta (datos del comercio, usuarios, roles y permisos). Los clientes están en Clientes, y los descuentos, cupones y sectores en Catálogo.
+• Administración pasó a ser de consulta (datos de la organización, usuarios, roles y permisos). Los clientes están en Clientes, y los descuentos, cupones y sectores en Catálogo.
 En equipos (Claude Team o Enterprise)
 En un plan de equipo, los conectores personalizados los agrega un Owner de la organización, una sola vez, en Organization settings → Connectors (Add → Custom → Web, con la URL del conector).
 Después, cada miembro entra a Settings → Connectors, toca Connect al lado del conector de PaxaPos e inicia sesión con su usuario de PaxaPos. Claude trabaja con los permisos de cada uno.
@@ -101,9 +101,9 @@ La primera vez se abre el navegador para iniciar sesión en PaxaPos. Cambiá com
 | Claude dice que la URL no es válida. | La dirección está mal escrita o no empieza con https://. | Copiá y pegá exactamente la URL del conector que elegiste (por ejemplo https://api.paxapos.com/mcp/compras`). |
 | El login de PaxaPos me da error. | Email o contraseña incorrectos. | Usá los mismos datos con los que entrás a PaxaPos. Si no los recordás, recuperá la contraseña desde PaxaPos. |
 | Claude no usa PaxaPos en el chat. | El conector no está conectado o está desactivado en esa conversación. | Verificá en Settings → Connectors que PaxaPos figure como conectado, y que esté activo en el menú + del chat. |
-| Claude no encuentra datos de mi comercio. | Tu usuario no tiene permisos sobre ese comercio o esa sección. | Pedile al administrador del comercio que revise tu rol en PaxaPos. |
+| Claude no encuentra datos de mi organización. | Tu usuario no tiene permisos sobre esa organización o esa sección. | Pedile al administrador de la organización que revise tu rol en PaxaPos. |
 | Claude dice que la herramienta está en otro conector. | Estás usando el conector de otra área: PaxaPos le avisa en cuál está. | Agregá ese conector con la URL que te indica (ver Conectores por área), o usá el de Todo (salvo pagos y cobros, que no están ahí). |
-| Claude dice que no tiene una herramienta para lo que le pido. | Tu rol no incluye esa acción, o la herramienta no existe en PaxaPos. | Revisá tu rol con el administrador del comercio. Si es algo que PaxaPos no hace todavía, escribinos por soporte. |
+| Claude dice que no tiene una herramienta para lo que le pido. | Tu rol no incluye esa acción, o la herramienta no existe en PaxaPos. | Revisá tu rol con el administrador de la organización. Si es algo que PaxaPos no hace todavía, escribinos por soporte. |
 ---
 📞 ¿Necesitás ayuda?
 • 📱 Soporte Directo WhatsApp: +54 2254 62-9000

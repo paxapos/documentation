@@ -48,7 +48,7 @@ Completá solo los casilleros que necesites. Los demás dejalos como están.
 !Lista Todos los canales
 7. En Todos los canales elegís si fue por QR, link o terminal.
 !Lista Todos los tipos de pago
-8. En Todos los tipos de pago podés elegir un medio de cobro del comercio.
+8. En Todos los tipos de pago podés elegir un medio de cobro de la organización.
 !Casillero Monto desde
 !Casillero Monto hasta
 9. En los dos casilleros Monto escribí el importe mínimo y el máximo. Por ejemplo: 1000 y 2000.

@@ -4,7 +4,7 @@ Empleados
 ¿Dónde está en el sistema?: Menú principal → RRHH → Empleados
 ¿Quién lo usa?: Recursos Humanos, encargados y administradores.
 🎯 ¿Para qué sirve esto?
-Acá está la lista de todas las personas que trabajan en tu comercio.
+Acá está la lista de todas las personas que trabajan en tu organización.
 Podés dar de alta a un empleado nuevo, ver su ficha, corregir sus datos y darlo de baja cuando se va.
 ---
 🔑 Antes de empezar
@@ -14,6 +14,7 @@ Podés dar de alta a un empleado nuevo, ver su ficha, corregir sus datos y darlo
 • Antes de cargar empleados, conviene crear los Departamentos y los Turnos y Horarios. Así los podés elegir en el formulario.
 ---
 📋 Paso 1: Mirá la lista de empleados
+!Lista de empleados activos, con DNI, departamento, contacto y botones de cada renglón
 Al entrar a Empleados ves el título y, debajo, cuántos empleados hay. Por ejemplo: 12 activos · 2 inactivos.
 Arriba a la derecha está el botón verde Nuevo Empleado.
 Debajo tenés dos pestañas:
@@ -48,6 +49,7 @@ A la derecha de cada empleado hay estos botones:
 2. Se abre la pantalla Nuevo Empleado, con varios cuadros para completar.
 ---
 📝 Paso 3: Completá el formulario
+!Pantalla Nuevo Empleado con el cuadro Foto y Datos Personales
 Solo son obligatorios el Nombre y el Apellido. El resto lo podés completar después.
 Cuadro Foto
 • Sacar Foto: el botón verde saca la foto con la cámara de tu equipo. El navegador te pide permiso la primera vez.
@@ -75,7 +77,7 @@ Lo ves solo con el permiso de Recursos Humanos.
 • Fecha de Ingreso: el día que empezó a trabajar.
 • Situación: dejá Activo (sin especificar) para un empleado que trabaja. Otras opciones lo dan de baja (Paso 6).
 • Convenio, Obra Social y Adicional: elegí uno de cada lista, si corresponde.
-💡 Consejo útil: si el comercio tiene un lector de DNI conectado, al pasar el documento se completan solos el nombre, el apellido y el DNI.
+💡 Consejo útil: si la organización tiene un lector de DNI conectado, al pasar el documento se completan solos el nombre, el apellido y el DNI.
 ---
 💾 Paso 4: Registrá al empleado
 Al final de la pantalla hay tres botones:

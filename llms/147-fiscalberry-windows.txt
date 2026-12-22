@@ -41,13 +41,13 @@ B. Mandalo a la carpeta de inicio de Windows
 3. Se abre la carpeta Inicio.
 4. Arrastrá el acceso directo (el que termina en "- Acceso directo") a esa carpeta.
 ¡Listo! La próxima vez que prendas la computadora, Fiscalberry se va a abrir solo.
-Paso 5: Vinculá Fiscalberry con tu comercio
+Paso 5: Vinculá Fiscalberry con tu organización
 La primera vez, hay que decirle a PaxaPOS que esta computadora es la que imprime.
 1. En la ventana de Fiscalberry aparece un link o un código QR. Tocá el link (o escaneá el QR).
 2. Se abre la pantalla Adoptar Servidor de Impresión de PaxaPOS.
 3. Si te pide Inicio de sesión requerido, tocá Iniciar Sesión y entrá con tu usuario y contraseña de PaxaPOS.
 4. En Alias para identificar el servidor de impresión, escribí un nombre que te ayude a reconocer la computadora (ejemplo: PC Cajero 1).
-5. En Seleccione el sitio, elegí tu comercio.
+5. En Seleccione el sitio, elegí tu organización.
 6. Tocá Adoptar Servidor de Impresión.
 ⚠️ Si no elegís un sitio, Fiscalberry no se puede usar.
 Paso 6: Elegí este Fiscalberry como servidor de impresión

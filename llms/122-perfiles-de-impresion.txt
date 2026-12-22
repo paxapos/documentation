@@ -17,7 +17,7 @@ Un perfil es un juego de impresoras: cuál imprime la factura, cuál el remito, 
 !Menú lateral con la opción Perfiles de Impresión marcada en rojo
 2. Debajo del título Impresoras, tocá Perfiles de Impresión.
 !Pantalla Perfiles de Impresión con el perfil Default y los botones Nuevo Perfil y Migrar desde config actual
-Arriba, el cuadro Perfil activo en este terminal te dice cuál se usa en esta pantalla y por qué. Por ejemplo, Default del comercio.
+Arriba, el cuadro Perfil activo en este terminal te dice cuál se usa en esta pantalla y por qué. Por ejemplo, Default de la organización.
 Puede decir otra cosa:
 • Override de sesión: elegido solo para este terminal.
 • Tu preferencia guardada: el que elegiste como tuyo.
@@ -32,19 +32,19 @@ Debajo de los dos botones azules está la tabla. Cada renglón es un perfil:
 • Servidor (Paxaprinter): el Fiscalberry que usa.
 • Fiscal, Remito, Cajón, Compras: la impresora de cada función. El guion (—) significa que no tiene.
 • Al cerrar mesa: qué imprime al cerrar (Nada, Imprime Remito o Directo Fiscal).
-• Default: la etiqueta verde marca el perfil principal del comercio. En los demás hay un botón Poner default.
+• Default: la etiqueta verde marca el perfil principal de la organización. En los demás hay un botón Poner default.
 • Acciones, de izquierda a derecha:
 • Usuario (azul): usar como mi perfil, queda guardado para siempre.
 • Teléfono (naranja): usar solo en este terminal, hasta que salgas.
 • Lápiz: Editar el perfil.
 • Papelera (roja): Eliminar. No aparece en el perfil default.
-⚠️ Atención: Poner default cambia el perfil de todo el comercio. Eliminar borra el perfil y pide confirmación.
+⚠️ Atención: Poner default cambia el perfil de toda la organización. Eliminar borra el perfil y pide confirmación.
 ---
 ➕ Paso 3: Tocá "Nuevo Perfil"
 1. En la pantalla del Paso 1, buscá el botón azul Nuevo Perfil, arriba a la izquierda de la tabla.
 2. Tocalo una vez.
 3. Se abre la pantalla Nuevo Perfil de Impresión.
-💡 Consejo útil: si tu comercio todavía no tiene perfiles, tocá Migrar desde config actual. Es el botón blanco, al lado de Nuevo Perfil. Crea el perfil default con las impresoras que ya usabas. Suele ser lo primero que hay que hacer.
+💡 Consejo útil: si tu organización todavía no tiene perfiles, tocá Migrar desde config actual. Es el botón blanco, al lado de Nuevo Perfil. Crea el perfil default con las impresoras que ya usabas. Suele ser lo primero que hay que hacer.
 ⚠️ Atención: Migrar desde config actual crea un perfil de verdad. Usalo una sola vez y solo cuando no tengas perfiles.
 ---
 📝 Paso 4: Completá los datos del perfil
@@ -53,7 +53,7 @@ Bloque Identificación:
 • Nombre del perfil (obligatorio): por ejemplo, Piso 1, Barra o Caja principal.
 Bloque Servidor de Impresión:
 • Elegí el Fiscalberry que maneja las impresoras de este perfil. Online (verde) está conectado y Offline (rojo) no.
-• Sin servidor específico: usa la configuración general del comercio.
+• Sin servidor específico: usa la configuración general de la organización.
 • Si hay uno online, ya viene elegido.
 !Segunda parte del formulario: impresoras por tipo, comportamiento al cerrar mesa, perfil default y botones Guardar Perfil y Cancelar
 Bloque Impresoras por tipo. Si dejás uno vacío, usa la configuración default:
@@ -65,7 +65,7 @@ Bloque Comportamiento al cerrar mesa:
 • Al cerrar o facturar mesa: elegí No hacer nada, Imprimir Remito o Directo a la Fiscal.
 • Imprimir fiscal al checkout: tildalo para imprimir la factura al cobrar, solo si no se imprimió antes.
 Último bloque:
-• Marcar como perfil default del comercio: solo puede haber uno. Si lo tildás, el anterior deja de serlo.
+• Marcar como perfil default de la organización: solo puede haber uno. Si lo tildás, el anterior deja de serlo.
 ---
 💾 Paso 5: Guardá o cancelá
 1. Tocá Guardar Perfil (azul). Volvés a la lista y el perfil nuevo aparece en la tabla.

@@ -55,7 +55,7 @@ Estados Válidos: Aprobado, Rechazado, Pendiente
 Bienvenido a tu software gastronómico
 🎯 ¿Qué es esta plataforma de gestión?
 Imagináte tener todo tu restaurante, bar o café controlado desde una sola pantalla. Eso es lo que te ofrece.
-Este es PaxaPOS, tu sistema gastronómico integral pensado para adaptarse a las necesidades de tu comercio.
+Este es PaxaPOS, tu sistema gastronómico integral pensado para adaptarse a las necesidades de tu organización.
 Desde un solo lugar, permite administrar:
 • 📋 Toma de pedidos - Registrá órdenes rápido y sin errores
 • 📦 Control de stock - Sabé siempre qué tenés disponible
@@ -88,8 +88,8 @@ Este es tu primer paso para operar en PaxaPOS. Aprenderás las dos modalidades d
 💡 Consejo útil: Guardá esta dirección en los Marcadores o Favoritos de tu navegador, o creá un acceso directo en el escritorio para abrir el sistema con un solo clic al iniciar tu jornada.
 ---
 🔢 Método 1: Ingreso rápido con PIN (Recomendado para salón y mozos)
-ℹ️ Importante: el acceso por PIN se ofrece solo en los comercios que tienen usuarios con PIN. Si el tuyo no tiene ninguno, la pantalla de ingreso muestra solamente usuario y contraseña (ver Método 2).
-Si tu comercio tiene usuarios con PIN, al abrir la página de inicio, por defecto se presenta el teclado táctil numérico de acceso rápido:
+ℹ️ Importante: el acceso por PIN se ofrece solo en las organizaciones que tienen usuarios con PIN. Si la tuya no tiene ninguno, la pantalla de ingreso muestra solamente usuario y contraseña (ver Método 2).
+Si tu organización tiene usuarios con PIN, al abrir la página de inicio, por defecto se presenta el teclado táctil numérico de acceso rápido:
 !Pantalla de ingreso rápido por PIN
 Instrucciones paso a paso:
 1. Verificá que la solapa superior activa sea "PIN rápido" (seleccionada por defecto).
@@ -107,8 +107,8 @@ Instrucciones paso a paso:
 Para usuarios con perfil de Administrador, Cajero o Encargado, o cuando se requiera gestionar configuraciones, reportes y compras:
 !Formulario de inicio de sesión con correo y contraseña
 Instrucciones paso a paso:
-1. En la parte superior de la ventana de acceso, hacé clic en la pestaña "Usuario y contraseña". Si tu comercio no usa PIN, no hay pestañas: el formulario ya aparece solo.
-2. Campo "Email": Escribí tu dirección de correo electrónico registrada en el comercio (ejemplo: gerencia@milocal.com).
+1. En la parte superior de la ventana de acceso, hacé clic en la pestaña "Usuario y contraseña". Si tu organización no usa PIN, no hay pestañas: el formulario ya aparece solo.
+2. Campo "Email": Escribí tu dirección de correo electrónico registrada en la organización (ejemplo: gerencia@milocal.com).
 3. Campo "Contraseña": Ingresá tu clave de seguridad (los caracteres se ocultarán automáticamente con puntos por protección).
 4. Hacé clic en el botón azul "Iniciar sesión".
 ---
@@ -117,20 +117,20 @@ Una vez validadas tus credenciales (por PIN o por correo), el sistema abrirá la
 !Panel principal de PaxaPOS
 • Si tu usuario tiene perfil de salón, accederás directamente a la vista de mesas y adición.
 • Si tenés rol administrativo o de caja, ingresarás al panel de control y menú principal, desde donde podrás monitorear ventas, abrir turnos de caja y acceder a todos los módulos de gestión.
-🏪 ¿Tenés más de un comercio? Con un solo comercio, el sistema te lleva directo a él. Con más de uno, primero ves la pantalla Mis comercios y elegís a cuál entrar (ver más abajo).
+🏪 ¿Tenés más de una organización? Con una sola organización, el sistema te lleva directo a ella. Con más de una, primero ves la pantalla Mis organizaciones y elegís a cuál entrar (ver más abajo).
 ---
-🏪 Mis comercios: una tarjeta por comercio
-Esta pantalla aparece cuando tu usuario tiene más de un comercio. Arriba ves un saludo con tu nombre y, debajo, una tarjeta por cada comercio.
-Todas las tarjetas tienen el nombre del comercio y el botón "Entrar ›". Tocalo para abrir ese comercio. Según el tipo de comercio, la tarjeta suma además los números del día.
+🏪 Mis organizaciones: una tarjeta por organización
+Esta pantalla aparece cuando tu usuario tiene más de una organización. Arriba ves un saludo con tu nombre y, debajo, una tarjeta por cada organización.
+Todas las tarjetas tienen el nombre de la organización y el botón "Entrar ›". Tocalo para abrir esa organización. Según el tipo de comercio, la tarjeta suma además los números del día.
 🏨 Hoteles y balnearios con unidades
 La tarjeta muestra la ocupación:
 • Ocupación esta noche: el porcentaje de unidades ocupadas. Por ejemplo, 32 %.
-• Debajo del número: cuántas unidades están ocupadas y cuántas hay en total. Por ejemplo, "8 de 25 habitaciones". La palabra depende de cómo llama tu comercio a sus unidades: habitaciones, cabañas, carpas. Ese nombre se cambia en Terminología.
+• Debajo del número: cuántas unidades están ocupadas y cuántas hay en total. Por ejemplo, "8 de 25 habitaciones". La palabra depende de cómo llama tu organización a sus unidades: habitaciones, cabañas, carpas. Ese nombre se cambia en Terminología.
 • Próximos 7 días: una tira de 7 barras. La primera es esta noche (se ve resaltada) y las otras seis son las noches siguientes. Cuanto más alta la barra, más ocupado está ese día.
 ⚠️ Importante: un balneario muestra esta tarjeta solo si trabaja con unidades. Un hotel o un balneario que todavía no cargó sus unidades muestra solamente la entrada.
 🍽️ Restaurantes
 La tarjeta muestra lo cobrado:
-• Cobrado hoy: lo que ya se cobró en el día, con el símbolo de la moneda de tu comercio. Por ejemplo, $1.234.500.
+• Cobrado hoy: lo que ya se cobró en el día, con el símbolo de la moneda de tu organización. Por ejemplo, $1.234.500.
 • Debajo del número: los cubiertos del día. Por ejemplo, "142 cubiertos". Si en Terminología le pusiste otro nombre a los cubiertos, se usa ese. Si hoy no hay cubiertos cargados, muestra los tickets: "51 tickets". Cada venta cobrada es un ticket.
 • Últimos 7 días: una tira de 7 barras, una por día. La última es hoy (se ve resaltada). La barra más alta es el mejor día de la semana y las demás se miden contra ella. A la derecha del título ves el total de la semana, abreviado. Por ejemplo, "7 días $1,7 M". Los miles se abrevian "mil" ("$950 mil") y los millones, "M" ("$6,8 M").
 🛒 Otros comercios (panadería, genérico)
@@ -140,24 +140,24 @@ Estas tarjetas tienen únicamente el nombre y el botón "Entrar ›":
 • Municipios.
 • Mutuales, sindicatos y obras sociales.
 • Balnearios sin unidades, y hoteles que todavía no cargaron las suyas.
-• Comercios donde no sos el dueño. Los números del día los ve solamente el dueño del comercio.
-Si en algún momento no se pueden leer los números de un comercio, esa tarjeta también muestra solo la entrada. Las demás siguen igual.
-💡 Consejo útil: si ninguno de tus comercios tiene números para mostrar, la pantalla es una lista simple: una tarjeta por comercio con su nombre y tus roles. Tocá la tarjeta para entrar.
+• Organizaciones donde no sos el dueño. Los números del día los ve solamente el dueño de la organización.
+Si en algún momento no se pueden leer los números de una organización, esa tarjeta también muestra solo la entrada. Las demás siguen igual.
+💡 Consejo útil: si ninguna de tus organizaciones tiene números para mostrar, la pantalla es una lista simple: una tarjeta por organización con su nombre y tus roles. Tocá la tarjeta para entrar.
 🧮 Cómo se cuentan los números
-• "Cobrado hoy" cuenta lo que ya se cobró del día comercial. El día comercial empieza en la hora de corte que tiene tu comercio (se cambia en Ventas y salón). Por ejemplo, con corte a las 6, las ventas de las 2 de la madrugada cuentan para el día anterior.
-• Puede dar un poco menos que el tablero del comercio. El tablero suma también las mesas cerradas que todavía no se cobraron.
+• "Cobrado hoy" cuenta lo que ya se cobró del día comercial. El día comercial empieza en la hora de corte que tiene tu organización (se cambia en Ventas y salón). Por ejemplo, con corte a las 6, las ventas de las 2 de la madrugada cuentan para el día anterior.
+• Puede dar un poco menos que el tablero de la organización. El tablero suma también las mesas cerradas que todavía no se cobraron.
 • Una tarjeta en cero se ve igual. Si hoy todavía no hubo nada (0 % de ocupación o $0 cobrado), la tarjeta tiene el mismo formato y el número aparece en gris.
 ---
 ❓ Preguntas Frecuentes y Solución de Inconvenientes
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
-| No veo la solapa "PIN rápido" | Tu comercio no tiene usuarios con PIN. | Ingresá con Usuario y contraseña. Si querés usar PIN, el dueño o un encargado puede crearlos (ver Usuarios con PIN). |
+| No veo la solapa "PIN rápido" | Tu organización no tiene usuarios con PIN. | Ingresá con Usuario y contraseña. Si querés usar PIN, el dueño o un encargado puede crearlos (ver Usuarios con PIN). |
 | "PIN o datos incorrectos" | Se ingresó un número erróneo o el usuario fue deshabilitado. | Borrá los números con Backspace y reintentá. Si persiste, solicitale al administrador del local que verifique o reasigne tu PIN. |
 | Olvidé mi contraseña de administrador | No recuerdas la clave asignada a tu correo. | Hacé clic en el enlace "¿Olvidaste tu contraseña?" debajo del botón de ingreso (ver guía: Recuperar Contraseña). |
 | La página no carga | Falta de conexión a internet o error en la URL del local. | Verificá que la terminal tenga conexión a internet activa y que el nombre del local en la barra de direcciones esté bien escrito. |
-| Al ingresar no veo la pantalla Mis comercios | Tu usuario tiene un solo comercio y el sistema entra directo a él. | No hace falta hacer nada. La pantalla aparece cuando tenés más de un comercio. |
-| No veo los números de un comercio | No sos el dueño de ese comercio, o es de un tipo que no muestra números (municipio, mutual o sindicato, balneario sin unidades). | Es normal. Entrá con "Entrar ›": los números del día en esta pantalla los ve solo el dueño del comercio. |
-| "Cobrado hoy" no coincide con el tablero del comercio | "Cobrado hoy" suma solo lo que ya se cobró. El tablero suma también las mesas cerradas que todavía no se cobraron. | Es esperable. Si además el día comercial no es el que esperás, revisá la hora de corte en Ventas y salón. |
+| Al ingresar no veo la pantalla Mis organizaciones | Tu usuario tiene una sola organización y el sistema entra directo a ella. | No hace falta hacer nada. La pantalla aparece cuando tenés más de una organización. |
+| No veo los números de una organización | No sos el dueño de esa organización, o es de un tipo que no muestra números (municipio, mutual o sindicato, balneario sin unidades). | Es normal. Entrá con "Entrar ›": los números del día en esta pantalla los ve solo el dueño de la organización. |
+| "Cobrado hoy" no coincide con el tablero de la organización | "Cobrado hoy" suma solo lo que ya se cobró. El tablero suma también las mesas cerradas que todavía no se cobraron. | Es esperable. Si además el día comercial no es el que esperás, revisá la hora de corte en Ventas y salón. |
 
 === Recuperar contrasena ===
 
@@ -193,9 +193,9 @@ Se desplegará la pantalla de recuperación de credenciales:
 ⚠️ Resolución de Inconvenientes
 | Situación | Causa posible | Acción para resolverlo |
 |---|---|---|
-| No recibo el correo tras varios minutos | El correo fue tipeado con un error tipográfico o la casilla configurada es otra. | Comprobá la ortografía del correo y repetí el envío. Si no llega, contactá al Administrador o Dueño del comercio para verificar el email de tu usuario en el sistema. |
+| No recibo el correo tras varios minutos | El correo fue tipeado con un error tipográfico o la casilla configurada es otra. | Comprobá la ortografía del correo y repetí el envío. Si no llega, contactá al Administrador o Dueño de la organización para verificar el email de tu usuario en el sistema. |
 | "El enlace ha expirado o es inválido" | Los enlaces de seguridad caducan a las 24 horas o ya fueron utilizados. | Volvé a solicitar un nuevo enlace desde la pantalla de recuperación y utilizalo apenas llegue. |
-| Uso un usuario con PIN y no tengo email | Los usuarios mozo/PIN no usan correo electrónico para ingresar. | Si olvidaste tu PIN numérico, el Administrador del local puede modificarlo directamente desde el menú Configuración > Usuarios de acceso rápido. |
+| Uso un usuario con PIN y no tengo email | Los usuarios mozo/PIN no usan correo electrónico para ingresar. | Si olvidaste tu PIN numérico, el Administrador del local puede modificarlo directamente desde el menú Configuración > Acceso y Seguridad > Usuarios con PIN. |
 
 === Guia de Inicio Rapido ===
 
@@ -206,7 +206,7 @@ Si acabás de recibir tu cuenta de PaxaPOS, esta es la hoja de ruta con lo princ
 Entrá a www.paxapos.com con el usuario y contraseña que te dieron.
 🔗 Guía completa: Cómo Iniciar Sesión
 ---
-🧾 Paso 2: Cargar los datos fiscales del comercio
+🧾 Paso 2: Cargar los datos fiscales de la organización
 Para poder facturar necesitás tus datos fiscales y un punto de venta de ARCA cargados en PaxaPOS:
 1. Cargá el CUIT, la razón social y el domicilio fiscal en Configuración → Fiscal y ARCA.
 2. Hacé el trámite en ARCA y creá tu punto de venta: Trámite en ARCA.
@@ -214,7 +214,7 @@ Para poder facturar necesitás tus datos fiscales y un punto de venta de ARCA ca
 🔗 Guías completas: Puntos de Venta · Fiscal y ARCA
 ---
 🍔 Paso 3: Cargar tu menú (categorías y productos)
-Tu comercio ya arranca con un menú creado: solo tenés que cargarle los productos.
+Tu organización ya arranca con un menú creado: solo tenés que cargarle los productos.
 1. Creá tus categorías (ej: Entradas, Platos, Bebidas) en Productos → Categorías.
 2. Si algún producto tiene opciones (ej: gustos de helado), creá sus variantes en Productos → Variantes. No importa si hacés primero las categorías o las variantes.
 3. Cargá cada producto en Productos → Menú: ahí le elegís la categoría, el precio, las variantes y la impresora por donde sale la comanda.
@@ -238,7 +238,7 @@ Dale acceso a mozos, cajeros y encargados creando sus usuarios (o PIN, para un i
 🛎️ Paso 7: Abrir la caja y hacer tu primera venta
 1. Abrí el turno con el monto inicial de efectivo en Finanzas → Arqueos de Caja.
 2. Registrá tu primera venta desde Ventas → Salón de Ventas (o Caja Rápida si es mostrador). En el salón, cada mesa sigue este recorrido: abrir mesa → cargar productos → Comandar → Cerrar → Cobrar → Emitir factura (si hace falta) → Checkout.
-💡 Antes de abrir la primera mesa, creá tus mozos en Configuración → Tablas maestras → Mozos (ver Salón de Ventas).
+💡 Antes de abrir la primera mesa, creá tus mozos en Configuración → Tablas del Sistema → Mozos (ver Salón de Ventas).
 🔗 Guías completas: Arqueos de Caja · Salón de Ventas · Caja Rápida
 
 === Tablero General ===
@@ -271,18 +271,18 @@ Debajo del título hay dos botones juntos.
 ---
 🗂️ Paso 3: Elegí un centro de costo (si tenés)
 !Pestañas Global, Administrativo - General, CASER, corralon, desarrollo, obras publicas, Otro, salud y seguridad
-Estas pestañas solo aparecen si tu comercio tiene centros de costo.
-1. Global muestra todo el comercio junto.
+Estas pestañas solo aparecen si tu organización tiene centros de costo.
+1. Global muestra toda la organización junta.
 2. Tocá el nombre de un centro para ver solo lo suyo.
 3. La pantalla se recarga y aparece un aviso arriba.
-💡 Consejo útil: en un centro, las ventas, los cobros y los métodos de pago son del centro. Los gastos, el IVA y la facturación siguen siendo los de todo el comercio.
+💡 Consejo útil: en un centro, las ventas, los cobros y los métodos de pago son del centro. Los gastos, el IVA y la facturación siguen siendo los de toda la organización.
 ---
 📅 Paso 4: Elegí las fechas
 !Panel Rango de Fechas con los casilleros Desde y Hasta y el botón azul Actualizar Datos
 • Desde: el primer día que querés mirar.
 • Hasta: el último día.
 • Actualizar Datos: tocalo para ver los números de esas fechas.
-• El cartel celeste te recuerda que cada día se cuenta desde una hora fija (por ejemplo 06:00) hasta la misma hora del día siguiente. Esa hora se configura en tu comercio.
+• El cartel celeste te recuerda que cada día se cuenta desde una hora fija (por ejemplo 06:00) hasta la misma hora del día siguiente. Esa hora se configura en tu organización.
 💡 Consejo útil: los gráficos se dibujan si el rango es de menos de 180 días. Con más días ves los números, pero no los gráficos. El máximo es de unos 2 años.
 ---
 📊 Paso 5: Leé el resumen de arriba
@@ -301,7 +301,7 @@ Las tarjetas azules cuentan cosas del período:
 • Cubiertos: cuántas personas comieron.
 • Tickets Fiscales: cuántas facturas electrónicas o tickets fiscales emitiste. Si no facturás con el sistema, da 0.
 • Días Analizados: cuántos días abarcan las fechas que elegiste.
-Los nombres Mesas y Cubiertos pueden cambiar según cómo configuraste tu comercio.
+Los nombres Mesas y Cubiertos pueden cambiar según cómo configuraste tu organización.
 ---
 💰 Paso 6: Leé ventas y gastos
 !Paneles Resumen de Ventas, con total, descuentos, cobros y promedio, y Resumen de Gastos, con gastos totales, pagos, gastos fiscales e IVA compras
@@ -334,11 +334,11 @@ Es una cuenta de izquierda a derecha, de las ventas al resultado:
 • Contribución Marginal: lo que sobra después de pagar esos costos. Entre paréntesis está el porcentaje sobre las ventas. Sirve para pagar los costos fijos.
 • Costos Fijos y otros: gastos que pagás venda o no venda, como el alquiler, más los gastos sin clasificar.
 • Resultado Operativo: lo que queda al final. Es el mismo número del Saldo Operativo.
-Si tu comercio cobra Ingresos Brutos, abajo aparece una línea con el impuesto estimado y el resultado después de pagarlo.
+Si tu organización cobra Ingresos Brutos, abajo aparece una línea con el impuesto estimado y el resultado después de pagarlo.
 ⚠️ Atención: para que esta cuenta funcione, tenés que marcar cada clasificación de gastos como costo fijo o variable. Si no, en lugar de la cuenta ves un aviso celeste con un enlace a Clasificaciones. Ahí elegís el Tipo de costo de cada una.
 ---
 🧾 Paso 9: Facturación Electrónica y Métricas Operativas
-Estos dos paneles aparecen solo si emitiste facturas electrónicas o cierres Z en las fechas elegidas. Si no, no se muestran. En el comercio de prueba no había facturas, por eso no hay foto.
+Estos dos paneles aparecen solo si emitiste facturas electrónicas o cierres Z en las fechas elegidas. Si no, no se muestran. En la organización de prueba no había facturas, por eso no hay foto.
 Facturación Electrónica:
 • Total Fiscal: todo lo que facturaste, con IVA.
 • Neto Fiscal: lo facturado sin el IVA.
@@ -501,7 +501,7 @@ Compras por Mercadería
 🎯 ¿Para qué sirve esto?
 Te muestra cuánto compraste de cada mercadería en un período y cuánto pagaste.
 Sirve para saber en qué gastás más y cuánto te sale cada kilo o unidad.
-⚡ Nota: el nombre Mercadería depende de cómo lo llame tu comercio. Puede decir Insumo o Ítem. El menú se llama Compras por seguido de ese nombre.
+⚡ Nota: el nombre Mercadería depende de cómo lo llame tu organización. Puede decir Insumo o Ítem. El menú se llama Compras por seguido de ese nombre.
 ---
 🔑 Antes de empezar
 • Tu usuario tiene que tener el permiso de Reportes premium en Permisos por Rol.
@@ -562,9 +562,9 @@ Es solo para mirar: no cambia nada.
 
 Configuración general
 ¿Dónde está en el sistema?: Menú principal → Configuración → Configuración general (es la primera opción del grupo, arriba de todo).
-¿Quién lo usa?: Dueños y administradores del comercio.
+¿Quién lo usa?: Dueños y administradores de la organización.
 🎯 ¿Para qué sirve esto?
-Acá se ajusta cómo funciona tu comercio: datos, facturación, impresión, cobros, pedidos online y más. Todo está en una sola pantalla, ordenado por temas.
+Acá se ajusta cómo funciona tu organización: datos, facturación, impresión, cobros, pedidos online y más. Todo está en una sola pantalla, ordenado por temas.
 ---
 📍 Cómo se usa la pantalla
 !Menú lateral con el grupo Configuración marcado en rojo
@@ -582,11 +582,11 @@ La pantalla tiene tres partes:
 2. Debajo aparece una lista con los ajustes que coinciden. Cada uno dice en qué sección está.
 3. Tocá el que buscabas. Te lleva directo a esa sección.
 4. Para volver a la lista de secciones, borrá lo que escribiste.
-Escribir en el buscador no cambia nada en tu comercio.
+Escribir en el buscador no cambia nada en tu organización.
 🗂️ La lista de secciones
 !Lista de secciones agrupadas en Puesta en marcha, Operación, Canales e IA y Sistema
 Las secciones están agrupadas por título:
-• Puesta en marcha: Comercio, Fiscal y ARCA, Módulos.
+• Puesta en marcha: Organización, Fiscal y ARCA, Módulos.
 • Operación: Ventas y salón, Impresión, Compras y stock, Caja, Cobros y pagos.
 • Canales e IA: Delivery y pedidos online, Reservas, Mensajería y notificaciones, Inteligencia Artificial.
 • Sistema: RRHH, Usuarios y acceso, Tablas maestras.
@@ -603,31 +603,31 @@ Abajo de los cuadros de cada sección hay un botón verde Guardar.
 3. Aparece un mensaje verde que confirma que se guardaron los cambios.
 ⚠️ Atención: Guardar solo guarda la sección que tenés abierta. Si cambiás algo y pasás a otra sección sin guardar, se pierde.
 Las secciones que solo tienen enlaces a otras pantallas (por ejemplo Tablas maestras) no tienen botón Guardar.
-⚠️ Atención: estos cambios modifican cómo trabaja tu comercio ahora mismo. Cambiá de a uno y mirá qué pasa.
-Las fotos de este artículo muestran el comercio de prueba, con los datos reales tapados.
+⚠️ Atención: estos cambios modifican cómo trabaja tu organización ahora mismo. Cambiá de a uno y mirá qué pasa.
+Las fotos de este artículo muestran la organización de prueba, con los datos reales tapados.
 ---
-🏪 Comercio
+🏪 Organización
 Datos de tu negocio, cómo se ve y dónde está. Es la primera sección de Puesta en marcha.
 !Cuadro Datos generales con Nombre de fantasía, URL del logo, Mail de la empresa y Valor del cubierto
 Datos generales
-• Nombre de fantasía: el nombre con el que se conoce tu comercio.
+• Nombre de fantasía: el nombre con el que se conoce tu organización.
 • URL del logo: la dirección de internet de tu logo. Se usa en el menú digital y en los comprobantes.
-• Mail de la empresa: el correo principal del comercio.
+• Mail de la empresa: el correo principal de la organización.
 • Valor del cubierto o servicio de mesa: lo que se cobra por comensal. Dejalo en 0 si no cobrás cubierto. Solo aparece si el tipo de comercio es restaurante.
 !Cuadro Contacto y redes con teléfono, dirección, email, sitio web y redes sociales
 Contacto y redes
-Estos datos se muestran en la ficha pública de tu comercio (menú y pedidos online). También los usa el asistente de WhatsApp para responder a tus clientes.
+Estos datos se muestran en la ficha pública de tu organización (menú y pedidos online). También los usa el asistente de WhatsApp para responder a tus clientes.
 • Teléfono y Dirección: cómo te encuentran tus clientes.
 • Email de contacto y Sitio web.
 • Instagram: escribilo con arroba, por ejemplo @tucomercio.
 • Facebook, Twitter / X y TikTok: tus usuarios en cada red.
 !Cuadros Apariencia y Ubicación e idioma con theme visual, latitud, longitud, idioma, moneda y zona horaria
 Apariencia
-• Theme visual del comercio: los colores del sistema para tu comercio. Si elegís "usar theme predeterminado", se usa el general de PaxaPOS.
+• Theme visual de la organización: los colores del sistema para tu organización. Si elegís "usar theme predeterminado", se usa el general de PaxaPOS.
 Ubicación e idioma
 • Latitud y Longitud: la ubicación de tu local en el mapa. El delivery las usa para calcular el costo de envío.
 • HTML lang: el idioma de las pantallas.
-• Moneda: la moneda en la que trabajás. Si ya cobraste ventas, queda fija y no se puede cambiar (se ve solo el texto, sin casillero). Para otra moneda hace falta un comercio nuevo.
+• Moneda: la moneda en la que trabajás. Si ya cobraste ventas, queda fija y no se puede cambiar (se ve solo el texto, sin casillero). Para otra moneda hace falta una organización nueva.
 • Zona horaria: define la hora de tus ventas y de los reportes.
 ---
 🧾 Fiscal y ARCA
@@ -641,7 +641,7 @@ Si sos Monotributista, cargá tus datos. Si sos Responsable Inscripto, cargá lo
 • Aviso amarillo: en la foto dice que la facturación electrónica está activa pero no hay ningún punto de venta habilitado. Se resuelve en Puntos de venta, más abajo.
 !Cuadro Agente de retención con número de agente, lugar de emisión, localidad y código postal
 Agente de retención
-Completalo solo si tu comercio actúa como agente de retención. Estos datos salen en los certificados de retención que el proveedor descarga.
+Completalo solo si tu organización actúa como agente de retención. Estos datos salen en los certificados de retención que el proveedor descarga.
 • Nº de agente de recaudación: el número que asigna ARBA. Sin esto no se puede emitir el certificado de IIBB.
 • Lugar de emisión: aparece en el pie "Lugar y Fecha" del certificado.
 • Localidad del agente y Código postal del agente.
@@ -650,7 +650,7 @@ Facturación
 • IVA de productos por defecto: el IVA que se asigna a un producto nuevo.
 • URL del logo de la factura: se muestra arriba en tus comprobantes.
 • Plazo de pago (días): solo si facturás servicios. El vencimiento que se declara a ARCA es el fin del período más estos días. Dejalo en 0 si cobrás en el momento. Vale para todos los puntos de venta.
-• Concepto de la factura: elegís Productos, Servicios, Productos y Servicios u Otro. Solo aparece si tu impresora fiscal es de tipo AFIP (facturación por web service). En el comercio de prueba no aparece.
+• Concepto de la factura: elegís Productos, Servicios, Productos y Servicios u Otro. Solo aparece si tu impresora fiscal es de tipo AFIP (facturación por web service). En la organización de prueba no aparece.
 !Cuadro Remito R con punto de venta de remitos, CAI y vencimiento del CAI
 Remito R (traslado de mercadería)
 Usalo solo si emitís remitos para trasladar mercadería. Si no, dejá todo vacío.
@@ -661,10 +661,10 @@ Usalo solo si emitís remitos para trasladar mercadería. Si no, dejá todo vac�
 Puntos de venta
 Muestra la lista de tus puntos de venta con su número, nombre y si están habilitados. Cada uno tiene un botón Editar.
 • Agregar punto de venta: te lleva a la pantalla para crear uno. Esa pantalla consulta a ARCA en el momento. Más detalles en Puntos de Venta.
-• En el comercio de prueba todavía no hay ninguno cargado.
+• En la organización de prueba todavía no hay ninguno cargado.
 ---
 🧩 Módulos
-Muestra qué funciones tiene prendidas tu comercio. Es solo para mirar: no se activa nada desde acá.
+Muestra qué funciones tiene prendidas tu organización. Es solo para mirar: no se activa nada desde acá.
 • Módulos activos: una lista corta con un tilde verde ✔ si el módulo está activo o una cruz ✖ si no. Aparecen Salón, Caja registradora de ventas, Arqueo de caja, AFIP - Facturación electrónica, Servidor de impresión, Stock, Comandero (KDS), Compras, Contabilidad, Delivery, Reservas y Pedidos de clientes.
 ⚠️ Atención: activar o desactivar módulos cambia lo que ve todo el equipo y puede cambiar tu abono. Hacelo con el soporte de PaxaPOS.
 ---
@@ -697,14 +697,14 @@ Estadísticas
 • ID de producto estrella para Estadísticas: el número del producto (o varios separados por coma, sin espacios, ej. 23,33,56). Se ve en Estadísticas → Detalle por mozo.
 ---
 🖨️ Impresión
-Cómo imprime tu comercio: el servidor de impresión, los perfiles y las opciones de tickets y comandas.
+Cómo imprime tu organización: el servidor de impresión, los perfiles y las opciones de tickets y comandas.
 !Cuadro Crear perfil a partir de esta configuración con un aviso de que ya existe un perfil default
 Crear perfil a partir de esta configuración
 Este cuadro aparece arriba de todo. Si todavía no tenés perfiles, ofrece crear el perfil "Default" con las impresoras cargadas más abajo. Si ya lo tenés, solo lo avisa, como en la foto.
 !Cuadro Servidor de impresión con la lista de servidores y sus puntos de color
 Servidor de impresión
 Fiscalberry es el programa que corre en tu local y recibe lo que hay que imprimir.
-• Servidor de impresión activo para el comercio: elegís cuál usa tu comercio. Un punto verde 🟢 quiere decir que está conectado. Uno rojo 🔴, que no responde.
+• Servidor de impresión activo para la organización: elegís cuál usa tu organización. Un punto verde 🟢 quiere decir que está conectado. Uno rojo 🔴, que no responde.
 • Sin Paxaprinter: no usar ningún servidor.
 !Cuadros Descargar Fiscalberry con los botones de descarga y Perfiles de impresión con la lista y sus botones
 Descargar Fiscalberry
@@ -714,7 +714,7 @@ Descargar Fiscalberry
 Perfiles de impresión
 Cada perfil dice qué impresora usar para fiscal, remito, cajón y compras. Se puede asignar a un mozo, a un usuario o a un terminal.
 • La tabla lista los perfiles con su Nombre, si es Default (la estrella) y sus Impresoras. Editar abre el perfil.
-• Agregar perfil, Gestionar todos los perfiles y Ver impresoras del comercio: te llevan a esas pantallas. Se explican en Perfiles de impresión e Impresoras.
+• Agregar perfil, Gestionar todos los perfiles y Ver impresoras de la organización: te llevan a esas pantallas. Se explican en Perfiles de impresión e Impresoras.
 !Cuadro Comportamiento al imprimir con duplicados, fecha en remito, QR de pago y separación de comandas
 Comportamiento al imprimir
 • Cierres duplicados a imprimir al cerrar mesa y Comandas duplicadas a imprimir: cuántas copias extra salen. Con 0 sale solo la original.
@@ -760,7 +760,7 @@ El link de tu carta, armado solo: https://pedimelo.online/tu-comercio. No hay qu
 • Copiar: copia el link para pegarlo en WhatsApp, redes o tu web.
 • Abrir: abre tu carta como la ve tu cliente.
 • Ver QR: muestra el código QR de tu carta, para guardarlo o imprimirlo.
-Si tu comercio usa una dirección propia (por ejemplo pedidos.tucomercio.com), la configura el soporte de PaxaPOS y aparece acá en lugar del link de pedimelo.online. Paso a paso: Cómo conectar la Carta Digital.
+Si tu organización usa una dirección propia (por ejemplo pedidos.tucomercio.com), la configura el soporte de PaxaPOS y aparece acá en lugar del link de pedimelo.online. Paso a paso: Cómo conectar la Carta Digital.
 !Cuadro Pedidos online con delivery abierto, URL, horario, estado inicial, modo del catálogo y teléfono de WhatsApp
 Pedidos online
 • Delivery abierto: tildado, se aceptan pedidos. Destildado, pedimelo.online avisa a tus clientes que no se aceptan.
@@ -774,12 +774,12 @@ Pedidos online
 Entrega y cobertura
 • Tiempo promedio de demora (segundos): ej. 2400 si la demora es de 40 minutos.
 • Valor por Km.: lo que se cobra el envío por kilómetro.
-• URL a una imagen de tu comercio e Imagen de fondo: las imágenes de tu página de pedidos.
+• URL a una imagen de tu organización e Imagen de fondo: las imágenes de tu página de pedidos.
 • Mozo donde irán ventas por delivery: las ventas se vinculan a ese mozo.
 • Menú por default al ir al link pedimelo.online: qué carta se ve primero.
 • Tipo de pago si hay MercadoPago: con qué tipo de pago queda registrada la mesa pagada por MercadoPago.
 Enlaces
-• Ubicación: lleva a Comercio, donde se cargan latitud y longitud para calcular el envío.
+• Ubicación: lleva a Organización, donde se cargan latitud y longitud para calcular el envío.
 • Turnos de entrega: Administrar turnos abre los horarios que se ofrecen para posponer un pedido. Ver Turnos.
 • Procesadores de pago: lleva a Cobros y pagos.
 ---
@@ -800,7 +800,7 @@ Turnos
 • Ver calendario de reservas: abre el calendario.
 !Cuadro Grilla hotelera con hora de checkout y días a mostrar
 Grilla hotelera
-Solo aplica si tu comercio tiene el módulo de reservas de hotel activo.
+Solo aplica si tu organización tiene el módulo de reservas de hotel activo.
 • Hora de Checkout: la hora en que hay que dejar la habitación.
 • Días a mostrar: cuántos días se ven en la grilla, contando desde un mes atrás. Si tu PC va lenta, poné menos.
 ---
@@ -839,18 +839,18 @@ Tildá qué eventos te avisa por Telegram el bot "El Buchón":
 • Notifica cada vez que eliminan una comanda.
 • Notifica cada vez que el stock alcanza el mínimo (con Stock activo).
 • Notifica OC pendientes de aprobación y cuando se aprueban/rechazan (con Compras activo).
-En el comercio de prueba no aparece la última: depende del módulo de Compras.
+En la organización de prueba no aparece la última: depende del módulo de Compras.
 ---
 🤖 Inteligencia Artificial
 Las funciones con IA: el asistente virtual, la lectura de facturas de compra y las reservas inteligentes.
 Activación y consumo
 El cuadro cambia según tu caso:
-• IA con key propia del comercio: usás tu propia clave de Google AI Studio. Le pagás el consumo a Google y PaxaPOS no te cobra nada. No hay interruptor de encendido. Es el caso de la foto.
+• IA con key propia de la organización: usás tu propia clave de Google AI Studio. Le pagás el consumo a Google y PaxaPOS no te cobra nada. No hay interruptor de encendido. Es el caso de la foto.
 • IA de PaxaPOS (con cargo): el consumo se factura en tu liquidación mensual. Un botón Apagar IA la apaga. El consumo hasta ese día se factura igual.
 • IA APAGADA: el cuadro explica qué se cobra si la encendés, muestra una estimación con tu consumo real, los términos, una casilla para aceptarlos y el botón ENCENDER IA.
 ⚠️ Atención: Apagar IA y ENCENDER IA cambian tu facturación real. No los toques sin hablar antes con el soporte. Para pasar a la IA de PaxaPOS, pedísela al soporte.
 API Key de Gemini
-• API Key de Gemini (clave propia del comercio): pegá acá tu clave de Google AI Studio. Vacío conserva la actual. El texto Hay una key guardada te confirma que ya hay una.
+• API Key de Gemini (clave propia de la organización): pegá acá tu clave de Google AI Studio. Vacío conserva la actual. El texto Hay una key guardada te confirma que ya hay una.
 • Borrar la API key guardada: si la tildás y guardás, se borra tu clave y la IA se queda sin credenciales.
 • Guardar API Key: es un botón aparte del Guardar de la sección. Solo guarda la clave.
 • El recuadro naranja explica cómo pedir la IA de PaxaPOS. No pegues una clave de PaxaPOS en ese casillero, porque el consumo no se facturaría.
@@ -859,7 +859,7 @@ Personalidad
 Cómo se presenta y conversa tu asistente con los clientes. No hace falta cargar el menú: usa el menú marcado como "default" en Delivery.
 • Nombre del asistente: con qué nombre se presenta.
 • Tono de conversación: Casual y amigable, Formal y profesional o Divertido y entusiasta.
-• Voz del asistente: Puck, Charon, Kore, Fenrir o Aoede. Solo se usa si tu comercio tiene el asistente por voz.
+• Voz del asistente: Puck, Charon, Kore, Fenrir o Aoede. Solo se usa si tu organización tiene el asistente por voz.
 • Especialidades del local (una por línea): los productos que el asistente recomienda.
 • Instrucciones adicionales: cualquier cosa que quieras que tenga en cuenta sobre tu negocio.
 !Cuadros Técnico con proveedores y modelos, y Ver modelos disponibles de Gemini con dos botones
@@ -874,7 +874,7 @@ Con los valores por defecto ya funciona. Cambialos solo si sabés lo que hacés.
 Al final de la sección hay un enlace a Reservas, para las reglas del asistente en reservas online.
 ---
 👤 RRHH
-Los datos que usa la liquidación de sueldos: la firma de los recibos y el tipo de empleador. La sección se muestra si tu comercio tiene activo el módulo de sueldos (RRHH) o el de fichaje. La liquidación en sí se hace en Sueldos y Jornales.
+Los datos que usa la liquidación de sueldos: la firma de los recibos y el tipo de empleador. La sección se muestra si tu organización tiene activo el módulo de sueldos (RRHH) o el de fichaje. La liquidación en sí se hace en Sueldos y Jornales.
 Si falta el tipo de empleador y el módulo de sueldos está activo, aparece el triángulo amarillo ⚠️ al lado del nombre. Al abrir la sección, el aviso dice: Falta el tipo de empleador del F931: sin él, el TXT de la liquidación sale con un valor por defecto.
 Recibos de sueldo
 La firma que se imprime al pie de los recibos de sueldo.
@@ -915,7 +915,7 @@ Solo tiene enlaces a las listas de datos que usa el sistema. No tiene botón Gua
 | Toqué una sección y no aparece el campo que busco | El campo depende de un módulo apagado o de otro dato (por ejemplo, el valor del cubierto solo aparece en restaurantes). | Buscalo con el buscador. Si sigue sin aparecer, mirá el cuadro Módulos o pedí ayuda al soporte. |
 | Cambié algo y al volver no está | Pasaste a otra sección sin tocar Guardar. | Volvé a cargarlo y tocá Guardar antes de salir de la sección. |
 | Un triángulo amarillo ⚠️ al lado de una sección | Falta completar datos (fiscales, o un procesador de cobro sin configurar). | Abrí la sección y leé el aviso amarillo de arriba. |
-| No puedo cambiar la moneda | El comercio ya tiene ventas cobradas. | Es a propósito. Para otra moneda hace falta un comercio nuevo. |
+| No puedo cambiar la moneda | La organización ya tiene ventas cobradas. | Es a propósito. Para otra moneda hace falta una organización nueva. |
 | La sección dice "(módulo apagado)" | El módulo no está activo, así que lo que cargues no tiene efecto. | Activá el módulo desde Módulos con ayuda del soporte. |
 | El correo de prueba no llega | Datos de SMTP incorrectos o contraseña normal en vez de contraseña de aplicación. | Revisá host, puerto y contraseña. En Gmail usá una contraseña de aplicación. |
 | Los clientes no pueden pedir online | Delivery abierto está destildado o el Modo del catálogo online es solo Menú. | Tildá Delivery abierto y elegí Activar Pedidos Online. Guardá. |
@@ -1027,7 +1027,7 @@ Un perfil es un juego de impresoras: cuál imprime la factura, cuál el remito, 
 !Menú lateral con la opción Perfiles de Impresión marcada en rojo
 2. Debajo del título Impresoras, tocá Perfiles de Impresión.
 !Pantalla Perfiles de Impresión con el perfil Default y los botones Nuevo Perfil y Migrar desde config actual
-Arriba, el cuadro Perfil activo en este terminal te dice cuál se usa en esta pantalla y por qué. Por ejemplo, Default del comercio.
+Arriba, el cuadro Perfil activo en este terminal te dice cuál se usa en esta pantalla y por qué. Por ejemplo, Default de la organización.
 Puede decir otra cosa:
 • Override de sesión: elegido solo para este terminal.
 • Tu preferencia guardada: el que elegiste como tuyo.
@@ -1042,19 +1042,19 @@ Debajo de los dos botones azules está la tabla. Cada renglón es un perfil:
 • Servidor (Paxaprinter): el Fiscalberry que usa.
 • Fiscal, Remito, Cajón, Compras: la impresora de cada función. El guion (—) significa que no tiene.
 • Al cerrar mesa: qué imprime al cerrar (Nada, Imprime Remito o Directo Fiscal).
-• Default: la etiqueta verde marca el perfil principal del comercio. En los demás hay un botón Poner default.
+• Default: la etiqueta verde marca el perfil principal de la organización. En los demás hay un botón Poner default.
 • Acciones, de izquierda a derecha:
 • Usuario (azul): usar como mi perfil, queda guardado para siempre.
 • Teléfono (naranja): usar solo en este terminal, hasta que salgas.
 • Lápiz: Editar el perfil.
 • Papelera (roja): Eliminar. No aparece en el perfil default.
-⚠️ Atención: Poner default cambia el perfil de todo el comercio. Eliminar borra el perfil y pide confirmación.
+⚠️ Atención: Poner default cambia el perfil de toda la organización. Eliminar borra el perfil y pide confirmación.
 ---
 ➕ Paso 3: Tocá "Nuevo Perfil"
 1. En la pantalla del Paso 1, buscá el botón azul Nuevo Perfil, arriba a la izquierda de la tabla.
 2. Tocalo una vez.
 3. Se abre la pantalla Nuevo Perfil de Impresión.
-💡 Consejo útil: si tu comercio todavía no tiene perfiles, tocá Migrar desde config actual. Es el botón blanco, al lado de Nuevo Perfil. Crea el perfil default con las impresoras que ya usabas. Suele ser lo primero que hay que hacer.
+💡 Consejo útil: si tu organización todavía no tiene perfiles, tocá Migrar desde config actual. Es el botón blanco, al lado de Nuevo Perfil. Crea el perfil default con las impresoras que ya usabas. Suele ser lo primero que hay que hacer.
 ⚠️ Atención: Migrar desde config actual crea un perfil de verdad. Usalo una sola vez y solo cuando no tengas perfiles.
 ---
 📝 Paso 4: Completá los datos del perfil
@@ -1063,7 +1063,7 @@ Bloque Identificación:
 • Nombre del perfil (obligatorio): por ejemplo, Piso 1, Barra o Caja principal.
 Bloque Servidor de Impresión:
 • Elegí el Fiscalberry que maneja las impresoras de este perfil. Online (verde) está conectado y Offline (rojo) no.
-• Sin servidor específico: usa la configuración general del comercio.
+• Sin servidor específico: usa la configuración general de la organización.
 • Si hay uno online, ya viene elegido.
 !Segunda parte del formulario: impresoras por tipo, comportamiento al cerrar mesa, perfil default y botones Guardar Perfil y Cancelar
 Bloque Impresoras por tipo. Si dejás uno vacío, usa la configuración default:
@@ -1075,7 +1075,7 @@ Bloque Comportamiento al cerrar mesa:
 • Al cerrar o facturar mesa: elegí No hacer nada, Imprimir Remito o Directo a la Fiscal.
 • Imprimir fiscal al checkout: tildalo para imprimir la factura al cobrar, solo si no se imprimió antes.
 Último bloque:
-• Marcar como perfil default del comercio: solo puede haber uno. Si lo tildás, el anterior deja de serlo.
+• Marcar como perfil default de la organización: solo puede haber uno. Si lo tildás, el anterior deja de serlo.
 ---
 💾 Paso 5: Guardá o cancelá
 1. Tocá Guardar Perfil (azul). Volvés a la lista y el perfil nuevo aparece en la tabla.
@@ -1096,9 +1096,9 @@ Para cambiar un perfil, tocá el lápiz de su renglón. Se abre la misma pantall
 
 Cómo administrar los Usuarios del Sistema
 ¿Dónde está en el sistema?: Menú principal → Configuración → debajo del título Acceso y Seguridad → Usuarios del Sistema
-¿Quién lo usa?: El dueño y los encargados del comercio.
+¿Quién lo usa?: El dueño y los encargados de la organización.
 🎯 ¿Para qué sirve esto?
-Acá ves quién puede entrar a PaxaPOS en tu comercio y con qué rol. Vas a poder darle acceso a una persona nueva o sumar a alguien que ya usa PaxaPOS en otro comercio.
+Acá ves quién puede entrar a PaxaPOS en tu organización y con qué rol. Vas a poder darle acceso a una persona nueva o sumar a alguien que ya usa PaxaPOS en otra organización.
 ---
 📍 Paso 1: Entrá a la pantalla
 !Menú lateral con el grupo Configuración marcado en rojo
@@ -1106,12 +1106,12 @@ Acá ves quién puede entrar a PaxaPOS en tu comercio y con qué rol. Vas a pode
 !Opción Usuarios del Sistema marcada en rojo debajo del título Acceso y Seguridad
 2. Debajo del título Acceso y Seguridad, tocá Usuarios del Sistema.
 !Pantalla Usuarios de mi comercio con la lista de usuarios
-Ves la lista Usuarios de mi comercio. Cada renglón muestra:
+Ves la lista Usuarios de mi organización. Cada renglón muestra:
 • Nombre de usuario: el email o nombre con el que entra la persona.
 • Roles: lo que puede hacer en el sistema.
 • Activo: si puede entrar (Yes) o no (No).
 • en PaxaPos desde y Ultima vez conectado: cuándo se creó la cuenta y cuándo entró por última vez.
-• Acciones: los botones para editar al usuario o quitarlo del comercio.
+• Acciones: los botones para editar al usuario o quitarlo de la organización.
 ---
 ❓ Paso 2: Conocé qué puede hacer cada rol
 1. Tocá la barra gris ¿Qué puede hacer cada rol?.
@@ -1133,7 +1133,7 @@ Después de filtrar aparece el botón Limpiar. Tocalo para volver a ver a todos.
 !Pantalla con los botones Crear usuario nuevo y Vincular usuario existente marcados en rojo
 Arriba a la derecha hay dos botones. Elegí bien para no duplicar cuentas:
 • Crear usuario nuevo (verde): para alguien que todavía no tiene cuenta en PaxaPOS.
-• Vincular usuario existente (azul): para alguien que ya usa PaxaPOS en otro comercio.
+• Vincular usuario existente (azul): para alguien que ya usa PaxaPOS en otra organización.
 💡 Consejo útil: si dudás, primero probá Vincular usuario existente con el email de la persona. Así no se crea una cuenta repetida.
 ---
 📝 Paso 5: Creá un usuario nuevo
@@ -1148,7 +1148,7 @@ Tocá Crear usuario nuevo. Se abre una ventanita con los datos.
 • Mozos: a qué mozo corresponde, si trabaja en el salón.
 !Bloques Centros de Costo y Perfil de Impresión, con los botones Cancelar y Registrar nuevo usuario abajo
 • Centros de Costo: a qué áreas pertenece. Define qué compras y ventas ve.
-• Perfil de Impresión: a qué impresoras imprime. Si no elegís, usa el del comercio. Gestionar Perfiles te lleva a Perfiles de Impresión.
+• Perfil de Impresión: a qué impresoras imprime. Si no elegís, usa el de la organización. Gestionar Perfiles te lleva a Perfiles de Impresión.
 • Cancelar: cierra sin crear nada.
 ⚠️ Atención: el botón Registrar nuevo usuario crea la cuenta de verdad. Revisá el email y el rol antes de tocarlo.
 Al tocar Registrar nuevo usuario, la persona ya puede entrar y aparece en la lista.
@@ -1157,17 +1157,17 @@ Al tocar Registrar nuevo usuario, la persona ya puede entrar y aparece en la lis
 Tocá Vincular usuario existente. Se abre otra ventanita.
 !Ventanita Vincular usuario existente con un email de ejemplo y los botones Cancelar y Vincular a mi comercio
 • Email o nombre de usuario completo: escribí el dato exacto. No se muestran sugerencias por seguridad.
-• Rol en el comercio: elegí qué rol tendrá acá.
+• Rol en la organización: elegí qué rol tendrá acá.
 • Cancelar: cierra sin hacer nada.
-• Vincular a mi comercio: suma a la persona a tu comercio.
-⚠️ Atención: Vincular a mi comercio le da acceso real a tu comercio a esa cuenta. Confirmá que es la persona correcta.
+• Vincular a mi organización: suma a la persona a tu organización.
+⚠️ Atención: Vincular a mi organización le da acceso real a tu organización a esa cuenta. Confirmá que es la persona correcta.
 Si no existe ninguna cuenta con ese dato, aparece un aviso amarillo con el botón Crear una cuenta nueva con este email. Tocalo para seguir por el Paso 5.
 ---
 ✏️ Paso 7: Editá o quitá a un usuario
 En la lista del Paso 1, la columna Acciones de cada renglón tiene dos botones juntos:
 • Lápiz azul (Editar): abre la pantalla para cambiar el usuario.
-• Botón con la X (Quitar de mi comercio): le saca el acceso a tu comercio.
-⚠️ Atención: Quitar de mi comercio hace que la persona pierda el acceso. Su cuenta de PaxaPOS no se borra. Te pide confirmar antes.
+• Botón con la X (Quitar de mi organización): le saca el acceso a tu organización.
+⚠️ Atención: Quitar de mi organización hace que la persona pierda el acceso. Su cuenta de PaxaPOS no se borra. Te pide confirmar antes.
 Al tocar el lápiz se abre la pantalla de edición:
 !Pantalla Editando a un usuario con el bloque Roles y Permisos
 !Bloques Centros de Costo y Perfil de Impresión con los botones Cancelar y Guardar cambios
@@ -1178,16 +1178,16 @@ Tiene los mismos bloques que el alta, sin usuario ni contraseña. Tocá Guardar 
 |---|---|---|
 | No veo los botones Crear usuario nuevo ni Vincular usuario existente. | Tu usuario no tiene permiso para administrar usuarios. | Pedile al dueño que revise tu rol en Permisos por Rol. |
 | Vincular usuario existente no encuentra a la persona. | El email o usuario no está escrito completo y exacto. | Escribilo de nuevo sin espacios. Si no existe, usá Crear una cuenta nueva con este email. |
-| No puedo darle el rol Dueño a alguien. | Solo el Dueño puede crear o asignar ese rol. | Pedile al dueño del comercio que lo haga. |
+| No puedo darle el rol Dueño a alguien. | Solo el Dueño puede crear o asignar ese rol. | Pedile al dueño de la organización que lo haga. |
 | La persona no puede entrar. | La contraseña está mal escrita o la cuenta está inactiva. | Revisá la columna Activo y editá al usuario. |
-| Quité a alguien por error. | Se tocó Quitar de mi comercio. | Volvé a sumarlo con Vincular usuario existente. |
+| Quité a alguien por error. | Se tocó Quitar de mi organización. | Volvé a sumarlo con Vincular usuario existente. |
 | Un mozo de PIN no aparece acá. | Los accesos por PIN están en otra pantalla. | Mirá Usuarios con PIN. |
 
 === Usuarios con PIN ===
 
 Cómo administrar los Usuarios con PIN
 ¿Dónde está en el sistema?: Menú principal → Configuración → debajo del título Acceso y Seguridad → Usuarios con PIN
-¿Quién lo usa?: El dueño y los encargados del comercio.
+¿Quién lo usa?: El dueño y los encargados de la organización.
 🎯 ¿Para qué sirve esto?
 Los usuarios con PIN sirven para dispositivos compartidos, como la tele de cocina, la PC del salón o una tablet. Se entra con un código de 4 dígitos, sin email ni contraseña.
 ---
@@ -1215,7 +1215,7 @@ Si todavía no hay ningún acceso, la pantalla muestra el botón Crear Primer Us
 • Nombre de usuario: cómo se llama el acceso. Por ejemplo: Cocina, Salón o Barra.
 • Rol: qué puede hacer este acceso. Elegí uno de la lista.
 • PIN de Acceso: escribí 4 números. Cada acceso necesita un PIN distinto.
-• Perfil de Impresión: a qué impresoras imprime. Si no elegís, usa el del comercio. Gestionar Perfiles te lleva a Perfiles de Impresión.
+• Perfil de Impresión: a qué impresoras imprime. Si no elegís, usa el de la organización. Gestionar Perfiles te lleva a Perfiles de Impresión.
 • Volver: sale sin guardar nada.
 💡 Consejo útil: elegí un PIN fácil de recordar para el equipo. No uses el mismo PIN de una tarjeta o clave personal.
 ---
@@ -1224,7 +1224,7 @@ Si todavía no hay ningún acceso, la pantalla muestra el botón Crear Primer Us
 2. Tocá el botón azul Guardar, abajo a la derecha.
 3. Volvés a la lista y el acceso nuevo aparece con la etiqueta PIN activo.
 Desde ese momento, quien escriba ese PIN en el dispositivo entra con ese rol.
-💡 Consejo útil: la solapa PIN rápido de la pantalla de ingreso aparece solo si el comercio tiene al menos un acceso con PIN. Si todavía no creaste ninguno, al entrar se ve solamente usuario y contraseña (ver Cómo Iniciar Sesión).
+💡 Consejo útil: la solapa PIN rápido de la pantalla de ingreso aparece solo si la organización tiene al menos un acceso con PIN. Si todavía no creaste ninguno, al entrar se ve solamente usuario y contraseña (ver Cómo Iniciar Sesión).
 ---
 ✏️ Paso 5: Cambiá o eliminá un acceso
 En cada tarjeta de la lista del Paso 1 hay dos botones juntos, a la derecha:
@@ -1238,7 +1238,7 @@ En cada tarjeta de la lista del Paso 1 hay dos botones juntos, a la derecha:
 | El sistema dice que el PIN ya existe. | Otro acceso usa esos mismos 4 números. | Elegí otra combinación de 4 dígitos. |
 | El PIN no se guarda. | Tiene menos o más de 4 números. | Escribí exactamente 4 dígitos. |
 | El dispositivo no deja entrar con el PIN. | El acceso fue eliminado o el PIN se cambió. | Revisá la lista. Editá el acceso y confirmá el PIN. |
-| En la pantalla de ingreso no aparece la solapa PIN rápido. | El comercio no tiene ningún acceso con PIN. | Creá uno (Paso 2). La solapa aparece desde ese momento. |
+| En la pantalla de ingreso no aparece la solapa PIN rápido. | La organización no tiene ningún acceso con PIN. | Creá uno (Paso 2). La solapa aparece desde ese momento. |
 | Un empleado necesita entrar con su email. | Ese acceso es compartido, no personal. | Creale un usuario en Usuarios del Sistema. |
 | No me deja elegir el rol que quiero. | El rol no existe o no tenés permiso. | Revisá los roles en Permisos por Rol. |
 
@@ -1359,11 +1359,11 @@ Ya creaste tu punto de venta. Anotá el número y seguí con el PASO FINAL →
 ---
 ---
 📞 PASO FINAL — Avisarnos para configurar tu punto de venta
-🔹 IMPORTANTE: Una vez completadas la Parte 1 y la Parte 2, deberás notificarnos inmediatamente para que podamos configurar el PVD (Punto de Venta) en tu comercio.
+🔹 IMPORTANTE: Una vez completadas la Parte 1 y la Parte 2, deberás notificarnos inmediatamente para que podamos configurar el PVD (Punto de Venta) en tu organización.
 📧 ¿Cómo notificar?
 • WhatsApp: +54 2254 62-9000 _¡Click para chatear directamente en nueva pestaña!_
 📋 Información que debés proporcionar:
-• ✅ CUIT del comercio
+• ✅ CUIT de la organización
 • ✅ Número del punto de venta creado (ej: 3)
 • ✅ Nombre fantasía asignado (ej: "Factura Electrónica")
 • ✅ Tipo de sistema seleccionado (Monotributo/Responsable Inscripto/Exportación)
@@ -1386,7 +1386,7 @@ Este proceso es técnico y específico de ARCA. Si tenés dudas, consultá con:
 
 Cómo configurar los Permisos por Rol
 ¿Dónde está en el sistema?: Menú principal → Configuración → debajo del título Acceso y Seguridad → Permisos por Rol
-¿Quién lo usa?: El dueño del comercio.
+¿Quién lo usa?: El dueño de la organización.
 🎯 ¿Para qué sirve esto?
 Elegís un rol, por ejemplo Cajero o Mozo, y marcás qué puede hacer en el sistema. Así controlás quién anula, quién cobra y quién ve los reportes.
 ⚠️ Atención: esta pantalla cambia el acceso de todas las personas con ese rol. Los cambios recién valen cuando tocás Guardar.
@@ -1631,7 +1631,7 @@ Cambiar de pestaña solo filtra lo que ves. No guarda nada.
 • Para borrar, tocá la papelera una vez. Cambia a ¿Seguro?. Tocala de nuevo dentro de 4 segundos.
 ---
 💙 MercadoPago: se conecta una vez, en la cuenta de facturación
-⚡ ¿Para quién está pensado? Para el Dueño del comercio. Solo el Dueño conecta, desconecta y confirma cuentas de MercadoPago. Los demás usuarios solo eligen, en cada sucursal, con cuál cobrar.
+⚡ ¿Para quién está pensado? Para el Dueño de la organización. Solo el Dueño conecta, desconecta y confirma cuentas de MercadoPago. Los demás usuarios solo eligen, en cada sucursal, con cuál cobrar.
 La plata de los cobros por QR, link de pago y terminal Point va a una cuenta de MercadoPago. Para que nadie cambie a dónde va el dinero sin que te enteres, esa cuenta se conecta una sola vez, en la cuenta de facturación, y no desde cada sucursal. Después, cada sucursal elige con cuál cobrar.
 📍 Conectá una cuenta de MercadoPago
 !Cuenta de facturación con el cuadro MercadoPago para cobrar, todavía sin cuentas, y el botón Conectar MercadoPago
@@ -1640,13 +1640,13 @@ La plata de los cobros por QR, link de pago y terminal Point va a una cuenta de 
 3. Tocá Conectar MercadoPago. Si no ves el botón, tu usuario no es Dueño (mirá No veo el botón Conectar MercadoPago en "Resolución de Inconvenientes").
 !Pantalla Conectar MercadoPago con la pregunta Qué sucursales van a cobrar con esta cuenta y tres sucursales tildadas
 4. En ¿Qué sucursales van a cobrar con esta cuenta? dejá tildadas las sucursales que van a cobrar con ella y destildá las demás. Viene todo tildado.
-5. Tocá Seguir a MercadoPago. Te llevamos a MercadoPago a autorizar. Iniciá sesión con la cuenta que va a recibir la plata: la del titular de tu comercio.
+5. Tocá Seguir a MercadoPago. Te llevamos a MercadoPago a autorizar. Iniciá sesión con la cuenta que va a recibir la plata: la del titular de tu organización.
 6. Al volver, la cuenta queda conectada y las sucursales que elegiste ya cobran con ella.
 ⚠️ Atención: la plata de las ventas de esas sucursales va a ir a la cuenta de MercadoPago que autorices. Verificá con qué usuario entraste a MercadoPago antes de aceptar.
-❓ ¿Y si el titular no coincide con mi comercio?
-Al volver de MercadoPago, comparamos el CUIT del titular de esa cuenta con el CUIT de tu comercio.
+❓ ¿Y si el titular no coincide con mi organización?
+Al volver de MercadoPago, comparamos el CUIT del titular de esa cuenta con el CUIT de tu organización.
 • Si coincide: la cuenta se conecta sola y queda Verificada.
-• Si no coincide, o MercadoPago no informó el CUIT: no te bloqueamos, pero te pedimos que confirmes. Se abre la pantalla Confirmá la cuenta de MercadoPago. Dice, por ejemplo: _Esta cuenta de MercadoPago está a nombre de Julio Ferrari, CUIT 20-12345678-6, y no coincide con el CUIT de tu comercio. La plata de tus ventas va a ir a esa cuenta._ Si MercadoPago no informó el CUIT, dice en cambio: _MercadoPago no nos informó el CUIT del titular de esta cuenta (…). La plata de tus ventas va a ir a esa cuenta._ Abajo muestra las sucursales que van a cobrar con ella.
+• Si no coincide, o MercadoPago no informó el CUIT: no te bloqueamos, pero te pedimos que confirmes. Se abre la pantalla Confirmá la cuenta de MercadoPago. Dice, por ejemplo: _Esta cuenta de MercadoPago está a nombre de Julio Ferrari, CUIT 20-12345678-6, y no coincide con el CUIT de tu organización. La plata de tus ventas va a ir a esa cuenta._ Si MercadoPago no informó el CUIT, dice en cambio: _MercadoPago no nos informó el CUIT del titular de esta cuenta (…). La plata de tus ventas va a ir a esa cuenta._ Abajo muestra las sucursales que van a cobrar con ella.
 1. Leé el nombre y el CUIT. Fijate que sea la cuenta que querías conectar.
 2. Si es correcta, tildá Entiendo y quiero cobrar con esta cuenta y tocá Conectar esta cuenta. Queda Confirmada por el dueño.
 3. Si no la reconocés, tocá Cancelar. No se conecta nada y no se guarda ningún dato de esa cuenta.
@@ -1656,7 +1656,7 @@ Al volver de MercadoPago, comparamos el CUIT del titular de esa cuenta con el CU
 Cada cuenta conectada es un renglón con Titular, CUIT / DNI, Usuario de MercadoPago, Estado, Conectada por (quién y cuándo) y Se usa en (qué sucursales cobran con ella). El Estado puede ser:
 | Estado | Qué significa |
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Verificada | El CUIT del titular de MercadoPago coincide con el de tu comercio. |
+| Verificada | El CUIT del titular de MercadoPago coincide con el de tu organización. |
 | Confirmada por el dueño | El CUIT no coincidía y el Dueño confirmó a mano que quiere cobrar con esa cuenta. |
 | Sin verificar | Es una cuenta que ya cobraba antes de este sistema y todavía nadie confirmó que es del titular. Sigue cobrando igual en la sucursal donde ya estaba, pero no aparece como opción para otras sucursales hasta que un Dueño la confirme. Arriba aparece un aviso amarillo con el botón Confirmar. |
 | Cargada por PaxaPOS | La cargó el equipo de PaxaPOS. No pasó por la autorización de MercadoPago. |
@@ -1678,7 +1678,7 @@ Si la cuenta que necesitás no está en la lista, tocá Conectar otra cuenta. Te
 Cada vez que se conecta o desconecta una cuenta, o una sucursal pasa a cobrar con ella o deja de hacerlo, avisamos:
 • En la campanita de cada sucursal de la cuenta, a todos los Dueños y a los responsables de la cuenta de facturación.
 • Por mail a la dirección de facturación de la cuenta.
-Es a propósito: si alguien cambia a dónde va la plata, todos los dueños lo ven. El aviso dice quién hizo el cambio y, si el CUIT no coincide con el de tu comercio, lo marca con _No coincide con el CUIT de tu comercio_.
+Es a propósito: si alguien cambia a dónde va la plata, todos los dueños lo ven. El aviso dice quién hizo el cambio y, si el CUIT no coincide con el de tu organización, lo marca con _No coincide con el CUIT de tu organización_.
 🚫 Desconectá una cuenta que no reconocés
 1. En Cuenta de facturación, en el cuadro MercadoPago para cobrar, tocá Desconectar en el renglón de esa cuenta.
 2. Se abre Desconectar MercadoPago. Revisá la lista _Estas sucursales dejan de cobrar con MercadoPago_.
@@ -1944,7 +1944,7 @@ Omnibot: tu bot de WhatsApp con inteligencia artificial
 ¿Quién lo usa?: Dueños y administradores para configurarlo; el equipo de atención para responder desde la bandeja.
 ---
 🎯 ¿Qué es y para qué sirve?
-Omnibot es el módulo de PaxaPOS que atiende el WhatsApp de tu comercio. Un bot con inteligencia artificial responde a tus clientes las 24 horas con la información de tu negocio, y cuando hace falta le pasa la conversación a una persona de tu equipo.
+Omnibot es el módulo de PaxaPOS que atiende el WhatsApp de tu organización. Un bot con inteligencia artificial responde a tus clientes las 24 horas con la información de tu negocio, y cuando hace falta le pasa la conversación a una persona de tu equipo.
 Con Omnibot podés:
 • Responder solo las consultas de siempre: horarios, dirección, menú, precios, formas de pago.
 • Tomar pedidos y reservas conectado a tu PaxaPOS.
@@ -1953,7 +1953,7 @@ Con Omnibot podés:
 !Ícono del módulo Omnibot: un globo de chat verde con la cara de un bot
 ---
 🗺️ El camino completo, de cero a atendiendo
-Omnibot viene apagado: ningún comercio lo ve hasta que se instala. Son seis pasos y los cinco primeros se hacen una sola vez.
+Omnibot viene apagado: ninguna organización lo ve hasta que se instala. Son seis pasos y los cinco primeros se hacen una sola vez.
 | Paso | Qué hacés | Dónde se explica |
 | ---- | ------------------------------------------------------- | ------------------------------------------------------------------------------- |
 | 1 | Instalás la app Omnibot desde el App Store | En esta página, más abajo |
@@ -1969,27 +1969,27 @@ Omnibot es una app instalable de PaxaPOS, igual que Fichaje, el Comandero o Rese
 2. Buscá la app Omnibot (WhatsApp). Es ¡GRATIS!: instalarla no tiene costo.
 3. Hacé clic en Instalar. La página se actualiza sola y el botón pasa a decir Desinstalar.
 !App Store de PaxaPOS con la app Omnibot (WhatsApp) y su botón Instalar, entre las apps Week y Reservas
-⚠️ Importante: el App Store lo ven y lo usan solo los administradores de la plataforma PaxaPOS. Si en tu usuario no aparece, o si preferís que lo hagamos nosotros, escribinos por WhatsApp y te instalamos Omnibot en tu comercio.
+⚠️ Importante: el App Store lo ven y lo usan solo los administradores de la plataforma PaxaPOS. Si en tu usuario no aparece, o si preferís que lo hagamos nosotros, escribinos por WhatsApp y te instalamos Omnibot en tu organización.
 💡 Consejo útil: instalar la app no enciende la inteligencia artificial ni te genera ningún cargo. Eso se decide después, en el paso 3.
 ---
 📍 Paso 2: Entrá desde la tarjeta de PaxaPOS
 Apenas Omnibot está instalada, en la pantalla de inicio de PaxaPOS aparece la tarjeta Omnibot (WhatsApp).
 1. Iniciá sesión en PaxaPOS como siempre.
-2. En la pantalla de inicio, en Aplicaciones del Comercio, hacé clic en la tarjeta Omnibot (WhatsApp) (lleva la etiqueta Externa, porque se abre en otra pestaña).
+2. En la pantalla de inicio, en Aplicaciones de la organización, hacé clic en la tarjeta Omnibot (WhatsApp) (lleva la etiqueta Externa, porque se abre en otra pestaña).
 3. Se abre Omnibot en una pestaña nueva, ya con tu usuario: no tenés que crear otra cuenta ni recordar otra contraseña.
 !Cuadro Aplicaciones del Comercio de PaxaPOS con las tarjetas Compras, Recomendaciones IA, Delivery App y Omnibot (WhatsApp)
-💡 Consejo útil: la primera vez tiene que entrar el dueño o un administrador del comercio. Con ese primer ingreso el comercio queda dado de alta en Omnibot. Después, el resto del equipo entra de la misma manera y queda como operador de la bandeja.
-Si trabajás en más de un comercio, Omnibot te pregunta con cuál querés entrar.
-¿No ves la tarjeta? Hay dos motivos posibles: la app todavía no está instalada en tu comercio (paso 1), o tu usuario no tiene permiso. La ven los usuarios con permiso de Configuración del sistema, de Bot o de Campañas; pedile al dueño que te lo habilite en Configuración → Usuarios y Roles.
+💡 Consejo útil: la primera vez tiene que entrar el dueño o un administrador de la organización. Con ese primer ingreso la organización queda dada de alta en Omnibot. Después, el resto del equipo entra de la misma manera y queda como operador de la bandeja.
+Si trabajás en más de una organización, Omnibot te pregunta con cuál querés entrar.
+¿No ves la tarjeta? Hay dos motivos posibles: la app todavía no está instalada en tu organización (paso 1), o tu usuario no tiene permiso. La ven los usuarios con permiso de Configuración del sistema, de Bot o de Campañas; pedile al dueño que te lo habilite en Configuración → Usuarios y Roles.
 ---
 ⚡ Paso 3: Encendé Omnibot
-El bot piensa con inteligencia artificial, y esa inteligencia artificial tiene que estar encendida en tu comercio. Si todavía no lo está, la primera vez que hacés clic en la tarjeta, PaxaPOS te muestra la pantalla Encendé Omnibot, que explica Qué hace por vos y Cómo se cobra:
+El bot piensa con inteligencia artificial, y esa inteligencia artificial tiene que estar encendida en tu organización. Si todavía no lo está, la primera vez que hacés clic en la tarjeta, PaxaPOS te muestra la pantalla Encendé Omnibot, que explica Qué hace por vos y Cómo se cobra:
 1. Leé el cuadro Cómo se cobra. Omnibot no tiene abono: solo se cobra lo que el bot usa de inteligencia artificial, y ese importe se suma a tu liquidación mensual de PaxaPOS (la que se paga con el link de MercadoPago). El mes en que la encendés se cobra prorrateado.
 2. Leé los términos de uso y facturación de la Inteligencia Artificial: se muestran en un recuadro que se desplaza hacia abajo.
 3. Tildá "Leí y acepto los términos, y entiendo que se me va a facturar el consumo de IA según lo descripto arriba."
 4. Hacé clic en Encender Omnibot.
 !Pantalla Encendé Omnibot con los cuadros Qué hace por vos y Cómo se cobra, los términos de uso y facturación de la Inteligencia Artificial, la casilla de aceptación y los botones Ahora no, entrar igual y Encender Omnibot
-Listo: quedó encendida la inteligencia artificial de tu comercio y entrás a Omnibot. Si todavía no querés encenderla, tocá Ahora no, entrar igual: entrás a Omnibot sin encender nada, pero el bot no va a poder responder hasta que la enciendas.
+Listo: quedó encendida la inteligencia artificial de tu organización y entrás a Omnibot. Si todavía no querés encenderla, tocá Ahora no, entrar igual: entrás a Omnibot sin encender nada, pero el bot no va a poder responder hasta que la enciendas.
 💡 Consejo útil: es el mismo interruptor que está en Configuración → Inteligencia artificial. Si ya lo habías encendido para otra función de PaxaPOS (por ejemplo, leer facturas por foto), esta pantalla no aparece y entrás directo.
 ⚠️ Importante: solo puede encenderla quien tiene permiso para editar la Configuración del sistema. Queda registrado quién aceptó los términos, cuándo y desde dónde. Para poner un límite mensual al gasto, mirá Facturación e inteligencia artificial.
 ---
@@ -2003,7 +2003,7 @@ En el menú de la izquierda tenés:
 | ----------------------------- | -------------------------------------------------------------------------------- |
 | Facturación e IA | Ver si la inteligencia artificial está encendida, cómo se cobra y dónde se paga. |
 | Bots | Crear el bot, conectarle el número de WhatsApp y enseñarle a atender. |
-| Datos del tenant y Gemini | El nombre del comercio y la clave de Gemini que usan los bots para responder. |
+| Datos del tenant y Gemini | El nombre de la organización y la clave de Gemini que usan los bots para responder. |
 | Respuestas rápidas | Textos guardados para que tu equipo responda con un clic. |
 | Equipo y áreas | Quiénes atienden la bandeja y a qué áreas se derivan las conversaciones. |
 | Integraciones | La clave para que PaxaPOS u otro sistema envíe avisos por WhatsApp. |
@@ -2012,9 +2012,9 @@ Si todavía no tenés ningún bot, arriba aparece el aviso "Para empezar: creá 
 ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 | ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| No veo la tarjeta Omnibot (WhatsApp). | La app no está instalada en tu comercio, o tu usuario no tiene ninguno de los permisos que la muestran. | Pedí que instalen Omnibot desde el App Store (paso 1) y, si ya está instalada, pedile al dueño el permiso de Bot, Campañas o Configuración del sistema. |
-| Dice "Omnibot no está instalado en este comercio." | Entraste por un link guardado, pero la app no está instalada. | Instalala desde el App Store (paso 1). |
-| Dice "Tu comercio todavía no abrió Omnibot". | Nadie con rol de dueño o administrador entró todavía. | Que entre primero el dueño o un administrador desde la tarjeta de PaxaPOS. |
+| No veo la tarjeta Omnibot (WhatsApp). | La app no está instalada en tu organización, o tu usuario no tiene ninguno de los permisos que la muestran. | Pedí que instalen Omnibot desde el App Store (paso 1) y, si ya está instalada, pedile al dueño el permiso de Bot, Campañas o Configuración del sistema. |
+| Dice "Omnibot no está instalado en esta organización." | Entraste por un link guardado, pero la app no está instalada. | Instalala desde el App Store (paso 1). |
+| Dice "Tu organización todavía no abrió Omnibot". | Nadie con rol de dueño o administrador entró todavía. | Que entre primero el dueño o un administrador desde la tarjeta de PaxaPOS. |
 | No aparece la pantalla Encendé Omnibot y el bot no responde. | Tu usuario no puede editar la configuración, así que entró sin encenderla. | Que el dueño entre a Omnibot desde PaxaPOS, o que la encienda en Configuración → Inteligencia artificial. |
 | Dice "No hay términos de IA publicados." | Falta publicar el documento de términos en la plataforma. | Escribinos por WhatsApp y lo resolvemos. |
 | Entré a bot.paxapos.com directo y me pide usuario y contraseña. | Entraste sin pasar por PaxaPOS. | Entrá desde la tarjeta Omnibot (WhatsApp) de PaxaPOS: te lleva ya con tu sesión. |
@@ -2023,7 +2023,7 @@ Si todavía no tenés ningún bot, arriba aparece el aviso "Para empezar: creá 
 
 Omnibot: conectar tu WhatsApp con Meta
 ¿Dónde está en el sistema?: Omnibot → Configuración → Bots → tu bot → pestaña WhatsApp.
-¿Quién lo usa?: Dueño o administrador del comercio. Necesitás una cuenta de Facebook y el teléfono del número que vas a conectar a mano.
+¿Quién lo usa?: Dueño o administrador de la organización. Necesitás una cuenta de Facebook y el teléfono del número que vas a conectar a mano.
 🎯 ¿Para qué sirve esto?
 Para que el bot atienda por tu número de WhatsApp. WhatsApp es de Meta (la empresa de Facebook), así que la conexión se hace con una ventana de Facebook. En esa misma ventana se crea todo lo que Meta pide, incluida tu cuenta de WhatsApp Business (WABA). No tenés que copiar ningún dato a mano.
 ---
@@ -2040,7 +2040,7 @@ Con el botón Conectar con Facebook, Omnibot crea (o reutiliza) las tres cosas y
 • Una cuenta de Facebook personal, tuya o de quien administra el negocio. Meta la usa para saber quién sos; tus clientes no la ven.
 • Los datos del negocio: nombre legal, dirección, sitio web o página de Facebook o Instagram, y rubro.
 • Un número de teléfono que pueda recibir un SMS o una llamada en el momento. Puede ser celular o fijo.
-• El nombre visible con el que querés aparecer en WhatsApp. Tiene que parecerse al nombre real de tu comercio: Meta lo revisa.
+• El nombre visible con el que querés aparecer en WhatsApp. Tiene que parecerse al nombre real de tu organización: Meta lo revisa.
 💡 ¿El número ya lo usás en la app WhatsApp Business del celular? Podés conectarlo igual y seguir usando la app. El bot contesta por el mismo número, y lo que vos respondas desde el celular también queda en la Bandeja. Está explicado en Conectar el número que ya usás en el celular.
 ⚠️ Importante: esto vale para la app WhatsApp Business. Si el número está en el WhatsApp común (el personal), primero pasalo a WhatsApp Business desde el celular, o usá un número nuevo para el bot.
 ---
@@ -2065,7 +2065,7 @@ La ventana se cierra sola y Omnibot hace el resto: guarda el número, lo registr
 💡 Consejo útil: si al tocar el botón no aparece nada, tu navegador bloqueó la ventana emergente. Permití las ventanas emergentes para bot.paxapos.com y volvé a tocar el botón.
 ---
 📱 Conectar el número que ya usás en el celular
-Si tu comercio ya atiende por la app WhatsApp Business, no hace falta cambiar de número ni perder los chats. El número queda en los dos lados a la vez: el bot responde solo, y vos seguís viendo y contestando todo desde el celular.
+Si tu organización ya atiende por la app WhatsApp Business, no hace falta cambiar de número ni perder los chats. El número queda en los dos lados a la vez: el bot responde solo, y vos seguís viendo y contestando todo desde el celular.
 Qué necesitás: el celular con la app WhatsApp Business actualizada y a mano, porque parte del trámite se hace desde el teléfono.
 1. En Omnibot, tocá Conectar con Facebook como en el paso anterior.
 2. En la ventana de Facebook, cuando te pida el número, escribí el número que usás en la app. Meta detecta que ya está en WhatsApp Business y te ofrece conectar tu cuenta existente.
@@ -2116,7 +2116,7 @@ Abajo del todo está el botón Enviar mensaje de prueba: manda un WhatsApp real 
 ---
 🏢 Después de conectar: lo que conviene hacer en Meta
 Con lo anterior el bot ya atiende. Estas tres cosas se hacen en Meta y te sacan los límites de una cuenta nueva:
-1. Verificá tu negocio. En business.facebook.com → Configuración → Centro de seguridad → Verificación del negocio. Meta pide documentación (constancia de CUIT, un servicio a nombre del comercio). Mientras no esté verificado, Meta limita cuántas conversaciones iniciadas por vos podés mandar por día. Responderle a quien te escribe no tiene ese límite.
+1. Verificá tu negocio. En business.facebook.com → Configuración → Centro de seguridad → Verificación del negocio. Meta pide documentación (constancia de CUIT, un servicio a nombre de la organización). Mientras no esté verificado, Meta limita cuántas conversaciones iniciadas por vos podés mandar por día. Responderle a quien te escribe no tiene ese límite.
 2. Cargá un medio de pago en Meta si vas a mandar avisos o campañas. Responder dentro de las 24 horas desde que el cliente te escribió es gratis para Meta. Los mensajes que iniciás vos (plantillas de avisos y de marketing) los cobra Meta, aparte de PaxaPOS, al medio de pago que cargues en el Administrador de WhatsApp → Configuración de pagos.
 3. Revisá el nombre visible. En el Administrador de WhatsApp → Números de teléfono, fijate que el nombre figure como Aprobado.
 ¿Dónde veo mi WABA ID? En business.facebook.com → Configuración → Cuentas → Cuentas de WhatsApp: al elegir tu cuenta, el identificador aparece debajo del nombre. En Omnibot lo ves en la pestaña WhatsApp del bot, dentro de Carga manual (avanzado).
@@ -2149,7 +2149,7 @@ Después de guardar, entrá a Diagnóstico y, si aparecen, tocá Re-suscribir y 
 
 Omnibot: configurar el bot
 ¿Dónde está en el sistema?: Omnibot → Configuración → Bots → tu bot.
-¿Quién lo usa?: Dueño o administrador del comercio.
+¿Quién lo usa?: Dueño o administrador de la organización.
 🎯 ¿Para qué sirve esto?
 Para decirle al bot cómo tiene que atender y qué sabe de tu negocio. Un bot bien configurado responde como lo haría tu mejor empleado; uno sin configurar contesta generalidades.
 ---
@@ -2188,7 +2188,7 @@ En la pestaña Conocimiento cargás la información del local que el bot tiene q
 Cuanto más concreto, mejor. "Abrimos de martes a domingo de 12 a 15:30 y de 20 a 00:30" sirve; "abrimos todos los días" trae problemas el primer lunes.
 ---
 🧰 Paso 3: Herramientas (opcional)
-Una herramienta le permite al bot consultar un sistema en el momento, por ejemplo el estado de un pedido. Es una función avanzada: en la mayoría de los comercios alcanza con las instrucciones y el conocimiento, o con el agente de PaxaPOS.
+Una herramienta le permite al bot consultar un sistema en el momento, por ejemplo el estado de un pedido. Es una función avanzada: en la mayoría de las organizaciones alcanza con las instrucciones y el conocimiento, o con el agente de PaxaPOS.
 ---
 🧪 Paso 4: Probalo antes de salir a la cancha
 En la pestaña Probar tenés un chat para hablar con el bot sin que salga ningún WhatsApp. Hacele las preguntas que te hacen tus clientes:
@@ -2218,7 +2218,7 @@ En Configuración → Respuestas rápidas podés guardar textos de uso frecuente
 
 Omnibot: facturación e inteligencia artificial
 ¿Dónde está en el sistema?: Omnibot → Configuración → Facturación e IA.
-¿Quién lo usa?: Dueño o administrador del comercio.
+¿Quién lo usa?: Dueño o administrador de la organización.
 🎯 ¿Para qué sirve esto?
 Para saber si la inteligencia artificial de tu bot está encendida, cómo se cobra, dónde ves lo que llevás gastado y cómo se paga.
 ---
@@ -2230,7 +2230,7 @@ Para saber si la inteligencia artificial de tu bot está encendida, cómo se cob
 ⚠️ Importante: los mensajes que vos iniciás por WhatsApp (avisos y campañas con plantillas) los cobra Meta por separado, al medio de pago que cargues en Meta. Está explicado en Conectar tu WhatsApp con Meta.
 ---
 🚦 Qué te dice la pantalla
-Arriba de todo, la pantalla muestra en qué estado está la inteligencia artificial de tu comercio.
+Arriba de todo, la pantalla muestra en qué estado está la inteligencia artificial de tu organización.
 IA apagada: hay que encenderla
 !Pantalla Facturación e IA con el cuadro Encendé la IA para que tu bot responda y el botón Encender la IA en PaxaPOS
 1. Hacé clic en Encender la IA en PaxaPOS. Se abre PaxaPOS en otra pestaña, en la pantalla Encendé Omnibot.
@@ -2244,7 +2244,7 @@ Tu bot ya puede responder. Desde acá tenés dos accesos a PaxaPOS:
 Tope mensual alcanzado
 Si le pusiste un tope mensual a la inteligencia artificial y lo alcanzaste, el bot deja de responder solo y las conversaciones quedan en la Bandeja para que las atienda una persona. El día 1 vuelve a encenderse solo. Para seguir antes, tocá Cambiar el tope.
 Clave propia
-Si tu comercio usa su propia clave de Gemini, PaxaPOS no te cobra el uso: lo paga tu cuenta de Google directamente.
+Si tu organización usa su propia clave de Gemini, PaxaPOS no te cobra el uso: lo paga tu cuenta de Google directamente.
 ---
 🧯 Poné un tope al gasto (recomendado)
 Para que nunca te sorprenda una cifra a fin de mes:
@@ -2262,16 +2262,16 @@ MercadoPago aparece en dos lugares distintos. Conviene no confundirlos:
 ---
 🔌 Apagar la IA
 En PaxaPOS → Configuración → Inteligencia artificial → Apagar. Desde ese momento no se factura más consumo. El bot deja de responder solo y todo lo que entra queda en la Bandeja para tu equipo.
-⚠️ Importante: ese interruptor es de todo el comercio. Si lo apagás, también se apagan las otras funciones de PaxaPOS que usan inteligencia artificial, como la lectura de facturas por foto.
+⚠️ Importante: ese interruptor es de toda la organización. Si lo apagás, también se apagan las otras funciones de PaxaPOS que usan inteligencia artificial, como la lectura de facturas por foto.
 ---
 ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
 | Encendí la IA y la pantalla sigue diciendo que está apagada. | La pantalla todavía no volvió a consultar. | Tocá Ya la encendí, actualizar. |
 | Dice "No pudimos consultar a PaxaPOS". | Un corte momentáneo entre los dos sistemas. | Tocá Reintentar en un minuto. El bot sigue respondiendo mientras tanto. |
-| No me deja encender la IA. | Tu usuario no puede editar la configuración del comercio. | Pedile al dueño que lo haga, o que te dé el permiso de Configuración del sistema. |
+| No me deja encender la IA. | Tu usuario no puede editar la configuración de la organización. | Pedile al dueño que lo haga, o que te dé el permiso de Configuración del sistema. |
 | El bot dejó de responder a mitad de mes. | Llegaste al tope mensual de inteligencia artificial. | Subí o quitá el tope en Cuenta de facturación, o esperá al día 1. |
-| No veo el botón de encender, solo Usar PaxaPOS y Usar tu propia clave de Gemini. | Entraste a Omnibot sin pasar por PaxaPOS y el comercio no quedó vinculado. | Entrá desde la tarjeta Omnibot (WhatsApp) de PaxaPOS. |
+| No veo el botón de encender, solo Usar PaxaPOS y Usar tu propia clave de Gemini. | Entraste a Omnibot sin pasar por PaxaPOS y la organización no quedó vinculada. | Entrá desde la tarjeta Omnibot (WhatsApp) de PaxaPOS. |
 
 === Biblioteca de Drivers ===
 
@@ -2441,7 +2441,7 @@ Tu impresora Epson TM-T20/T20II/T20III/T20IIIL ya está instalada correctamente 
 Drivers Genéricos POS
 Cómo descargar e instalar el controlador para impresoras térmicas genéricas (POS 80mm y POS 58mm)
 En esta guía aprenderás cómo descargar e instalar el controlador (driver) para impresoras térmicas genéricas de 80 mm o 58 mm.
-Este proceso es necesario para que puedas imprimir tickets en tu restaurante, cafetería o bar desde Fudo, utilizando impresoras POS.
+Este proceso es necesario para que puedas imprimir tickets en tu restaurante, cafetería o bar desde PaxaPOS, utilizando impresoras POS.
 Si nunca realizaste este tipo de instalación, no te preocupes: aquí te explicamos el paso a paso, de forma sencilla y sin tecnicismos, además, te brindamos el siguiente video explicativo.
 ---
 ✅ Paso 1: Descarga el controlador
@@ -2557,13 +2557,13 @@ B. Mandalo a la carpeta de inicio de Windows
 3. Se abre la carpeta Inicio.
 4. Arrastrá el acceso directo (el que termina en "- Acceso directo") a esa carpeta.
 ¡Listo! La próxima vez que prendas la computadora, Fiscalberry se va a abrir solo.
-Paso 5: Vinculá Fiscalberry con tu comercio
+Paso 5: Vinculá Fiscalberry con tu organización
 La primera vez, hay que decirle a PaxaPOS que esta computadora es la que imprime.
 1. En la ventana de Fiscalberry aparece un link o un código QR. Tocá el link (o escaneá el QR).
 2. Se abre la pantalla Adoptar Servidor de Impresión de PaxaPOS.
 3. Si te pide Inicio de sesión requerido, tocá Iniciar Sesión y entrá con tu usuario y contraseña de PaxaPOS.
 4. En Alias para identificar el servidor de impresión, escribí un nombre que te ayude a reconocer la computadora (ejemplo: PC Cajero 1).
-5. En Seleccione el sitio, elegí tu comercio.
+5. En Seleccione el sitio, elegí tu organización.
 6. Tocá Adoptar Servidor de Impresión.
 ⚠️ Si no elegís un sitio, Fiscalberry no se puede usar.
 Paso 6: Elegí este Fiscalberry como servidor de impresión
@@ -2611,13 +2611,13 @@ Paso 3: Abrí Fiscalberry
 1. Entrá a la carpeta que se creó.
 2. Hacé doble clic en el programa de Fiscalberry.
 3. Se abre la ventana de Fiscalberry. No la cierres.
-Paso 4: Vinculá Fiscalberry con tu comercio
+Paso 4: Vinculá Fiscalberry con tu organización
 La primera vez, hay que decirle a PaxaPOS que esta computadora es la que imprime.
 1. En la ventana de Fiscalberry aparece un link o un código QR. Tocá el link (o escaneá el QR).
 2. Se abre la pantalla Adoptar Servidor de Impresión de PaxaPOS.
 3. Si te pide Inicio de sesión requerido, tocá Iniciar Sesión y entrá con tu usuario y contraseña de PaxaPOS.
 4. En Alias para identificar el servidor de impresión, escribí un nombre para reconocer la computadora (ejemplo: PC Cocina).
-5. En Seleccione el sitio, elegí tu comercio.
+5. En Seleccione el sitio, elegí tu organización.
 6. Tocá Adoptar Servidor de Impresión.
 ⚠️ Si no elegís un sitio, Fiscalberry no se puede usar.
 Paso 5: Elegí este Fiscalberry como servidor de impresión
@@ -2664,12 +2664,12 @@ Paso 2: Instalá la aplicación
 Paso 3: Abrí Fiscalberry
 1. Abrí la aplicación Fiscalberry.
 2. No la cierres mientras estés trabajando.
-Paso 4: Vinculá Fiscalberry con tu comercio
+Paso 4: Vinculá Fiscalberry con tu organización
 1. En Fiscalberry aparece un link o un código QR. Tocá el link (o escaneá el QR).
 2. Se abre la pantalla Adoptar Servidor de Impresión de PaxaPOS.
 3. Si te pide Inicio de sesión requerido, tocá Iniciar Sesión y entrá con tu usuario y contraseña de PaxaPOS.
 4. En Alias para identificar el servidor de impresión, escribí un nombre para reconocer el equipo (ejemplo: Tablet Salón).
-5. En Seleccione el sitio, elegí tu comercio.
+5. En Seleccione el sitio, elegí tu organización.
 6. Tocá Adoptar Servidor de Impresión.
 ⚠️ Si no elegís un sitio, Fiscalberry no se puede usar.
 Paso 5: Elegí este Fiscalberry como servidor de impresión
@@ -2761,8 +2761,8 @@ Es totalmente normal que estos números no coincidan en las siguientes situacion
 === Buchón Bot ===
 
 Buchón Bot
-¿Dónde está en el sistema?: Menú principal → Configuración → Sistema → Inteligencia Artificial (solapa Buchón Bot)
-¿Quién lo usa?: Propietario / Administrador del Comercio
+¿Dónde está en el sistema?: Menú principal → Configuración → Configuración general → Mensajería y notificaciones → Alertas del Buchón
+¿Quién lo usa?: Propietario / Administrador de la organización
 🎯 ¿Para qué sirve esto?
 Es tu "espía digital" que te avisa por Telegram cuando pasa algo raro en tu negocio. Desde que se acaba el stock hasta si alguien hace movimientos sospechosos. ¡Tus ojos cuando no estás!
 ---
@@ -2801,22 +2801,17 @@ Este módulo es exclusivo del propietario. Los empleados NO pueden acceder a est
 4. Copiar tu Chat ID (aparece automáticamente)
 🔧 Paso 2: Configurar alertas
 1. Entrá al sistema con tu usuario de propietario.
-2. Dirigite a: Menú principal → Configuración → Sistema → Inteligencia Artificial (solapa Buchón Bot) o Configuración → Buchón Bot.
+2. Dirigite a: Menú principal → Configuración → Configuración general → Mensajería y notificaciones → Alertas del Buchón.
 3. Pegar tu Chat ID de Telegram.
 4. Elegir qué alertas querés:
-⚙️ Tipos de alertas recomendadas:
-🔹 Stock bajo
-💡 _Recomendación:_ ✅ Activar
-❓ _Por qué:_ Evitás quedarte sin productos
-🔹 Ventas grandes
-💡 _Recomendación:_ ✅ Activar
-❓ _Por qué:_ Control de caja
-🔹 Anulaciones
-💡 _Recomendación:_ ✅ Activar
-❓ _Por qué:_ Detectar irregularidades
-🔹 Accesos fuera de hora
-💡 _Recomendación:_ ⚠️ Opcional
-❓ _Por qué:_ Si tenés personal de confianza
+⚙️ Alertas que podés tildar:
+• Notifica cierre de caja (si usás arqueo de caja).
+• Notifica cada mesa abierta.
+• Notifica cada mesa eliminada.
+• Notifica cada vez que eliminan productos en una comanda.
+• Notifica cada vez que eliminan una comanda.
+• Notifica cada vez que el stock alcanza el mínimo (si usás Stock).
+• Notifica OC pendientes de aprobación y cuando se aprueban/rechazan (si usás Compras).
 🎯 Paso 3: Ajustar umbrales
 ⚙️ Configuraciones importantes:
 🔹 Stock mínimo
@@ -2853,10 +2848,10 @@ Contactá a soporte técnico - ellos te ayudan a configurar todo perfectamente s
 
 IA: Conectar PaxaPos con Claude
 ¿Dónde está en el sistema?: En Claude (claude.ai o la app de escritorio) → Settings (Configuración) → Connectors (Conectores)
-¿Quién lo usa?: Propietario / Administrador del Comercio (o cualquier usuario de PaxaPos que quiera consultar su comercio desde Claude)
+¿Quién lo usa?: Propietario / Administrador de la organización (o cualquier usuario de PaxaPos que quiera consultar su organización desde Claude)
 ---
 🎯 ¿Qué es y para qué sirve esta guía?
-PaxaPos tiene un servidor MCP: una "puerta" que permite que asistentes de inteligencia artificial como Claude lean y operen los datos de tu comercio (ventas, stock, compras, caja, etc.).
+PaxaPos tiene un servidor MCP: una "puerta" que permite que asistentes de inteligencia artificial como Claude lean y operen los datos de tu organización (ventas, stock, compras, caja, etc.).
 Una vez conectado, podés pedirle a Claude cosas como _"¿cuánto vendí ayer?"_ o _"¿qué mercaderías están por agotarse?"_ y te responde con los datos reales de PaxaPos.
 PaxaPos tiene un conector por área (salón, clientes, caja, compras, finanzas, RRHH, etc.) y uno con todo. Elegí el que corresponde en Conectores por área. El que tiene todo es:
 ``
@@ -2889,8 +2884,8 @@ Claude te redirige a la pantalla de login de PaxaPos:
 1. Ingresá el Email y la Contraseña con los que entrás a PaxaPos.
 2. Tocá Iniciar sesión y autorizar.
 !Pantalla de login de PaxaPos pidiendo email y contraseña con el botón Iniciar sesión y autorizar
-✅ ¡Listo! PaxaPos queda conectado a Claude. Ya podés abrir un chat nuevo y preguntarle sobre tu comercio.
-🔒 Tranquilo: Claude solo puede operar sobre los comercios y con los permisos que tu usuario ya tiene en PaxaPos. Si tu usuario no puede ver la caja, Claude tampoco.
+✅ ¡Listo! PaxaPos queda conectado a Claude. Ya podés abrir un chat nuevo y preguntarle sobre tu organización.
+🔒 Tranquilo: Claude solo puede operar sobre las organizaciones y con los permisos que tu usuario ya tiene en PaxaPos. Si tu usuario no puede ver la caja, Claude tampoco.
 ---
 🧩 Conectores por área
 PaxaPos no tiene un solo conector: tiene uno por trabajo, con las herramientas de esa tarea. Así Claude elige mejor qué hacer y cada conversación carga solo lo que necesita.
@@ -2905,7 +2900,7 @@ PaxaPos no tiene un solo conector: tiene uno por trabajo, con las herramientas d
 | Finanzas | https://api.paxapos.com/mcp/finanzas | Gastos y facturas de proveedor, deudas, pagos y cierres contables. |
 | Catálogo | https://api.paxapos.com/mcp/catalogo | Productos, categorías, precios (también en lote), descuentos, cupones, sectores y salones. |
 | RRHH | https://api.paxapos.com/mcp/rrhh | Empleados, fichajes, liquidación de sueldos, vacaciones y licencias. |
-| Administración | https://api.paxapos.com/mcp/admin | Datos del comercio, usuarios, roles y permisos, solo para consultar. |
+| Administración | https://api.paxapos.com/mcp/admin | Datos de la organización, usuarios, roles y permisos, solo para consultar. |
 | Todo | https://api.paxapos.com/mcp | Lo de todos los días en un solo conector; busca y usa el resto de las herramientas cuando se lo pedís. |
 ¿Cuál elijo?
 • Si no sabés cuál, usá el de Todo (https://api.paxapos.com/mcp). Trae las herramientas de uso diario (ventas del día, mesas abiertas, caja, compras, gastos, proveedores, stock, menú, clientes y quién está trabajando) y, cuando le pedís algo que no está a mano, Claude lo busca en el resto de PaxaPos y lo usa: las consultas, directamente; los cambios, después de pedirte confirmación.
@@ -2922,7 +2917,7 @@ Las direcciones de siempre (/mcp, /mcp/salon, /mcp/caja, /mcp/compras, /mcp/cata
 • Si usabas Todo (/mcp) para pagar facturas de proveedor, aprobar cobros o generar links de pago, sumá Finanzas (pagos a proveedores y anticipos), Caja (aprobar y sincronizar cobros) o Salón (link de pago de una mesa). Todo sigue con el resto.
 • Si usabas Salón para reservas, pedidos online o clientes, sumá Clientes.
 • Si usabas Salón para reabrir o corregir una mesa ya cobrada, sumá Caja.
-• Administración pasó a ser de consulta (datos del comercio, usuarios, roles y permisos). Los clientes están en Clientes, y los descuentos, cupones y sectores en Catálogo.
+• Administración pasó a ser de consulta (datos de la organización, usuarios, roles y permisos). Los clientes están en Clientes, y los descuentos, cupones y sectores en Catálogo.
 En equipos (Claude Team o Enterprise)
 En un plan de equipo, los conectores personalizados los agrega un Owner de la organización, una sola vez, en Organization settings → Connectors (Add → Custom → Web, con la URL del conector).
 Después, cada miembro entra a Settings → Connectors, toca Connect al lado del conector de PaxaPos e inicia sesión con su usuario de PaxaPos. Claude trabaja con los permisos de cada uno.
@@ -2952,9 +2947,9 @@ La primera vez se abre el navegador para iniciar sesión en PaxaPos. Cambiá com
 | Claude dice que la URL no es válida. | La dirección está mal escrita o no empieza con https://. | Copiá y pegá exactamente la URL del conector que elegiste (por ejemplo https://api.paxapos.com/mcp/compras`). |
 | El login de PaxaPos me da error. | Email o contraseña incorrectos. | Usá los mismos datos con los que entrás a PaxaPos. Si no los recordás, recuperá la contraseña desde PaxaPos. |
 | Claude no usa PaxaPos en el chat. | El conector no está conectado o está desactivado en esa conversación. | Verificá en Settings → Connectors que PaxaPos figure como conectado, y que esté activo en el menú + del chat. |
-| Claude no encuentra datos de mi comercio. | Tu usuario no tiene permisos sobre ese comercio o esa sección. | Pedile al administrador del comercio que revise tu rol en PaxaPos. |
+| Claude no encuentra datos de mi organización. | Tu usuario no tiene permisos sobre esa organización o esa sección. | Pedile al administrador de la organización que revise tu rol en PaxaPos. |
 | Claude dice que la herramienta está en otro conector. | Estás usando el conector de otra área: PaxaPos le avisa en cuál está. | Agregá ese conector con la URL que te indica (ver Conectores por área), o usá el de Todo (salvo pagos y cobros, que no están ahí). |
-| Claude dice que no tiene una herramienta para lo que le pido. | Tu rol no incluye esa acción, o la herramienta no existe en PaxaPos. | Revisá tu rol con el administrador del comercio. Si es algo que PaxaPos no hace todavía, escribinos por soporte. |
+| Claude dice que no tiene una herramienta para lo que le pido. | Tu rol no incluye esa acción, o la herramienta no existe en PaxaPos. | Revisá tu rol con el administrador de la organización. Si es algo que PaxaPos no hace todavía, escribinos por soporte. |
 ---
 📞 ¿Necesitás ayuda?
 • 📱 Soporte Directo WhatsApp: +54 2254 62-9000
@@ -2963,10 +2958,10 @@ La primera vez se abre el navegador para iniciar sesión en PaxaPos. Cambiá com
 
 IA: Conectar PaxaPos con ChatGPT
 ¿Dónde está en el sistema?: En ChatGPT (chatgpt.com o la app de escritorio) → Plugins → Add (Agregar)
-¿Quién lo usa?: Propietario / Administrador del Comercio (o cualquier usuario de PaxaPos que quiera consultar su comercio desde ChatGPT)
+¿Quién lo usa?: Propietario / Administrador de la organización (o cualquier usuario de PaxaPos que quiera consultar su organización desde ChatGPT)
 ---
 🎯 ¿Qué es y para qué sirve esta guía?
-PaxaPos tiene un servidor MCP: una "puerta" que permite que asistentes de inteligencia artificial como ChatGPT lean y operen los datos de tu comercio (ventas, stock, compras, caja, etc.).
+PaxaPos tiene un servidor MCP: una "puerta" que permite que asistentes de inteligencia artificial como ChatGPT lean y operen los datos de tu organización (ventas, stock, compras, caja, etc.).
 Una vez conectado, podés pedirle a ChatGPT cosas como _"¿cuánto vendí ayer?"_ o _"pasame las órdenes de compra pendientes"_ y te responde con los datos reales de PaxaPos.
 PaxaPos tiene un conector por área (salón, caja, compras, finanzas, RRHH, etc.) y uno con todo. Elegí el que corresponde en ¿Qué conector elijo?. El que tiene todo es:
 ``
@@ -3003,8 +2998,8 @@ ChatGPT te redirige a la pantalla de login de PaxaPos:
 1. Ingresá el Email y la Contraseña con los que entrás a PaxaPos.
 2. Tocá Iniciar sesión y autorizar.
 !Pantalla de login de PaxaPos pidiendo email y contraseña con el botón Iniciar sesión y autorizar
-✅ ¡Listo! PaxaPos queda conectado a ChatGPT. Ya podés abrir un chat nuevo y preguntarle sobre tu comercio.
-🔒 Tranquilo: ChatGPT solo puede operar sobre los comercios y con los permisos que tu usuario ya tiene en PaxaPos. Si tu usuario no puede ver la caja, ChatGPT tampoco.
+✅ ¡Listo! PaxaPos queda conectado a ChatGPT. Ya podés abrir un chat nuevo y preguntarle sobre tu organización.
+🔒 Tranquilo: ChatGPT solo puede operar sobre las organizaciones y con los permisos que tu usuario ya tiene en PaxaPos. Si tu usuario no puede ver la caja, ChatGPT tampoco.
 ⚠️ Tu contraseña de PaxaPos se escribe solo en la pantalla de login de PaxaPos. Nunca se la pegues a ChatGPT en el chat.
 6. Usarlo en un chat
 Abrí un chat nuevo y pedile lo que necesites en lenguaje normal. Si ChatGPT no usa PaxaPos por su cuenta, nombralo en el pedido (_"Con PaxaPos, ¿cuánto vendí ayer?"_) y fijate de que la app esté activada para esa conversación, según te lo muestre tu versión de ChatGPT.
@@ -3022,7 +3017,7 @@ PaxaPos no tiene un solo conector: tiene uno por trabajo, con las herramientas d
 | Finanzas | https://api.paxapos.com/mcp/finanzas | Gastos y facturas de proveedor, deudas, pagos y cierres contables. |
 | Catálogo | https://api.paxapos.com/mcp/catalogo | Productos, categorías, precios (también en lote), descuentos, cupones, sectores y salones. |
 | RRHH | https://api.paxapos.com/mcp/rrhh | Empleados, fichajes, liquidación de sueldos, vacaciones y licencias. |
-| Administración | https://api.paxapos.com/mcp/admin | Datos del comercio, usuarios, roles y permisos, solo para consultar. |
+| Administración | https://api.paxapos.com/mcp/admin | Datos de la organización, usuarios, roles y permisos, solo para consultar. |
 | Todo | https://api.paxapos.com/mcp | Lo de todos los días en un solo conector; busca y usa el resto de las herramientas cuando se lo pedís. |
 ¿Cuál elijo?
 • Si no sabés cuál, usá el de Todo (https://api.paxapos.com/mcp). Trae las herramientas de uso diario (ventas del día, mesas abiertas, caja, compras, gastos, proveedores, stock, menú, clientes y quién está trabajando) y, cuando le pedís algo que no está a mano, ChatGPT lo busca, mira cómo se usa y lo ejecuta por su cuenta.
@@ -3036,7 +3031,7 @@ Las direcciones de siempre (/mcp, /mcp/salon, /mcp/caja, /mcp/compras, /mcp/cata
 • Si usabas Compras para cargar facturas de proveedor o pagar, sumá Finanzas.
 • Si usabas Salón para reservas, pedidos online o clientes, sumá Clientes.
 • Si usabas Salón para reabrir o corregir una mesa ya cobrada, sumá Caja.
-• Administración pasó a ser de consulta (datos del comercio, usuarios, roles y permisos). Los clientes están en Clientes, y los descuentos, cupones y sectores en Catálogo.
+• Administración pasó a ser de consulta (datos de la organización, usuarios, roles y permisos). Los clientes están en Clientes, y los descuentos, cupones y sectores en Catálogo.
 ---
 ---
 💬 Ejemplos de qué pedirle
@@ -3067,7 +3062,7 @@ ChatGPT puede leer y también modificar datos de PaxaPos, siempre dentro de los 
 • Revisá siempre el resumen antes de confirmar: importes, proveedor, fecha, cantidades.
 ---
 🔎 Investigación profunda (_deep research_)
-ChatGPT tiene un modo de investigación profunda que junta información de varias fuentes y arma un informe con citas. PaxaPos está preparado para eso: ChatGPT puede buscar en tu comercio (productos, clientes, proveedores, órdenes de compra, facturas, gastos y mesas) y abrir cada registro para citarlo.
+ChatGPT tiene un modo de investigación profunda que junta información de varias fuentes y arma un informe con citas. PaxaPos está preparado para eso: ChatGPT puede buscar en tu organización (productos, clientes, proveedores, órdenes de compra, facturas, gastos y mesas) y abrir cada registro para citarlo.
 • Solo lee: la investigación profunda no modifica nada en PaxaPos.
 • Usá el conector de Todo: es el que trae la búsqueda completa. Los conectores de área traen solo una parte.
 • Si tu plan lo permite, activá la investigación profunda en ChatGPT y fijate de incluir PaxaPos entre las fuentes. Los pasos exactos cambian según la versión de ChatGPT.
@@ -3080,7 +3075,7 @@ Podés cortar la conexión cuando quieras. Para dejar de usar un conector:
 2. Elegí la app de PaxaPos y usá la opción para desconectarla o eliminarla.
 Si querés volver a usarla, repetí los pasos de esta guía.
 🔐 Si sospechás que alguien más usó tu cuenta o cambió de manos tu computadora o tu celular, además de desconectar la app cambiá tu contraseña de PaxaPos y escribinos por soporte (abajo) para que lo revisemos.
-🧑‍💼 Si una persona deja de trabajar en tu comercio, desactivá o cambiá su usuario en PaxaPos como siempre: ChatGPT trabaja con ese usuario y sus permisos.
+🧑‍💼 Si una persona deja de trabajar en tu organización, desactivá o cambiá su usuario en PaxaPos como siempre: ChatGPT trabaja con ese usuario y sus permisos.
 ---
 ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
@@ -3090,10 +3085,10 @@ Si querés volver a usarla, repetí los pasos de esta guía.
 | ChatGPT dice que la URL no es válida. | La dirección está mal escrita o no empieza con https://. | Copiá y pegá exactamente la URL del conector que elegiste (por ejemplo https://api.paxapos.com/mcp/compras`). |
 | El login de PaxaPos me da error. | Email o contraseña incorrectos. | Usá los mismos datos con los que entrás a PaxaPos. Si no los recordás, recuperá la contraseña desde PaxaPos. |
 | ChatGPT me vuelve a pedir que inicie sesión. | La conexión venció o se cortó. | Iniciá sesión de nuevo con tu usuario de PaxaPos. Si insiste, desconectá la app y conectala otra vez. |
-| ChatGPT no usa PaxaPos en el chat. | La app no está activada en esa conversación, o el pedido no deja claro que es de tu comercio. | Activá la app en el chat si tu versión de ChatGPT lo pide, y nombrala en el pedido (_"Con PaxaPos, ..."_). |
-| ChatGPT no encuentra datos de mi comercio. | Tu usuario no tiene permisos sobre ese comercio o esa sección. | Pedile al administrador del comercio que revise tu rol en PaxaPos. |
+| ChatGPT no usa PaxaPos en el chat. | La app no está activada en esa conversación, o el pedido no deja claro que es de tu organización. | Activá la app en el chat si tu versión de ChatGPT lo pide, y nombrala en el pedido (_"Con PaxaPos, ..."_). |
+| ChatGPT no encuentra datos de mi organización. | Tu usuario no tiene permisos sobre esa organización o esa sección. | Pedile al administrador de la organización que revise tu rol en PaxaPos. |
 | ChatGPT dice que la herramienta está en otro conector. | Estás usando el conector de otra área: PaxaPos le avisa en cuál está. | Agregá ese conector con la URL que te indica (ver ¿Qué conector elijo?), o usá el de Todo. |
-| ChatGPT dice que no tiene una herramienta para lo que le pido. | Tu rol no incluye esa acción, o la herramienta no existe en PaxaPos. | Revisá tu rol con el administrador del comercio. Si es algo que PaxaPos no hace todavía, escribinos por soporte. |
+| ChatGPT dice que no tiene una herramienta para lo que le pido. | Tu rol no incluye esa acción, o la herramienta no existe en PaxaPos. | Revisá tu rol con el administrador de la organización. Si es algo que PaxaPos no hace todavía, escribinos por soporte. |
 | Cambié de usuario en PaxaPos pero ChatGPT sigue con el anterior. | La app quedó conectada con el primer usuario. | Desconectá la app (ver Cómo revocar el acceso) y conectala de nuevo iniciando sesión con el usuario correcto. |
 | Agregaron herramientas nuevas a PaxaPos y ChatGPT no las ve. | ChatGPT guarda la lista de herramientas de cuando conectaste. | Actualizá la app desde Plugins o desconectala y volvela a conectar. |
 | La respuesta viene cortada o incompleta. | Pediste demasiados datos juntos. | Acotá el pedido (fecha, proveedor, producto) o pedile que siga con la página siguiente. |
@@ -3105,10 +3100,10 @@ Si querés volver a usarla, repetí los pasos de esta guía.
 
 IA: Conectar PaxaPos con Gemini
 ¿Dónde está en el sistema?: En Gemini (gemini.google.com) → Spark → Aplicaciones conectadas
-¿Quién lo usa?: Propietario / Administrador del Comercio (o cualquier usuario de PaxaPos que quiera consultar su comercio desde Gemini)
+¿Quién lo usa?: Propietario / Administrador de la organización (o cualquier usuario de PaxaPos que quiera consultar su organización desde Gemini)
 ---
 🎯 ¿Qué es y para qué sirve esta guía?
-PaxaPos tiene un servidor MCP: una "puerta" que permite que asistentes de inteligencia artificial como Gemini lean y operen los datos de tu comercio (ventas, stock, compras, caja, etc.).
+PaxaPos tiene un servidor MCP: una "puerta" que permite que asistentes de inteligencia artificial como Gemini lean y operen los datos de tu organización (ventas, stock, compras, caja, etc.).
 Una vez conectado, podés pedirle a Gemini cosas como _"¿cuánto vendí ayer?"_ o _"¿qué mercaderías están por agotarse?"_ y te responde con los datos reales de PaxaPos.
 PaxaPos tiene un conector por área (salón, clientes, caja, compras, finanzas, RRHH, etc.) y uno con todo. Elegí el que corresponde en ¿Qué conector elijo?. Si no sabés cuál, el que tiene todo es:
 ``
@@ -3139,8 +3134,8 @@ Gemini te redirige a la pantalla de login de PaxaPos:
 1. Ingresá el Email y la Contraseña con los que entrás a PaxaPos.
 2. Tocá Iniciar sesión y autorizar.
 !Pantalla de login de PaxaPos pidiendo email y contraseña con el botón Iniciar sesión y autorizar
-✅ ¡Listo! PaxaPos queda conectado a Gemini. Ya podés ir a Spark y pedirle tareas sobre tu comercio.
-🔒 Tranquilo: Gemini solo puede operar sobre los comercios y con los permisos que tu usuario ya tiene en PaxaPos. Si tu usuario no puede ver la caja, Gemini tampoco.
+✅ ¡Listo! PaxaPos queda conectado a Gemini. Ya podés ir a Spark y pedirle tareas sobre tu organización.
+🔒 Tranquilo: Gemini solo puede operar sobre las organizaciones y con los permisos que tu usuario ya tiene en PaxaPos. Si tu usuario no puede ver la caja, Gemini tampoco.
 ---
 🧩 ¿Qué conector elijo?
 PaxaPos no tiene un solo conector: tiene uno por trabajo, con las herramientas de esa tarea. Así Gemini elige mejor qué hacer y cada conversación carga solo lo que necesita.
@@ -3155,7 +3150,7 @@ PaxaPos no tiene un solo conector: tiene uno por trabajo, con las herramientas d
 | Finanzas | https://api.paxapos.com/mcp/finanzas | Gastos y facturas de proveedor, deudas, pagos y cierres contables. |
 | Catálogo | https://api.paxapos.com/mcp/catalogo | Productos, categorías, precios (también en lote), descuentos, cupones, sectores y salones. |
 | RRHH | https://api.paxapos.com/mcp/rrhh | Empleados, fichajes, liquidación de sueldos, vacaciones y licencias. |
-| Administración | https://api.paxapos.com/mcp/admin | Datos del comercio, usuarios, roles y permisos, solo para consultar. |
+| Administración | https://api.paxapos.com/mcp/admin | Datos de la organización, usuarios, roles y permisos, solo para consultar. |
 | Todo | https://api.paxapos.com/mcp | Lo de todos los días en un solo conector; busca y usa el resto de las herramientas cuando se lo pedís. |
 ¿Cuál elijo?
 • Si no sabés cuál, usá el de Todo (https://api.paxapos.com/mcp). Trae las herramientas de uso diario (ventas del día, mesas abiertas, caja, compras, gastos, proveedores, stock, menú, clientes y quién está trabajando) y, cuando le pedís algo que no está a mano, Gemini lo busca, mira cómo se usa y lo ejecuta por su cuenta.
@@ -3179,9 +3174,9 @@ PaxaPos no tiene un solo conector: tiene uno por trabajo, con las herramientas d
 | No veo la opción Spark o Aplicaciones conectadas. | La función está en beta y puede no estar habilitada para tu cuenta o región. | Verificá que estés usando una cuenta de Google con acceso a Gemini Spark. |
 | Gemini dice que la URL no es válida. | La dirección está mal escrita o no empieza con https://. | Copiá y pegá exactamente la URL del conector que elegiste (por ejemplo https://api.paxapos.com/mcp`). |
 | El login de PaxaPos me da error. | Email o contraseña incorrectos. | Usá los mismos datos con los que entrás a PaxaPos. Si no los recordás, recuperá la contraseña desde PaxaPos. |
-| Gemini no encuentra datos de mi comercio. | Tu usuario no tiene permisos sobre ese comercio o esa sección. | Pedile al administrador del comercio que revise tu rol en PaxaPos. |
+| Gemini no encuentra datos de mi organización. | Tu usuario no tiene permisos sobre esa organización o esa sección. | Pedile al administrador de la organización que revise tu rol en PaxaPos. |
 | Gemini dice que la herramienta está en otro conector. | Estás usando el conector de otra área: PaxaPos le avisa en cuál está. | Cargá ese conector con la URL que te indica (ver ¿Qué conector elijo?), o usá el de Todo. |
-| Gemini dice que no tiene una herramienta para lo que le pido. | Tu rol no incluye esa acción, o la herramienta no existe en PaxaPos. | Revisá tu rol con el administrador del comercio. Si es algo que PaxaPos no hace todavía, escribinos por soporte. |
+| Gemini dice que no tiene una herramienta para lo que le pido. | Tu rol no incluye esa acción, o la herramienta no existe en PaxaPos. | Revisá tu rol con el administrador de la organización. Si es algo que PaxaPos no hace todavía, escribinos por soporte. |
 ---
 📞 ¿Necesitás ayuda?
 • 📱 Soporte Directo WhatsApp: +54 2254 62-9000
@@ -3190,14 +3185,14 @@ PaxaPos no tiene un solo conector: tiene uno por trabajo, con las herramientas d
 
 IA: Pedidos desde asistentes de IA
 ¿Dónde está en el sistema?: Configuración → grupo Canales e IA → Inteligencia Artificial → bloque Pedidos desde asistentes de IA
-¿Quién lo usa?: Propietario / Administrador del Comercio
+¿Quién lo usa?: Propietario / Administrador de la organización
 ---
 🎯 ¿Qué es?
 Tus clientes te pueden hacer pedidos desde su asistente de inteligencia artificial (Claude o ChatGPT). Le escriben, por ejemplo, _"quiero 2 muzzas para retirar a las 21"_, y el asistente arma el pedido con tu menú real.
 • El pedido entra a PaxaPos como cualquier pedido online, con los precios de tu menú.
 • El cliente recibe el total que calcula PaxaPos y, si cobrás online, el link de pago o el QR.
 • Cuando paga, la factura sale sola (si tenés factura electrónica) y el cliente la ve en la misma conversación.
-Cada comercio tiene su propia dirección. El cliente la agrega una sola vez como conector en su asistente, y desde ahí ve solo tu comercio.
+Cada organización tiene su propia dirección. El cliente la agrega una sola vez como conector en su asistente, y desde ahí ve solo tu organización.
 No hay que instalar nada ni pedírselo a soporte: se activa con un tilde.
 ---
 ✅ Cómo activarlo
@@ -3215,7 +3210,7 @@ Con el canal activo, debajo de las opciones aparece URL para tus clientes. Por e
 https://api.paxapos.com/mcp/publico/tu_comercio
 `
 • Copiar la copia para que la mandes por WhatsApp, redes o mail.
-• Ver la página "Pedí con tu IA" para compartir abre la página pública de tu comercio en pedimelo (…/tu_comercio/ia`). Tiene:
+• Ver la página "Pedí con tu IA" para compartir abre la página pública de tu organización en pedimelo (…/tu_comercio/ia`). Tiene:
 • la dirección, con un botón para copiarla;
 • los pasos para Claude y para ChatGPT;
 • ejemplos de qué pedir;
@@ -3223,7 +3218,7 @@ https://api.paxapos.com/mcp/publico/tu_comercio
 En tu menú de pedimelo también aparece el acceso Pedí con tu IA mientras el canal esté activo.
 ---
 📱 Qué ve el cliente
-1. Agrega tu dirección como conector en su asistente, con el nombre Pedidos a y el de tu comercio.
+1. Agrega tu dirección como conector en su asistente, con el nombre Pedidos a y el de tu organización.
 2. La primera vez verifica su celular con un código por SMS. No necesita usuario de PaxaPos.
 3. Le pide al asistente lo que quiere. El asistente le muestra el detalle, el total y el envío.
 4. Si cobrás online, recibe el link de pago (o el QR) y paga desde su celular.
@@ -3238,12 +3233,12 @@ Si el cliente quiere Factura A o una factura a su nombre, le pasa al asistente s
 🧾 La factura
 • Si tenés factura electrónica activa, la factura se emite sola cuando se aprueba el pago online, igual que en pedimelo. No tenés que hacer nada.
 • Sin datos fiscales del cliente, sale a Consumidor Final.
-• Si tu comercio es responsable inscripto y el cliente pasa el CUIT de un responsable inscripto o de un monotributista, sale Factura A. Si tu comercio es monotributista, sale Factura C, como siempre.
-• Si no tenés factura electrónica, el asistente le dice al cliente que el comercio no la emite automáticamente.
+• Si tu organización es responsable inscripto y el cliente pasa el CUIT de un responsable inscripto o de un monotributista, sale Factura A. Si tu organización es monotributista, sale Factura C, como siempre.
+• Si no tenés factura electrónica, el asistente le dice al cliente que la organización no la emite automáticamente.
 ⚠️ La factura sale con el primer pago aprobado. Si después agregás el envío u otro ítem, ese importe no queda facturado: cobralo y facturalo aparte.
 ---
 🛵 El envío
-El asistente no calcula el costo del envío. Si el pedido es a domicilio y todavía no cargaste el envío, le dice al cliente "envío a confirmar por el comercio", igual que pedimelo web. Cargalo en el pedido como siempre: el cliente ve el total actualizado cuando consulta su pedido.
+El asistente no calcula el costo del envío. Si el pedido es a domicilio y todavía no cargaste el envío, le dice al cliente "envío a confirmar por la organización", igual que pedimelo web. Cargalo en el pedido como siempre: el cliente ve el total actualizado cuando consulta su pedido.
 ---
 ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
@@ -3262,7 +3257,7 @@ El asistente no calcula el costo del envío. Si el pedido es a domicilio y todav
 
 IA: Cargar y reorganizar tu menú con un asistente
 ¿Dónde está en el sistema?: En tu asistente de IA (Claude o ChatGPT), con el conector de PaxaPos agregado. Lo que se carga lo ves después en Productos → Menú y Categorías.
-¿Quién lo usa?: Propietario / Administrador del Comercio (o quien arma la carta)
+¿Quién lo usa?: Propietario / Administrador de la organización (o quien arma la carta)
 🎯 ¿Para qué sirve esto?
 Para cargar tu carta en PaxaPos sin escribir producto por producto. Le pasás el PDF, el Excel o una foto a tu asistente de IA y él arma las categorías y los productos con sus precios. También lo podés usar para reordenar un menú que ya tenés.
 Antes de guardar algo, te muestra cómo va a quedar y espera tu confirmación.
@@ -3279,7 +3274,7 @@ Antes de guardar algo, te muestra cómo va a quedar y espera tu confirmación.
 1. Abrí un chat nuevo y fijate que el conector de PaxaPos esté activo en esa conversación.
 2. Adjuntá tu carta (PDF, Excel, CSV o foto) o pegá el texto.
 3. Escribile lo que querés, con tus palabras. Por ejemplo: _"Quiero cargar mi carta en PaxaPos. Te adjunto el PDF."_
-Si tu asistente muestra los comandos del conector de PaxaPos (Claude lo hace), podés elegir cargar_menu. Si no, alcanza con escribirlo. Si tenés más de un comercio, el asistente te pregunta en cuál cargar.
+Si tu asistente muestra los comandos del conector de PaxaPos (Claude lo hace), podés elegir cargar_menu. Si no, alcanza con escribirlo. Si tenés más de una organización, el asistente te pregunta en cuál cargar.
 💡 Consejo útil: el asistente lee el archivo por su cuenta. Lo que no entiende (una foto borrosa, un precio ilegible) lo marca como duda: no lo inventa.
 2. Contestá sus preguntas
 Antes de proponerte nada, el asistente te pregunta lo que necesita para armar el menú bien:
@@ -3315,7 +3310,7 @@ Podés volver a pedir la misma carga sin miedo:
 🧾 El IVA siempre se define
 • El asistente nunca deja un producto sin IVA. Si tu carta no lo dice, te pregunta qué IVA usar.
 • Podés decirle un IVA para todo (por ejemplo, 21 %) o uno distinto por producto o categoría.
-• Las alícuotas posibles son 0, 2,5, 5, 10,5, 21 y 27 %. Si elegís una que tu comercio no tiene cargada en PaxaPos, el asistente te avisa y te muestra las que sí.
+• Las alícuotas posibles son 0, 2,5, 5, 10,5, 21 y 27 %. Si elegís una que tu organización no tiene cargada en PaxaPos, el asistente te avisa y te muestra las que sí.
 • Si falta el IVA en medio de la carga, frena y te pregunta. Lo que ya se cargó se conserva.
 ---
 🚧 Lo que tenés que saber
@@ -3368,12 +3363,12 @@ Qué mira
 • Ranking por importe (en panaderías, ferreterías y almacenes). Muestra cuáles son los pocos productos que hacen la mayor parte de la venta (los primeros, que suman hasta el 80 %), los siguientes (hasta el 95 %) y el resto, que conviene revisar.
 • Cómo se presenta la carta (en negocios gastronómicos). Dónde poner lo que querés destacar, cuántos productos por sección, cómo escribir los precios y las descripciones.
 ⚠️ Para analizar ventas y margen hace falta que tengas datos. El asistente necesita las ventas del período y el costo de cada producto (por ejemplo, con sus Recetas cargadas). Si no hay costos, no arma los cuatro grupos y te lo dice: te da solo consejos de estructura y orden. Si hay muy pocas ventas (menos de 50 unidades) o menos de 5 productos con costo, te avisa que no alcanza para sacar conclusiones. Para leer las ventas, además del conector Catálogo activá el de Reportes, o usá el de Todo.
-💡 Consejo útil: si en tu comercio la comanda se pasa a mano y no se imprime en cocina, el asesor no arma los cuatro grupos (salvo que se lo pidas) y se queda en estructura y orden.
+💡 Consejo útil: si en tu organización la comanda se pasa a mano y no se imprime en cocina, el asesor no arma los cuatro grupos (salvo que se lo pidas) y se queda en estructura y orden.
 El asesor te da hasta unos 10 consejos, ordenados por impacto. Cada uno dice qué cambiaría, por qué y qué dato lo justifica. Vos decidís: cuáles aceptar, cuáles editar y cuáles descartar. Son recomendaciones generales de cada rubro: si no encajan con tu negocio, manda tu criterio.
 ---
 🧾 Qué queda registrado
 Todo lo que el asistente cambia en tu menú queda registrado: quién lo pidió, cuándo, qué hizo y qué resultado tuvo. Se guarda durante 90 días.
-Si sos dueño o administrador del comercio, podés pedirle al asistente que te muestre los últimos cambios hechos por IA, por ejemplo: _"Mostrame qué cambios se hicieron con IA en mi comercio esta semana."_ Sirve para revisar una carga. Las vistas previas también aparecen en el registro, aunque no hayan cambiado nada.
+Si sos dueño o administrador de la organización, podés pedirle al asistente que te muestre los últimos cambios hechos por IA, por ejemplo: _"Mostrame qué cambios se hicieron con IA en mi organización esta semana."_ Sirve para revisar una carga. Las vistas previas también aparecen en el registro, aunque no hayan cambiado nada.
 ---
 ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
@@ -3391,6 +3386,33 @@ Si sos dueño o administrador del comercio, podés pedirle al asistente que te m
 ---
 📞 ¿Necesitás ayuda?
 • 📱 Soporte Directo WhatsApp: +54 2254 62-9000
+
+=== Novedades ===
+
+Novedades de PaxaPos
+🎯 ¿Para qué sirve esto?
+Acá ves qué cambió en cada versión, con la pantalla y el artículo donde se explica. La lista completa de cambios está en Novedades.
+---
+🆕 Versión 3.34.0 (22 de diciembre de 2026)
+Fichaje
+!Reporte mensual de fichaje con la columna Egresos sin ingreso
+• El reporte mensual suma la columna Egresos sin ingreso.
+• El reporte mensual y la pantalla de horarios editados incluyen a quienes se dieron de baja y ficharon en el mes. Salen marcados con (baja).
+• En el alta de un empleado podés leer el DNI o la licencia con el lector: se completan nombre, apellido, documento y CUIL.
+Cómo se usa: Reporte Mensual de Fichaje y Empleados.
+Salón
+!Plano del salón nuevo con las mesas ocupadas, libres y con reserva
+• En el salón nuevo podés juntar mesas desde un celular o una tablet: mantené apretada una mesa y arrastrala sobre la otra.
+• Una mesa con consumo que quedó en $0 por un descuento o una invitación ya puede hacer checkout.
+Cómo se usa: Salón de Ventas.
+Impresión
+• Nueva pantalla Errores de impresión (Configuración → Impresión): muestra qué tickets y comandas no salieron, en qué impresora y por qué.
+• Podés descargar Fiscalberry para Android junto a los de Windows y Linux.
+• Si una comanda no logra imprimirse, a los 30 minutos queda marcada con error.
+Cómo se usa: Impresoras.
+Reservas y pedidos online
+• Las fechas de los resúmenes de reservas salen en español.
+• Un pedido para delivery o para retirar pide siempre el nombre y el teléfono.
 
 === Salon de Ventas ===
 
@@ -3419,10 +3441,10 @@ Abrir mesa → Cargar productos → Comandar → Cerrar → Imprimir remito → 
 👥 Antes de empezar: configurar los mozos
 Cada mesa pertenece a un mozo. Hay que hacer dos cosas: crear el mozo y darle un usuario con PIN para que pueda entrar al sistema.
 Paso A: Crear el mozo y sus ajustes
-Los mozos se cargan en Ventas → Mozos. Ahí elegís su alias, su punto de venta, su impresora y quién lo puede usar.
+Los mozos se cargan en Configuración → Tablas del Sistema → Mozos. Ahí elegís su alias, su punto de venta, su impresora y quién lo puede usar.
 🔗 Guía completa, paso a paso y con fotos: Cómo Cargar los Mozos
-Paso C: Crear el usuario con PIN
-Para que el mozo entre al sistema con un código numérico, creale un usuario con PIN en Configuración → Usuarios y acceso → Usuarios con PIN.
+Paso B: Crear el usuario con PIN
+Para que el mozo entre al sistema con un código numérico, creale un usuario con PIN en Configuración → Acceso y Seguridad → Usuarios con PIN.
 🔗 Guía completa: Usuarios con PIN
 💡 Consejo útil: En Visibilidad por Usuarios del mozo marcá su usuario con PIN. Así cada mozo ve solo su columna de mesas.
 ---
@@ -3483,7 +3505,7 @@ Tocá el producto. Se suma a la comanda de la izquierda.
 5. La mesa vuelve a su vista principal, con la comanda cargada.
 !Mesa con la comanda cargada tras comandar
 💡 Si el cliente pide algo más, repetí este paso: cada vez que tocás Comandar sale una comanda nueva.
-💡 Si tu comercio tiene el Comandero, cada comanda muestra en qué estado está: Confirmada, Lista o Entregada. Cuando una pasa a Lista, la mesa titila y suena un aviso.
+💡 Si tu organización tiene el Comandero, cada comanda muestra en qué estado está: Confirmada, Lista o Entregada. Cuando una pasa a Lista, la mesa titila y suena un aviso.
 ---
 Paso 5: Asigná un cliente (o creá uno nuevo)
 Asignar un cliente es opcional, pero es obligatorio para hacer una Factura A. Lo podés hacer en cualquier momento, mientras la mesa esté abierta o después de cerrarla.
@@ -3579,7 +3601,7 @@ El botón ⚙️ Opciones (arriba a la derecha de la mesa) tiene más acciones. 
 ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| El mozo no aparece para abrir la mesa. | El mozo está inactivo, o tu usuario no está en su Visibilidad por Usuarios. | Editá el mozo en Configuración → Tablas maestras → Mozos y revisá esas dos opciones. |
+| El mozo no aparece para abrir la mesa. | El mozo está inactivo, o tu usuario no está en su Visibilidad por Usuarios. | Editá el mozo en Configuración → Tablas del Sistema → Mozos y revisá esas dos opciones. |
 | No sale impresa la comanda ni el remito. | Fiscalberry está cerrado, o la impresora está apagada o sin papel. | Abrí Fiscalberry en la computadora del local y revisá la impresora. Ver Gestión de Impresoras. |
 | El sistema no me deja cobrar en efectivo. | No hay un arqueo de caja abierto. | Tocá Abrir Caja arriba en el salón (ver Paso 2) y volvé a cobrar. |
 | Aparece Sin tiempo real abajo de la pantalla. | La conexión en vivo con el servidor no se logra establecer. | Recargá la página y revisá la conexión a Internet del local. El aviso se va solo cuando la conexión vuelve. |
@@ -3674,7 +3696,7 @@ Con la caja abierta, arriba a la derecha vas a ver un botón con el nombre de tu
 !Botón verde de un medio de pago
 4. Tocá el medio de pago que usa el cliente. Por ejemplo: Efectivo, Tarjeta Débito o Mercado Pago.
 5. La venta queda cobrada y aparece el aviso Venta cobrada, con el importe.
-6. Si hay impresora, sale sola la misma impresión que al cerrar una mesa: el remito, el ticket fiscal o nada, según lo que tenga elegido tu comercio. En el aviso podés pedir el otro comprobante.
+6. Si hay impresora, sale sola la misma impresión que al cerrar una mesa: el remito, el ticket fiscal o nada, según lo que tenga elegido tu organización. En el aviso podés pedir el otro comprobante.
 7. Al cerrar el aviso, la lista queda vacía, lista para la próxima venta.
 !Pantalla de cobro con el botón Más medios de pago marcado en rojo
 • Si no ves el medio de pago, tocá Más medios de pago. Aparecen los demás.
@@ -3688,7 +3710,7 @@ Lo que dice el aviso depende de lo que tengas elegido en Al cerrar o facturar me
 • No hacer nada: el aviso pregunta ¿Querés un comprobante? y ofrece Imprimir Remito, Imprimir Ticket Fiscal o Listo, sin imprimir.
 Tocá Listo (o Listo, sin imprimir) para seguir con la próxima venta. Con el teclado, R imprime el remito y F el ticket fiscal.
 📲 Cobrar con QR o con la terminal de pagos
-Si tu comercio tiene activo el cobro con QR o con terminal de pagos, en ¿Cómo paga? vas a ver también los botones QR y SmartPOS. Si hay más de una terminal, hay un botón por cada una, por ejemplo SmartPOS · Barra.
+Si tu organización tiene activo el cobro con QR o con terminal de pagos, en ¿Cómo paga? vas a ver también los botones QR y SmartPOS. Si hay más de una terminal, hay un botón por cada una, por ejemplo SmartPOS · Barra.
 ⚠️ Atención: estos medios necesitan Internet. Sin conexión aparecen apagados y dicen Necesita conexión.
 A diferencia de los otros medios, tocarlos no cierra la venta: la venta queda esperando que el cliente pague.
 1. Tocá QR o SmartPOS.
@@ -3705,8 +3727,8 @@ A diferencia de los otros medios, tocarlos no cierra la venta: la venta queda es
 | Sigue sin haber productos con la caja abierta | El menú no tiene productos sueltos, o están todos dentro de categorías. | Pedile al encargado que revise el menú en Productos → Menú. |
 | El botón Cobrar está gris | No agregaste ningún producto a la lista. | Agregá al menos un producto antes de cobrar. |
 | El ticket no se imprime | La impresora está apagada, desconectada o sin papel. | Revisá la impresora y que Fiscalberry esté abierto (ver Gestión de Impresoras). Después pedí el comprobante desde el aviso Venta cobrada. |
-| No sale ningún comprobante al cobrar | Tu comercio tiene No hacer nada en Al cerrar o facturar mesa. | Tocá Imprimir Remito o Imprimir Ticket Fiscal en el aviso Venta cobrada. Para que salga solo, pedile al encargado que lo cambie en Perfiles de Impresión. |
-| No veo los botones QR ni SmartPOS | Tu comercio no tiene activo el cobro por QR o por terminal, o no hay una terminal cargada. | Pedile al encargado que lo revise en Configuración de Procesadores de Pago. |
+| No sale ningún comprobante al cobrar | Tu organización tiene No hacer nada en Al cerrar o facturar mesa. | Tocá Imprimir Remito o Imprimir Ticket Fiscal en el aviso Venta cobrada. Para que salga solo, pedile al encargado que lo cambie en Perfiles de Impresión. |
+| No veo los botones QR ni SmartPOS | Tu organización no tiene activo el cobro por QR o por terminal, o no hay una terminal cargada. | Pedile al encargado que lo revise en Configuración de Procesadores de Pago. |
 | QR y SmartPOS aparecen apagados | No hay conexión a Internet. | Esperá a que vuelva la conexión, o cobrá con otro medio. |
 | Te equivocaste de producto | Tocaste otro producto. | Tocá la ✕ al lado del producto para quitarlo antes de cobrar. Si lo quitaste sin querer, tocá Deshacer. |
 | Cobraste con el medio de pago equivocado | Tocaste otro medio de pago. | Avisale al encargado: se corrige desde Finanzas. |
@@ -3714,11 +3736,11 @@ A diferencia de los otros medios, tocarlos no cierra la venta: la venta queda es
 === Mozos ===
 
 Cómo Cargar los Mozos
-¿Dónde está en el sistema?: Menú principal → Ventas → (parte Reservas Hoteleras) → Mozos
+¿Dónde está en el sistema?: Menú principal → Configuración → debajo del título Tablas del Sistema → Mozos (si tenés Reservas Hoteleras, también en Ventas → parte Reservas Hoteleras → Mozos)
 ¿Quién lo usa?: Encargados de salón y administradores
 🎯 ¿Para qué sirve esto?
 Cada mesa pertenece a un mozo. Acá cargás los mozos, les elegís con qué impresora y punto de venta trabajan, y los activás o desactivás.
-ℹ️ En algunos comercios el mozo tiene otro nombre (por ejemplo, Camarero). La pantalla usa el nombre de tu comercio.
+ℹ️ En algunas organizaciones el mozo tiene otro nombre (por ejemplo, Camarero). La pantalla usa el nombre de tu organización.
 ---
 🔑 Antes de empezar
 • Tu usuario tiene que tener el permiso Mozos en Permisos por Rol.
@@ -3756,9 +3778,9 @@ Configuración
 !Lista Punto de Venta
 6. En Punto de Venta, elegí con qué punto de venta se facturan las mesas de este mozo.
 !Lista Servidor de Impresión con Usar el del comercio elegido
-7. En Servidor de Impresión, dejá Usar el del comercio, salvo que este mozo imprima en otro lugar.
+7. En Servidor de Impresión, dejá Usar el de la organización, salvo que este mozo imprima en otro lugar.
 !Lista Perfil de Impresión con Usar perfil default del comercio elegido
-8. En Perfil de Impresión, dejá Usar perfil default del comercio, salvo que use otras impresoras.
+8. En Perfil de Impresión, dejá Usar perfil default de la organización, salvo que use otras impresoras.
 !Lista Centro de Costo
 9. En Centro de Costo, elegí a qué parte del negocio corresponde. Por ejemplo: Administrativo - General. Elegí siempre uno.
 !Casilla Estado del Mozo tildada
@@ -3798,7 +3820,7 @@ Borrar
 |---|---|---|
 | El mozo no aparece al abrir una mesa | Está desactivado. | Tocá el ojo 👁️ en la lista para activarlo. |
 | Un usuario no ve al mozo | En Visibilidad por Usuarios hay otros usuarios tildados y ese no. | Editá el mozo y tildá también ese usuario. |
-| No aparece Mozos en el menú Ventas | Tu usuario no tiene el permiso Mozos, o el comercio no tiene activas las reservas hoteleras. | Pedile al administrador que lo revise en Permisos por Rol. |
+| No aparece Mozos en el menú Ventas | Tu usuario no tiene el permiso Mozos, o la organización no tiene activas las reservas hoteleras. | Pedile al administrador que lo revise en Permisos por Rol. |
 | Sale una pantalla de error al crear el mozo | Quedó -- Sin centro de costo -- en Centro de Costo. | Volvé atrás, elegí un centro de costo y guardá de nuevo. |
 | No me deja guardar | Falta el Alias / Identificador. | Escribí un alias y probá de nuevo. |
 
@@ -3808,7 +3830,7 @@ Cómo Gestionar los Clientes
 ¿Dónde está en el sistema?: Menú principal → Ventas → Clientes
 ¿Quién lo usa?: Cajeros, encargados y administradores
 🎯 ¿Para qué sirve esto?
-Acá cargás, buscás y corregís los clientes de tu comercio. Con los clientes cargados podés asignarlos a una mesa, hacerles la factura con sus datos y darles un descuento.
+Acá cargás, buscás y corregís los clientes de tu organización. Con los clientes cargados podés asignarlos a una mesa, hacerles la factura con sus datos y darles un descuento.
 ---
 📍 Paso 1: Entrá al listado de Clientes
 !Grupo Ventas del menú lateral, marcado en rojo
@@ -4026,7 +4048,7 @@ Datos opcionales
 • Número (Opcional): el número de mesa, si ya sabés dónde los vas a sentar.
 !Lista para elegir el mozo, opcional
 • Mozo (Opcional): el mozo que los va a atender.
-ℹ️ Si tu comercio usa el mapa del salón, también vas a ver Mesa Salón (Opcional) para elegir la mesa. Si tiene el asistente de IA, vas a ver el botón Consultar a la IA si conviene.
+ℹ️ Si tu organización usa el mapa del salón, también vas a ver Mesa Salón (Opcional) para elegir la mesa. Si tiene el asistente de IA, vas a ver el botón Consultar a la IA si conviene.
 ---
 💾 Paso 4: Guardá la reserva
 !Pantalla Nueva Reserva completa
@@ -4047,7 +4069,7 @@ Aparece si el cliente es nuevo y no cargaste teléfono, mail ni DNI. Todavía no
 |---|---|---|
 | "No se pudo procesar la reserva en este momento" | Dos personas quisieron reservar la misma mesa al mismo tiempo. | Esperá unos segundos y probá de nuevo. |
 | Aviso de choque con otra reserva | Ya hay otra reserva para esa misma mesa en un horario muy cercano. | Elegí otro horario u otra mesa. |
-| No aparece Mesa Salón | Tu comercio no usa el mapa del salón. | Dejalo así. Si querés, escribí el número de mesa en Número (Opcional). |
+| No aparece Mesa Salón | Tu organización no usa el mapa del salón. | Dejalo así. Si querés, escribí el número de mesa en Número (Opcional). |
 | Aparece "Cliente sin datos de contacto" | El cliente es nuevo y no tiene teléfono, mail ni DNI. | Tocá Volver y completar y cargá al menos uno. |
 
 === Listado de Reservas ===
@@ -4228,7 +4250,7 @@ Cerrar el panel
 ⚠️ Resolución de Inconvenientes
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
-| No aparece Grilla de Reservas en el menú | El comercio no tiene activas las reservas hoteleras. | Pedile al administrador que las active. |
+| No aparece Grilla de Reservas en el menú | La organización no tiene activas las reservas hoteleras. | Pedile al administrador que las active. |
 | Una reserva no aparece en la grilla | No tiene habitación asignada, o es de otra semana. | Buscala en el Listado de Reservas o tocá › para avanzar. |
 | Aparece "Ya hay una reserva en esas fechas" | Esa habitación ya está ocupada esos días. | Elegí otros días u otra habitación. |
 | No veo una habitación | La habitación está desactivada o no la puede ver tu usuario. | Revisala en Mozos. |
@@ -4238,7 +4260,7 @@ Cerrar el panel
 
 Configuración de Procesadores de Pago
 ¿Dónde está en el sistema?: Menú principal → Medios de Pago → Configuración de Procesadores
-¿Quién lo usa?: Dueños y administradores del comercio
+¿Quién lo usa?: Dueños y administradores de la organización
 🎯 ¿Para qué sirve esto?
 Acá elegís con qué empresa cobrás cuando el cliente paga con QR, con un link o con una terminal de tarjetas.
 Esa empresa se llama "procesador". Por ejemplo: MercadoPago, Payway o MacroClick.
@@ -4276,7 +4298,7 @@ Así se ve la pantalla. Arriba hay tres tarjetas, una por cada forma de cobrar.
 3. Tocá la empresa de tu terminal, o Deshabilitado si no tenés una.
 ---
 💾 Paso 5: Guardá lo que elegiste
-⚠️ Atención: al guardar cambia la forma de cobrar de todo el comercio. Revisá bien las tres tarjetas antes.
+⚠️ Atención: al guardar cambia la forma de cobrar de toda la organización. Revisá bien las tres tarjetas antes.
 !Pantalla con el botón azul Guardar Configuración marcado en rojo, debajo de las tarjetas
 1. Tocá el botón azul Guardar Configuración. Está debajo de las tres tarjetas.
 2. La pantalla se vuelve a cargar con lo que elegiste.
@@ -4360,7 +4382,7 @@ Completá solo los casilleros que necesites. Los demás dejalos como están.
 !Lista Todos los canales
 7. En Todos los canales elegís si fue por QR, link o terminal.
 !Lista Todos los tipos de pago
-8. En Todos los tipos de pago podés elegir un medio de cobro del comercio.
+8. En Todos los tipos de pago podés elegir un medio de cobro de la organización.
 !Casillero Monto desde
 !Casillero Monto hasta
 9. En los dos casilleros Monto escribí el importe mínimo y el máximo. Por ejemplo: 1000 y 2000.
@@ -4432,7 +4454,7 @@ Acá agregás productos, les ponés precio y elegís por qué impresora sale cad
 • Si algún producto lleva opciones, tener creadas sus Variantes.
 • Para elegir la impresora de cada producto, tenerlas cargadas. Mirá Impresoras.
 • Tu usuario tiene que tener el permiso del Menú en Permisos por Rol.
-💡 Consejo útil: tu comercio ya arranca con un menú creado. No hace falta crear otro: solo cargale los productos.
+💡 Consejo útil: tu organización ya arranca con un menú creado. No hace falta crear otro: solo cargale los productos.
 ---
 📍 Paso 1: Entrá a la pantalla
 !Menú lateral con el grupo Productos marcado en rojo
@@ -4776,7 +4798,7 @@ Maestro de Productos
 ¿Dónde está en el sistema?: Menú principal → Productos → Gestión Avanzada → Maestro de Productos
 ¿Quién lo usa?: Administradores y encargados de compras o costos
 🎯 ¿Para qué sirve esto?
-Es la lista de todos los productos del comercio: los que vendés, los que comprás y los que preparás vos.
+Es la lista de todos los productos de la organización: los que vendés, los que comprás y los que preparás vos.
 Desde acá los buscás, los creás, les cambiás el nombre y mirás su ficha completa.
 💡 Consejo útil: si estás cargando tu carta por primera vez, no empieces por acá. Los productos que vendés se cargan desde el Menú, con su categoría y su precio. El Menú tiene solo lo que vendés; el Maestro tiene todo.
 ---
@@ -5078,10 +5100,10 @@ Hay dos formas de usarla. Elegí una antes de empezar:
 • Carta digital (solo para ver): el cliente mira la carta y los precios. No hay botón para comprar.
 • Carta con pedidos: el cliente arma el pedido, elige delivery, take away o salón, y lo paga.
 Esta guía tiene tres partes: qué tocar en la Configuración general, qué tocar en el Menú y de dónde sacar el link y el QR.
-✅ ¿Ya lo tengo disponible?: sí, si tu comercio tiene el módulo Delivery. Tu link ya existe y no hay que escribirlo en ningún lado: es https://pedimelo.online/tu-comercio. Lo copiás desde la configuración (Paso 3) o desde el menú (Parte 3).
+✅ ¿Ya lo tengo disponible?: sí, si tu organización tiene el módulo Delivery. Tu link ya existe y no hay que escribirlo en ningún lado: es https://pedimelo.online/tu-comercio. Lo copiás desde la configuración (Paso 3) o desde el menú (Parte 3).
 ---
 🔑 Antes de empezar
-• Tu comercio tiene que tener activo el módulo Delivery. Con el módulo activo, el link de tu carta ya está listo. Si no lo tenés, pedilo al soporte de PaxaPOS por WhatsApp.
+• Tu organización tiene que tener activo el módulo Delivery. Con el módulo activo, el link de tu carta ya está listo. Si no lo tenés, pedilo al soporte de PaxaPOS por WhatsApp.
 • Tu usuario tiene que tener permiso para configurar Delivery y para editar el Menú. Mirá Permisos por Rol.
 • Tu menú tiene que tener productos cargados con precio. Mirá Menú de Productos.
 • Para cobrar online, tener configurado MercadoPago. Mirá Configuración de Procesadores. Para la carta solo para ver no hace falta.
@@ -5102,7 +5124,7 @@ Esta guía tiene tres partes: qué tocar en la Configuración general, qué toca
 🔗 Paso 3: Copiá tu link
 No hay nada para completar: el sistema arma solo la dirección de tu carta.
 !Cuadro Tu carta online con el link de la carta y los botones Copiar, Abrir y Ver QR marcados en rojo
-1. Arriba de todo está el cuadro Tu carta online, con el link de tu comercio. Por ejemplo: https://pedimelo.online/tu-comercio.
+1. Arriba de todo está el cuadro Tu carta online, con el link de tu organización. Por ejemplo: https://pedimelo.online/tu-comercio.
 2. Tocá Copiar. Aparece Copiado por un momento. Ahora pegalo donde quieras: WhatsApp, Instagram, tu web o Google.
 3. Tocá Abrir para ver tu carta como la ve tu cliente.
 !Cuadro Tu carta online con el botón Ver QR y el código QR que aparece debajo, marcados en rojo
@@ -5110,7 +5132,7 @@ No hay nada para completar: el sistema arma solo la dirección de tu carta.
 5. Para guardarlo: hacé clic derecho sobre el QR y elegí Guardar imagen como…. En el celular, dejá el dedo apretado sobre el QR.
 Este link y este QR abren la carta que elijas en el Paso 6. Para el link o el QR de un menú puntual, mirá la Parte 3.
 💡 Consejo útil: también abrís tu carta desde el menú de la izquierda: Delivery → Delivery App.
-ℹ️ ¿Tu comercio usa una dirección propia? (por ejemplo pedidos.tucomercio.com). Esa dirección la configura el soporte de PaxaPOS. Si la tenés, el cuadro muestra esa dirección y avisa que tu comercio usa un dominio propio. Para cambiarla, escribinos por WhatsApp.
+ℹ️ ¿Tu organización usa una dirección propia? (por ejemplo pedidos.tucomercio.com). Esa dirección la configura el soporte de PaxaPOS. Si la tenés, el cuadro muestra esa dirección y avisa que tu organización usa un dominio propio. Para cambiarla, escribinos por WhatsApp.
 ---
 ✅ Paso 4: Dejá el delivery abierto
 !Casilla Delivery abierto tildada y marcada en rojo
@@ -5129,7 +5151,7 @@ En este mismo cuadro podés cargar también el Teléfono de WhatsApp para pedido
 !Cuadro Entrega y cobertura con el campo Menú por default al ir al link pedimelo.online marcado en rojo
 1. Bajá hasta el cuadro Entrega y cobertura.
 2. En Menú por default al ir al link pedimelo.online, elegí tu menú.
-Es la carta que ve el cliente cuando entra a la dirección de tu comercio. Si tenés un solo menú, elegí ese.
+Es la carta que ve el cliente cuando entra a la dirección de tu organización. Si tenés un solo menú, elegí ese.
 ---
 💾 Paso 7: Guardá
 !Botón verde Guardar marcado en rojo abajo de la sección
@@ -5166,7 +5188,7 @@ Saltealo si solo querés la carta para ver.
 • Delivery: se lo llevás a su casa.
 • Take Away: lo retira en el local.
 • Salón: pide desde la mesa con el QR de la mesa (Paso 15).
-3. Si querés cobrar online, dejá tildado Pago Online Habilitado. Usa el MercadoPago de tu comercio.
+3. Si querés cobrar online, dejá tildado Pago Online Habilitado. Usa el MercadoPago de tu organización.
 4. Login Obligatorio: tildalo solo si querés que el cliente se registre antes de pedir.
 💡 Consejo útil: los pedidos entran al sistema como pedido online. Cómo llegan a la cocina se elige en Configuración general → Delivery y pedidos online → Cómo entran las comandas que piden tus clientes. Mirá Configuración General.
 ---
@@ -5216,13 +5238,13 @@ Necesita Con Carrito de Compras y el tipo de servicio Salón tildados (Paso 11).
 • No aparece "Código QR del menú" en los tres puntitos. El menú no está publicado. Hacé el Paso 10.
 • El QR abre una página que no es la mía. Si lo imprimiste hace tiempo, puede tener una dirección vieja. Sacalo de nuevo desde el Paso 3 o el Paso 14 y reemplazalo.
 • No encuentro dónde escribir la dirección de mi carta. No hace falta: el sistema la arma sola. Copiala desde el Paso 3.
-• No veo el cuadro Tu carta online. Tu comercio no tiene el módulo Delivery o tu usuario no tiene permiso para configurarlo. Mirá Antes de empezar.
+• No veo el cuadro Tu carta online. Tu organización no tiene el módulo Delivery o tu usuario no tiene permiso para configurarlo. Mirá Antes de empezar.
 • pedimelo.online dice que no se aceptan pedidos. Tildá Delivery abierto (Paso 4).
 • El cliente no ve el botón para comprar. Tildá Con Carrito de Compras (Paso 11).
 • Cambié un precio y no se ve. Esperá hasta 5 minutos y recargá la página.
 • Falta un producto en la carta. Revisá que esté en este menú y con precio.
 ---
-Las fotos de este artículo muestran el comercio de prueba.
+Las fotos de este artículo muestran la organización de prueba.
 ¿Necesitás ayuda? Escribinos por WhatsApp.
 
 === Analisis Duplicados ===
@@ -5320,7 +5342,7 @@ Arriba de la lista están los números de ¿Cómo venimos?. Cada uno cuenta las 
 Por ejemplo:
 • Falta pagar: las órdenes que tienen una factura con plata sin pagar.
 • Pagadas (últimos 30 días): las órdenes que terminaste de pagar en el último mes. Cuenta también las que cerraste a mano y después pagaste. Al tocarlo, la lista muestra primero la que pagaste más recién.
-💡 Consejo útil: los números que ves dependen de cómo trabaja tu comercio. Por ejemplo, Falta recibir aparece si recibís la mercadería a mano.
+💡 Consejo útil: los números que ves dependen de cómo trabaja tu organización. Por ejemplo, Falta recibir aparece si recibís la mercadería a mano.
 ---
 🔎 Paso 2: Buscá una orden
 !Recuadro de filtros: proveedor, número de OC, número de factura, fechas, centro de costo y el botón Buscar
@@ -5332,7 +5354,7 @@ En el recuadro de filtros podés completar:
 • Centro de Costo: si separás las compras por sector.
 • Buscar: el botón azul de la derecha, que aplica los filtros.
 1. Completá lo que necesites y tocá Buscar.
-💡 Consejo útil: si tu comercio trabaja con RAFAM, el número principal de la orden es el N° de RAFAM. Lo ves así en el detalle, en la lista, en el portal del proveedor y en los mails. El número de PaxaPos queda al lado, como referencia.
+💡 Consejo útil: si tu organización trabaja con RAFAM, el número principal de la orden es el N° de RAFAM. Lo ves así en el detalle, en la lista, en el portal del proveedor y en los mails. El número de PaxaPos queda al lado, como referencia.
 ---
 🚦 Paso 3: Entendé el estado de cada orden
 !Lista de órdenes: una rechazada, una aprobada y enviada, y una pendiente
@@ -5476,7 +5498,7 @@ Para sumar otra mercadería, tocá Agregar otro Mercadería, abajo de todo.
 ---
 💾 Paso 3: Guardá la orden
 1. Tocá el botón azul Guardar Orden de Compra, arriba de todo.
-2. Si tu comercio pide aprobar las compras, la orden queda a aprobar. Mirá Órdenes a aprobar.
+2. Si tu organización pide aprobar las compras, la orden queda a aprobar. Mirá Órdenes a aprobar.
 Si escribiste una mercadería nueva
 !Ventana Se van a crear mercaderías nuevas en el catálogo, con los botones Cancelar y Sí, crearlas
 Si escribiste una mercadería que no existe, antes de guardar aparece esta ventana. Te muestra los nombres nuevos:
@@ -5502,12 +5524,12 @@ Si escribiste una mercadería que no existe, antes de guardar aparece esta venta
 ¿Dónde está en el sistema?: Menú principal → Compras → Órdenes a aprobar
 ¿Quién lo usa?: Proveedores que tienen órdenes de compra pendientes de aprobación.
 🎯 ¿Para qué sirve esto?
-Si tu comercio pide aprobar las compras, cada orden de compra nueva queda esperando acá.
+Si tu organización pide aprobar las compras, cada orden de compra nueva queda esperando acá.
 Un responsable la revisa y la aprueba o la rechaza. Recién aprobada se le puede mandar al proveedor.
 ---
 🔑 Antes de empezar
 • Tu usuario tiene que tener el permiso para aprobar y rechazar órdenes de compra, en Permisos por Rol.
-• El comercio tiene que tener activada la aprobación de órdenes de compra en su configuración.
+• La organización tiene que tener activada la aprobación de órdenes de compra en su configuración.
 ---
 📍 Paso 1: Entrá a la pantalla
 !Menú lateral con el grupo Compras marcado en rojo
@@ -5543,7 +5565,7 @@ Cada renglón muestra el número de la orden, el proveedor, qué se pide, la pri
 ⚠️ Resolución de Inconvenientes
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
-| No aparece Órdenes a aprobar en el menú | El comercio no tiene activada la aprobación, o tu usuario no tiene permiso. | Pedile al dueño que revise la configuración y tus permisos. |
+| No aparece Órdenes a aprobar en el menú | La organización no tiene activada la aprobación, o tu usuario no tiene permiso. | Pedile al dueño que revise la configuración y tus permisos. |
 | No veo los botones Aprobar o Rechazar | Tu usuario no tiene permiso para aprobar. | Pedile al dueño el permiso en Permisos por Rol. |
 | La orden no aparece en la lista | Ya la aprobaron o la rechazaron, o es un presupuesto. | Buscala en Órdenes de compra. |
 
@@ -5626,7 +5648,7 @@ Y así, la ventana del lápiz.
 | El stock sube 25 veces más (o menos) de lo que compré | La Equivalencia está mal. | Tocá el lápiz y revisá Comprás por, Contás por y Equivalencia. |
 | La receta usa gramos y la mercadería está en kilos | La unidad de Contás por no coincide con la receta. | Usá la misma unidad en la mercadería y en la receta. |
 | El costo sale en $0 | Todavía no la compraste. | Cargá una orden de compra o hacé clic en el costo y escribilo. |
-| No aparece Mercaderías en el menú | La opción del menú está sin nombre en la configuración del comercio. | Pedile a soporte que revise el título de mercadería del comercio. |
+| No aparece Mercaderías en el menú | La opción del menú está sin nombre en la configuración de la organización. | Pedile a soporte que revise el título de mercadería de la organización. |
 
 === Proveedores ===
 
@@ -6088,7 +6110,7 @@ Este artículo es para vos si tenés Inventario nuevo prendido. Si tu pantalla d
 • Para pedir mercadería desde Qué comprar, tiene que estar prendido el módulo de Compras.
 ---
 🔛 Cómo se prende
-Es una opción por comercio. Viene apagada.
+Es una opción por organización. Viene apagada.
 1. Entrá a Configuración.
 2. Buscá el grupo Compras y stock.
 3. Prendé Inventario nuevo y guardá.
@@ -6510,7 +6532,7 @@ Listado de Cajas
 ¿Dónde está en el sistema?: Menú principal → Finanzas → Caja → Listado de Cajas
 ¿Quién lo usa?: Administradores y Tesoreros
 🎯 ¿Para qué sirve esto?
-Acá ves las cajas de tu comercio y creás las que falten. Por ejemplo: Caja Barra o Caja Terraza.
+Acá ves las cajas de tu organización y creás las que falten. Por ejemplo: Caja Barra o Caja Terraza.
 También elegís qué usuarios pueden trabajar en cada caja.
 ---
 🔑 Antes de empezar
@@ -6547,7 +6569,7 @@ Cada renglón es una caja. Las columnas dicen:
 • Computa Egresos: tildala si desde esta caja se hacen pagos.
 • Es Caja Ciega: tildala si el cajero no tiene que ver cuánto debería haber al cerrar.
 • Printer: elegí la impresora que saca el resumen al cerrar. Con No imprimir Cierre de Arqueo no se imprime nada.
-• Usuarios habilitados para usar esta caja: tildá quién puede abrir y cerrar esta caja. Hay dos listas: los usuarios del comercio (por ejemplo paxapos@paxapos.com) y los genéricos (por ejemplo Mozo 1 (dueño)).
+• Usuarios habilitados para usar esta caja: tildá quién puede abrir y cerrar esta caja. Hay dos listas: los usuarios de la organización (por ejemplo paxapos@paxapos.com) y los genéricos (por ejemplo Mozo 1 (dueño)).
 • Guardar: el botón azul de abajo. Crea la caja.
 ⚠️ Atención: un cajero sin permiso para ver todo solo ve las cajas donde lo tildaste.
 1. Completá los datos.
@@ -6590,7 +6612,7 @@ Transacciones de Cobro
 ¿Dónde está en el sistema?: Menú principal → Finanzas → Ingresos y Cobros → Transacciones de Cobro
 ¿Quién lo usa?: Cajeros, encargados y contadores
 🎯 ¿Para qué sirve esto?
-Acá ves todos los cobros que entraron al comercio, uno por renglón. Podés buscar por fecha, por medio de pago o por mesa.
+Acá ves todos los cobros que entraron a la organización, uno por renglón. Podés buscar por fecha, por medio de pago o por mesa.
 También podés abrir un cobro para ver el detalle, o corregir con qué pagó el cliente.
 ---
 🔑 Antes de empezar
@@ -6712,7 +6734,7 @@ Así se ve la pantalla, con el título Nueva Factura arriba. Es larga: bajá con
 🖼️ Paso 2: Adjuntá la imagen (si querés)
 !Recuadro punteado con una nube y el texto Arrastrá o hacé clic para adjuntar imagen de la factura
 • Arrastrá o hacé clic: arrastrá la foto de la factura hasta el recuadro, o tocalo y elegí el archivo. Sirve un PDF, JPG o PNG de hasta 10 MB.
-• IA: arriba a la izquierda hay una insignia gris que dice IA OFF cuando la inteligencia artificial está apagada. Si tu comercio la tiene prendida, el sistema puede leer la factura solo. Si está apagada, cargás los datos a mano.
+• IA: arriba a la izquierda hay una insignia gris que dice IA OFF cuando la inteligencia artificial está apagada. Si tu organización la tiene prendida, el sistema puede leer la factura solo. Si está apagada, cargás los datos a mano.
 💡 Consejo útil: adjuntar la imagen es opcional, pero después te ahorra buscar el papel.
 ---
 📝 Paso 3: Completá los datos de la factura
@@ -6818,7 +6840,7 @@ Así se ve la pantalla. Arriba, al lado del título, está la deuda total. Por e
 ---
 📊 Paso 3: Leé los números
 !Recuadro Deuda por PDV / Centro de costo con un casillero por cada local y el monto de deuda de cada uno
-Este recuadro aparece si tu comercio usa PDV / Centro de costo. Muestra cuánto se debe en cada uno.
+Este recuadro aparece si tu organización usa PDV / Centro de costo. Muestra cuánto se debe en cada uno.
 • Tocá un nombre para ver la tabla solo de ese local.
 • Sin centro junta las facturas que no tienen local asignado.
 • Para volver a ver todo, tocá Quitar filtro.
@@ -6922,7 +6944,7 @@ Podés buscar un pago, ver qué facturas pagó y corregirlo si hizo falta.
 🔑 Antes de empezar
 • Tu usuario tiene que tener el permiso de Pagos en Permisos por Rol.
 • Un pago se registra desde una factura. Mirá el Paso 7 de esta página.
-• Los botones Órdenes Pendientes y Compromisos aparecen si tu comercio usa órdenes de pago. El botón Retenciones, si usa retenciones.
+• Los botones Órdenes Pendientes y Compromisos aparecen si tu organización usa órdenes de pago. El botón Retenciones, si usa retenciones.
 ---
 📍 Paso 1: Entrá a la pantalla
 !Menú lateral con el grupo Finanzas marcado en rojo
@@ -7045,8 +7067,8 @@ Los pasos con fotos están en Resumen de Deuda.
 ⚠️ Resolución de Inconvenientes
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
-| No veo los botones Órdenes Pendientes y Compromisos | Tu comercio no usa órdenes de pago. | Consultá con un administrador. |
-| No veo el botón Retenciones | El comercio no tiene activado el módulo de retenciones. | Pedile a un administrador que lo active. |
+| No veo los botones Órdenes Pendientes y Compromisos | Tu organización no usa órdenes de pago. | Consultá con un administrador. |
+| No veo el botón Retenciones | La organización no tiene activado el módulo de retenciones. | Pedile a un administrador que lo active. |
 | El menú ⋮ solo tiene Ver Pago Completo | El pago es de un arqueo de caja ya cerrado. | Pedile a un administrador que lo corrija. |
 | Pagué una factura y no aparece el pago | El filtro de arriba oculta el pago. | Borrá los casilleros y tocá Buscar. |
 | Cargué un pago por error | Se eligió mal la factura o el importe. | Tocá ⋮ → Eliminar Pago y volvé a pagar desde Resumen de Deuda. |
@@ -7080,10 +7102,10 @@ Así se ve la pantalla. Arriba están los botones, después el buscador, el resu
 • Nueva Factura: para subir la foto de una factura y cargar sus datos.
 • Factura Manual: abre Factura Manual, para escribir los datos a mano.
 • Facturas directas: deja solo las facturas sin orden de compra.
-• CAPEX: deja solo las facturas de inversión (bienes de uso). Aparece si tu comercio usa CAPEX/OPEX.
+• CAPEX: deja solo las facturas de inversión (bienes de uso). Aparece si tu organización usa CAPEX/OPEX.
 • Exportar XLSX: baja la lista, con los filtros que hayas puesto, en una planilla de Excel.
 Si elegís Facturas directas o CAPEX, arriba de la lista aparece un aviso. Tocá Quitar filtro para volver a ver todo.
-💡 Consejo útil: si tu comercio tiene lectura con IA, aparece también un recuadro para arrastrar una factura y digitalizarla.
+💡 Consejo útil: si tu organización tiene lectura con IA, aparece también un recuadro para arrastrar una factura y digitalizarla.
 ---
 🔎 Paso 3: Buscá una factura
 !Panel de búsqueda con todos los filtros, el número 123 escrito en Num Factura y los botones Descargar Excel y Buscar
@@ -7191,7 +7213,7 @@ Histórico de Mesas
 🎯 ¿Para qué sirve esto?
 Acá ves todas las mesas que ya pasaron, una por renglón, con su mozo, su total y cómo se cobraron.
 Podés buscar una mesa vieja, ver su detalle, bajar la lista a Excel o cargar a mano una mesa que faltó.
-💡 Ojo con los nombres: el menú y los botones usan el nombre que tenga tu comercio. Si tu comercio usa "Pedido" en vez de "Mesa", vas a leer Abrir Pedido.
+💡 Ojo con los nombres: el menú y los botones usan el nombre que tenga tu organización. Si tu organización usa "Pedido" en vez de "Mesa", vas a leer Abrir Pedido.
 ---
 🔑 Antes de empezar
 • Tu usuario tiene que tener el permiso de facturación AFIP en Permisos por Rol.
@@ -7227,7 +7249,7 @@ En el recuadro Filtros de Búsqueda tenés estos casilleros:
 • Mozo: elegí quién la atendió.
 • Estado: elegí Abierta, Facturada, Cobrada, etc.
 • Cliente: elegí un cliente.
-• Centro de Costo: aparece solo si tu comercio los usa.
+• Centro de Costo: aparece solo si tu organización los usa.
 • Filtrar por fechas: tocalo para abrir los casilleros de fechas. Cada uno tiene Desde y Hasta:
 • Creada: cuándo se abrió la mesa.
 • Checkin: cuándo empezó.
@@ -7319,7 +7341,7 @@ Puntos de Venta (PDVs)
 ¿Dónde está en el sistema?: Menú principal → Finanzas → Facturación AFIP → Puntos de Venta (PDVs)
 ¿Quién lo usa?: Dueños, administradores y contadores
 🎯 ¿Para qué sirve esto?
-El punto de venta es el número que ARCA le da a tu comercio para hacer facturas electrónicas.
+El punto de venta es el número que ARCA le da a tu organización para hacer facturas electrónicas.
 Acá lo cargás en PaxaPOS. Sin un punto de venta cargado, no podés facturar.
 ---
 🔑 Antes de empezar
@@ -7345,15 +7367,15 @@ Cuando ya hay puntos de venta, cada uno es un renglón. Las columnas dicen:
 ➕ Paso 2: Agregá un punto de venta
 1. Tocá Agregar Punto de Venta.
 2. Se abre la pantalla Punto de Venta. Completala con los datos del PDF de ARCA.
-💡 Consejo útil: si el comercio ya tiene sus datos fiscales cargados, algunos casilleros ya vienen completos.
+💡 Consejo útil: si la organización ya tiene sus datos fiscales cargados, algunos casilleros ya vienen completos.
 !Parte de arriba de la pantalla Punto de Venta: el aviso Relación fiscal y los casilleros Nombre, CUIT, Razón Social, Domicilio Fiscal, Responsabilidad IVA, Nombre Fantasia, Concepto de la Factura, Ingresos brutos y Fecha de inicio de actividades
 Arriba puede aparecer el aviso rojo Relación fiscal. Se explica en el Paso 4.
 El primer casillero es el nombre. Después vienen los Datos de la Empresa:
 • Nombre (solo para uso interno): un nombre para reconocerlo vos. Por ejemplo: Caja del frente. No sale en la factura.
 • CUIT: los 11 números, sin guiones. Por ejemplo: 20111111112.
-• Razón Social: el nombre legal del comercio, como figura en ARCA.
+• Razón Social: el nombre legal de la organización, como figura en ARCA.
 • Domicilio Fiscal: el domicilio fiscal, como figura en ARCA.
-• Responsabilidad IVA: tu condición frente al IVA. Si ya está cargada en los datos del comercio, aparece gris y no se cambia acá. Mirá Información Fiscal del Comercio.
+• Responsabilidad IVA: tu condición frente al IVA. Si ya está cargada en los datos de la organización, aparece gris y no se cambia acá. Mirá Información Fiscal de la Organización.
 • Nombre Fantasia: el nombre de fantasía que figura en el PDF.
 • Concepto de la Factura: Productos, Servicios, Productos y Servicios u Otro. Si tenés dudas, preguntale a tu contador.
 • Ingresos brutos: tu número de Ingresos Brutos.
@@ -7376,17 +7398,17 @@ Una vez guardados, el CUIT, la Razón Social y el Domicilio Fiscal quedan bloque
 No existe un botón para borrar un punto de venta. Para dejar de usarlo, destildá Habilitado y tocá Guardar.
 ---
 📨 Paso 4: Revisá la relación fiscal
-Para facturar, tu comercio tiene que estar relacionado con PaxaPOS en ARCA. La pantalla lo controla por vos:
+Para facturar, tu organización tiene que estar relacionada con PaxaPOS en ARCA. La pantalla lo controla por vos:
 • Todo bien: debajo de Número de Punto de Venta aparece la lista PDV disponibles en ARCA con tu número.
 • Falta algo: arriba aparece el aviso rojo Relación fiscal, con el texto No hay Puntos de Venta disponibles para el CUIT y tu número de CUIT.
 Si ves el aviso, revisá que hayas hecho los tres pasos del trámite en ARCA. Están en Trámite en ARCA. Después avisá a soporte para que confirmemos la relación:
 • WhatsApp: +54 2254 62-9000
-Mandanos el CUIT del comercio y el número de punto de venta.
+Mandanos el CUIT de la organización y el número de punto de venta.
 ---
 ⚠️ Resolución de Inconvenientes
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
-| Aparece el aviso Relación fiscal | La relación de tu comercio con PaxaPOS en ARCA todavía no está confirmada. | Revisá el trámite en ARCA y avisá a soporte (Paso 4). |
+| Aparece el aviso Relación fiscal | La relación de tu organización con PaxaPOS en ARCA todavía no está confirmada. | Revisá el trámite en ARCA y avisá a soporte (Paso 4). |
 | Mi número no aparece en PDV disponibles en ARCA | En ARCA el punto de venta se creó con otro sistema, o todavía no está confirmado. | Revisá el Sistema en el PDF: tiene que ser de Web Services. Consultá a soporte. |
 | No me deja guardar | Falta un dato obligatorio. | Completá CUIT, Razón Social, Domicilio Fiscal y Número de Punto de Venta. |
 | No puedo cambiar el CUIT ni la Razón Social | Una vez guardado el punto de venta, esos datos quedan bloqueados. | Pedile ayuda a soporte. |
@@ -7396,16 +7418,16 @@ Mandanos el CUIT del comercio y el número de punto de venta.
 === Comandero ===
 
 Comandero (pantalla de cocina)
-¿Dónde está en el sistema?: Menú principal → Comandero → Comandas Activas, Comandas Terminadas, Sectores, Puestos, Estados de Comanda y Estados de Items
+¿Dónde está en el sistema?: Menú principal → Comandero → Comandas Activas, Comandas Terminadas, Sectores, Puestos y Flujo del comandero
 ¿Quién lo usa?: Cocina, barra y encargados. La configuración la hace un administrador.
 🎯 ¿Para qué sirve esto?
 El Comandero es la pantalla de la cocina y la barra. Ahí aparece lo que los mozos comandan en el Salón de Ventas, sin papel.
 La cocina marca cada plato a medida que lo prepara, y el mozo sabe cuándo retirarlo.
 ---
 🔑 Antes de empezar
-• El módulo Comandero tiene que estar activo en tu comercio. Si no ves Comandero en el menú, pedíselo a soporte.
+• El módulo Comandero tiene que estar activo en tu organización. Si no ves Comandero en el menú, pedíselo a soporte.
 • Para usar Comandas Activas y Comandas Terminadas necesitás el permiso de comandas. Mirá Permisos por Rol.
-• Sectores, Puestos y los estados los ve solo un administrador.
+• Sectores, Puestos y Flujo del comandero los ve solo un administrador.
 • Conviene tener una pantalla o tablet en la cocina, con el navegador abierto en Comandas Activas.
 ---
 🧩 Cómo se arma el Comandero
@@ -7413,12 +7435,13 @@ Se configura una sola vez, en este orden:
 1. Sectores: las zonas del local donde se prepara. Por ejemplo: Cocina y Barra.
 2. Puestos: los lugares de trabajo de cada sector. Por ejemplo: Parrilla y Pastas, dentro de Cocina.
 3. Cada producto se asigna a un puesto. Así el sistema sabe a qué pantalla mandarlo.
-4. Estados de Comanda: los pasos de un pedido completo. Por ejemplo: Confirmada, Lista y Entregada.
-5. Estados de Items: los pasos de cada plato en cada puesto. Por ejemplo: Pendiente, Elaborando y Listo.
+4. Los estados de la comanda: los pasos de un pedido completo. Por ejemplo: Confirmada, Lista y Entregada.
+5. Los estados de cada plato: los pasos de cada plato en cada puesto. Por ejemplo: Pendiente, Elaborando y Listo.
 Después, todos los días, la cocina usa Comandas Activas. Lo que ya se entregó queda en Comandas Terminadas.
 💡 Consejo útil: la pantalla de cocina y la impresora de comandas son cosas distintas. Podés usar una, la otra o las dos.
 ---
 🗺️ Paso 1: Creá los sectores
+!Lista de sectores del comandero con el botón Crear Sector
 1. En el menú de la izquierda, tocá Comandero y después Sectores.
 2. Tocá el botón verde Crear Sector, arriba a la derecha.
 3. En Nombre, escribí el nombre del sector. Por ejemplo: Cocina.
@@ -7455,39 +7478,29 @@ El puesto se elige en cada producto del menú, no en la categoría.
 💡 Consejo útil: los sabores o variantes también pueden tener su propio Puesto. Mirá Variantes.
 ---
 🔁 Paso 4: Revisá los estados de la comanda
+!Pantalla Flujo del comandero con el recorrido de la comanda completa
 Una comanda es el pedido completo de una mesa. Pasa por varios estados, de izquierda a derecha.
-1. En el menú Comandero, tocá Estados de Comanda.
-2. Vas a ver el cuadro Flujo de Estados de Comanda. El sistema trae estos:
-• Borrador: el mozo todavía no la mandó. No se ve en la cocina.
-• Confirmada: el mozo la mandó. Aparece en la cocina.
-• Lista: la cocina la terminó. Espera que el mozo la retire.
-• Entregada: el mozo la retiró. Sale de la pantalla de cocina.
-Cada estado dice su lugar. Por ejemplo: 2 de 4. Sobre cada uno tenés:
-• El lápiz ✏️: cambiá el estado.
-• La cruz ✖: borrá el estado. No aparece en Borrador, Confirmada ni Entregada, porque el sistema los necesita.
-Para sumar un paso, tocá Agregar Estado, arriba a la derecha. Completá:
-• Nombre: por ejemplo, Marchando.
-• Estado anterior y Estado posterior: entre qué estados va.
-• Colores: el color con el que se ve.
-Después tocá Guardar.
-⚠️ Atención: si ves el aviso Estados desconectados del flujo, hay estados sueltos. Editalos para ubicarlos entre dos estados, o borralos.
+1. En el menú Comandero, tocá Flujo del comandero.
+2. Mirá la primera parte: 1. La comanda completa. Los estados fijos son:
+• Borrador: la comanda se está armando y todavía no llega a la cocina.
+• Confirmada: la comanda entra al comandero.
+• Entregada: la comanda sale del comandero.
+Los que tienen un candado y dicen Fijo no se pueden cambiar de lugar. En los del medio tenés:
+• Las flechas ← →: mueven el estado un lugar.
+• Editar: cambiale el nombre o el color.
+• Quitar: sacalo del recorrido.
+Para sumar un paso, tocá Agregar estado. El color es solo visual: te ayuda a reconocer cada estado y no cambia el recorrido.
+⚠️ Atención: si ves el aviso de que el orden está desarmado, mirá cómo quedan los estados abajo y tocá Reparar el orden.
 ---
 🍽️ Paso 5: Revisá los estados de cada plato
 Cada plato, dentro de la comanda, también avanza por pasos. Cada puesto tiene los suyos.
-1. En el menú Comandero, tocá Estados de Items.
-2. Vas a ver Flujo de Estados por Puesto: un recuadro por puesto con sus pasos.
-3. Los pasos de siempre son Pendiente → Elaborando → Listo → Saliendo.
-En cada recuadro tenés:
-• Agregar estado: el botón verde. Suma un paso a ese puesto.
-• El lápiz ✏️ de cada paso: cambialo.
-• La cruz ✖ de cada paso: borralo.
-Al agregar o cambiar un paso completás:
-• Nombre: elegilo de la lista. Por ejemplo: En preparación.
-• Estado anterior: el paso que va antes. Si lo dejás vacío, va primero.
-• Color del estado: gris, naranja, verde, azul, rojo, amarillo o violeta. Abajo ves cómo queda.
-Tocá Guardar. Si el puesto no tiene pasos, aparece en Puestos sin flujo de estados configurado. Tocá Crear flujo por defecto para armarle los de siempre.
+1. En la misma pantalla Flujo del comandero, bajá hasta 2. Los ítems de cada puesto.
+2. Vas a ver una tarjeta por puesto. El plato nace en el primer estado y termina en el último.
+Para armar un puesto rápido, tocá Usar un modelo de flujo y elegí uno. Sirve, por ejemplo, para que una bebida en lata no pase por Elaborando.
+Si el puesto todavía no tiene estados, tocá Crear los estados de siempre. Mientras tanto, sus platos usan Pendiente → Listo.
 ---
 📺 Paso 6: Abrí la pantalla de cocina
+!Pantalla de cocina con las comandas activas, sus platos y los minutos de espera
 1. En el menú Comandero, tocá Comandas Activas.
 2. Se abre la pantalla de cocina, a pantalla completa y sin el menú.
 Arriba, de izquierda a derecha, tenés:
@@ -7501,35 +7514,39 @@ Arriba, de izquierda a derecha, tenés:
 Si no hay pedidos, dice No hay comandas activas. Si elegiste un filtro, dice No hay comandas para este filtro y aparece Ver todas.
 ---
 🧾 Paso 7: Leé una comanda
-Cada pedido es una tarjeta. Las nuevas se suman al final.
-• Arriba a la izquierda: el mozo, hace cuánto llegó (por ejemplo, hace 5 minutos) y el número de comanda.
-• Arriba a la derecha: el número de mesa, en grande, y el estado de la comanda. Por ejemplo: CONFIRMADA.
-• El color de arriba cambia con el estado: azul si está confirmada, naranja si está en marcha y verde si está lista.
+Cada pedido es una tarjeta. La que más espera va primero y las nuevas se suman al final.
+• Arriba a la izquierda: el número de mesa, en grande. Al lado, el mozo y el número de comanda.
+• Los minutos que lleva esperando. A los 10 minutos se ponen en amarillo. A los 20 se ponen en rojo y dicen DEMORADA.
+• El estado de la comanda, a la derecha. Por ejemplo: Confirmada.
+• El color de arriba cambia con el estado: azul si está confirmada, naranja si está marchando y verde si está lista.
+• El avance: cuántos platos están listos, en total y en cada puesto. Por ejemplo: 0 de 4 listos, Barra 0/2 y Parrilla 0/2.
 • La observación del pedido, si el mozo escribió una.
-• ENTRADAS y PRINCIPALES: los platos, separados.
+• ENTRADAS y PRINCIPALES: los platos, separados. Aparecen solo si la comanda tiene de los dos.
 Cada plato muestra:
-• La cantidad, en un círculo.
+• La cantidad, en un recuadro.
 • El nombre y sus sabores o variantes. Por ejemplo: 2x Muzzarella.
 • La observación del plato. Por ejemplo: sin sal.
-• Arriba a la derecha, un punto de color con su paso. Por ejemplo: PENDIENTE en gris.
+• Abajo a la izquierda, su puesto. Por ejemplo: Parrilla.
+• Abajo a la derecha, un punto de color con su paso. Por ejemplo: Pendiente.
 Cuando llega un pedido nuevo, suena un aviso y una voz lee la mesa y los platos.
 ---
 👆 Paso 8: Avanzá los platos y la comanda
 Cada plato
-1. Tocá el plato para pasarlo al paso siguiente. Por ejemplo: de PENDIENTE a ELABORANDO.
-2. Volvé a tocarlo cuando avance otra vez. Por ejemplo: a LISTO.
+1. Tocá el plato para pasarlo al paso siguiente. Por ejemplo: de Pendiente a Elaborando.
+2. Volvé a tocarlo cuando avance otra vez. Por ejemplo: a Listo.
 3. En el último paso ya no cambia más.
-⚠️ Atención: desde la pantalla no se puede volver un plato para atrás. Tocalo con cuidado.
+💡 Consejo útil: si te equivocaste, mantené apretado el plato y tocá Volver al estado anterior. Si el plato tiene receta, ahí también está Ver receta.
 Si elegiste un puesto, solo podés tocar los platos de tu puesto. Los demás se ven más apagados.
 La comanda entera
-• Abajo de la tarjeta está la barra CAMBIAR A con el paso siguiente. Por ejemplo: CAMBIAR A LISTA ▸. Tocala para avanzar la comanda.
-• Cuando todos los platos terminan, aparece la barra verde TODOS LISTOS — MARCAR COMO y el paso. Tocala para pasar la comanda a ese paso.
+• Abajo de la tarjeta está el botón con el paso siguiente. Por ejemplo: Pasar a Marchando ▸. Tocalo para avanzar la comanda.
+• Si elegiste un puesto, el botón dice, por ejemplo, Todo lo de Parrilla listo ▸. Termina de una vez todos los platos de ese puesto.
+• Cuando se termina el último plato, la comanda se entrega sola y sale de la pantalla. Es lo que viene configurado, y también podés tocar Deshacer.
+• Si apagaste la entrega automática, aparece la barra verde TODOS LISTOS — MARCAR COMO y el paso. Tocala para pasar la comanda a ese paso.
 Cuando el mozo retira
-1. Con la comanda en Lista, tocá la barra de abajo.
-2. Se abre la ventanita Mesa y el número: ¿Confirma que el mozo retiró esta comanda?
-3. Tocá Retirada. La comanda pasa a Entregada y sale de la pantalla.
-4. Si te equivocaste, tocá Cancelar.
-⚠️ Atención: si mantenés apretada una tarjeta 3 segundos, la comanda pasa directo a Entregada y sale de la pantalla.
+1. Con la comanda en el último paso antes de Entregada, tocá el botón de abajo.
+2. La comanda pasa a Entregada y sale de la pantalla. No pregunta nada.
+3. Si te equivocaste, tocá Deshacer en el aviso que aparece. Dura unos segundos.
+⚠️ Atención: si mantenés apretada la parte de arriba de una tarjeta 3 segundos, la comanda pasa directo a Entregada y sale de la pantalla.
 Los tres puntitos ⋮
 Algunos usuarios ven ⋮ arriba a la derecha de la tarjeta. Abre la lista de estados. Tocá uno para pasar la comanda directo a ese estado. Si elegís Borrador o Entregada, sale de la pantalla.
 Lo que ve el mozo en el salón
@@ -7581,8 +7598,8 @@ Si una comanda se entregó por error, tocá ‹ Atrás en su tarjeta. Vuelve a L
 | El mozo no ve en el salón el estado de las comandas | El módulo Comandero no está activo. | Pedile a soporte que lo active. Con el Comandero activo, el estado se ve solo (Paso 8). |
 | No suena nada cuando llega un pedido | El sonido está apagado, o el navegador bloqueó el audio. | Tocá el engranaje y prendé Sonido. Tocá la pantalla una vez para habilitar el audio. |
 | Dice Sin conexión | La pantalla perdió internet. | Revisá la conexión. Cuando vuelva, los pedidos se actualizan solos. |
-| Toqué un plato por error | Desde la pantalla los platos no vuelven para atrás. | Avisale a un encargado. Seguí con el paso que corresponde. |
-| Entregué una comanda por error | Se tocó Retirada, Entregar todo o se mantuvo apretada la tarjeta. | Buscala en Comandas Terminadas y tocá ‹ Atrás (Paso 11). |
+| Toqué un plato por error | El plato avanzó un paso de más. | Mantenelo apretado y tocá Volver al estado anterior (Paso 8). |
+| Entregué una comanda por error | Se tocó el botón de abajo, Entregar todo o se mantuvo apretada la parte de arriba de la tarjeta. | Tocá Deshacer en el aviso. Si ya no está, buscala en Comandas Terminadas y tocá ‹ Atrás (Paso 11). |
 | No puedo cambiar nada en la pantalla | Tu usuario no tiene permiso para cambiar comandas. | Pedile a un administrador que revise Permisos por Rol. |
 | No puedo borrar un estado de comanda | Borrador, Confirmada y Entregada los necesita el sistema. | Dejalos. Podés agregar otros estados entre ellos. |
 
@@ -7592,7 +7609,7 @@ Empleados
 ¿Dónde está en el sistema?: Menú principal → RRHH → Empleados
 ¿Quién lo usa?: Recursos Humanos, encargados y administradores.
 🎯 ¿Para qué sirve esto?
-Acá está la lista de todas las personas que trabajan en tu comercio.
+Acá está la lista de todas las personas que trabajan en tu organización.
 Podés dar de alta a un empleado nuevo, ver su ficha, corregir sus datos y darlo de baja cuando se va.
 ---
 🔑 Antes de empezar
@@ -7602,6 +7619,7 @@ Podés dar de alta a un empleado nuevo, ver su ficha, corregir sus datos y darlo
 • Antes de cargar empleados, conviene crear los Departamentos y los Turnos y Horarios. Así los podés elegir en el formulario.
 ---
 📋 Paso 1: Mirá la lista de empleados
+!Lista de empleados activos, con DNI, departamento, contacto y botones de cada renglón
 Al entrar a Empleados ves el título y, debajo, cuántos empleados hay. Por ejemplo: 12 activos · 2 inactivos.
 Arriba a la derecha está el botón verde Nuevo Empleado.
 Debajo tenés dos pestañas:
@@ -7636,6 +7654,7 @@ A la derecha de cada empleado hay estos botones:
 2. Se abre la pantalla Nuevo Empleado, con varios cuadros para completar.
 ---
 📝 Paso 3: Completá el formulario
+!Pantalla Nuevo Empleado con el cuadro Foto y Datos Personales
 Solo son obligatorios el Nombre y el Apellido. El resto lo podés completar después.
 Cuadro Foto
 • Sacar Foto: el botón verde saca la foto con la cámara de tu equipo. El navegador te pide permiso la primera vez.
@@ -7663,7 +7682,7 @@ Lo ves solo con el permiso de Recursos Humanos.
 • Fecha de Ingreso: el día que empezó a trabajar.
 • Situación: dejá Activo (sin especificar) para un empleado que trabaja. Otras opciones lo dan de baja (Paso 6).
 • Convenio, Obra Social y Adicional: elegí uno de cada lista, si corresponde.
-💡 Consejo útil: si el comercio tiene un lector de DNI conectado, al pasar el documento se completan solos el nombre, el apellido y el DNI.
+💡 Consejo útil: si la organización tiene un lector de DNI conectado, al pasar el documento se completan solos el nombre, el apellido y el DNI.
 ---
 💾 Paso 4: Registrá al empleado
 Al final de la pantalla hay tres botones:
@@ -7729,7 +7748,7 @@ Empleados Trabajando
 ¿Dónde está en el sistema?: Menú principal → RRHH → Empleados Trabajando
 ¿Quién lo usa?: Encargados, jefes de turno y recursos humanos.
 🎯 ¿Para qué sirve esto?
-Muestra quién está trabajando ahora mismo en tu comercio: todos los que marcaron el ingreso y todavía no marcaron la salida.
+Muestra quién está trabajando ahora mismo en tu organización: todos los que marcaron el ingreso y todavía no marcaron la salida.
 Desde acá también podés fichar un ingreso, marcar una salida o cerrar la jornada de todos juntos.
 ---
 🔑 Antes de empezar
@@ -7740,6 +7759,7 @@ Desde acá también podés fichar un ingreso, marcar una salida o cerrar la jorn
 • Los empleados tienen que estar cargados en Empleados. Ellos marcan su ingreso con la app de fichaje o lo carga el encargado.
 ---
 👀 Paso 1: Mirá quién está presente
+!Tarjetas de los empleados presentes con su hora de ingreso y el botón Egreso
 Arriba a la izquierda ves un título grande. Por ejemplo: 8 Presentes. Ese número son las personas con ingreso y sin salida.
 Cada persona aparece en una tarjeta. La tarjeta muestra:
 • El departamento, arriba.
@@ -7817,6 +7837,7 @@ Desde acá corregís una hora mal cargada, completás una salida que falta o eli
 • Los empleados y sus turnos tienen que estar cargados. Mirá Empleados y Turnos y Horarios.
 ---
 📅 Paso 1: Elegí el día
+!Registro diario de fichaje: barra para cambiar de día, filtros y fichadas
 Al entrar, la pantalla abre el día de hoy.
 Arriba, con el título Fichajes, ves un resumen. Por ejemplo: 12 registros · 10 completos · 2 sin egreso. Los "sin egreso" son personas que entraron y todavía no salieron.
 Para cambiar de día usás la barra que está debajo del título:
@@ -7917,6 +7938,7 @@ Sirve para controlar la asistencia y preparar la liquidación de sueldos.
 • Cada empleado tiene que tener cargadas sus Horas Semanales y sus turnos. Se cargan en Empleados. Sin eso, no hay horas esperadas ni puntualidad.
 ---
 📅 Paso 1: Elegí el mes
+!Reporte mensual de fichaje por empleado
 Al entrar, el reporte abre el mes en curso.
 • El título grande muestra el mes y los días que tiene. Por ejemplo: septiembre 2026 (30 días).
 • Si el mes todavía no terminó, debajo aparece Transcurridos 29 de 30 días. Con ese dato se calculan las horas esperadas hasta hoy.
@@ -7988,15 +8010,16 @@ Departamentos
 ¿Dónde está en el sistema?: Menú principal → RRHH → Departamentos
 ¿Quién lo usa?: Encargados de personal y administradores
 🎯 ¿Para qué sirve esto?
-Acá armás la lista de áreas de tu comercio. Por ejemplo: Cocina, Salón, Caja y Administración.
+Acá armás la lista de áreas de tu organización. Por ejemplo: Cocina, Salón, Caja y Administración.
 Después elegís el área de cada persona en su ficha de Empleados. Así podés filtrar al personal por área.
 ---
 🔑 Antes de empezar
-• Si no ves RRHH en el menú, el módulo no está activo en tu comercio. Pedíselo a soporte.
+• Si no ves RRHH en el menú, el módulo no está activo en tu organización. Pedíselo a soporte.
 • Tu usuario necesita el permiso de RRHH. Mirá Permisos por Rol.
 • Un departamento solo tiene dos datos: el nombre y una descripción.
 ---
 📍 Ver la lista — Paso 1
+!Lista de departamentos con los botones editar y eliminar
 1. En el menú de la izquierda, tocá RRHH.
 2. Tocá Departamentos.
 3. Se abre la pantalla Departamentos con una tabla.
@@ -8057,11 +8080,12 @@ Cada turno lleva una tolerancia en minutos. El sistema la usa para decidir si al
 ⚠️ No los confundas con los Turnos de salón. Los de este artículo son horarios de trabajo del personal. En Configuración → Tablas del Sistema → Turnos están los turnos del local para arqueos y reservas. Ese es otro tema: mirá Turnos de Mesa.
 ---
 🔑 Antes de empezar
-• Si no ves RRHH en el menú, el módulo no está activo en tu comercio. Pedíselo a soporte.
+• Si no ves RRHH en el menú, el módulo no está activo en tu organización. Pedíselo a soporte.
 • Tu usuario necesita el permiso de fichaje. Mirá Permisos por Rol.
 • Primero creás los turnos. Después se los asignás a cada persona en su ficha de Empleados.
 ---
 📍 Ver la lista de turnos — Paso 1
+!Turnos de fichaje con ingreso, egreso, tolerancia y días
 1. En el menú de la izquierda, tocá RRHH.
 2. Tocá Turnos y Horarios.
 3. Se abre la pantalla Turnos de Fichaje.
@@ -8130,7 +8154,7 @@ Sueldos y Jornales te lleva a la aplicación de sueldos de PaxaPOS. Ahí se arma
 Entrás sin volver a escribir tu usuario y tu contraseña.
 ---
 🔑 Antes de empezar
-• El módulo de sueldos tiene que estar activo en tu comercio. Si no ves Sueldos y Jornales, pedíselo a soporte.
+• El módulo de sueldos tiene que estar activo en tu organización. Si no ves Sueldos y Jornales, pedíselo a soporte.
 • Tu usuario necesita el permiso para liquidar sueldos. Mirá Permisos por Rol.
 • Los empleados se cargan primero en Empleados.
 • En Configuración general completá el Tipo de empleador (F931). Sale en el archivo de AFIP de cada liquidación.
@@ -8141,7 +8165,7 @@ Entrás sin volver a escribir tu usuario y tu contraseña.
 3. El navegador te lleva a la dirección rrhh.paxapos.com, ya con tu sesión abierta.
 Es una aplicación aparte, con su propio menú y otro diseño. No es una pantalla de PaxaPOS.
 Si tu usuario no tiene permiso, aparece el mensaje No tiene permisos para liquidar sueldos.
-💡 Consejo útil: en algunos comercios la opción también está entre los íconos de la pantalla de inicio, con el nombre Sueldos y Jornales.
+💡 Consejo útil: en algunas organizaciones la opción también está entre los íconos de la pantalla de inicio, con el nombre Sueldos y Jornales.
 ---
 🧭 Qué vas a encontrar adentro — Paso 2
 Los dueños y quienes liquidan entran a Liquidaciones. Un empleado común entra a sus propios recibos. El menú de la izquierda tiene:
@@ -8158,7 +8182,7 @@ Una persona con rol de empleado ve un menú corto, con solo Recibos y Perfil.
 ---
 🔒 Tu sesión
 • Para salir, tocá tu nombre, arriba a la derecha, y elegí Cerrar sesión.
-• Si tu cuenta tiene varios comercios, ese menú te deja cambiar de comercio.
+• Si tu cuenta tiene varias organizaciones, ese menú te deja cambiar de organización.
 • Si más tarde entrás directo y te pide usuario, volvé a PaxaPOS y tocá Sueldos y Jornales otra vez.
 ---
 ⚠️ Resolución de Inconvenientes
@@ -8167,7 +8191,7 @@ Una persona con rol de empleado ve un menú corto, con solo Recibos y Perfil.
 | No aparece Sueldos y Jornales en el menú. | El módulo no está activo o tu usuario no tiene permiso. | Pedile a un administrador el permiso de liquidar sueldos. Si el módulo no está activo, consultá con soporte. |
 | Dice No tiene permisos para liquidar sueldos. | Tu rol no puede liquidar. | Un administrador tiene que darte el permiso en Permisos por Rol. |
 | La aplicación te pide usuario y contraseña. | La sesión venció o entraste directo, sin pasar por PaxaPOS. | Volvé a PaxaPOS y tocá Sueldos y Jornales desde el menú. |
-| Ves una página de error o 404. | Tu usuario no pertenece a ese comercio en la aplicación. | Consultá con soporte para que revisen tu acceso. |
+| Ves una página de error o 404. | Tu usuario no pertenece a esa organización en la aplicación. | Consultá con soporte para que revisen tu acceso. |
 | La liquidación sale con un tipo de empleador que no corresponde. | Falta cargar el Tipo de empleador (F931). | Cargalo en Configuración general y consultalo con tu contador. |
 
 === Datos de Acceso App ===
@@ -8177,21 +8201,21 @@ Datos de Acceso a la App de Fichaje
 ¿Quién lo usa?: Encargados y administradores que instalan la app de fichaje
 🎯 ¿Para qué sirve esto?
 La app de Fichaje es la que usa tu personal en un celular o tablet para marcar entrada y salida.
-Para conectarla a tu comercio necesita un PIN de acceso. Esta pantalla te lo muestra.
+Para conectarla a tu organización necesita un PIN de acceso. Esta pantalla te lo muestra.
 Una vez conectada, el Paso 3 explica cómo configurar cada dispositivo: lector de DNI, foto y voz.
 ---
 🔑 Antes de empezar
-• Si no ves RRHH en el menú, el módulo no está activo en tu comercio. Pedíselo a soporte.
+• Si no ves RRHH en el menú, el módulo no está activo en tu organización. Pedíselo a soporte.
 • Tu usuario necesita el permiso de fichaje. Mirá Permisos por Rol.
 • Los empleados tienen que estar cargados en Empleados. La app los baja al conectarse.
-⚠️ Atención: el PIN de acceso abre la app de fichaje de tu comercio. Dáselo solo a quien instala la app. No lo publiques ni lo mandes por grupos abiertos.
+⚠️ Atención: el PIN de acceso abre la app de fichaje de tu organización. Dáselo solo a quien instala la app. No lo publiques ni lo mandes por grupos abiertos.
 ---
 📍 Ver el PIN — Paso 1
 1. En el menú de la izquierda, tocá RRHH.
 2. Tocá Datos de Acceso a la App.
 3. Se abre una pantalla con el título PIN de acceso para la app.
 En la pantalla ves, de arriba hacia abajo:
-• El nombre de tu comercio.
+• El nombre de tu organización.
 • El PIN: seis letras y números, en letras grandes y verdes.
 • Un enlace a https://fichaje.paxapos.com, para usar la app desde el navegador.
 Esta pantalla no muestra código QR ni botones. El PIN se escribe a mano en la app.
@@ -8208,7 +8232,7 @@ Si tu cuenta tiene varias sucursales, la app pregunta ¿En qué sucursal está e
 🏬 Si tenés varias sucursales
 Cuando tu cuenta tiene más de una sucursal, la pantalla agrega una aclaración:
 • Cada sucursal tiene su propio PIN. La app carga solo los empleados y fichajes de esa sucursal.
-• Cada sucursal ve el suyo en esta misma pantalla, cuando entra con su comercio.
+• Cada sucursal ve el suyo en esta misma pantalla, cuando entra con su organización.
 • Puede aparecer un PIN de cuenta más chico. Sigue funcionando en los dispositivos que ya lo tenían cargado. Pero la app pide elegir sucursal al ingresar.
 💡 Consejo útil: para un dispositivo nuevo, usá siempre el PIN de la sucursal donde va a estar.
 ---

@@ -2,7 +2,7 @@
 
 Omnibot: configurar el bot
 ¿Dónde está en el sistema?: Omnibot → Configuración → Bots → tu bot.
-¿Quién lo usa?: Dueño o administrador del comercio.
+¿Quién lo usa?: Dueño o administrador de la organización.
 🎯 ¿Para qué sirve esto?
 Para decirle al bot cómo tiene que atender y qué sabe de tu negocio. Un bot bien configurado responde como lo haría tu mejor empleado; uno sin configurar contesta generalidades.
 ---
@@ -41,7 +41,7 @@ En la pestaña Conocimiento cargás la información del local que el bot tiene q
 Cuanto más concreto, mejor. "Abrimos de martes a domingo de 12 a 15:30 y de 20 a 00:30" sirve; "abrimos todos los días" trae problemas el primer lunes.
 ---
 🧰 Paso 3: Herramientas (opcional)
-Una herramienta le permite al bot consultar un sistema en el momento, por ejemplo el estado de un pedido. Es una función avanzada: en la mayoría de los comercios alcanza con las instrucciones y el conocimiento, o con el agente de PaxaPOS.
+Una herramienta le permite al bot consultar un sistema en el momento, por ejemplo el estado de un pedido. Es una función avanzada: en la mayoría de las organizaciones alcanza con las instrucciones y el conocimiento, o con el agente de PaxaPOS.
 ---
 🧪 Paso 4: Probalo antes de salir a la cancha
 En la pestaña Probar tenés un chat para hablar con el bot sin que salga ningún WhatsApp. Hacele las preguntas que te hacen tus clientes:

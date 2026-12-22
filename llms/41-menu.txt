@@ -16,7 +16,7 @@ Acá agregás productos, les ponés precio y elegís por qué impresora sale cad
 • Si algún producto lleva opciones, tener creadas sus Variantes.
 • Para elegir la impresora de cada producto, tenerlas cargadas. Mirá Impresoras.
 • Tu usuario tiene que tener el permiso del Menú en Permisos por Rol.
-💡 Consejo útil: tu comercio ya arranca con un menú creado. No hace falta crear otro: solo cargale los productos.
+💡 Consejo útil: tu organización ya arranca con un menú creado. No hace falta crear otro: solo cargale los productos.
 ---
 📍 Paso 1: Entrá a la pantalla
 !Menú lateral con el grupo Productos marcado en rojo

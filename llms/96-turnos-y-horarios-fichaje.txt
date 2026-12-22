@@ -9,11 +9,12 @@ Cada turno lleva una tolerancia en minutos. El sistema la usa para decidir si al
 ⚠️ No los confundas con los Turnos de salón. Los de este artículo son horarios de trabajo del personal. En Configuración → Tablas del Sistema → Turnos están los turnos del local para arqueos y reservas. Ese es otro tema: mirá Turnos de Mesa.
 ---
 🔑 Antes de empezar
-• Si no ves RRHH en el menú, el módulo no está activo en tu comercio. Pedíselo a soporte.
+• Si no ves RRHH en el menú, el módulo no está activo en tu organización. Pedíselo a soporte.
 • Tu usuario necesita el permiso de fichaje. Mirá Permisos por Rol.
 • Primero creás los turnos. Después se los asignás a cada persona en su ficha de Empleados.
 ---
 📍 Ver la lista de turnos — Paso 1
+!Turnos de fichaje con ingreso, egreso, tolerancia y días
 1. En el menú de la izquierda, tocá RRHH.
 2. Tocá Turnos y Horarios.
 3. Se abre la pantalla Turnos de Fichaje.

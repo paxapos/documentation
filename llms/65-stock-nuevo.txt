@@ -13,7 +13,7 @@ Este artículo es para vos si tenés Inventario nuevo prendido. Si tu pantalla d
 • Para pedir mercadería desde Qué comprar, tiene que estar prendido el módulo de Compras.
 ---
 🔛 Cómo se prende
-Es una opción por comercio. Viene apagada.
+Es una opción por organización. Viene apagada.
 1. Entrá a Configuración.
 2. Buscá el grupo Compras y stock.
 3. Prendé Inventario nuevo y guardá.

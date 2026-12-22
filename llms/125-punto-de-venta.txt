@@ -115,11 +115,11 @@ Ya creaste tu punto de venta. Anotá el número y seguí con el PASO FINAL →
 ---
 ---
 📞 PASO FINAL — Avisarnos para configurar tu punto de venta
-🔹 IMPORTANTE: Una vez completadas la Parte 1 y la Parte 2, deberás notificarnos inmediatamente para que podamos configurar el PVD (Punto de Venta) en tu comercio.
+🔹 IMPORTANTE: Una vez completadas la Parte 1 y la Parte 2, deberás notificarnos inmediatamente para que podamos configurar el PVD (Punto de Venta) en tu organización.
 📧 ¿Cómo notificar?
 • WhatsApp: +54 2254 62-9000 _¡Click para chatear directamente en nueva pestaña!_
 📋 Información que debés proporcionar:
-• ✅ CUIT del comercio
+• ✅ CUIT de la organización
 • ✅ Número del punto de venta creado (ej: 3)
 • ✅ Nombre fantasía asignado (ej: "Factura Electrónica")
 • ✅ Tipo de sistema seleccionado (Monotributo/Responsable Inscripto/Exportación)
