@@ -10,7 +10,7 @@ Acá lo cargás en PaxaPOS. Sin un punto de venta cargado, no podés facturar.
 🔑 Antes de empezar
 • Tener clave fiscal nivel 3 en ARCA.
 • Tu usuario tiene que tener el permiso de Facturación AFIP en Permisos por Rol.
-• Crear el punto de venta en ARCA primero. Seguí la guía ARCA y Facturación Electrónica.
+• Crear el punto de venta en ARCA primero. Seguí la guía Trámite en ARCA.
 • Al terminar en ARCA te dan un PDF con el alta del punto de venta. Guardalo: tiene los datos que vas a cargar.
 ---
 📍 Paso 1: Entrá a la pantalla
@@ -64,7 +64,7 @@ No existe un botón para borrar un punto de venta. Para dejar de usarlo, destild
 Para facturar, tu comercio tiene que estar relacionado con PaxaPOS en ARCA. La pantalla lo controla por vos:
 • Todo bien: debajo de Número de Punto de Venta aparece la lista PDV disponibles en ARCA con tu número.
 • Falta algo: arriba aparece el aviso rojo Relación fiscal, con el texto No hay Puntos de Venta disponibles para el CUIT y tu número de CUIT.
-Si ves el aviso, revisá que hayas hecho los tres pasos del trámite en ARCA. Están en ARCA y Facturación Electrónica. Después avisá a soporte para que confirmemos la relación:
+Si ves el aviso, revisá que hayas hecho los tres pasos del trámite en ARCA. Están en Trámite en ARCA. Después avisá a soporte para que confirmemos la relación:
 • WhatsApp: +54 2254 62-9000
 Mandanos el CUIT del comercio y el número de punto de venta.
 ---

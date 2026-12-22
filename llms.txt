@@ -1,5 +1,5 @@
 # PaxaPOS LLM Index
-# Updated: 2026-11-13T19:44:21.280Z
+# Updated: 2026-12-22T12:50:02.395Z
 https://doc.paxapos.com/llms/index.txt
 https://doc.paxapos.com/llms/glosario-del-dominio.txt
 https://doc.paxapos.com/llms/11-introduccion.txt
@@ -21,6 +21,10 @@ https://doc.paxapos.com/llms/132-medios-de-cobro.txt
 https://doc.paxapos.com/llms/134-clasificacion-de-gastos.txt
 https://doc.paxapos.com/llms/136-centros-de-costo.txt
 https://doc.paxapos.com/llms/138-facturacion-del-servicio.txt
+https://doc.paxapos.com/llms/121-omnibot-primeros-pasos.txt
+https://doc.paxapos.com/llms/122-omnibot-conectar-whatsapp-con-meta.txt
+https://doc.paxapos.com/llms/123-omnibot-configurar-el-bot.txt
+https://doc.paxapos.com/llms/124-omnibot-facturacion-e-ia.txt
 https://doc.paxapos.com/llms/141-biblioteca-de-drivers.txt
 https://doc.paxapos.com/llms/142-sam4s-giant-100.txt
 https://doc.paxapos.com/llms/143-citizen-ct-s310ii.txt
@@ -38,6 +42,7 @@ https://doc.paxapos.com/llms/156-01-ia-conectar-claude.txt
 https://doc.paxapos.com/llms/156-02-ia-conectar-chatgpt.txt
 https://doc.paxapos.com/llms/156-03-ia-conectar-gemini.txt
 https://doc.paxapos.com/llms/156-04-ia-pedidos-desde-asistentes.txt
+https://doc.paxapos.com/llms/156-06-ia-cargar-y-reorganizar-el-menu.txt
 https://doc.paxapos.com/llms/21-salon-de-ventas.txt
 https://doc.paxapos.com/llms/22-caja-rapida.txt
 https://doc.paxapos.com/llms/24-mozos.txt
@@ -65,6 +70,7 @@ https://doc.paxapos.com/llms/59-historial-de-compras.txt
 https://doc.paxapos.com/llms/62-stock-mercaderias.txt
 https://doc.paxapos.com/llms/63-stock-subproductos.txt
 https://doc.paxapos.com/llms/64-movimientos-de-stock.txt
+https://doc.paxapos.com/llms/65-stock-nuevo.txt
 https://doc.paxapos.com/llms/71-arqueos-de-caja.txt
 https://doc.paxapos.com/llms/73-listado-de-cajas.txt
 https://doc.paxapos.com/llms/74-transacciones-de-cobro.txt

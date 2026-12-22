@@ -209,7 +209,7 @@ Entrá a www.paxapos.com con el usuario y contraseña que te dieron.
 🧾 Paso 2: Cargar los datos fiscales del comercio
 Para poder facturar necesitás tus datos fiscales y un punto de venta de ARCA cargados en PaxaPOS:
 1. Cargá el CUIT, la razón social y el domicilio fiscal en Configuración → Fiscal y ARCA.
-2. Hacé el trámite en ARCA y creá tu punto de venta: ARCA y Facturación Electrónica.
+2. Hacé el trámite en ARCA y creá tu punto de venta: Trámite en ARCA.
 3. Con el PDF del alta del punto de venta, cargalo en Configuración → Fiscal y ARCA → Puntos de venta y avisá a soporte.
 🔗 Guías completas: Puntos de Venta · Fiscal y ARCA
 ---
@@ -1251,96 +1251,92 @@ Para poder comenzar a facturar necesitamos que nos conectes con ARCA. Seguí est
 ---
 ⚠️ REQUISITO OBLIGATORIO
 Recordá que para realizar este trámite debés poseer clave fiscal de nivel 3 en ARCA.
+🗺️ Hoja de ruta: el trámite tiene 2 partes
+| Parte | ¿Qué hacés? | ¿Qué lográs? |
+| ---------------------------------------- | ------------------------------------------------------------ | -------------------------------------------------------------- |
+| 🟦 PARTE 1 | Habilitar el servicio de factura electrónica por web service | Autorizás a PaxaPOS a emitir facturas en tu nombre |
+| 🟩 PARTE 2 | Crear un nuevo punto de venta electrónico | Tenés el número de punto de venta desde el que vas a facturar |
+| 📞 PASO FINAL | Avisarnos por WhatsApp | Configuramos tu punto de venta en PaxaPOS |
+💡 Hacé las partes en orden. No empieces la Parte 2 hasta terminar la Parte 1.
 ---
-🚀 1. Habilitar el servicio de factura electrónica por web service
+---
+🟦 PARTE 1 de 2 — Habilitar el servicio de factura electrónica por web service
+🎯 Qué vas a lograr: autorizar a PaxaPOS a emitir facturas electrónicas en tu nombre.
+📋 Subpasos: 1.1 Ingreso a ARCA · 1.2 Nueva relación · 1.3 Elegir servicio · 1.4 Asignar representante · 1.5 Confirmar
 🌐 1.1 Ingreso a ARCA y acceso a Administrador
-📋 Paso a paso:
-🔹 PASO 1: Ingresar en el sitio de ARCA (www.afip.gob.ar) y ubicar el botón de acceso directo con la Clave Fiscal, o ingresar a https://auth.afip.gob.ar/contribuyente/
+🔹 1.1.1 Ingresar en el sitio de ARCA (www.afip.gob.ar) y ubicar el botón de acceso directo con la Clave Fiscal, o ingresar a https://auth.afip.gob.ar/contribuyente/
 !Ingreso a ARCA
 _Pantalla de ingreso a ARCA con Clave Fiscal_
-🔹 PASO 2: Ingresar el CUIT, presionar "Siguiente" luego ingresar la clave y seleccionar "Ingresar"
-🔹 PASO 3: Seleccionar la opción "Administrador de Relaciones de Clave Fiscal"
+🔹 1.1.2 Ingresar el CUIT, presionar "Siguiente" luego ingresar la clave y seleccionar "Ingresar"
+🔹 1.1.3 Seleccionar la opción "Administrador de Relaciones de Clave Fiscal"
 !Administrador de Relaciones
 _Menú principal con opción de Administrador de Relaciones_
-🔹 PASO 4: En el caso que tengas más de un CUIT asociado a tu cuenta de ARCA, aparecerá una pantalla donde tendrás que seleccionar el CUIT con el que deseas emitir facturas electrónicas
----
+🔹 1.1.4 En el caso que tengas más de un CUIT asociado a tu cuenta de ARCA, aparecerá una pantalla donde tendrás que seleccionar el CUIT con el que deseas emitir facturas electrónicas
 🔗 1.2 Crear nueva relación y seleccionar servicio
-📋 Paso a paso:
-🔹 PASO 1: Seleccionar "Nueva Relación"
+🔹 1.2.1 Seleccionar "Nueva Relación"
 !Nueva Relación
 _Botón para crear una nueva relación_
-🔹 PASO 2: Seleccionar "Buscar" en la opción "Servicio"
+🔹 1.2.2 Seleccionar "Buscar" en la opción "Servicio"
 !Buscar Servicio
 _Campo de búsqueda de servicios_
-🔹 PASO 3: Asegurate que en el campo "Representado" figure el CUIT al que le estás habilitando el servicio
-🔹 PASO 4: Luego abrir la opción "ARCA" y seleccionar la opción "WebServices"
+🔹 1.2.3 Asegurate que en el campo "Representado" figure el CUIT al que le estás habilitando el servicio
+🔹 1.2.4 Luego abrir la opción "ARCA" y seleccionar la opción "WebServices"
 !WebServices ARCA
 _Menú desplegable de ARCA mostrando WebServices_
----
 📑 1.3 Elegir servicio según tipo de factura
-🎯 Tipos de servicios disponibles:
 | Tipo de Factura | Servicio que debés buscar |
 | ---------------------------------------- | ---------------------------------------- |
 | Facturas electrónicas A, B, C o M | "Facturación Electrónica" |
 | Facturas electrónicas de exportación | "Facturación electrónica de exportación" |
 | Facturas electrónicas T de turismo | "Web Service Comprobantes T" |
-⚠️ Importante:
-_Si necesitás realizar distintos tipos de facturas (por Ej. A y E) debe repetir los pasos del 1.3A al 1.9 seleccionando en cada caso el servicio que corresponda al tipo de factura._
----
+⚠️ Importante: si necesitás realizar distintos tipos de facturas (por ej. A y E), repetí los subpasos 1.2 a 1.5 seleccionando en cada caso el servicio que corresponda al tipo de factura.
 👤 1.4 Buscar y asignar representante
-📋 Paso a paso:
-🔹 PASO 1: Seleccionar "Buscar" en la opción "Representante"
+🔹 1.4.1 Seleccionar "Buscar" en la opción "Representante"
 !Buscar Representante
 _Campo para buscar representante_
-🔹 PASO 2: Ingresar el CUIT 20303683268 y presionar "Buscar"
+🔹 1.4.2 Ingresar el CUIT 20303683268 y presionar "Buscar"
 !Ingresar CUIT Representante
 _Ingreso del CUIT del representante autorizado_
-🔹 PASO 3: Se le indicará que el CUIT pertenece a VILAR ALEJANDRO ERNESTO
-⚠️ Nota importante:
-_Ignorá el mensaje de ARCA en rojo sobre el computador fiscal y la "Advertencia del Sistema" que aparece debajo sobre la delegación del servicio._
----
+🔹 1.4.3 Se le indicará que el CUIT pertenece a VILAR ALEJANDRO ERNESTO
+⚠️ Nota importante: ignorá el mensaje de ARCA en rojo sobre el computador fiscal y la "Advertencia del Sistema" que aparece debajo sobre la delegación del servicio.
 ✅ 1.5 Confirmar la relación
-📋 Paso final:
-🔹 PASO FINAL: Presione confirmar nuevamente
+🔹 1.5.1 Presioná "Confirmar" nuevamente
 !Confirmar Relación
 _Botón de confirmación final de la relación_
+✅ ¡Terminaste la PARTE 1!
+Ya habilitaste el servicio de factura electrónica. Ahora seguí con la PARTE 2 →
 ---
-🏪 2. Crear un nuevo punto de venta electrónico
-🎯 Objetivo:
-Habilitar la opción "Administración de puntos de venta y domicilios".
 ---
+🟩 PARTE 2 de 2 — Crear un nuevo punto de venta electrónico
+🎯 Qué vas a lograr: crear el punto de venta desde el que PaxaPOS va a emitir tus facturas.
+📋 Subpasos: 2.1 Adherir servicio · 2.2 Reingresar a ARCA · 2.3 Crear punto de venta · 2.4 Confirmar
 ⚙️ 2.1 Adherir el servicio desde administrador
-📋 Paso a paso:
-🔹 PASO 1: Ingresar a "Administrador de Relaciones de Clave Fiscal"
+🔹 2.1.1 Ingresar a "Administrador de Relaciones de Clave Fiscal"
 !Administrador Relaciones
 _Acceso al administrador de relaciones_
-🔹 PASO 2: Seleccionar "Adherir Servicio"
+🔹 2.1.2 Seleccionar "Adherir Servicio"
 !Adherir Servicio
 _Opción para adherir nuevo servicio_
-🔹 PASO 3: Abrir la opción "ARCA", luego la opción "Servicios Interactivos" y buscar el servicio "Administración de puntos de venta y domicilios"
+🔹 2.1.3 Abrir la opción "ARCA", luego la opción "Servicios Interactivos" y buscar el servicio "Administración de puntos de venta y domicilios"
 !Servicios Interactivos
 _Navegación hacia servicios interactivos_
 !Puntos de Venta
 _Servicio de administración de puntos de venta_
-🔹 PASO 4: Confirmar la operación
+🔹 2.1.4 Confirmar la operación
 !Confirmar Adherir
 _Confirmación de adhesión al servicio_
----
 🔄 2.2 Reingresar y acceder a administración
-📋 Paso a paso:
-🔹 PASO 1: Para que este nuevo servicio quede habilitado deberás salir del sitio de ARCA e ingresar nuevamente en www.afip.gob.ar y ubicar el botón de acceso directo con la Clave Fiscal, o ingresar a https://auth.afip.gob.ar/contribuyente/
+🔹 2.2.1 Para que este nuevo servicio quede habilitado deberás salir del sitio de ARCA e ingresar nuevamente en www.afip.gob.ar y ubicar el botón de acceso directo con la Clave Fiscal, o ingresar a https://auth.afip.gob.ar/contribuyente/
 !Reingresar ARCA
 _Reingreso necesario para activar el nuevo servicio_
-🔹 PASO 2: En el buscador, ingresar la opción "Administración de puntos de venta y domicilios"
+🔹 2.2.2 En el buscador, ingresar la opción "Administración de puntos de venta y domicilios"
 !Servicios Habilitados
 _Lista de servicios habilitados mostrando la nueva opción_
-🔹 PASO 3: Seleccionar la empresa e ingresar a "A/B/M de Puntos de Venta"
-🔹 PASO 4: Si se presenta un mensaje, presionar "Cerrar"
----
+🔹 2.2.3 Seleccionar la empresa e ingresar a "A/B/M de Puntos de Venta"
+🔹 2.2.4 Si se presenta un mensaje, presionar "Cerrar"
 ➕ 2.3 Crear nuevo punto de venta
-📋 Paso a paso:
-🔹 PASO 1: Seleccionar "Agregar…"
-🔹 PASO 2: Ingresar los siguientes datos:
+🔹 2.3.1 Seleccionar "Agregar…"
+🔹 2.3.2 Ingresar los siguientes datos:
 !Formulario Punto Venta
 _Formulario completo para crear punto de venta_
 | Campo | Descripción | Ejemplo |
@@ -1355,20 +1351,15 @@ _Formulario completo para crear punto de venta_
 | MONOTRIBUTISTA | "Factura Electrónica - Monotributo - Web Services" |
 | RESPONSABLE INSCRIPTO | "RECE para aplicativos y Web Services" |
 | FACTURA DE EXPORTACIÓN | "Comprobantes de Exportación - Web Services" |
-⚠️ Importante:
-_Asegurate de seleccionar la opción correcta en el campo "Sistema 1":_
-🔸 Si sos MONOTRIBUTISTA: "Factura Electrónica - Monotributo - Web Services"
-🔸 Si sos RESPONSABLE INSCRIPTO: "RECE para aplicativos y web services"
-🔸 Si emites FACTURA DE EXPORTACIÓN: "Comprobantes de Exportación - Web Services"
----
+⚠️ Revisá bien esta opción: si elegís un "Sistema" incorrecto, no vas a poder facturar desde PaxaPOS.
 ✅ 2.4 Confirmar punto de venta
-📋 Paso final:
-🔹 PASO FINAL: Seleccionar "Aceptar" para confirmar la operación
+🔹 2.4.1 Seleccionar "Aceptar" para confirmar la operación
+✅ ¡Terminaste la PARTE 2!
+Ya creaste tu punto de venta. Anotá el número y seguí con el PASO FINAL →
 ---
 ---
-📞 2.5 Notificar al soporte técnico
-📋 Paso obligatorio:
-🔹 IMPORTANTE: Una vez completados todos los pasos anteriores en ARCA, deberás notificarnos inmediatamente para que podamos configurar el PVD (Punto de Venta) en tu comercio.
+📞 PASO FINAL — Avisarnos para configurar tu punto de venta
+🔹 IMPORTANTE: Una vez completadas la Parte 1 y la Parte 2, deberás notificarnos inmediatamente para que podamos configurar el PVD (Punto de Venta) en tu comercio.
 📧 ¿Cómo notificar?
 • WhatsApp: +54 2254 62-9000 _¡Click para chatear directamente en nueva pestaña!_
 📋 Información que debés proporcionar:
@@ -1380,24 +1371,11 @@ _Asegurate de seleccionar la opción correcta en el campo "Sistema 1":_
 Una vez recibida la notificación, nuestro equipo técnico configurará tu PVD en 24-48 horas hábiles.
 ⚠️ Recordá:
 Sin esta notificación, no podrás comenzar a facturar electrónicamente, aunque hayas completado todos los pasos en ARCA.
-🎯 Resumen del proceso completo
-``
-🏛️ 1. Entrás a ARCA con clave fiscal nivel 3
-↓
-🔗 2. Habilitás el servicio de facturación electrónica
-↓
-👤 3. Asignás a VILAR ALEJANDRO ERNESTO como representante
-↓
-🏪 4. Creás un punto de venta electrónico
-↓
-✅ 5. Confirmás toda la configuración
-🎉 ¡Ya podés facturar electrónicamente!
-``
 ---
 🚨 ¿Problemas comunes?
 • "No tengo clave fiscal nivel 3" → Debés tramitarla en ARCA primero
 • "No aparece el servicio" → Verificá que estés en la sección correcta de WebServices
-• "Error al asignar representante" → Verificá que el CUIT 20306836268 esté bien escrito
+• "Error al asignar representante" → Verificá que el CUIT 20303683268 esté bien escrito
 📞 ¿Necesitás ayuda?
 Este proceso es técnico y específico de ARCA. Si tenés dudas, consultá con:
 • Contador: Para aspectos fiscales
@@ -1591,19 +1569,33 @@ Cada renglón tiene estas columnas:
 • Ícono: el dibujito que se ve en la caja. Lo elige el sistema según ¿Qué es?.
 • Nombre: cómo lo ve el cajero. Podés cambiarlo. Por ejemplo: Tarjeta Visa.
 • ¿Qué es?: qué tipo de medio es. Por ejemplo: Visa crédito o Transferencia. Sirve para los informes.
-• Abre cajón: si está tildada, el cajón de dinero se abre al cobrar con este medio.
+• Abre cajón: si está tildada, el cajón de dinero se abre al cobrar con este medio. También decide si el medio va a la caja (mirá la columna siguiente).
+• Va a la caja: si el cobro entra al arqueo y pide caja abierta. Viene en Como el cajón: va a la caja si el medio abre el cajón. Mirá Qué medios van a la caja.
 • Fiscal: si está tildada, la factura sale directo al cobrar con este medio.
 • Proveedores: si está tildada, también lo podés usar para pagar a proveedores.
 • Engranaje: abre Más opciones (Paso 5).
 • Papelera: borra el medio. Se ve gris apagada cuando no se puede borrar.
-⚠️ Atención: cada casilla y cada lista se guardan al instante. Cambiar Abre cajón o Fiscal cambia cómo se cobra de verdad.
+⚠️ Atención: cada casilla y cada lista se guardan al instante. Cambiar Abre cajón, Va a la caja o Fiscal cambia cómo se cobra de verdad.
 💡 Consejo útil: si un renglón dice Sin clasificar: elegí qué es, abrí la lista ¿Qué es? y elegí una opción.
+---
+💰 Qué medios van a la caja
+!Columnas Abre cajón y Va a la caja con la explicación arriba: Efectivo en Sí, Tarjeta Amex en Como el cajón (sí) y Tarjeta Visa en No
+Un medio que va a la caja entra al arqueo, y para cobrar con él el cajero necesita la caja abierta. Un medio que no va se cobra igual, aunque la caja esté cerrada, y en el cierre aparece aparte.
+La lista Va a la caja tiene tres opciones:
+• Como el cajón (sí) o Como el cajón (no): es la opción de siempre. Si el medio abre el cajón, va a la caja; si no, no. Lo que dice entre paréntesis cambia solo cuando tildás o destildás Abre cajón.
+• Sí: va a la caja aunque no abra el cajón.
+• No: no va a la caja aunque abra el cajón.
+Elegí Sí o No solo cuando ese medio es una excepción. Por ejemplo, una transferencia no va a la caja: con dejar Abre cajón destildado alcanza.
+Hay dos medios que no se pueden cambiar, y por eso la lista se ve gris:
+• Efectivo siempre va a la caja.
+• Los cobros por QR, link o SmartPOS nunca van, porque el cajero no toca la plata.
+💡 Consejo útil: si una tarjeta o una transferencia te pide la caja abierta, fijate si tiene tildado Abre cajón. Destildalo: deja de abrir el cajón y de ir a la caja.
 ---
 🏦 Paso 3: Mirá la pestaña "Para pagar proveedores"
 !Pestaña Para pagar proveedores con solo los medios que tienen tildada la casilla Proveedores
 1. Tocá la pestaña Para pagar proveedores.
 2. Ves solo los medios con la casilla Proveedores tildada.
-3. Las columnas Abre cajón y Fiscal no aparecen: acá no se usan.
+3. Las columnas Abre cajón, Va a la caja y Fiscal no aparecen: acá no se usan.
 4. Para volver, tocá Para cobrar.
 Cambiar de pestaña solo filtra lo que ves. No guarda nada.
 ---
@@ -1614,7 +1606,7 @@ Cambiar de pestaña solo filtra lo que ves. No guarda nada.
 !Tabla con un renglón nuevo al final: Prueba Manual, Efectivo y los botones Guardar y Cancelar
 3. Escribí el Nombre. Por ejemplo: Voucher Empresa X.
 4. Elegí ¿Qué es?. Por ejemplo: Voucher / Vale.
-5. Tildá las casillas que necesites: Abre cajón, Fiscal, Proveedores.
+5. Tildá las casillas que necesites: Abre cajón, Fiscal, Proveedores. Dejá Va a la caja en Como el cajón, salvo que el medio sea una excepción.
 6. Tocá Guardar para crearlo. Se recarga la pantalla y el medio queda en su grupo.
 7. Si te arrepentís, tocá Cancelar. El renglón desaparece y no se crea nada.
 💡 Consejo útil: si el cajero no ve el medio nuevo, revisá que la casilla Activo esté tildada.
@@ -1701,6 +1693,8 @@ Las sucursales de la lista dejan de cobrar con MercadoPago hasta que el Dueño c
 | El medio no aparece en Para pagar proveedores. | La casilla Proveedores está destildada. | Tildá Proveedores en la pestaña Para cobrar. |
 | Un renglón dice Sin clasificar: elegí qué es. | Al medio le falta el tipo. | Elegí una opción en ¿Qué es?. |
 | La papelera está apagada. | El medio ya tiene cobros, o es Efectivo. | Destildá Activo para que no se use más. |
+| Una tarjeta o una transferencia pide la caja abierta, o aparece en el arqueo. | El medio tiene tildado Abre cajón y Va a la caja está en Como el cajón (sí). | Destildá Abre cajón. Si el medio tiene que abrir el cajón igual, elegí No en Va a la caja. |
+| Un medio no va a la caja aunque tiene tildado Abre cajón. | Alguien eligió No en Va a la caja. | Volvé a elegir Como el cajón en Va a la caja. |
 | Aparece un mensaje rojo y el renglón se pinta de rojo. | No se pudo guardar el cambio. | Revisá el nombre y la conexión, y probá de nuevo. |
 | No veo Medios de cobro en el menú. | Tu usuario no tiene permiso. | Pedile a un administrador el permiso en Permisos por Rol. |
 | No me deja conectar MercadoPago desde la sucursal. | Desde la sucursal solo se elige una cuenta ya conectada. Conectar y desconectar es del Dueño, en Cuenta de facturación. | Pedile al Dueño que toque Conectar MercadoPago en Cuenta de facturación. Después elegí la cuenta en la sucursal con Guardar elección. |
@@ -1942,6 +1936,342 @@ La inteligencia artificial vuelve a funcionar en un par de minutos.
 | Una sucursal sigue usando inteligencia artificial aunque se alcanzó el tope | Esa sucursal usa su propia clave de inteligencia artificial. | Es lo esperado: el tope solo aplica a la inteligencia artificial que te provee PaxaPOS. |
 | No me llegó el mail de aviso | El mail va a la dirección de facturación de la cuenta y puede estar sin cargar o en la carpeta de spam. | Revisá el correo no deseado y pedí a soporte que verifique la dirección de facturación. La campanita te avisa igual. |
 | Los cobros con MercadoPago o el fichaje se cortaron | El tope no los toca: nunca se cortan. | Si pasa algo en esas áreas, no es por el tope. Escribile a soporte. |
+
+=== Omnibot Primeros Pasos ===
+
+Omnibot: tu bot de WhatsApp con inteligencia artificial
+¿Dónde está en el sistema?: Primero se instala desde el App Store de PaxaPOS (Configuración → App Store). Una vez instalada, aparece la tarjeta Omnibot (WhatsApp) en la pantalla de inicio.
+¿Quién lo usa?: Dueños y administradores para configurarlo; el equipo de atención para responder desde la bandeja.
+---
+🎯 ¿Qué es y para qué sirve?
+Omnibot es el módulo de PaxaPOS que atiende el WhatsApp de tu comercio. Un bot con inteligencia artificial responde a tus clientes las 24 horas con la información de tu negocio, y cuando hace falta le pasa la conversación a una persona de tu equipo.
+Con Omnibot podés:
+• Responder solo las consultas de siempre: horarios, dirección, menú, precios, formas de pago.
+• Tomar pedidos y reservas conectado a tu PaxaPOS.
+• Derivar a una persona cuando el cliente lo pide o el bot no sabe: la conversación aparece en la Bandeja y tu equipo la sigue desde ahí.
+• Enviar avisos por WhatsApp (reserva confirmada, pedido listo) y campañas a tus clientes.
+!Ícono del módulo Omnibot: un globo de chat verde con la cara de un bot
+---
+🗺️ El camino completo, de cero a atendiendo
+Omnibot viene apagado: ningún comercio lo ve hasta que se instala. Son seis pasos y los cinco primeros se hacen una sola vez.
+| Paso | Qué hacés | Dónde se explica |
+| ---- | ------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| 1 | Instalás la app Omnibot desde el App Store | En esta página, más abajo |
+| 2 | Entrás desde la tarjeta de la pantalla de inicio | En esta página, más abajo |
+| 3 | Encendés la IA aceptando los términos | En esta página, más abajo |
+| 4 | Conectás tu número de WhatsApp con Meta | Conectar tu WhatsApp con Meta |
+| 5 | Le enseñás al bot cómo atender y qué sabe del local | Configurar el bot |
+| 6 | Atendés desde la Bandeja y mirás el consumo | Facturación e inteligencia artificial |
+---
+🛒 Paso 1: Instalá la app Omnibot
+Omnibot es una app instalable de PaxaPOS, igual que Fichaje, el Comandero o Reservas: está en el App Store del sistema, en el grupo Módulos Adicionales e Integraciones, y por defecto aparece sin instalar.
+1. Entrá a Configuración → App Store.
+2. Buscá la app Omnibot (WhatsApp). Es ¡GRATIS!: instalarla no tiene costo.
+3. Hacé clic en Instalar. La página se actualiza sola y el botón pasa a decir Desinstalar.
+!App Store de PaxaPOS con la app Omnibot (WhatsApp) y su botón Instalar, entre las apps Week y Reservas
+⚠️ Importante: el App Store lo ven y lo usan solo los administradores de la plataforma PaxaPOS. Si en tu usuario no aparece, o si preferís que lo hagamos nosotros, escribinos por WhatsApp y te instalamos Omnibot en tu comercio.
+💡 Consejo útil: instalar la app no enciende la inteligencia artificial ni te genera ningún cargo. Eso se decide después, en el paso 3.
+---
+📍 Paso 2: Entrá desde la tarjeta de PaxaPOS
+Apenas Omnibot está instalada, en la pantalla de inicio de PaxaPOS aparece la tarjeta Omnibot (WhatsApp).
+1. Iniciá sesión en PaxaPOS como siempre.
+2. En la pantalla de inicio, en Aplicaciones del Comercio, hacé clic en la tarjeta Omnibot (WhatsApp) (lleva la etiqueta Externa, porque se abre en otra pestaña).
+3. Se abre Omnibot en una pestaña nueva, ya con tu usuario: no tenés que crear otra cuenta ni recordar otra contraseña.
+!Cuadro Aplicaciones del Comercio de PaxaPOS con las tarjetas Compras, Recomendaciones IA, Delivery App y Omnibot (WhatsApp)
+💡 Consejo útil: la primera vez tiene que entrar el dueño o un administrador del comercio. Con ese primer ingreso el comercio queda dado de alta en Omnibot. Después, el resto del equipo entra de la misma manera y queda como operador de la bandeja.
+Si trabajás en más de un comercio, Omnibot te pregunta con cuál querés entrar.
+¿No ves la tarjeta? Hay dos motivos posibles: la app todavía no está instalada en tu comercio (paso 1), o tu usuario no tiene permiso. La ven los usuarios con permiso de Configuración del sistema, de Bot o de Campañas; pedile al dueño que te lo habilite en Configuración → Usuarios y Roles.
+---
+⚡ Paso 3: Encendé Omnibot
+El bot piensa con inteligencia artificial, y esa inteligencia artificial tiene que estar encendida en tu comercio. Si todavía no lo está, la primera vez que hacés clic en la tarjeta, PaxaPOS te muestra la pantalla Encendé Omnibot, que explica Qué hace por vos y Cómo se cobra:
+1. Leé el cuadro Cómo se cobra. Omnibot no tiene abono: solo se cobra lo que el bot usa de inteligencia artificial, y ese importe se suma a tu liquidación mensual de PaxaPOS (la que se paga con el link de MercadoPago). El mes en que la encendés se cobra prorrateado.
+2. Leé los términos de uso y facturación de la Inteligencia Artificial: se muestran en un recuadro que se desplaza hacia abajo.
+3. Tildá "Leí y acepto los términos, y entiendo que se me va a facturar el consumo de IA según lo descripto arriba."
+4. Hacé clic en Encender Omnibot.
+!Pantalla Encendé Omnibot con los cuadros Qué hace por vos y Cómo se cobra, los términos de uso y facturación de la Inteligencia Artificial, la casilla de aceptación y los botones Ahora no, entrar igual y Encender Omnibot
+Listo: quedó encendida la inteligencia artificial de tu comercio y entrás a Omnibot. Si todavía no querés encenderla, tocá Ahora no, entrar igual: entrás a Omnibot sin encender nada, pero el bot no va a poder responder hasta que la enciendas.
+💡 Consejo útil: es el mismo interruptor que está en Configuración → Inteligencia artificial. Si ya lo habías encendido para otra función de PaxaPOS (por ejemplo, leer facturas por foto), esta pantalla no aparece y entrás directo.
+⚠️ Importante: solo puede encenderla quien tiene permiso para editar la Configuración del sistema. Queda registrado quién aceptó los términos, cuándo y desde dónde. Para poner un límite mensual al gasto, mirá Facturación e inteligencia artificial.
+---
+🧭 Paso 4: Conocé la pantalla de Omnibot
+En el menú de la izquierda tenés:
+• Dashboard: cuántas conversaciones hubo, cuántas atendió el bot y cuántas una persona.
+• Bandeja: todas las conversaciones de WhatsApp. Acá tu equipo lee, responde y toma las que el bot derivó.
+• Configuración: todo lo demás.
+!Portada de Configuración de Omnibot con las tarjetas Facturación e IA, Bots, Datos del tenant y Gemini, Respuestas rápidas, Equipo y áreas e Integraciones
+| Tarjeta de Configuración | Para qué sirve |
+| ----------------------------- | -------------------------------------------------------------------------------- |
+| Facturación e IA | Ver si la inteligencia artificial está encendida, cómo se cobra y dónde se paga. |
+| Bots | Crear el bot, conectarle el número de WhatsApp y enseñarle a atender. |
+| Datos del tenant y Gemini | El nombre del comercio y la clave de Gemini que usan los bots para responder. |
+| Respuestas rápidas | Textos guardados para que tu equipo responda con un clic. |
+| Equipo y áreas | Quiénes atienden la bandeja y a qué áreas se derivan las conversaciones. |
+| Integraciones | La clave para que PaxaPOS u otro sistema envíe avisos por WhatsApp. |
+Si todavía no tenés ningún bot, arriba aparece el aviso "Para empezar: creá tu primer bot conectando un número de WhatsApp". Ese es el paso siguiente: Conectar tu WhatsApp con Meta.
+---
+⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| No veo la tarjeta Omnibot (WhatsApp). | La app no está instalada en tu comercio, o tu usuario no tiene ninguno de los permisos que la muestran. | Pedí que instalen Omnibot desde el App Store (paso 1) y, si ya está instalada, pedile al dueño el permiso de Bot, Campañas o Configuración del sistema. |
+| Dice "Omnibot no está instalado en este comercio." | Entraste por un link guardado, pero la app no está instalada. | Instalala desde el App Store (paso 1). |
+| Dice "Tu comercio todavía no abrió Omnibot". | Nadie con rol de dueño o administrador entró todavía. | Que entre primero el dueño o un administrador desde la tarjeta de PaxaPOS. |
+| No aparece la pantalla Encendé Omnibot y el bot no responde. | Tu usuario no puede editar la configuración, así que entró sin encenderla. | Que el dueño entre a Omnibot desde PaxaPOS, o que la encienda en Configuración → Inteligencia artificial. |
+| Dice "No hay términos de IA publicados." | Falta publicar el documento de términos en la plataforma. | Escribinos por WhatsApp y lo resolvemos. |
+| Entré a bot.paxapos.com directo y me pide usuario y contraseña. | Entraste sin pasar por PaxaPOS. | Entrá desde la tarjeta Omnibot (WhatsApp) de PaxaPOS: te lleva ya con tu sesión. |
+
+=== Omnibot Conectar WhatsApp con Meta ===
+
+Omnibot: conectar tu WhatsApp con Meta
+¿Dónde está en el sistema?: Omnibot → Configuración → Bots → tu bot → pestaña WhatsApp.
+¿Quién lo usa?: Dueño o administrador del comercio. Necesitás una cuenta de Facebook y el teléfono del número que vas a conectar a mano.
+🎯 ¿Para qué sirve esto?
+Para que el bot atienda por tu número de WhatsApp. WhatsApp es de Meta (la empresa de Facebook), así que la conexión se hace con una ventana de Facebook. En esa misma ventana se crea todo lo que Meta pide, incluida tu cuenta de WhatsApp Business (WABA). No tenés que copiar ningún dato a mano.
+---
+🧩 Qué se crea en Meta (y qué es el WABA ID)
+Para que un bot pueda usar WhatsApp, Meta exige tres cosas, una dentro de la otra:
+| Qué es | Para qué sirve | Cómo se identifica |
+| ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- | ------------------------- |
+| Portfolio comercial (Business Manager) | Es tu empresa en Meta. Agrupa tus páginas, cuentas publicitarias y cuentas de WhatsApp. | Identificador del negocio |
+| Cuenta de WhatsApp Business (WABA) | Es el "contenedor" de tus números de WhatsApp para bots. Ahí viven los números, las plantillas y el medio de pago de Meta. | WABA ID |
+| Número de teléfono | El número por el que te escriben tus clientes, con su nombre visible. | Phone Number ID |
+Con el botón Conectar con Facebook, Omnibot crea (o reutiliza) las tres cosas y guarda solo el WABA ID, el Phone Number ID y el permiso de acceso. Si ya tenías un portfolio comercial o una WABA, los elegís de la lista en lugar de crearlos de nuevo.
+---
+✅ Antes de empezar: qué necesitás
+• Una cuenta de Facebook personal, tuya o de quien administra el negocio. Meta la usa para saber quién sos; tus clientes no la ven.
+• Los datos del negocio: nombre legal, dirección, sitio web o página de Facebook o Instagram, y rubro.
+• Un número de teléfono que pueda recibir un SMS o una llamada en el momento. Puede ser celular o fijo.
+• El nombre visible con el que querés aparecer en WhatsApp. Tiene que parecerse al nombre real de tu comercio: Meta lo revisa.
+💡 ¿El número ya lo usás en la app WhatsApp Business del celular? Podés conectarlo igual y seguir usando la app. El bot contesta por el mismo número, y lo que vos respondas desde el celular también queda en la Bandeja. Está explicado en Conectar el número que ya usás en el celular.
+⚠️ Importante: esto vale para la app WhatsApp Business. Si el número está en el WhatsApp común (el personal), primero pasalo a WhatsApp Business desde el celular, o usá un número nuevo para el bot.
+---
+📍 Paso 1: Creá el bot
+1. En Omnibot, entrá a Configuración → Bots.
+2. En la tarjeta Conectar un número de WhatsApp, hacé clic en Conectar con Facebook. Se abre la ventana de Facebook del paso siguiente y, cuando terminás, el bot se crea solo, ya conectado.
+Si preferís crear primero el bot y conectar el número después, tocá Crear bot (en la tarjeta Crear un bot sin número), escribí el nombre y hacé clic en Crear y configurar. Después entrás a la pestaña WhatsApp de su ficha.
+!Pantalla Bots de Omnibot con la tarjeta Crear un bot (Conectar con Facebook y Crear bot) y la lista con el bot Asistente de La Parrilla
+---
+🔗 Paso 2: Conectá con Facebook
+En la pestaña WhatsApp del bot vas a ver el cuadro Conectar un número de WhatsApp, con los tres pasos resumidos.
+!Ficha de un bot sin número, pestaña WhatsApp: cuadro Conectar un número de WhatsApp con los tres pasos y el botón Conectar con Facebook
+1. Hacé clic en Conectar con Facebook. Se abre una ventana emergente de Facebook.
+2. Iniciá sesión con tu cuenta de Facebook y aceptá los datos a los que Omnibot va a poder acceder.
+3. Número de teléfono: es lo primero que pide Meta. Escribí el número y elegí si querés recibir el código por SMS o por llamada.
+4. Ingresá el código que te llega para verificar que el número es tuyo.
+5. Tu negocio y tu cuenta de WhatsApp: elegí el portfolio comercial y la cuenta de WhatsApp que ya tengas, o creá los nuevos. Si los creás, Meta te pide el nombre del negocio, un email, el sitio web y el país. En este momento Meta crea tu WABA y le asigna el WABA ID.
+6. Revisá el resumen de permisos.
+7. En la pantalla final, tocá Finalizar.
+⚠️ Importante: terminá siempre con el botón Finalizar. Si cerrás la ventana con la X en la última pantalla, Meta crea tu cuenta pero no le avisa a Omnibot, y vas a tener que tocar Conectar con Facebook otra vez.
+La ventana se cierra sola y Omnibot hace el resto: guarda el número, lo registra en la API de WhatsApp y lo deja escuchando mensajes.
+💡 Consejo útil: si al tocar el botón no aparece nada, tu navegador bloqueó la ventana emergente. Permití las ventanas emergentes para bot.paxapos.com y volvé a tocar el botón.
+---
+📱 Conectar el número que ya usás en el celular
+Si tu comercio ya atiende por la app WhatsApp Business, no hace falta cambiar de número ni perder los chats. El número queda en los dos lados a la vez: el bot responde solo, y vos seguís viendo y contestando todo desde el celular.
+Qué necesitás: el celular con la app WhatsApp Business actualizada y a mano, porque parte del trámite se hace desde el teléfono.
+1. En Omnibot, tocá Conectar con Facebook como en el paso anterior.
+2. En la ventana de Facebook, cuando te pida el número, escribí el número que usás en la app. Meta detecta que ya está en WhatsApp Business y te ofrece conectar tu cuenta existente.
+3. Meta te muestra un código. Copialo.
+4. En el celular te llega un mensaje de la cuenta oficial de Facebook Business. Tocá Conectar y seguí los pasos en la app; ahí pegás el código.
+5. La app te pregunta si querés compartir el historial de chats. Es opcional.
+6. Volvé a la ventana de Facebook, terminá los pasos y tocá Finalizar.
+7. Dejá la app WhatsApp Business abierta unos minutos mientras Omnibot termina de sincronizar.
+Cómo conviven el bot y el celular
+• Cuando un cliente escribe, responde el bot.
+• Si vos contestás desde el celular, ese mensaje aparece en la Bandeja de Omnibot y el bot se frena en esa conversación, para no pisarte. Después de un rato sin actividad vuelve a atender solo.
+• Lo que el bot responde también lo ves en la app del celular.
+Qué cambia en la app del celular
+| En la app | Qué pasa después de conectar |
+| -------------------------------------------- | --------------------------------------------------------------- |
+| Chats individuales | Siguen igual. Se ven en la app y en Omnibot. |
+| Grupos | Siguen funcionando en la app. El bot no los ve ni responde ahí. |
+| Listas de difusión | Quedan solo para leer; no se pueden crear nuevas. |
+| Mensajes temporales y de "ver una sola vez" | Se desactivan en los chats individuales. |
+| WhatsApp Web y otros dispositivos vinculados | Se desvinculan al conectar. Después los volvés a vincular. |
+| Catálogo, respuestas rápidas, etiquetas | Siguen igual en la app. |
+⚠️ Importante: abrí la app del celular seguido. Si pasan unas dos semanas sin que el teléfono se conecte, Meta desconecta el número del bot y hay que volver a conectarlo.
+---
+🟢 Paso 3: Verificá que quedó conectado
+La pestaña WhatsApp pasa a mostrar el cuadro Número conectado, con el número, el nombre con el que te ven los clientes y una etiqueta de estado.
+!Pestaña WhatsApp de un bot con número: cuadro Número conectado con el número +54 9 223 555-0100, el nombre visible, la etiqueta Funcionando y el mensaje Todo en orden
+• Funcionando y el mensaje Todo en orden: Meta confirma que el número está conectado y listo para atender.
+• Con avisos o Con problemas: aparece el cuadro Hay un punto para revisar (o Hay N puntos para revisar), con cada control afectado, y el botón Resolver en Diagnóstico.
+Para probarlo, mandá un WhatsApp a tu número desde otro teléfono. El mensaje tiene que aparecer en la Bandeja y el bot tiene que responder.
+---
+🩺 Paso 4: Si algo falla, usá Diagnóstico
+La pestaña Diagnóstico revisa la conexión punto por punto contra Meta. Cada control aparece como Bien, Revisar, Falla o No aplica y, cuando se puede arreglar desde Omnibot, trae su botón. Con Volver a verificar repetís la revisión:
+!Pestaña Diagnóstico de un bot con el estado de la conexión Funcionando y la lista de controles en Bien
+| Control | Qué significa si falla | Qué hacer |
+| ------------------------------ | -------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| Token válido | Venció o se revocó el permiso que diste en Facebook. | Tocá Reconectar (o Cambiar o reconectar número en la pestaña WhatsApp). |
+| Permisos de la app omnibot | El permiso no incluye mensajería y administración de WhatsApp. | Tocá Reconectar y aceptá todos los permisos. |
+| Número activo en Cloud API | El número no figura como conectado en la API de WhatsApp. | Seguí lo que indica el control en Meta. |
+| Número registrado | El número está en Meta pero no quedó activo en la API. | Tocá Registrar número e ingresá el PIN de 6 dígitos. |
+| Nombre y calidad | Meta marcó el número o el nombre visible para revisión. | Entrá al Administrador de WhatsApp de Meta y seguí lo que indica. |
+| Número pertenece al WABA | El Phone Number ID y el WABA ID no son del mismo negocio. | Revisalos en Carga manual (avanzado). |
+| App suscripta al WABA | Meta no le está avisando a Omnibot de los mensajes entrantes. | Tocá Re-suscribir. |
+| WABA habilitado | La cuenta de WhatsApp Business está en revisión o bloqueada. | Resolvelo en Meta Business. |
+| Webhook recibiendo | Todavía nunca entró un mensaje a este bot. | Mandá un WhatsApp al número y tocá Volver a verificar. |
+| Envío funcionando | El último mensaje que mandó el bot no se entregó. | Tocá Enviar prueba. |
+| Responde (IA) | No hay clave de Gemini, así que el bot no contesta solo. | Tocá Configurar Gemini. |
+Abajo del todo está el botón Enviar mensaje de prueba: manda un WhatsApp real a un número tuyo (con código de país) para confirmar que el envío funciona.
+---
+🏢 Después de conectar: lo que conviene hacer en Meta
+Con lo anterior el bot ya atiende. Estas tres cosas se hacen en Meta y te sacan los límites de una cuenta nueva:
+1. Verificá tu negocio. En business.facebook.com → Configuración → Centro de seguridad → Verificación del negocio. Meta pide documentación (constancia de CUIT, un servicio a nombre del comercio). Mientras no esté verificado, Meta limita cuántas conversaciones iniciadas por vos podés mandar por día. Responderle a quien te escribe no tiene ese límite.
+2. Cargá un medio de pago en Meta si vas a mandar avisos o campañas. Responder dentro de las 24 horas desde que el cliente te escribió es gratis para Meta. Los mensajes que iniciás vos (plantillas de avisos y de marketing) los cobra Meta, aparte de PaxaPOS, al medio de pago que cargues en el Administrador de WhatsApp → Configuración de pagos.
+3. Revisá el nombre visible. En el Administrador de WhatsApp → Números de teléfono, fijate que el nombre figure como Aprobado.
+¿Dónde veo mi WABA ID? En business.facebook.com → Configuración → Cuentas → Cuentas de WhatsApp: al elegir tu cuenta, el identificador aparece debajo del nombre. En Omnibot lo ves en la pestaña WhatsApp del bot, dentro de Carga manual (avanzado).
+---
+🛠️ Carga manual (solo casos especiales)
+Si ya tenés una WABA creada por otro medio, o estás usando el número de prueba que da Meta, podés cargar los datos a mano en Carga manual (avanzado), al pie de la pestaña WhatsApp:
+• WhatsApp Phone Number ID: Administrador de WhatsApp → Configuración de la API.
+• WhatsApp WABA ID: el identificador de la cuenta de WhatsApp Business.
+• WhatsApp Access Token: un token permanente de un usuario del sistema de tu portfolio comercial, con los permisos whatsapp_business_management y whatsapp_business_messaging.
+Después de guardar, entrá a Diagnóstico y, si aparecen, tocá Re-suscribir y Registrar número.
+⚠️ Importante: este camino es para quien ya conoce Meta for Developers. Si no es tu caso, usá Conectar con Facebook: hace lo mismo sin copiar nada.
+---
+🔄 Cambiar o liberar el número
+• Cambiar o reconectar número: repite la ventana de Facebook. Sirve para pasar el bot a otro número o para renovar el permiso.
+• Liberar número: desconecta el número del bot y de la API de WhatsApp. El bot deja de recibir y enviar mensajes hasta que conectes otro. Las conversaciones se conservan.
+• Si el número también está en la app del celular, se desconecta desde el teléfono: WhatsApp Business → Ajustes → Cuenta → Plataforma para empresas → Desconectar cuenta. El número sigue funcionando en la app como siempre.
+---
+⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
+| -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Toco Conectar con Facebook y no pasa nada. | El navegador bloqueó la ventana emergente. | Permití las ventanas emergentes para el sitio y reintentá. |
+| Meta dice que el número ya está registrado en WhatsApp. | El número está en el WhatsApp común, o la app WhatsApp Business está desactualizada. | Actualizá WhatsApp Business y seguí Conectar el número que ya usás en el celular. Si es WhatsApp común, pasalo antes a WhatsApp Business. |
+| No me llega el código de verificación. | El número no recibe SMS (por ejemplo, es un fijo) o hubo muchos intentos. | Elegí llamada en lugar de SMS. Si hiciste varios intentos, esperá unas horas. |
+| Dice "La conexión con Facebook todavía no está habilitada en la plataforma". | Falta la configuración general de Meta en esa instalación de Omnibot. | En bot.paxapos.com no debería pasar: escribinos por WhatsApp. |
+| El número figura conectado pero no entran mensajes a la Bandeja. | La cuenta (WABA) no quedó suscripta. | Pestaña Diagnóstico → Re-suscribir. |
+| Los mensajes entran pero el bot no responde. | La inteligencia artificial no está encendida, o llegaste al tope mensual. | Mirá Configuración → Facturación e IA. |
+| Meta rechazó el nombre visible. | El nombre no coincide con el del negocio o usa palabras genéricas. | Cambialo en el Administrador de WhatsApp por uno que coincida con tu marca y esperá la nueva revisión. |
+
+=== Omnibot Configurar el Bot ===
+
+Omnibot: configurar el bot
+¿Dónde está en el sistema?: Omnibot → Configuración → Bots → tu bot.
+¿Quién lo usa?: Dueño o administrador del comercio.
+🎯 ¿Para qué sirve esto?
+Para decirle al bot cómo tiene que atender y qué sabe de tu negocio. Un bot bien configurado responde como lo haría tu mejor empleado; uno sin configurar contesta generalidades.
+---
+🧭 La ficha del bot
+Cada bot tiene una ficha con seis pestañas. Arriba, mientras falte algo, el cuadro Puesta en marcha te marca qué pasos te faltan y te lleva a cada uno.
+!Ficha de un bot, pestaña Instrucciones: cuadro Puesta en marcha con 3 de 4 pasos y las pestañas Instrucciones, Conocimiento, Herramientas, Probar, WhatsApp y Diagnóstico
+| Pestaña | Qué se configura |
+| ----------------- | ------------------------------------------------------------ |
+| Instrucciones | Cómo se comporta: el tono, qué hace y qué no hace. |
+| Conocimiento | Qué sabe del negocio: horarios, dirección, menú, políticas. |
+| Herramientas | Qué puede consultar en otros sistemas. |
+| Probar | Un chat de prueba para ver cómo responde, sin usar WhatsApp. |
+| WhatsApp | Por qué número atiende. |
+| Diagnóstico | Qué revisar si algo no funciona. |
+---
+✍️ Paso 1: Escribí las instrucciones
+En la pestaña Instrucciones le explicás al bot, con tus palabras, quién es y cómo tiene que atender. Escribilo como si se lo explicaras a un empleado nuevo en su primer día.
+Un buen punto de partida:
+``
+Sos el asistente de La Parrilla de Juan, una parrilla familiar de Mar del Plata.
+Atendé con buena onda, tuteando, en mensajes cortos.
+Podés informar horarios, dirección, menú y precios, y tomar reservas.
+Si te piden algo que no sabés, o el cliente está enojado, pasale la conversación a una persona.
+Nunca inventes precios ni promociones.
+``
+💡 Consejo útil: decile también lo que no tiene que hacer. "Nunca confirmes un pedido sin repetirle al cliente el detalle y el total" evita más problemas que diez párrafos de buenas intenciones.
+En Opciones avanzadas está el modo Un agente externo. Con ese modo el bot no razona por su cuenta: le pasa cada mensaje al agente de PaxaPOS, que conoce tu menú, tus precios y tus reservas en tiempo real. Lo configura el soporte.
+---
+📚 Paso 2: Cargá el conocimiento
+En la pestaña Conocimiento cargás la información del local que el bot tiene que saber de memoria:
+• Horarios de atención y días que cerrás.
+• Dirección, cómo llegar y dónde estacionar.
+• Formas de pago que aceptás.
+• Zona y costo de envío.
+• Preguntas que te hacen siempre, con su respuesta.
+Cuanto más concreto, mejor. "Abrimos de martes a domingo de 12 a 15:30 y de 20 a 00:30" sirve; "abrimos todos los días" trae problemas el primer lunes.
+---
+🧰 Paso 3: Herramientas (opcional)
+Una herramienta le permite al bot consultar un sistema en el momento, por ejemplo el estado de un pedido. Es una función avanzada: en la mayoría de los comercios alcanza con las instrucciones y el conocimiento, o con el agente de PaxaPOS.
+---
+🧪 Paso 4: Probalo antes de salir a la cancha
+En la pestaña Probar tenés un chat para hablar con el bot sin que salga ningún WhatsApp. Hacele las preguntas que te hacen tus clientes:
+• "¿Hasta qué hora abren hoy?"
+• "¿Tienen opciones sin TACC?"
+• "Quiero reservar para 6 el sábado."
+• "Quiero hablar con una persona."
+Si una respuesta no te gusta, volvé a Instrucciones o a Conocimiento, corregí y probá de nuevo.
+---
+👥 Paso 5: Sumá a tu equipo
+Cuando el bot deriva una conversación, alguien de tu equipo la tiene que tomar desde la Bandeja.
+• Tu equipo entra a Omnibot igual que vos: desde la tarjeta Omnibot (WhatsApp) de PaxaPOS, con su usuario de siempre.
+• Dueños y administradores de PaxaPOS quedan como administradores de Omnibot. El resto queda como operador: ve la Bandeja, pero no la Configuración.
+• Si en PaxaPOS usás Centros de costo, cada operador ve las conversaciones de su área.
+En Configuración → Respuestas rápidas podés guardar textos de uso frecuente ("Ya te paso el link de pago", "En 20 minutos sale tu pedido") para responder con un clic.
+---
+⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
+| ----------------------------------------------------- | ------------------------------------------------------------ | --------------------------------------------------------------------------------------------- |
+| El bot inventa datos (precios, horarios). | Esa información no está en Conocimiento. | Cargala en Conocimiento y agregá en Instrucciones "si no lo sabés, derivá a una persona". |
+| El bot responde muy largo o muy formal. | Las instrucciones no dicen el tono. | Agregá "respondé en mensajes cortos, tuteando". |
+| En Probar funciona pero por WhatsApp no responde. | El número no está bien conectado, o la IA no está encendida. | Revisá la pestaña Diagnóstico y Configuración → Facturación e IA. |
+| El bot no deriva nunca a una persona. | No se lo indicaste. | Decile en Instrucciones en qué casos tiene que pasar la conversación. |
+| Un operador no ve una conversación. | Pertenece a otra área. | Revisá las áreas en Configuración → Equipo y áreas. |
+
+=== Omnibot Facturacion e IA ===
+
+Omnibot: facturación e inteligencia artificial
+¿Dónde está en el sistema?: Omnibot → Configuración → Facturación e IA.
+¿Quién lo usa?: Dueño o administrador del comercio.
+🎯 ¿Para qué sirve esto?
+Para saber si la inteligencia artificial de tu bot está encendida, cómo se cobra, dónde ves lo que llevás gastado y cómo se paga.
+---
+💵 Cómo se cobra Omnibot
+• Omnibot no tiene abono mensual.
+• Se cobra solo lo que el bot usa de inteligencia artificial: cada respuesta que piensa tiene un costo chico, y se suman a lo largo del mes.
+• Ese importe aparece en tu liquidación mensual de PaxaPOS, en el renglón Inteligencia artificial, junto con el resto de tus consumos.
+• La liquidación se paga con MercadoPago: te llega por mail un link de pago, igual que el resto del servicio.
+⚠️ Importante: los mensajes que vos iniciás por WhatsApp (avisos y campañas con plantillas) los cobra Meta por separado, al medio de pago que cargues en Meta. Está explicado en Conectar tu WhatsApp con Meta.
+---
+🚦 Qué te dice la pantalla
+Arriba de todo, la pantalla muestra en qué estado está la inteligencia artificial de tu comercio.
+IA apagada: hay que encenderla
+!Pantalla Facturación e IA con el cuadro Encendé la IA para que tu bot responda y el botón Encender la IA en PaxaPOS
+1. Hacé clic en Encender la IA en PaxaPOS. Se abre PaxaPOS en otra pestaña, en la pantalla Encendé Omnibot.
+2. Leé cómo se cobra y los términos y condiciones, tildá la aceptación y tocá Encender Omnibot.
+3. Volvé a la pestaña de Omnibot. La pantalla se actualiza sola; si no, tocá Ya la encendí, actualizar.
+IA encendida
+!Pantalla Facturación e IA con la etiqueta IA encendida y los botones Ver consumo y tope mensual y Ver liquidaciones y pagar
+Tu bot ya puede responder. Desde acá tenés dos accesos a PaxaPOS:
+• Ver consumo y tope mensual: abre tu Cuenta de facturación, con lo que llevás gastado en el mes.
+• Ver liquidaciones y pagar: abre el listado de liquidaciones, con el link de pago de MercadoPago de cada una.
+Tope mensual alcanzado
+Si le pusiste un tope mensual a la inteligencia artificial y lo alcanzaste, el bot deja de responder solo y las conversaciones quedan en la Bandeja para que las atienda una persona. El día 1 vuelve a encenderse solo. Para seguir antes, tocá Cambiar el tope.
+Clave propia
+Si tu comercio usa su propia clave de Gemini, PaxaPOS no te cobra el uso: lo paga tu cuenta de Google directamente.
+---
+🧯 Poné un tope al gasto (recomendado)
+Para que nunca te sorprenda una cifra a fin de mes:
+1. En PaxaPOS, hacé clic en tu nombre de usuario (arriba a la derecha) → Cuenta de facturación.
+2. En el cuadro de inteligencia artificial, cargá tu tope mensual en pesos.
+3. Elegí qué pasa al llegar: cortar la IA hasta el mes siguiente o solo avisarte.
+El paso a paso completo está en Consumos del mes y tope de inteligencia artificial.
+---
+💳 MercadoPago
+MercadoPago aparece en dos lugares distintos. Conviene no confundirlos:
+| Para qué | Dónde se hace |
+| ------------------------------------------ | ------------------------------------------------------------------------------------------------------------- |
+| Pagarle a PaxaPOS tu liquidación | Con el link de pago que llega por mail, o desde Ver liquidaciones y pagar. No hace falta configurar nada. |
+| Cobrarles a tus clientes con tu cuenta | En PaxaPOS → Cuenta de facturación → Conectar MercadoPago. Es tu cuenta, y la plata entra a vos. |
+---
+🔌 Apagar la IA
+En PaxaPOS → Configuración → Inteligencia artificial → Apagar. Desde ese momento no se factura más consumo. El bot deja de responder solo y todo lo que entra queda en la Bandeja para tu equipo.
+⚠️ Importante: ese interruptor es de todo el comercio. Si lo apagás, también se apagan las otras funciones de PaxaPOS que usan inteligencia artificial, como la lectura de facturas por foto.
+---
+⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
+| ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| Encendí la IA y la pantalla sigue diciendo que está apagada. | La pantalla todavía no volvió a consultar. | Tocá Ya la encendí, actualizar. |
+| Dice "No pudimos consultar a PaxaPOS". | Un corte momentáneo entre los dos sistemas. | Tocá Reintentar en un minuto. El bot sigue respondiendo mientras tanto. |
+| No me deja encender la IA. | Tu usuario no puede editar la configuración del comercio. | Pedile al dueño que lo haga, o que te dé el permiso de Configuración del sistema. |
+| El bot dejó de responder a mitad de mes. | Llegaste al tope mensual de inteligencia artificial. | Subí o quitá el tope en Cuenta de facturación, o esperá al día 1. |
+| No veo el botón de encender, solo Usar PaxaPOS y Usar tu propia clave de Gemini. | Entraste a Omnibot sin pasar por PaxaPOS y el comercio no quedó vinculado. | Entrá desde la tarjeta Omnibot (WhatsApp) de PaxaPOS. |
 
 === Biblioteca de Drivers ===
 
@@ -2394,11 +2724,13 @@ Te enseña a registrar cuando ponés dinero extra en la caja (ejemplo: más bill
 3. En la casilla Motivo o Concepto, explicá brevemente la causa (ejemplo: "Fondo para cambio inicial" o "Pago a repartidor").
 4. Tocá el botón Confirmar Movimiento.
 5. Resultado: El sistema actualizará el saldo esperado de la caja para que el arqueo cierre perfecto.
+💡 En el Salón (nuevo) el cajón se abre solo. Pasa al tocar Abrir caja y al confirmar un Retiro o un Ingreso: el cajón de dinero se abre después de que el movimiento queda guardado. Usa la impresora de cajón de tu perfil de impresión. En las demás pantallas el cajón no se abre solo.
 ---
 ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
 | El saldo de caja al cerrar muestra un faltante. | Se sacó dinero en efectivo sin registrar el Egreso. | Revisá el detalle de movimientos de la caja y cargá el Egreso correspondiente con su comprobante. |
+| En el Salón (nuevo), el cajón no se abre al hacer un retiro o un ingreso. | El perfil de impresión no tiene impresora de cajón, o la impresora no está conectada. | Elegí la impresora en Cajón de dinero de tu perfil de impresión. El movimiento queda guardado igual. |
 
 === 08 FAQ Cajero Diferencia Facturado vs Abiertas ===
 
@@ -2576,7 +2908,8 @@ PaxaPos no tiene un solo conector: tiene uno por trabajo, con las herramientas d
 | Administración | https://api.paxapos.com/mcp/admin | Datos del comercio, usuarios, roles y permisos, solo para consultar. |
 | Todo | https://api.paxapos.com/mcp | Lo de todos los días en un solo conector; busca y usa el resto de las herramientas cuando se lo pedís. |
 ¿Cuál elijo?
-• Si no sabés cuál, usá el de Todo (https://api.paxapos.com/mcp). Trae las herramientas de uso diario (ventas del día, mesas abiertas, caja, compras, gastos, proveedores, stock, menú, clientes y quién está trabajando) y, cuando le pedís algo que no está a mano, Claude lo busca, mira cómo se usa y lo ejecuta por su cuenta.
+• Si no sabés cuál, usá el de Todo (https://api.paxapos.com/mcp). Trae las herramientas de uso diario (ventas del día, mesas abiertas, caja, compras, gastos, proveedores, stock, menú, clientes y quién está trabajando) y, cuando le pedís algo que no está a mano, Claude lo busca en el resto de PaxaPos y lo usa: las consultas, directamente; los cambios, después de pedirte confirmación.
+• Pagos y cobros no están en Todo. Para pagar facturas de proveedor o registrar anticipos sumá Finanzas; para aprobar o sincronizar cobros con Mercado Pago o Payway, Caja; para generar el link de pago de una mesa, Salón.
 • Plan Free de Claude: admite un solo conector personalizado. Usá el de Todo.
 • Si vas a trabajar siempre en lo mismo, el del área hace que Claude responda más rápido y con menos vueltas. Por ejemplo: Salón para el mozo o el encargado de turno, Clientes para quien atiende reservas y pedidos online, Caja para quien cobra y cierra, Compras para quien pide mercadería y recibe, Finanzas para quien carga facturas y paga a proveedores.
 • Podés agregar varios. Cada uno es un conector aparte, y en cada chat activás los que necesites desde el menú +.
@@ -2586,6 +2919,7 @@ Si ya tenías conectores cargados
 Las direcciones de siempre (/mcp, /mcp/salon, /mcp/caja, /mcp/compras, /mcp/catalogo y /mcp/rrhh) siguen funcionando, pero ahora cada una trae las herramientas de su trabajo. Algunas se mudaron:
 • Si usabas Compras y pagos (/mcp/compras) para cargar facturas de proveedor, ver stock o pagar, sumá Finanzas (facturas y pagos) y Abastecimiento (stock y proveedores).
 • Si usabas Caja y ventas (/mcp/caja) para estadísticas, sumá Reportes; para pagos a proveedores, Finanzas.
+• Si usabas Todo (/mcp) para pagar facturas de proveedor, aprobar cobros o generar links de pago, sumá Finanzas (pagos a proveedores y anticipos), Caja (aprobar y sincronizar cobros) o Salón (link de pago de una mesa). Todo sigue con el resto.
 • Si usabas Salón para reservas, pedidos online o clientes, sumá Clientes.
 • Si usabas Salón para reabrir o corregir una mesa ya cobrada, sumá Caja.
 • Administración pasó a ser de consulta (datos del comercio, usuarios, roles y permisos). Los clientes están en Clientes, y los descuentos, cupones y sectores en Catálogo.
@@ -2613,13 +2947,13 @@ La primera vez se abre el navegador para iniciar sesión en PaxaPos. Cambiá com
 ---
 ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
-| ------------------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| ------------------------------------------------------------- | --------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | No puedo agregar un conector personalizado. | Tu plan de Claude no lo permite o alcanzaste el límite de conectores. | Revisá tu plan en Settings → Billing. |
 | Claude dice que la URL no es válida. | La dirección está mal escrita o no empieza con https://. | Copiá y pegá exactamente la URL del conector que elegiste (por ejemplo https://api.paxapos.com/mcp/compras`). |
 | El login de PaxaPos me da error. | Email o contraseña incorrectos. | Usá los mismos datos con los que entrás a PaxaPos. Si no los recordás, recuperá la contraseña desde PaxaPos. |
 | Claude no usa PaxaPos en el chat. | El conector no está conectado o está desactivado en esa conversación. | Verificá en Settings → Connectors que PaxaPos figure como conectado, y que esté activo en el menú + del chat. |
 | Claude no encuentra datos de mi comercio. | Tu usuario no tiene permisos sobre ese comercio o esa sección. | Pedile al administrador del comercio que revise tu rol en PaxaPos. |
-| Claude dice que la herramienta está en otro conector. | Estás usando el conector de otra área: PaxaPos le avisa en cuál está. | Agregá ese conector con la URL que te indica (ver Conectores por área), o usá el de Todo. |
+| Claude dice que la herramienta está en otro conector. | Estás usando el conector de otra área: PaxaPos le avisa en cuál está. | Agregá ese conector con la URL que te indica (ver Conectores por área), o usá el de Todo (salvo pagos y cobros, que no están ahí). |
 | Claude dice que no tiene una herramienta para lo que le pido. | Tu rol no incluye esa acción, o la herramienta no existe en PaxaPos. | Revisá tu rol con el administrador del comercio. Si es algo que PaxaPos no hace todavía, escribinos por soporte. |
 ---
 📞 ¿Necesitás ayuda?
@@ -2920,6 +3254,140 @@ El asistente no calcula el costo del envío. Si el pedido es a domicilio y todav
 | El pedido no trae link de pago. | No tenés cobros online configurados. | Configurá el cobro online en Configuración → Cobros. Mientras tanto, el cliente paga al retirar o al recibir. |
 | Pidió Factura A y salió a Consumidor Final. | El cliente ya estaba en tus Clientes por otra vía y su ficha no se pisa. | Cargale el CUIT y la condición de IVA en Clientes. |
 | No salió la factura. | No tenés factura electrónica activa, o el pago no fue online. | Revisá la configuración fiscal. Podés emitirla a mano desde el pedido. |
+---
+📞 ¿Necesitás ayuda?
+• 📱 Soporte Directo WhatsApp: +54 2254 62-9000
+
+=== 06 IA Cargar y Reorganizar el Menu ===
+
+IA: Cargar y reorganizar tu menú con un asistente
+¿Dónde está en el sistema?: En tu asistente de IA (Claude o ChatGPT), con el conector de PaxaPos agregado. Lo que se carga lo ves después en Productos → Menú y Categorías.
+¿Quién lo usa?: Propietario / Administrador del Comercio (o quien arma la carta)
+🎯 ¿Para qué sirve esto?
+Para cargar tu carta en PaxaPos sin escribir producto por producto. Le pasás el PDF, el Excel o una foto a tu asistente de IA y él arma las categorías y los productos con sus precios. También lo podés usar para reordenar un menú que ya tenés.
+Antes de guardar algo, te muestra cómo va a quedar y espera tu confirmación.
+---
+✅ Antes de empezar
+• Tené tu asistente conectado a PaxaPos. Si todavía no lo hiciste, seguí la guía de Claude o la de ChatGPT.
+• Usá el conector Catálogo (https://api.paxapos.com/mcp/catalogo): trae las herramientas para armar el menú. Si tu plan admite un solo conector, usá el de Todo: el asistente busca por su cuenta lo que necesita, pero da algunas vueltas más. Las direcciones de todos los conectores están en Conectores por área.
+• Tu usuario tiene que poder crear y modificar productos y categorías. Si el asistente te dice que no tiene permiso, pedile al dueño que revise tu rol en Permisos por Rol.
+• Tené la carta a mano: un PDF, un Excel o CSV, una foto, o el texto copiado.
+🔒 Tranquilo: el asistente trabaja con tu usuario de PaxaPos y solo puede hacer lo que tu rol permite.
+---
+📥 Cargar tu carta paso a paso
+1. Pedile que cargue la carta
+1. Abrí un chat nuevo y fijate que el conector de PaxaPos esté activo en esa conversación.
+2. Adjuntá tu carta (PDF, Excel, CSV o foto) o pegá el texto.
+3. Escribile lo que querés, con tus palabras. Por ejemplo: _"Quiero cargar mi carta en PaxaPos. Te adjunto el PDF."_
+Si tu asistente muestra los comandos del conector de PaxaPos (Claude lo hace), podés elegir cargar_menu. Si no, alcanza con escribirlo. Si tenés más de un comercio, el asistente te pregunta en cuál cargar.
+💡 Consejo útil: el asistente lee el archivo por su cuenta. Lo que no entiende (una foto borrosa, un precio ilegible) lo marca como duda: no lo inventa.
+2. Contestá sus preguntas
+Antes de proponerte nada, el asistente te pregunta lo que necesita para armar el menú bien:
+• Qué tipo de negocio tenés: restaurante, bar, cafetería, panadería, heladería, ferretería, almacén o kiosco. Con eso ordena las categorías como se acostumbra en tu rubro.
+• Cómo trabajan: si el mozo le pasa la comanda a alguien que la carga a mano, o comanda directo en el sistema; si imprimen las comandas en cocina; si quieren estadísticas por marca. Si la comanda se pasa a mano, arma un menú más corto y agrupa las variantes (por ejemplo, todas las gaseosas como "Gaseosa"). Si comandan en el sistema, deja un producto por marca o variante.
+• Si los precios de la carta ya incluyen el IVA, en qué moneda están y qué IVA usar.
+• Qué hacer con los productos "a consultar", que no tienen precio (más abajo).
+3. Revisá la vista previa
+Con tus respuestas, el asistente te muestra cómo quedaría el menú, sin guardar nada:
+• Un resumen: cuántas categorías son nuevas y cuántas ya existen, y cuántos productos hay.
+• El árbol de categorías, numerado, con cuántos productos tiene cada una. Por ejemplo: _VINOS > MALBEC (14)_.
+• Una tabla de productos con nombre, precio, IVA y categoría.
+• Avisos y dudas: nombres de categoría que tuvo que abreviar, categorías con demasiados productos (más de 15) o con muy pocos, productos que se parecen a otros que ya tenés y los productos "a consultar" que no se van a cargar.
+Si algo no te gusta, decíselo: _"Pasá las pastas a Principales"_, _"sacá la categoría Varios"_, _"las bebidas van al final"_. El asistente rearma la propuesta y te muestra la vista previa de nuevo.
+4. Confirmá
+Cuando esté bien, contestale que sí de forma clara, por ejemplo: _"Sí, confirmalo."_ Recién ahí se guarda.
+⚠️ Importante: si no confirmás, no se guarda nada. Y si cambiás algo después de ver la vista previa, el asistente te la vuelve a mostrar antes de guardar: lo que se carga es exactamente lo que viste.
+5. Leé el resumen
+Al terminar, el asistente te cuenta cuántas categorías y productos creó, cuáles ya existían, cuáles se omitieron y si hubo errores. También comprueba que todo quedó guardado. Si no pudo comprobarlo, te lo dice en vez de decir "listo".
+Si tu carta es larga, la carga se hace por tandas (hasta 120 productos cada una) y el asistente sigue hasta completarla.
+6. Mirá el resultado en PaxaPos
+Entrá a Productos → Menú y a Categorías para ver cómo quedó. Mirá Menú y Categorías si necesitás ajustar algo a mano.
+⏱️ Ojo: el menú puede tardar unos minutos en mostrar lo nuevo en el salón y en la carta online. Si no lo ves enseguida, esperá un rato y actualizá.
+---
+🔁 Si repetís la carga, no se duplica
+Podés volver a pedir la misma carga sin miedo:
+• Una categoría que ya existe en el mismo lugar se reutiliza. No importan las mayúsculas ni las tildes.
+• Un producto que ya está en el menú con el mismo nombre aparece como _"ya existía"_ y no se vuelve a crear.
+• Si un producto se parece mucho a otro que ya tenés (por ejemplo, se diferencian en una sola letra), el asistente no lo crea solo: te muestra los dos y te pregunta.
+• Si la carga se corta a la mitad (se cayó internet, cerraste el chat), pedile que la continúe: completa lo que falta sin repetir lo que ya cargó.
+💡 Consejo útil: si vas a repetir una carga justo después de hacerla, esperá unos minutos. El menú tarda en reflejar lo cargado y el asistente puede mostrarte avisos de más.
+---
+🧾 El IVA siempre se define
+• El asistente nunca deja un producto sin IVA. Si tu carta no lo dice, te pregunta qué IVA usar.
+• Podés decirle un IVA para todo (por ejemplo, 21 %) o uno distinto por producto o categoría.
+• Las alícuotas posibles son 0, 2,5, 5, 10,5, 21 y 27 %. Si elegís una que tu comercio no tiene cargada en PaxaPos, el asistente te avisa y te muestra las que sí.
+• Si falta el IVA en medio de la carga, frena y te pregunta. Lo que ya se cargó se conserva.
+---
+🚧 Lo que tenés que saber
+| Qué pasa | Cómo funciona | Qué hacer |
+| ------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Los productos "a consultar" (sin precio) se omiten. | Un producto sin precio no se puede cargar. El asistente te los lista como omitidos. | Cargalos a mano en Menú cuando tengan precio. |
+| Los nombres de categoría tienen un tope de 20 caracteres. | PaxaPos no acepta nombres más largos y no los corta solo. El asistente los abrevia y te lo avisa en la vista previa. Por ejemplo, _CABERNET SAUVIGNON_ queda _CABERNET SAUV._ | Revisá la abreviatura. Si no te gusta, pedile otra. Después la podés renombrar. |
+| La carga no incluye todo. | Arma categorías, productos, precios e IVA (y la descripción, si tu carta la trae). No carga variantes ni grupos de sabores, recetas ni fotos. Tampoco completa la abreviatura del ticket, salvo que se la pidas. | Completalos después desde Menú, Variantes y Recetas. |
+| Lee lo que ve. | Si la foto o el PDF no se leen bien, el asistente marca el producto como duda en vez de inventar el precio o el nombre. | Revisá las dudas, corregí lo que haga falta o mandá una foto más clara. |
+---
+🧹 Reorganizar tu menú
+No hace falta cargar una carta para usar al asistente: también ordena el menú que ya tenés. Pedíselo con tus palabras:
+• _"Mostrame mis categorías con cuántos productos tiene cada una."_
+• _"¿Tengo categorías repetidas o vacías?"_
+• _"¿Qué productos no tienen categoría o no tienen IVA?"_
+• _"Mové todos los productos de Postres a Dulces."_
+• _"Poné Vinos después de Cervezas."_
+• _"Renombrá Bebidas 2 como Gaseosas."_
+• _"Fusioná Bebidas 2 dentro de Bebidas."_
+• _"Eliminá la categoría Ofertas y pasá sus productos a Promos."_
+• _"Poneles IVA 21 % a todos los productos que no tienen IVA."_
+• _"Sacá estos productos del menú."_
+Qué pide confirmación
+Las operaciones que cambian muchas cosas a la vez te muestran antes qué harían y esperan tu confirmación.
+| Lo que le pedís | Cómo funciona |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| Ver el árbol de categorías, buscar productos sin categoría o sin IVA | Solo mira. No cambia nada. |
+| Crear, renombrar o reordenar categorías, o renombrar un producto | Lo hace directo. Si querés, pedile que antes te muestre qué haría. |
+| Mover una categoría con todo lo que tiene adentro, fusionar dos categorías, eliminar una categoría | Te muestra qué se mueve o se borra y cuántos productos afecta. Con tu confirmación, lo hace. |
+| Mover muchos productos a otra categoría (hasta 500 por vez), asignar IVA a muchos productos, quitar productos del menú, cambiar muchos precios (hasta 200 por vez), aplicar una carta completa | Te muestra el detalle y espera tu confirmación. |
+| Cambiar la impresora o el puesto de comanda de muchos productos | Te pide confirmación antes de hacerlo. |
+Algunas cosas para tener en cuenta:
+• Eliminar una categoría no la borra si todavía tiene productos o subcategorías. Vos elegís qué pasa con lo que tiene adentro: pasarlo a la categoría de arriba o a otra que le indiques.
+• Quitar productos del menú los saca del menú, pero el producto sigue existiendo en PaxaPos.
+• Estas acciones no tienen un botón de deshacer. Leé el detalle antes de confirmar.
+---
+🧑‍🍳 El asesor de menú
+Además de cargar, el asistente puede aconsejarte cómo armar y ordenar tu carta según tu tipo de negocio. Solo aconseja: no cambia nada hasta que vos elijas qué consejos aplicar, y cada cambio pide su propia confirmación.
+Cómo pedirlo: escribile algo como _"Asesorame con mi menú, tengo una pizzería"_, o elegí asesor_menu entre los comandos del conector. Podés pedirle que revise solo una parte (la estructura, las ventas y el margen, o los chequeos) y un período. Si no le decís nada, mira los últimos 90 días.
+Qué mira
+• Estructura y orden. Si el orden de tus categorías es el que se acostumbra en tu rubro y si tenés demasiados niveles. Tiene guías para restaurante (parrillas, pizzerías, bodegones), bar (cervecerías, pubs), cafetería, panadería (pastelerías, confiterías), heladería, ferretería (corralones, pinturerías) y almacén (kioscos, autoservicios, supermercados).
+• Chequeos de calidad. Productos repetidos o casi repetidos, categorías vacías, con muy pocos productos o con demasiados (más de 15), productos sin categoría o sin IVA, y nombres escritos de formas distintas.
+• Ventas y margen (en negocios gastronómicos). Ordena tus productos en cuatro grupos:
+| Grupo | Qué significa | Qué te sugiere |
+| ---------------------- | -------------------------------------- | --------------------------------------------------------- |
+| Estrella | Se vende mucho y deja buen margen. | Destacarlo y cuidarlo. |
+| Caballo de batalla | Se vende mucho, pero deja poco. | Revisar el costo o subir el precio de a poco. |
+| Rompecabezas | Deja buen margen, pero se pide poco. | Empujarlo: mejor nombre, descripción o lugar en la carta. |
+| Perro | Ni se vende mucho ni deja buen margen. | Simplificar o sacarlo de la carta. |
+• Ranking por importe (en panaderías, ferreterías y almacenes). Muestra cuáles son los pocos productos que hacen la mayor parte de la venta (los primeros, que suman hasta el 80 %), los siguientes (hasta el 95 %) y el resto, que conviene revisar.
+• Cómo se presenta la carta (en negocios gastronómicos). Dónde poner lo que querés destacar, cuántos productos por sección, cómo escribir los precios y las descripciones.
+⚠️ Para analizar ventas y margen hace falta que tengas datos. El asistente necesita las ventas del período y el costo de cada producto (por ejemplo, con sus Recetas cargadas). Si no hay costos, no arma los cuatro grupos y te lo dice: te da solo consejos de estructura y orden. Si hay muy pocas ventas (menos de 50 unidades) o menos de 5 productos con costo, te avisa que no alcanza para sacar conclusiones. Para leer las ventas, además del conector Catálogo activá el de Reportes, o usá el de Todo.
+💡 Consejo útil: si en tu comercio la comanda se pasa a mano y no se imprime en cocina, el asesor no arma los cuatro grupos (salvo que se lo pidas) y se queda en estructura y orden.
+El asesor te da hasta unos 10 consejos, ordenados por impacto. Cada uno dice qué cambiaría, por qué y qué dato lo justifica. Vos decidís: cuáles aceptar, cuáles editar y cuáles descartar. Son recomendaciones generales de cada rubro: si no encajan con tu negocio, manda tu criterio.
+---
+🧾 Qué queda registrado
+Todo lo que el asistente cambia en tu menú queda registrado: quién lo pidió, cuándo, qué hizo y qué resultado tuvo. Se guarda durante 90 días.
+Si sos dueño o administrador del comercio, podés pedirle al asistente que te muestre los últimos cambios hechos por IA, por ejemplo: _"Mostrame qué cambios se hicieron con IA en mi comercio esta semana."_ Sirve para revisar una carga. Las vistas previas también aparecen en el registro, aunque no hayan cambiado nada.
+---
+⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
+| ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
+| ---------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| El asistente dice que no puede hacerlo o que no tiene la herramienta. | Tu rol no puede modificar productos, o estás en un conector que no trae las herramientas del menú. | Revisá tu rol en Permisos por Rol y usá el conector Catálogo o el de Todo. |
+| No me aparece el comando cargar_menu. | El conector no está activo en ese chat, o tu asistente no muestra los comandos. | Activá el conector de PaxaPos en el chat y escribile lo que querés con tus palabras. |
+| No pudo leer mi PDF o mi foto. | La imagen está borrosa, el PDF está protegido o es muy pesado. | Mandá una foto más clara, un Excel, o copiá y pegá el texto de la carta. |
+| Me pide el IVA. | Tu carta no lo trae y PaxaPos no lo da por sentado. | Decile qué IVA corresponde. Mirá El IVA siempre se define. |
+| Me muestra la vista previa de nuevo antes de guardar. | Cambiaste algo después de verla. Lo que se guarda tiene que ser lo que confirmaste. | Revisala y volvé a confirmar. |
+| Un producto figura como omitido. | No tiene precio ("a consultar") o se parece mucho a otro que ya tenés. | Si no tiene precio, cargalo a mano. Si es parecido a otro, decile si querés crearlo igual. |
+| La carga quedó a medias. | Se cortó la conexión o la carta es muy larga. | Pedile que la continúe. Completa lo que falta sin duplicar. |
+| Cargué la carta, pero no veo los productos en el salón o en la carta online. | El menú tarda unos minutos en actualizarse. | Esperá unos minutos y actualizá. Si siguen sin aparecer, pedile que revise qué productos quedaron sin categoría o sin IVA. |
+| El asistente no encuentra un producto que sí tengo. | Puede estar marcado sin stock o estar en una categoría privada: esos no los ve al revisar el menú. | Avisale cuál es y revisalo en Menú. |
+| Se cargó algo que no quería. | Confirmaste una propuesta que no estaba bien. | Pedile que lo corrija (mover, renombrar o quitar del menú) o ajustalo en Menú y Categorías. |
 ---
 📞 ¿Necesitás ayuda?
 • 📱 Soporte Directo WhatsApp: +54 2254 62-9000
@@ -3957,6 +4425,7 @@ Acá agregás productos, les ponés precio y elegís por qué impresora sale cad
 🧭 Primeros pasos para armar tu menú:
 1. Creá las Categorías y las Variantes. No importa el orden.
 2. Cargá los productos en el menú (esta guía).
+💡 Atajo con IA: si ya tenés tu carta en PDF, Excel o foto, un asistente de IA (Claude o ChatGPT) puede cargarla por vos y también reordenar tu menú. Mirá Cargar y reorganizar tu menú con un asistente.
 ---
 🔑 Antes de empezar
 • Tener creadas las Categorías.
@@ -4120,6 +4589,7 @@ Así los mozos encuentran rápido cada producto, y tus clientes ven el menú onl
 🧭 Primeros pasos para armar tu menú:
 1. Creá las categorías (esta guía) y las Variantes. No importa el orden.
 2. Cargá los productos en el Menú.
+💡 Atajo con IA: si ya tenés tu carta en PDF, Excel o foto, un asistente de IA (Claude o ChatGPT) puede cargarla por vos y también reordenar tu menú. Mirá Cargar y reorganizar tu menú con un asistente.
 ---
 🔑 Antes de empezar
 • Tu usuario tiene que tener el permiso de Categorías de Productos en Permisos por Rol.
@@ -5325,6 +5795,7 @@ De izquierda a derecha:
 Stock de Mercaderías
 ¿Dónde está en el sistema?: Menú principal → Stock → Inventario → Stock Mercaderías
 ¿Quién lo usa?: Depósito y encargados de compras
+¿Tenés Inventario nuevo prendido? Esta pantalla es la de siempre. Para la nueva, mirá Stock nuevo.
 🎯 ¿Para qué sirve esto?
 Acá ves cuánto te queda de cada cosa que le comprás a un proveedor. Por ejemplo: cuántos kilos de Harina 0000 hay en el depósito.
 También cargás qué mercaderías querés controlar, el mínimo que no querés perforar y los conteos del depósito.
@@ -5536,6 +6007,7 @@ Hacelo cuando contás las preparaciones a mano y el número no coincide con el s
 Movimientos de Stock
 ¿Dónde está en el sistema?: Menú principal → Stock → Movimientos → Movimientos
 ¿Quién lo usa?: Depósito, encargados y administradores
+¿Tenés Inventario nuevo prendido? Esta pantalla es la de siempre. Para la nueva, mirá Stock nuevo.
 🎯 ¿Para qué sirve esto?
 Es la lista de todo lo que entró y salió del stock: compras recibidas, ventas, roturas y conteos.
 Te sirve para entender por qué el stock de algo subió o bajó.
@@ -5600,6 +6072,272 @@ En el recuadro de búsqueda tenés:
 | Recibí una compra y no aparece el movimiento | La mercadería no tenía el stock controlado cuando la recibiste. | Stockeala en Stock de Mercaderías. Las próximas compras van a sumar solas. |
 | Vendí un producto y no bajó el stock | El producto no tiene el stock controlado, ni una receta con ingredientes controlados. | Stockealo en Stock de Subproductos o revisá su receta. |
 | No encuentro un movimiento | La búsqueda tiene un nombre distinto. | Escribí menos letras. Por ejemplo: Harin en vez de Harina 0000 x 25 kg. |
+
+=== Stock Nuevo ===
+
+Stock nuevo
+¿Dónde está en el sistema?: Menú principal → Stock (cuando tenés prendido Inventario nuevo)
+¿Quién lo usa?: Dueños, encargados y depósito
+🎯 ¿Para qué sirve esto?
+Es el stock rehecho para que lo uses desde el celular o desde la compu. En una sola pantalla ves cuánto tenés de cada mercadería, la contás, anotás lo que entró y salió, registrás mermas y producciones, y mirás qué te conviene comprar.
+Este artículo es para vos si tenés Inventario nuevo prendido. Si tu pantalla de stock es la de siempre, mirá Stock de Mercaderías.
+---
+🔑 Antes de empezar
+• Tu usuario tiene que tener los permisos de stock que necesites. Están explicados al final, en Quién puede hacer qué.
+• Las mercaderías tienen que estar cargadas. Mirá Mercaderías.
+• Para pedir mercadería desde Qué comprar, tiene que estar prendido el módulo de Compras.
+---
+🔛 Cómo se prende
+Es una opción por comercio. Viene apagada.
+1. Entrá a Configuración.
+2. Buscá el grupo Compras y stock.
+3. Prendé Inventario nuevo y guardá.
+Desde ese momento, el botón Stock del menú te lleva a la pantalla nueva.
+La pantalla de stock de siempre sigue disponible. Para volver a ella, tocá Más y después Ir a la pantalla de siempre.
+---
+📋 Paso 1: Mirá el listado de Stock
+!Listado de Stock en la compu: tres números arriba, buscador, filtros, total Vale y mercaderías con colores de estado
+En la compu, la barra de navegación está a la izquierda. En el celular está abajo, con los mismos botones: Stock, Contar, Movimientos, Recetas y Más.
+!Listado de Stock en el celular, con los tres números, el buscador, los filtros y las mercaderías agrupadas por rubro
+Los tres números de arriba
+Son las mercaderías que controlás, las que están bajo el mínimo y las que están sin stock.
+Además de informar, sirven de filtro: tocá uno y la lista muestra solo esas mercaderías. Tocá de nuevo para volver a ver todo.
+El buscador
+Escribí parte del nombre o el código de barras. Si tenés un lector de códigos USB o Bluetooth, apuntalo y listo: se comporta como un teclado.
+En algunos celulares aparece además un botón de cámara para escanear. Solo se muestra donde el navegador lo permite. Si no lo ves, usá el buscador.
+Los filtros
+• Depósitos: mirá solo lo que hay en un depósito.
+• Rubros: mirá solo un rubro, por ejemplo Vinos.
+• Proveedores: mirá solo lo que le comprás a un proveedor.
+Los filtros se pueden combinar con el buscador y con los tres números.
+Los colores de estado
+Cada mercadería tiene un color y, al lado, el texto que lo explica:
+| Color | Estado | Qué significa |
+|---|---|---|
+| Verde | Bien | Tenés más que el mínimo que cargaste. |
+| Amarillo | Bajo el mínimo | Te queda menos que el mínimo. Conviene comprar. |
+| Rojo | Sin stock | No te queda nada (o está en negativo). |
+| Gris | Sin mínimo cargado | Todavía no le pusiste un aviso. Mirá el Paso 4. |
+El total "Vale"
+Arriba de la lista ves Vale $ con un total. Es lo que valen las mercaderías que estás viendo, con el costo que tengan cargado. Si filtrás por un depósito, el total cambia.
+Cada renglón también muestra cuánto vale esa mercadería.
+---
+✏️ Paso 2: Contá una mercadería
+Usá esto cuando querés corregir lo que hay de una sola cosa.
+!Hoja de una mercadería con los botones Contar, Entró/Salió, Merma y Avisarme
+1. Tocá la mercadería en el listado. Se abre su hoja (en la compu es un panel a la derecha).
+2. Tocá Contar.
+3. Escribí cuánto hay. Si la mercadería se cuenta en cajas y sueltas, ves dos casilleros y el sistema hace la cuenta.
+4. Tocá Guardar conteo.
+!Hoja para contar con casilleros de Cajas y Botellas sueltas y teclado numérico
+Se guarda en el momento y la fila se actualiza sin recargar la pantalla. Te avisa algo como "Listo: quedó en 19 botellas".
+Si te equivocaste, contá de nuevo. Un conteo no se deshace: se corrige con otro conteo.
+Sumar una mercadería que todavía no controlás
+1. En el listado, tocá Sumar al stock.
+2. Buscá la mercadería en el catálogo.
+3. Elegí el depósito.
+4. Escribí su primer conteo.
+---
+🧮 Paso 3: Contá todo
+Usá Contar todo cuando hacés el inventario completo del local o de un depósito.
+1. Tocá Contar todo (o Contar en la barra de navegación).
+2. Si querés, filtrá por depósito o rubro, así contás por tandas.
+3. Tocá cada mercadería y escribí lo que contaste. En el celular, Siguiente guarda y te abre la próxima.
+4. Cuando termines, tocá Revisar y confirmar.
+!Lista de Contar todo en el celular, con las mercaderías sin contar y el botón Revisar y confirmar
+En la compu, Contar todo es una planilla: escribís la cantidad en la misma fila.
+!Planilla de Contar todo en la compu, con columnas Esperado, Cajas, Sueltas y Contado
+• Enter baja a la fila de abajo.
+• Las flechas suben y bajan.
+• La tecla / te lleva al buscador.
+Lo contado se guarda en tu equipo
+Mientras contás, lo que anotaste se guarda en el equipo. El stock no cambia hasta que confirmás.
+• Si se corta internet con la pantalla ya abierta, podés seguir contando.
+• Si cerrás o recargás la pantalla, al volver te dice "Retomaste un conteo sin terminar" y seguís donde dejaste.
+• Para confirmar necesitás conexión.
+• La pantalla tiene que estar abierta antes de que se corte internet. Si la abrís ya sin conexión, no carga.
+Revisá antes de confirmar
+Antes de tocar nada ves un resumen:
+• cuántas mercaderías contaste,
+• cuántas tienen faltante,
+• cuántas tienen sobrante,
+• y cuántas quedaron sin contar.
+!Resumen Revisar conteo con contadas, con faltante, con sobrante y el aviso de mercaderías sin contar
+En esta captura aparece el aviso Sin conexión porque la prueba se hizo cortando internet a propósito. En tu pantalla solo lo vas a ver si te quedás sin conexión.
+Mirá bien los faltantes y sobrantes. Si algo no te cierra, tocá Seguir contando.
+Lo que no contaste no se toca. Si contaste solo el depósito de bebidas, el resto del stock queda como estaba.
+Confirmá
+1. Tocá Confirmar ajuste.
+2. El sistema te pregunta si estás seguro. Desde acá no se puede deshacer, así que revisá bien.
+3. Tocá Confirmar ajuste otra vez.
+!Pantalla que dice Stock ajustado con la cantidad de mercaderías y el botón Volver al stock
+Si querés arrancar de cero, tocá Empezar de nuevo. Se pierde lo contado hasta ese momento.
+---
+🔔 Paso 4: Avisarme cuando baje de…
+Es el mínimo: la cantidad por debajo de la cual querés enterarte.
+1. Tocá la mercadería.
+2. Tocá Avisarme.
+3. Escribí la cantidad. Por ejemplo, 12.
+4. Guardá.
+!Casillero Avisarme cuando baje de con el número 12
+Desde ese momento, si queda menos de ese número, la mercadería se pone en amarillo con el cartel Bajo el mínimo. Si lo dejás vacío, no hay aviso y la mercadería queda en gris, Sin mínimo cargado.
+El mínimo también lo usa la pantalla Qué comprar.
+---
+🔄 Paso 5: Entró / Salió, Merma y Hice
+Los tres están en la hoja de cada mercadería. Después de guardar, la fila y los números de arriba se actualizan solos.
+Entró / Salió
+Usalo para sumar o restar a mano algo que no pasó por una compra ni por una venta. Por ejemplo: una devolución, un regalo del proveedor o un error de carga.
+1. Tocá la mercadería y después Entró / Salió.
+2. Elegí Entró o Salió.
+3. Elegí el motivo, si querés (Vencido, Roto, Consumo interno, Regalo, Error de carga, Otro).
+4. Escribí la cantidad. Podés agregar una nota.
+5. Mirá el cartel Va a quedar en… y tocá Guardar.
+!Pantalla Entró o Salió con los botones Entró y Salió, los motivos y la cantidad
+Esto no toca los insumos de las recetas. Solo suma o resta esa mercadería.
+Merma
+Una merma es lo que perdés: se venció, se rompió, se usó en la casa.
+1. Tocá la mercadería y después Merma.
+2. Elegí el motivo.
+3. Escribí la cantidad (y una nota, si querés).
+4. Tocá Guardar merma.
+!Pantalla de Merma con los motivos Vencido, Roto, Consumo interno, Regalo y Otro, y la cantidad
+Hice… (producción de un elaborado)
+Lo ves solo en los elaborados que tienen receta (mirá Subproductos / Elaborados y Recetas). Sirve para anotar lo que cocinaste o preparaste.
+1. Tocá el elaborado y después Hice….
+2. Escribí cuántas hiciste.
+3. Mirá la lista Se descuenta: te muestra antes de guardar qué insumos se van a descontar y cuánto.
+4. Si está bien, tocá Guardar producción.
+!Pantalla de producción con la cantidad hecha y la lista de insumos que se descuentan
+El elaborado suma lo que hiciste y los insumos restan lo que usaste.
+---
+🧾 Paso 6: Movimientos y Deshacer
+Movimientos es la lista de todo lo que le pasó al stock: ventas, compras, conteos, mermas, producciones y lo que anotaste a mano. Te sirve para entender por qué algo subió o bajó.
+!Pantalla Movimientos en la compu con filtros, buscador y botones Deshacer
+Cada renglón dice qué pasó, de qué mercadería, en qué depósito y cuánto. Lo más nuevo aparece primero. Se cargan de a 30: tocá Mostrar más para ver los siguientes.
+Filtros
+• Buscador: por nombre de mercadería.
+• Tipo: Todos, Ventas, Compras, Conteos, Mermas, Producción y A mano.
+• Período: Hoy, 7 días, 30 días o Todo.
+• Depósito.
+Desde la hoja de una mercadería, Ver todos abre Movimientos ya filtrado por esa mercadería.
+El botón Descargar Excel (todos) baja todos los movimientos. No respeta los filtros de esta pantalla.
+Deshacer
+Si algo se anotó mal, podés deshacerlo. No se borra nada: el sistema hace el movimiento contrario y deja el original marcado como Deshecho.
+1. Buscá el movimiento.
+2. Tocá Deshacer.
+3. Leé lo que va a pasar. Por ejemplo: "el stock de Ajo pelado sube 0,5 kilos".
+4. Tocá Deshacer para confirmar.
+!Cartel que pregunta ¿Deshacer este movimiento? y explica cuánto va a cambiar el stock
+Se pueden deshacer: las Entró / Salió, las mermas y las producciones (al deshacer una producción, los insumos también vuelven).
+No se pueden deshacer desde acá:
+| Movimiento | Cómo se corrige |
+|---|---|
+| Una venta | Anulá el ítem en la mesa o el pedido. |
+| Una compra | Corregí o anulá la recepción de la orden de compra. |
+| Un conteo | Contá de nuevo. |
+| Algo que ya se deshizo | No hace falta: ya está corregido. |
+| Algo anterior a un conteo posterior de esa mercadería | El conteo nuevo ya fijó cuánto hay. |
+Si un movimiento no tiene el botón Deshacer, es por una de estas razones.
+---
+🏬 Paso 7: Depósitos
+Un depósito es un lugar donde guardás mercadería: la cámara de frío, el depósito seco, el bar.
+Entrá desde Más → Depósitos.
+!Pantalla Depósitos con la cantidad de mercaderías de cada uno y el botón Nuevo depósito
+Ves cuántas mercaderías tiene cada depósito y cuántas están sin depósito. Si tocás un depósito, se abre el listado de Stock filtrado por ese depósito.
+Crear un depósito
+1. Tocá Nuevo depósito.
+2. Escribí el nombre. Por ejemplo: Cámara de frío.
+3. Tocá Crear.
+Cambiar el nombre o borrar
+1. Tocá los tres puntitos del depósito.
+2. Elegí Cambiar el nombre o Borrar.
+Solo se puede borrar un depósito vacío. Si todavía tiene mercaderías, el sistema te avisa cuántas son. Pasalas a otro depósito y probá de nuevo.
+Cambiar una mercadería de depósito
+1. Tocá la mercadería.
+2. Tocá Más opciones → Cambiar de depósito.
+3. Elegí el depósito nuevo y tocá Guardar.
+!Hoja de una mercadería con el menú Más opciones, que tiene Cambiar de depósito y Dejar de controlar
+La fila cambia al instante. Si esa mercadería (o el mismo producto con otra presentación) ya está en el depósito de destino, el sistema te avisa y no los junta. En ese caso, contala en el depósito de destino o dejá de controlar una de las dos.
+Algo para saber sobre el historial. Después de cambiar una mercadería de depósito, su historial muestra lo que pasó desde su último conteo. Lo anterior no se pierde: lo ves en Movimientos, sin filtrar por esa mercadería.
+Dejar de controlar
+Sirve para sacar del stock algo que ya no querés controlar.
+1. Tocá la mercadería.
+2. Tocá Más opciones → Dejar de controlar.
+3. Confirmá.
+!Cartel que pregunta ¿Dejar de controlar? y aclara que los movimientos quedan guardados
+La mercadería sale del listado, pero sus movimientos quedan guardados. Si la necesitás de nuevo, la volvés a sumar con Sumar al stock.
+---
+🛒 Paso 8: Qué comprar
+Te dice qué conviene pedir según lo que vendiste y lo que tenés. Entrá desde el botón Qué comprar del listado o desde Más → Sugerencias de compra.
+!Pantalla Qué comprar con mercaderías elegidas y el botón Pedir 2 mercaderías
+• Ves una sugerencia por mercadería. Si la mercadería está en varios depósitos, se suma todo lo que tenés y se muestra el detalle por depósito.
+• Se ordenan por apuro: Urgente, Pronto, Más adelante y Sin apuro.
+• Se agrupan por proveedor.
+Cambiar cómo se calcula
+Tocá Cambiar cómo se calcula para ajustar:
+• cuántos días hacia atrás mirar las ventas,
+• para cuántos días querés tener stock,
+• el margen de seguridad.
+Tus elecciones quedan guardadas en ese equipo. Actualizar vuelve a calcular.
+Hacer el pedido
+1. Marcá las mercaderías que querés pedir. Podés usar Elegir todas o Ninguna.
+2. Ajustá la cantidad si hace falta. Se pide en la unidad de compra.
+3. Tocá Pedir.
+4. Confirmá.
+El sistema crea solicitudes de compra pendientes. No le manda nada al proveedor. La orden de compra la armás después desde Compras, en Crear Orden de Compra. Desde el aviso de listo tocá Ver las solicitudes para encontrarlas.
+Con ayuda de la IA (opcional)
+El botón Pedirle un análisis a la IA suma una segunda opinión. Puede tardar hasta un minuto.
+Nunca arranca sola. Si no la usás, las sugerencias salen del cálculo propio del sistema.
+---
+📥 Paso 9: Descargá el listado
+1. En el listado de Stock, aplicá los filtros que quieras. Por ejemplo, un depósito.
+2. Tocá Descargar.
+3. Se baja un archivo CSV con lo que estás viendo.
+Se abre bien en Excel en español.
+---
+🔐 Quién puede hacer qué
+Los permisos se asignan por rol en Permisos por Rol. Si una acción no te funciona, probablemente falte el permiso.
+| Qué querés hacer | Permiso que necesitás |
+|---|---|
+| Ver el listado, Movimientos, Depósitos, Qué comprar y descargar el listado | Permiso de ver en stock |
+| Contar, Contar todo, Sumar al stock, cambiar el aviso, Deshacer, manejar depósitos, cambiar de depósito y Dejar de controlar | Permiso de ajustar en stock |
+| Entró / Salió | Permiso de movimientos en stock |
+| Merma | Permiso de mermas en stock |
+| Hice… (producción) | Permiso de producción en stock |
+| Pedir desde Qué comprar | Permisos de compras (pedir mercadería o crear/editar órdenes de compra), con el módulo de Compras prendido |
+---
+📱 En el celular y en la compu
+| | Celular | Compu |
+|---|---|---|
+| Navegación | Barra abajo | Barra a la izquierda |
+| Detalle de una mercadería | Hoja que sube desde abajo | Panel a la derecha |
+| Contar todo | Lista con teclado numérico | Planilla: Enter baja, flechas suben y bajan |
+| Buscador | Tocar el casillero | Tecla / |
+| Moverse por el listado | Deslizar | Flechas ↑ ↓ (con Enter se abre Contar) |
+Tema claro u oscuro
+La pantalla usa el tema que elegiste en el salón. Podés cambiarlo en Más, en Tema: Sistema, Claro u Oscuro.
+!Listado de Stock en el celular con el tema oscuro
+El menú Más
+!Pantalla Más con Depósitos, Sugerencias de compra, el selector de tema y el enlace a la pantalla de siempre
+Ahí están Depósitos, Sugerencias de compra, el Tema, el enlace Ir a la pantalla de siempre e Inicio.
+---
+🤖 App Inventario para Android
+Estamos publicando la app Inventario para Android. Está en revisión de Google Play. Cuando esté disponible, la vas a poder instalar en el celular y usar las mismas pantallas.
+Mientras tanto, usá el stock desde el navegador del celular.
+---
+⚠️ Resolución de Inconvenientes
+| Problema | Causa más frecuente | Solución recomendada |
+|---|---|---|
+| El menú Stock me lleva a la pantalla de siempre | Inventario nuevo está apagado. | Prendelo en Configuración → Compras y stock. |
+| No veo el botón de cámara | El navegador de tu celular no permite escanear. | Escribí el nombre o el código en el buscador, o usá un lector USB o Bluetooth. |
+| Una mercadería no aparece en el listado | No tiene el stock controlado, o tiene un filtro puesto. | Sacá los filtros. Si no está, usá Sumar al stock. |
+| Un elaborado no tiene el botón Hice… | No tiene receta. | Cargale la receta en Recetas. |
+| No puedo confirmar el conteo | Estás sin conexión. | Esperá a tener internet. Lo contado queda guardado en el equipo. |
+| No puedo borrar un depósito | Todavía tiene mercaderías. | Pasalas a otro depósito y probá de nuevo. |
+| No aparece Deshacer en un movimiento | Es una venta, una compra o un conteo, o ya se deshizo. | Mirá la tabla del Paso 6. |
+| No puedo tocar Pedir | No hay mercaderías elegidas. | Marcá al menos una. |
+| Pedir me da error de permiso | Tu rol no tiene permisos de compras, o el módulo de Compras está apagado. | Pedile al dueño que revise tu rol y que Compras esté prendido. |
+| Una acción no me funciona | Tu rol no tiene el permiso. | Mirá Quién puede hacer qué y pedile al dueño que revise tu rol. |
 
 === Arqueos de Caja ===
 
@@ -6587,7 +7325,7 @@ Acá lo cargás en PaxaPOS. Sin un punto de venta cargado, no podés facturar.
 🔑 Antes de empezar
 • Tener clave fiscal nivel 3 en ARCA.
 • Tu usuario tiene que tener el permiso de Facturación AFIP en Permisos por Rol.
-• Crear el punto de venta en ARCA primero. Seguí la guía ARCA y Facturación Electrónica.
+• Crear el punto de venta en ARCA primero. Seguí la guía Trámite en ARCA.
 • Al terminar en ARCA te dan un PDF con el alta del punto de venta. Guardalo: tiene los datos que vas a cargar.
 ---
 📍 Paso 1: Entrá a la pantalla
@@ -6641,7 +7379,7 @@ No existe un botón para borrar un punto de venta. Para dejar de usarlo, destild
 Para facturar, tu comercio tiene que estar relacionado con PaxaPOS en ARCA. La pantalla lo controla por vos:
 • Todo bien: debajo de Número de Punto de Venta aparece la lista PDV disponibles en ARCA con tu número.
 • Falta algo: arriba aparece el aviso rojo Relación fiscal, con el texto No hay Puntos de Venta disponibles para el CUIT y tu número de CUIT.
-Si ves el aviso, revisá que hayas hecho los tres pasos del trámite en ARCA. Están en ARCA y Facturación Electrónica. Después avisá a soporte para que confirmemos la relación:
+Si ves el aviso, revisá que hayas hecho los tres pasos del trámite en ARCA. Están en Trámite en ARCA. Después avisá a soporte para que confirmemos la relación:
 • WhatsApp: +54 2254 62-9000
 Mandanos el CUIT del comercio y el número de punto de venta.
 ---

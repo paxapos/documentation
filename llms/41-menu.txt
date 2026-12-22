@@ -9,6 +9,7 @@ Acá agregás productos, les ponés precio y elegís por qué impresora sale cad
 🧭 Primeros pasos para armar tu menú:
 1. Creá las Categorías y las Variantes. No importa el orden.
 2. Cargá los productos en el menú (esta guía).
+💡 Atajo con IA: si ya tenés tu carta en PDF, Excel o foto, un asistente de IA (Claude o ChatGPT) puede cargarla por vos y también reordenar tu menú. Mirá Cargar y reorganizar tu menú con un asistente.
 ---
 🔑 Antes de empezar
 • Tener creadas las Categorías.

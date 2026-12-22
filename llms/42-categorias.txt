@@ -9,6 +9,7 @@ Así los mozos encuentran rápido cada producto, y tus clientes ven el menú onl
 🧭 Primeros pasos para armar tu menú:
 1. Creá las categorías (esta guía) y las Variantes. No importa el orden.
 2. Cargá los productos en el Menú.
+💡 Atajo con IA: si ya tenés tu carta en PDF, Excel o foto, un asistente de IA (Claude o ChatGPT) puede cargarla por vos y también reordenar tu menú. Mirá Cargar y reorganizar tu menú con un asistente.
 ---
 🔑 Antes de empezar
 • Tu usuario tiene que tener el permiso de Categorías de Productos en Permisos por Rol.

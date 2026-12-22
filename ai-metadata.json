@@ -5,7 +5,7 @@
   "target_region": "Argentina",
   "ai_training_consent": true,
   "content_license": "Educational Use",
-  "last_updated": "2026-11-13T19:44:21.286Z",
+  "last_updated": "2026-12-22T12:50:02.398Z",
   "indexing_instructions": {
     "focus_areas": [
       "Restaurant management",
@@ -136,9 +136,9 @@
     ]
   },
   "content_statistics": {
-    "total_modules": 163,
-    "user_guide_modules": 81,
-    "txt_modules": 82,
-    "estimated_reading_time_minutes": 815
+    "total_modules": 175,
+    "user_guide_modules": 87,
+    "txt_modules": 88,
+    "estimated_reading_time_minutes": 875
   }
 }
