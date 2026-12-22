@@ -47,15 +47,15 @@ Cada mesa pertenece a un mozo. Hay que hacer dos cosas: **crear el mozo** y darl
 
 <div id="paso-a-crear-el-mozo"></div>
 
-Los mozos se cargan en **Ventas** → **Mozos**. Ahí elegís su alias, su punto de venta, su impresora y quién lo puede usar.
+Los mozos se cargan en **Configuración** → **Tablas del Sistema** → **Mozos**. Ahí elegís su alias, su punto de venta, su impresora y quién lo puede usar.
 
 > 🔗 Guía completa, paso a paso y con fotos: [Cómo Cargar los Mozos](/user-guide/mozos)
 
-### Paso C: Crear el usuario con PIN
+### Paso B: Crear el usuario con PIN
 
 <div id="paso-c-crear-el-usuario-con-pin"></div>
 
-Para que el mozo entre al sistema con un código numérico, creale un **usuario con PIN** en **Configuración** → **Usuarios y acceso** → **Usuarios con PIN**.
+Para que el mozo entre al sistema con un código numérico, creale un **usuario con PIN** en **Configuración** → **Acceso y Seguridad** → **Usuarios con PIN**.
 
 > 🔗 Guía completa: [Usuarios con PIN](/user-guide/usuarios-con-pin)
 
@@ -367,7 +367,7 @@ El botón **⚙️ Opciones** (arriba a la derecha de la mesa) tiene más accion
 
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
-| El mozo no aparece para abrir la mesa. | El mozo está **inactivo**, o tu usuario no está en su **Visibilidad por Usuarios**. | Editá el mozo en **Configuración → Tablas maestras → Mozos** y revisá esas dos opciones. |
+| El mozo no aparece para abrir la mesa. | El mozo está **inactivo**, o tu usuario no está en su **Visibilidad por Usuarios**. | Editá el mozo en **Configuración → Tablas del Sistema → Mozos** y revisá esas dos opciones. |
 | No sale impresa la comanda ni el remito. | **Fiscalberry** está cerrado, o la impresora está apagada o sin papel. | Abrí Fiscalberry en la computadora del local y revisá la impresora. Ver [Gestión de Impresoras](/user-guide/impresoras). |
 | El sistema no me deja cobrar en efectivo. | No hay un **arqueo de caja abierto**. | Tocá **Abrir Caja** arriba en el salón (ver [Paso 2](#paso-2-abri-la-caja)) y volvé a cobrar. |
 | Aparece **Sin tiempo real** abajo de la pantalla. | La conexión en vivo con el servidor no se logra establecer. | Recargá la página y revisá la conexión a Internet del local. El aviso se va solo cuando la conexión vuelve. |

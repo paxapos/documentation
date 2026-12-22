@@ -2,7 +2,7 @@
 
 <div id="mozos-del-salon"></div>
 
-> **¿Dónde está en el sistema?:** Menú principal → **Ventas** → (parte **Reservas Hoteleras**) → **Mozos**  
+> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → debajo del título **Tablas del Sistema** → **Mozos** (si tenés Reservas Hoteleras, también en **Ventas** → parte **Reservas Hoteleras** → **Mozos**)  
 > **¿Quién lo usa?:** Encargados de salón y administradores
 
 > 🎯 **¿Para qué sirve esto?**
