@@ -27,6 +27,8 @@
 
 <div id="paso-1-elegi-el-mes"></div>
 
+![Reporte mensual de fichaje por empleado](images/pantallas/rrhh/reporte-mensual.desktop.webp)
+
 Al entrar, el reporte abre el mes en curso.
 
 - El título grande muestra el mes y los días que tiene. Por ejemplo: *septiembre 2026 (30 días)*.

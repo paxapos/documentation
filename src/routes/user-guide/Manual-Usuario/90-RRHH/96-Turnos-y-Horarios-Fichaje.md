@@ -27,6 +27,8 @@
 
 <div id="ver-la-lista-de-turnos-paso-1"></div>
 
+![Turnos de fichaje con ingreso, egreso, tolerancia y días](images/pantallas/rrhh/turnos-fichaje.desktop.webp)
+
 1. En el menú de la izquierda, tocá **RRHH**.
 2. Tocá **Turnos y Horarios**.
 3. Se abre la pantalla **Turnos de Fichaje**.

@@ -26,6 +26,8 @@
 
 <div id="paso-1-mira-la-lista-de-empleados"></div>
 
+![Lista de empleados activos, con DNI, departamento, contacto y botones de cada renglón](images/pantallas/rrhh/empleados.desktop.webp)
+
 Al entrar a **Empleados** ves el título y, debajo, cuántos empleados hay. Por ejemplo: *12 activos · 2 inactivos*.
 
 Arriba a la derecha está el botón verde **Nuevo Empleado**.
@@ -83,6 +85,8 @@ A la derecha de cada empleado hay estos botones:
 ## 📝 Paso 3: Completá el formulario
 
 <div id="paso-3-completa-el-formulario"></div>
+
+![Pantalla Nuevo Empleado con el cuadro Foto y Datos Personales](images/pantallas/rrhh/empleado-nuevo.desktop.webp)
 
 Solo son obligatorios el **Nombre** y el **Apellido**. El resto lo podés completar después.
 

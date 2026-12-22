@@ -25,6 +25,8 @@
 
 <div id="ver-la-lista-paso-1"></div>
 
+![Lista de departamentos con los botones editar y eliminar](images/pantallas/rrhh/departamentos.desktop.webp)
+
 1. En el menú de la izquierda, tocá **RRHH**.
 2. Tocá **Departamentos**.
 3. Se abre la pantalla **Departamentos** con una tabla.

@@ -27,6 +27,8 @@
 
 <div id="paso-1-mira-quien-esta-presente"></div>
 
+![Tarjetas de los empleados presentes con su hora de ingreso y el botón Egreso](images/pantallas/rrhh/trabajando-ahora.desktop.webp)
+
 Arriba a la izquierda ves un título grande. Por ejemplo: *8 Presentes*. Ese número son las personas con ingreso y sin salida.
 
 Cada persona aparece en una tarjeta. La tarjeta muestra:
