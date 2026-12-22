@@ -47,7 +47,7 @@ Así se ve la pantalla, con el título **Nueva Factura** arriba. Es larga: bajá
 ![Recuadro punteado con una nube y el texto Arrastrá o hacé clic para adjuntar imagen de la factura](images/manual/70-finanzas/76-02-zona-imagen.png)
 
 - **Arrastrá o hacé clic**: arrastrá la foto de la factura hasta el recuadro, o tocalo y elegí el archivo. Sirve un PDF, JPG o PNG de hasta 10 MB.
-- **IA**: arriba a la izquierda hay una insignia gris que dice **IA OFF** cuando la inteligencia artificial está apagada. Si tu comercio la tiene prendida, el sistema puede leer la factura solo. Si está apagada, cargás los datos a mano.
+- **IA**: arriba a la izquierda hay una insignia gris que dice **IA OFF** cuando la inteligencia artificial está apagada. Si tu organización la tiene prendida, el sistema puede leer la factura solo. Si está apagada, cargás los datos a mano.
 
 > 💡 **Consejo útil:** adjuntar la imagen es opcional, pero después te ahorra buscar el papel.
 

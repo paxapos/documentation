@@ -1,7 +1,7 @@
 # IA: Conectar PaxaPos con Gemini
 
 > **¿Dónde está en el sistema?:** En **Gemini** (gemini.google.com) → **Spark** → **Aplicaciones conectadas**  
-> **¿Quién lo usa?:** Propietario / Administrador del Comercio (o cualquier usuario de PaxaPos que quiera consultar su comercio desde Gemini)
+> **¿Quién lo usa?:** Propietario / Administrador de la organización (o cualquier usuario de PaxaPos que quiera consultar su organización desde Gemini)
 
 ---
 
@@ -9,7 +9,7 @@
 
 <div id="que-es"></div>
 
-PaxaPos tiene un **servidor MCP**: una "puerta" que permite que asistentes de inteligencia artificial como Gemini lean y operen los datos de tu comercio (ventas, stock, compras, caja, etc.).
+PaxaPos tiene un **servidor MCP**: una "puerta" que permite que asistentes de inteligencia artificial como Gemini lean y operen los datos de tu organización (ventas, stock, compras, caja, etc.).
 
 Una vez conectado, podés pedirle a Gemini cosas como _"¿cuánto vendí ayer?"_ o _"¿qué mercaderías están por agotarse?"_ y te responde con los datos reales de PaxaPos.
 
@@ -71,9 +71,9 @@ Gemini te redirige a la pantalla de login de **PaxaPos**:
 
 ![Pantalla de login de PaxaPos pidiendo email y contraseña con el botón Iniciar sesión y autorizar](images/manual/150-extra/ia/156-03-04-paxapos-login-autorizar.png)
 
-✅ **¡Listo!** PaxaPos queda conectado a Gemini. Ya podés ir a Spark y pedirle tareas sobre tu comercio.
+✅ **¡Listo!** PaxaPos queda conectado a Gemini. Ya podés ir a Spark y pedirle tareas sobre tu organización.
 
-> 🔒 **Tranquilo:** Gemini solo puede operar sobre los comercios y con los permisos que tu usuario ya tiene en PaxaPos. Si tu usuario no puede ver la caja, Gemini tampoco.
+> 🔒 **Tranquilo:** Gemini solo puede operar sobre las organizaciones y con los permisos que tu usuario ya tiene en PaxaPos. Si tu usuario no puede ver la caja, Gemini tampoco.
 
 ---
 
@@ -94,7 +94,7 @@ PaxaPos no tiene un solo conector: tiene **uno por trabajo**, con las herramient
 | Finanzas       | `https://api.paxapos.com/mcp/finanzas`       | Gastos y facturas de proveedor, deudas, pagos y cierres contables.                                     |
 | Catálogo       | `https://api.paxapos.com/mcp/catalogo`       | Productos, categorías, precios (también en lote), descuentos, cupones, sectores y salones.             |
 | RRHH           | `https://api.paxapos.com/mcp/rrhh`           | Empleados, fichajes, liquidación de sueldos, vacaciones y licencias.                                   |
-| Administración | `https://api.paxapos.com/mcp/admin`          | Datos del comercio, usuarios, roles y permisos, **solo para consultar**.                               |
+| Administración | `https://api.paxapos.com/mcp/admin`          | Datos de la organización, usuarios, roles y permisos, **solo para consultar**.                               |
 | Todo           | `https://api.paxapos.com/mcp`                | Lo de todos los días en un solo conector; busca y usa el resto de las herramientas cuando se lo pedís. |
 
 ### ¿Cuál elijo?
@@ -131,9 +131,9 @@ PaxaPos no tiene un solo conector: tiene **uno por trabajo**, con las herramient
 | No veo la opción **Spark** o **Aplicaciones conectadas**.     | La función está en beta y puede no estar habilitada para tu cuenta o región. | Verificá que estés usando una cuenta de Google con acceso a Gemini Spark.                                            |
 | Gemini dice que la URL no es válida.                          | La dirección está mal escrita o no empieza con `https://`.                   | Copiá y pegá exactamente la URL del conector que elegiste (por ejemplo `https://api.paxapos.com/mcp`).               |
 | El login de PaxaPos me da error.                              | Email o contraseña incorrectos.                                              | Usá los mismos datos con los que entrás a PaxaPos. Si no los recordás, recuperá la contraseña desde PaxaPos.         |
-| Gemini no encuentra datos de mi comercio.                     | Tu usuario no tiene permisos sobre ese comercio o esa sección.               | Pedile al administrador del comercio que revise tu rol en PaxaPos.                                                   |
+| Gemini no encuentra datos de mi organización.                     | Tu usuario no tiene permisos sobre esa organización o esa sección.               | Pedile al administrador de la organización que revise tu rol en PaxaPos.                                                   |
 | Gemini dice que la herramienta está en otro conector.         | Estás usando el conector de otra área: PaxaPos le avisa en cuál está.        | Cargá ese conector con la URL que te indica (ver [¿Qué conector elijo?](#que-conector-elijo)), o usá el de **Todo**. |
-| Gemini dice que no tiene una herramienta para lo que le pido. | Tu rol no incluye esa acción, o la herramienta no existe en PaxaPos.         | Revisá tu rol con el administrador del comercio. Si es algo que PaxaPos no hace todavía, escribinos por soporte.     |
+| Gemini dice que no tiene una herramienta para lo que le pido. | Tu rol no incluye esa acción, o la herramienta no existe en PaxaPos.         | Revisá tu rol con el administrador de la organización. Si es algo que PaxaPos no hace todavía, escribinos por soporte.     |
 
 ---
 

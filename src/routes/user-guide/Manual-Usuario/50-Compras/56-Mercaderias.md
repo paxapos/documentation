@@ -142,4 +142,4 @@ Y así, la ventana del lápiz.
 | **El stock sube 25 veces más (o menos) de lo que compré** | La **Equivalencia** está mal. | Tocá el lápiz y revisá **Comprás por**, **Contás por** y **Equivalencia**. |
 | **La receta usa gramos y la mercadería está en kilos** | La unidad de **Contás por** no coincide con la receta. | Usá la misma unidad en la mercadería y en la receta. |
 | **El costo sale en $0** | Todavía no la compraste. | Cargá una orden de compra o hacé clic en el costo y escribilo. |
-| **No aparece Mercaderías en el menú** | La opción del menú está sin nombre en la configuración del comercio. | Pedile a soporte que revise el **título de mercadería** del comercio. |
+| **No aparece Mercaderías en el menú** | La opción del menú está sin nombre en la configuración de la organización. | Pedile a soporte que revise el **título de mercadería** de la organización. |

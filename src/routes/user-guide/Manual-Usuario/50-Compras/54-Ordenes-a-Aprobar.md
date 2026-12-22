@@ -7,7 +7,7 @@
 > **¿Quién lo usa?: Proveedores que tienen órdenes de compra pendientes de aprobación.**
 
 > 🎯 **¿Para qué sirve esto?**
-> Si tu comercio pide aprobar las compras, cada orden de compra nueva queda esperando acá.
+> Si tu organización pide aprobar las compras, cada orden de compra nueva queda esperando acá.
 > Un responsable la revisa y la **aprueba** o la **rechaza**. Recién aprobada se le puede mandar al proveedor.
 
 ---
@@ -17,7 +17,7 @@
 <div id="antes-de-empezar"></div>
 
 - Tu usuario tiene que tener el permiso para aprobar y rechazar órdenes de compra, en [Permisos por Rol](/user-guide/permisos-por-rol).
-- El comercio tiene que tener activada la **aprobación de órdenes de compra** en su configuración.
+- La organización tiene que tener activada la **aprobación de órdenes de compra** en su configuración.
 
 ---
 
@@ -91,6 +91,6 @@ Cada renglón muestra el número de la orden, el proveedor, qué se pide, la pri
 
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
-| **No aparece Órdenes a aprobar en el menú** | El comercio no tiene activada la aprobación, o tu usuario no tiene permiso. | Pedile al dueño que revise la configuración y tus permisos. |
+| **No aparece Órdenes a aprobar en el menú** | La organización no tiene activada la aprobación, o tu usuario no tiene permiso. | Pedile al dueño que revise la configuración y tus permisos. |
 | **No veo los botones Aprobar o Rechazar** | Tu usuario no tiene permiso para aprobar. | Pedile al dueño el permiso en [Permisos por Rol](/user-guide/permisos-por-rol). |
 | **La orden no aparece en la lista** | Ya la aprobaron o la rechazaron, o es un presupuesto. | Buscala en [Órdenes de compra](/user-guide/todas-las-ordenes-compra). |

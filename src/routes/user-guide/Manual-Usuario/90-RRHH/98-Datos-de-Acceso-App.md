@@ -7,7 +7,7 @@
 
 > 🎯 **¿Para qué sirve esto?**
 > La app de **Fichaje** es la que usa tu personal en un celular o tablet para marcar entrada y salida.
-> Para conectarla a tu comercio necesita un **PIN de acceso**. Esta pantalla te lo muestra.
+> Para conectarla a tu organización necesita un **PIN de acceso**. Esta pantalla te lo muestra.
 > Una vez conectada, el Paso 3 explica cómo configurar cada dispositivo: lector de DNI, foto y voz.
 
 ---
@@ -16,11 +16,11 @@
 
 <div id="antes-de-empezar"></div>
 
-- Si no ves **RRHH** en el menú, el módulo no está activo en tu comercio. Pedíselo a soporte.
+- Si no ves **RRHH** en el menú, el módulo no está activo en tu organización. Pedíselo a soporte.
 - Tu usuario necesita el permiso de fichaje. Mirá [Permisos por Rol](/user-guide/permisos-por-rol).
 - Los empleados tienen que estar cargados en [Empleados](/user-guide/empleados). La app los baja al conectarse.
 
-> ⚠️ **Atención:** el PIN de acceso abre la app de fichaje de tu comercio. Dáselo solo a quien instala la app. No lo publiques ni lo mandes por grupos abiertos.
+> ⚠️ **Atención:** el PIN de acceso abre la app de fichaje de tu organización. Dáselo solo a quien instala la app. No lo publiques ni lo mandes por grupos abiertos.
 
 ---
 
@@ -34,7 +34,7 @@
 
 En la pantalla ves, de arriba hacia abajo:
 
-- El nombre de tu comercio.
+- El nombre de tu organización.
 - El **PIN**: seis letras y números, en letras grandes y verdes.
 - Un enlace a `https://fichaje.paxapos.com`, para usar la app desde el navegador.
 
@@ -65,7 +65,7 @@ Si tu cuenta tiene varias sucursales, la app pregunta **¿En qué sucursal está
 Cuando tu cuenta tiene más de una sucursal, la pantalla agrega una aclaración:
 
 - Cada sucursal tiene **su propio PIN**. La app carga solo los empleados y fichajes de esa sucursal.
-- Cada sucursal ve el suyo en esta misma pantalla, cuando entra con su comercio.
+- Cada sucursal ve el suyo en esta misma pantalla, cuando entra con su organización.
 - Puede aparecer un **PIN de cuenta** más chico. Sigue funcionando en los dispositivos que ya lo tenían cargado. Pero la app pide elegir sucursal al ingresar.
 
 > 💡 **Consejo útil:** para un dispositivo nuevo, usá siempre el PIN de la sucursal donde va a estar.

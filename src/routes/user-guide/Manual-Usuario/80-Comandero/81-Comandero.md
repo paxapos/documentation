@@ -15,7 +15,7 @@
 
 <div id="antes-de-empezar"></div>
 
-- El módulo Comandero tiene que estar activo en tu comercio. Si no ves **Comandero** en el menú, pedíselo a soporte.
+- El módulo Comandero tiene que estar activo en tu organización. Si no ves **Comandero** en el menú, pedíselo a soporte.
 - Para usar **Comandas Activas** y **Comandas Terminadas** necesitás el permiso de comandas. Mirá [Permisos por Rol](/user-guide/permisos-por-rol).
 - **Sectores**, **Puestos** y los estados los ve solo un administrador.
 - Conviene tener una pantalla o tablet en la cocina, con el navegador abierto en **Comandas Activas**.

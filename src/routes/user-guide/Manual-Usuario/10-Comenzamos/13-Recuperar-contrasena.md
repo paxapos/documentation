@@ -60,6 +60,6 @@ Se desplegará la pantalla de recuperación de credenciales:
 
 | Situación | Causa posible | Acción para resolverlo |
 |---|---|---|
-| **No recibo el correo tras varios minutos** | El correo fue tipeado con un error tipográfico o la casilla configurada es otra. | Comprobá la ortografía del correo y repetí el envío. Si no llega, contactá al Administrador o Dueño del comercio para verificar el email de tu usuario en el sistema. |
+| **No recibo el correo tras varios minutos** | El correo fue tipeado con un error tipográfico o la casilla configurada es otra. | Comprobá la ortografía del correo y repetí el envío. Si no llega, contactá al Administrador o Dueño de la organización para verificar el email de tu usuario en el sistema. |
 | **"El enlace ha expirado o es inválido"** | Los enlaces de seguridad caducan a las 24 horas o ya fueron utilizados. | Volvé a solicitar un nuevo enlace desde la pantalla de recuperación y utilizalo apenas llegue. |
 | **Uso un usuario con PIN y no tengo email** | Los usuarios mozo/PIN no usan correo electrónico para ingresar. | Si olvidaste tu PIN numérico, el Administrador del local puede modificarlo directamente desde el menú *Configuración > Usuarios de acceso rápido*. |

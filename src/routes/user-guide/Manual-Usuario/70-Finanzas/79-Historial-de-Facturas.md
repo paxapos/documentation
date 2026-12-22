@@ -48,12 +48,12 @@ Así se ve la pantalla. Arriba están los botones, después el buscador, el resu
 - **Nueva Factura**: para subir la foto de una factura y cargar sus datos.
 - **Factura Manual**: abre [Factura Manual](/user-guide/factura-manual), para escribir los datos a mano.
 - **Facturas directas**: deja solo las facturas sin orden de compra.
-- **CAPEX**: deja solo las facturas de inversión (bienes de uso). Aparece si tu comercio usa CAPEX/OPEX.
+- **CAPEX**: deja solo las facturas de inversión (bienes de uso). Aparece si tu organización usa CAPEX/OPEX.
 - **Exportar XLSX**: baja la lista, con los filtros que hayas puesto, en una planilla de Excel.
 
 Si elegís **Facturas directas** o **CAPEX**, arriba de la lista aparece un aviso. Tocá **Quitar filtro** para volver a ver todo.
 
-> 💡 **Consejo útil:** si tu comercio tiene lectura con IA, aparece también un recuadro para arrastrar una factura y digitalizarla.
+> 💡 **Consejo útil:** si tu organización tiene lectura con IA, aparece también un recuadro para arrastrar una factura y digitalizarla.
 
 ---
 

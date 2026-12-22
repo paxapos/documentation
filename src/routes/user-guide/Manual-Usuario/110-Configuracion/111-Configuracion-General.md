@@ -3,10 +3,10 @@
 <div id="configuracion-general"></div>
 
 > **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Configuración general** (es la primera opción del grupo, arriba de todo).
-> **¿Quién lo usa?:** Dueños y administradores del comercio.
+> **¿Quién lo usa?:** Dueños y administradores de la organización.
 
 > 🎯 **¿Para qué sirve esto?**
-> Acá se ajusta cómo funciona tu comercio: datos, facturación, impresión, cobros, pedidos online y más. Todo está en una sola pantalla, ordenado por temas.
+> Acá se ajusta cómo funciona tu organización: datos, facturación, impresión, cobros, pedidos online y más. Todo está en una sola pantalla, ordenado por temas.
 
 ---
 
@@ -41,7 +41,7 @@ La pantalla tiene tres partes:
 3. Tocá el que buscabas. Te lleva directo a esa sección.
 4. Para volver a la lista de secciones, borrá lo que escribiste.
 
-Escribir en el buscador no cambia nada en tu comercio.
+Escribir en el buscador no cambia nada en tu organización.
 
 ### 🗂️ La lista de secciones
 
@@ -51,7 +51,7 @@ Escribir en el buscador no cambia nada en tu comercio.
 
 Las secciones están agrupadas por título:
 
-- **Puesta en marcha**: Comercio, Fiscal y ARCA, Módulos.
+- **Puesta en marcha**: Organización, Fiscal y ARCA, Módulos.
 - **Operación**: Ventas y salón, Impresión, Compras y stock, Caja, Cobros y pagos.
 - **Canales e IA**: Delivery y pedidos online, Reservas, Mensajería y notificaciones, Inteligencia Artificial.
 - **Sistema**: RRHH, Usuarios y acceso, Tablas maestras.
@@ -81,13 +81,13 @@ Abajo de los cuadros de cada sección hay un botón verde **Guardar**.
 
 Las secciones que solo tienen enlaces a otras pantallas (por ejemplo **Tablas maestras**) no tienen botón **Guardar**.
 
-> ⚠️ **Atención:** estos cambios modifican cómo trabaja tu comercio ahora mismo. Cambiá de a uno y mirá qué pasa.
+> ⚠️ **Atención:** estos cambios modifican cómo trabaja tu organización ahora mismo. Cambiá de a uno y mirá qué pasa.
 
-Las fotos de este artículo muestran el comercio de prueba, con los datos reales tapados.
+Las fotos de este artículo muestran la organización de prueba, con los datos reales tapados.
 
 ---
 
-### 🏪 Comercio
+### 🏪 Organización
 
 <div id="comercio"></div>
 
@@ -97,9 +97,9 @@ Datos de tu negocio, cómo se ve y dónde está. Es la primera sección de **Pue
 
 **Datos generales**
 
-- **Nombre de fantasía**: el nombre con el que se conoce tu comercio.
+- **Nombre de fantasía**: el nombre con el que se conoce tu organización.
 - **URL del logo**: la dirección de internet de tu logo. Se usa en el menú digital y en los comprobantes.
-- **Mail de la empresa**: el correo principal del comercio.
+- **Mail de la empresa**: el correo principal de la organización.
 - **Valor del cubierto o servicio de mesa**: lo que se cobra por comensal. Dejalo en 0 si no cobrás cubierto. Solo aparece si el tipo de comercio es restaurante.
 
 
@@ -107,7 +107,7 @@ Datos de tu negocio, cómo se ve y dónde está. Es la primera sección de **Pue
 
 **Contacto y redes**
 
-Estos datos se muestran en la ficha pública de tu comercio (menú y pedidos online). También los usa el asistente de WhatsApp para responder a tus clientes.
+Estos datos se muestran en la ficha pública de tu organización (menú y pedidos online). También los usa el asistente de WhatsApp para responder a tus clientes.
 
 - **Teléfono** y **Dirección**: cómo te encuentran tus clientes.
 - **Email de contacto** y **Sitio web**.
@@ -118,13 +118,13 @@ Estos datos se muestran en la ficha pública de tu comercio (menú y pedidos onl
 
 **Apariencia**
 
-- **Theme visual del comercio**: los colores del sistema para tu comercio. Si elegís "usar theme predeterminado", se usa el general de PaxaPOS.
+- **Theme visual de la organización**: los colores del sistema para tu organización. Si elegís "usar theme predeterminado", se usa el general de PaxaPOS.
 
 **Ubicación e idioma**
 
 - **Latitud** y **Longitud**: la ubicación de tu local en el mapa. El delivery las usa para calcular el costo de envío.
 - **HTML lang**: el idioma de las pantallas.
-- **Moneda**: la moneda en la que trabajás. Si ya cobraste ventas, queda fija y no se puede cambiar (se ve solo el texto, sin casillero). Para otra moneda hace falta un comercio nuevo.
+- **Moneda**: la moneda en la que trabajás. Si ya cobraste ventas, queda fija y no se puede cambiar (se ve solo el texto, sin casillero). Para otra moneda hace falta una organización nueva.
 - **Zona horaria**: define la hora de tus ventas y de los reportes.
 
 ---
@@ -150,7 +150,7 @@ Si sos Monotributista, cargá tus datos. Si sos Responsable Inscripto, cargá lo
 
 **Agente de retención**
 
-Completalo solo si tu comercio actúa como agente de retención. Estos datos salen en los certificados de retención que el proveedor descarga.
+Completalo solo si tu organización actúa como agente de retención. Estos datos salen en los certificados de retención que el proveedor descarga.
 
 - **Nº de agente de recaudación**: el número que asigna ARBA. Sin esto no se puede emitir el certificado de IIBB.
 - **Lugar de emisión**: aparece en el pie "Lugar y Fecha" del certificado.
@@ -163,7 +163,7 @@ Completalo solo si tu comercio actúa como agente de retención. Estos datos sal
 - **IVA de productos por defecto**: el IVA que se asigna a un producto nuevo.
 - **URL del logo de la factura**: se muestra arriba en tus comprobantes.
 - **Plazo de pago (días)**: solo si facturás servicios. El vencimiento que se declara a ARCA es el fin del período más estos días. Dejalo en 0 si cobrás en el momento. Vale para todos los puntos de venta.
-- **Concepto de la factura**: elegís Productos, Servicios, Productos y Servicios u Otro. Solo aparece si tu impresora fiscal es de tipo AFIP (facturación por web service). En el comercio de prueba no aparece.
+- **Concepto de la factura**: elegís Productos, Servicios, Productos y Servicios u Otro. Solo aparece si tu impresora fiscal es de tipo AFIP (facturación por web service). En la organización de prueba no aparece.
 
 ![Cuadro Remito R con punto de venta de remitos, CAI y vencimiento del CAI](images/manual/110-configuracion/111-11-fiscal-remito-r.png)
 
@@ -182,7 +182,7 @@ Usalo solo si emitís remitos para trasladar mercadería. Si no, dejá todo vac�
 Muestra la lista de tus puntos de venta con su número, nombre y si están habilitados. Cada uno tiene un botón **Editar**.
 
 - **Agregar punto de venta**: te lleva a la pantalla para crear uno. Esa pantalla consulta a ARCA en el momento. Más detalles en [Puntos de Venta](/user-guide/puntos-de-venta-pdv).
-- En el comercio de prueba todavía no hay ninguno cargado.
+- En la organización de prueba todavía no hay ninguno cargado.
 
 ---
 
@@ -190,7 +190,7 @@ Muestra la lista de tus puntos de venta con su número, nombre y si están habil
 
 <div id="modulos"></div>
 
-Muestra qué funciones tiene prendidas tu comercio. Es solo para mirar: no se activa nada desde acá.
+Muestra qué funciones tiene prendidas tu organización. Es solo para mirar: no se activa nada desde acá.
 
 - **Módulos activos**: una lista corta con un tilde verde ✔ si el módulo está activo o una cruz ✖ si no. Aparecen Salón, Caja registradora de ventas, Arqueo de caja, AFIP - Facturación electrónica, Servidor de impresión, Stock, Comandero (KDS), Compras, Contabilidad, Delivery, Reservas y Pedidos de clientes.
 
@@ -249,7 +249,7 @@ Los nombres de estos campos cambian según la terminología que elegiste arriba.
 
 <div id="impresion"></div>
 
-Cómo imprime tu comercio: el servidor de impresión, los perfiles y las opciones de tickets y comandas.
+Cómo imprime tu organización: el servidor de impresión, los perfiles y las opciones de tickets y comandas.
 
 ![Cuadro Crear perfil a partir de esta configuración con un aviso de que ya existe un perfil default](images/manual/110-configuracion/111-17-impresion-crear-perfil.png)
 
@@ -263,7 +263,7 @@ Este cuadro aparece arriba de todo. Si todavía no tenés perfiles, ofrece crear
 
 Fiscalberry es el programa que corre en tu local y recibe lo que hay que imprimir.
 
-- **Servidor de impresión activo para el comercio**: elegís cuál usa tu comercio. Un punto verde 🟢 quiere decir que está conectado. Uno rojo 🔴, que no responde.
+- **Servidor de impresión activo para la organización**: elegís cuál usa tu organización. Un punto verde 🟢 quiere decir que está conectado. Uno rojo 🔴, que no responde.
 - **Sin Paxaprinter**: no usar ningún servidor.
 
 ![Cuadros Descargar Fiscalberry con los botones de descarga y Perfiles de impresión con la lista y sus botones](images/manual/110-configuracion/111-19-impresion-fiscalberry-y-perfiles.png)
@@ -279,7 +279,7 @@ Fiscalberry es el programa que corre en tu local y recibe lo que hay que imprimi
 Cada perfil dice qué impresora usar para fiscal, remito, cajón y compras. Se puede asignar a un mozo, a un usuario o a un terminal.
 
 - La tabla lista los perfiles con su **Nombre**, si es **Default** (la estrella) y sus **Impresoras**. **Editar** abre el perfil.
-- **Agregar perfil**, **Gestionar todos los perfiles** y **Ver impresoras del comercio**: te llevan a esas pantallas. Se explican en [Perfiles de impresión](/user-guide/perfiles-de-impresion) e [Impresoras](/user-guide/impresoras).
+- **Agregar perfil**, **Gestionar todos los perfiles** y **Ver impresoras de la organización**: te llevan a esas pantallas. Se explican en [Perfiles de impresión](/user-guide/perfiles-de-impresion) e [Impresoras](/user-guide/impresoras).
 
 ![Cuadro Comportamiento al imprimir con duplicados, fecha en remito, QR de pago y separación de comandas](images/manual/110-configuracion/111-20-impresion-comportamiento.png)
 
@@ -366,7 +366,7 @@ El link de tu carta, armado solo: `https://pedimelo.online/tu-comercio`. No hay 
 - **Abrir**: abre tu carta como la ve tu cliente.
 - **Ver QR**: muestra el código QR de tu carta, para guardarlo o imprimirlo.
 
-Si tu comercio usa una dirección propia (por ejemplo `pedidos.tucomercio.com`), la configura el soporte de PaxaPOS y aparece acá en lugar del link de pedimelo.online. Paso a paso: [Cómo conectar la Carta Digital](/user-guide/como-conectar-carta-digital-pedimelo-online#paso-3-copia-tu-link).
+Si tu organización usa una dirección propia (por ejemplo `pedidos.tucomercio.com`), la configura el soporte de PaxaPOS y aparece acá en lugar del link de pedimelo.online. Paso a paso: [Cómo conectar la Carta Digital](/user-guide/como-conectar-carta-digital-pedimelo-online#paso-3-copia-tu-link).
 
 ![Cuadro Pedidos online con delivery abierto, URL, horario, estado inicial, modo del catálogo y teléfono de WhatsApp](images/manual/110-configuracion/111-26-delivery-pedidos-online.png)
 
@@ -386,14 +386,14 @@ Si tu comercio usa una dirección propia (por ejemplo `pedidos.tucomercio.com`),
 
 - **Tiempo promedio de demora (segundos)**: ej. 2400 si la demora es de 40 minutos.
 - **Valor por Km.**: lo que se cobra el envío por kilómetro.
-- **URL a una imagen de tu comercio** e **Imagen de fondo**: las imágenes de tu página de pedidos.
+- **URL a una imagen de tu organización** e **Imagen de fondo**: las imágenes de tu página de pedidos.
 - **Mozo donde irán ventas por delivery**: las ventas se vinculan a ese mozo.
 - **Menú por default al ir al link pedimelo.online**: qué carta se ve primero.
 - **Tipo de pago si hay MercadoPago**: con qué tipo de pago queda registrada la mesa pagada por MercadoPago.
 
 **Enlaces**
 
-- **Ubicación**: lleva a **Comercio**, donde se cargan latitud y longitud para calcular el envío.
+- **Ubicación**: lleva a **Organización**, donde se cargan latitud y longitud para calcular el envío.
 - **Turnos de entrega**: **Administrar turnos** abre los horarios que se ofrecen para posponer un pedido. Ver [Turnos](/user-guide/turnos-mesa).
 - **Procesadores de pago**: lleva a **Cobros y pagos**.
 
@@ -432,7 +432,7 @@ Las reservas online y el aviso de reservas en el salón.
 
 **Grilla hotelera**
 
-Solo aplica si tu comercio tiene el módulo de reservas de hotel activo.
+Solo aplica si tu organización tiene el módulo de reservas de hotel activo.
 
 - **Hora de Checkout**: la hora en que hay que dejar la habitación.
 - **Días a mostrar**: cuántos días se ven en la grilla, contando desde un mes atrás. Si tu PC va lenta, poné menos.
@@ -493,7 +493,7 @@ Tildá qué eventos te avisa por Telegram el bot "El Buchón":
 - **Notifica cada vez que el stock alcanza el mínimo** (con Stock activo).
 - **Notifica OC pendientes de aprobación y cuando se aprueban/rechazan** (con Compras activo).
 
-En el comercio de prueba no aparece la última: depende del módulo de Compras.
+En la organización de prueba no aparece la última: depende del módulo de Compras.
 
 ---
 
@@ -507,7 +507,7 @@ Las funciones con IA: el asistente virtual, la lectura de facturas de compra y l
 
 El cuadro cambia según tu caso:
 
-- **IA con key propia del comercio**: usás tu propia clave de Google AI Studio. Le pagás el consumo a Google y PaxaPOS no te cobra nada. No hay interruptor de encendido. Es el caso de la foto.
+- **IA con key propia de la organización**: usás tu propia clave de Google AI Studio. Le pagás el consumo a Google y PaxaPOS no te cobra nada. No hay interruptor de encendido. Es el caso de la foto.
 - **IA de PaxaPOS (con cargo)**: el consumo se factura en tu liquidación mensual. Un botón **Apagar IA** la apaga. El consumo hasta ese día se factura igual.
 - **IA APAGADA**: el cuadro explica qué se cobra si la encendés, muestra una estimación con tu consumo real, los términos, una casilla para aceptarlos y el botón **ENCENDER IA**.
 
@@ -517,7 +517,7 @@ El cuadro cambia según tu caso:
 
 **API Key de Gemini**
 
-- **API Key de Gemini (clave propia del comercio)**: pegá acá tu clave de Google AI Studio. Vacío conserva la actual. El texto **Hay una key guardada** te confirma que ya hay una.
+- **API Key de Gemini (clave propia de la organización)**: pegá acá tu clave de Google AI Studio. Vacío conserva la actual. El texto **Hay una key guardada** te confirma que ya hay una.
 - **Borrar la API key guardada**: si la tildás y guardás, se borra tu clave y la IA se queda sin credenciales.
 - **Guardar API Key**: es un botón aparte del **Guardar** de la sección. Solo guarda la clave.
 - El recuadro naranja explica cómo pedir la IA de PaxaPOS. No pegues una clave de PaxaPOS en ese casillero, porque el consumo no se facturaría.
@@ -530,7 +530,7 @@ Cómo se presenta y conversa tu asistente con los clientes. No hace falta cargar
 
 - **Nombre del asistente**: con qué nombre se presenta.
 - **Tono de conversación**: **Casual y amigable**, **Formal y profesional** o **Divertido y entusiasta**.
-- **Voz del asistente**: Puck, Charon, Kore, Fenrir o Aoede. Solo se usa si tu comercio tiene el asistente por voz.
+- **Voz del asistente**: Puck, Charon, Kore, Fenrir o Aoede. Solo se usa si tu organización tiene el asistente por voz.
 - **Especialidades del local (una por línea)**: los productos que el asistente recomienda.
 - **Instrucciones adicionales**: cualquier cosa que quieras que tenga en cuenta sobre tu negocio.
 
@@ -555,7 +555,7 @@ Al final de la sección hay un enlace a **Reservas**, para las reglas del asiste
 
 <div id="rrhh"></div>
 
-Los datos que usa la liquidación de sueldos: la firma de los recibos y el tipo de empleador. La sección se muestra si tu comercio tiene activo el módulo de sueldos (RRHH) o el de fichaje. La liquidación en sí se hace en [Sueldos y Jornales](/user-guide/sueldos-y-jornales).
+Los datos que usa la liquidación de sueldos: la firma de los recibos y el tipo de empleador. La sección se muestra si tu organización tiene activo el módulo de sueldos (RRHH) o el de fichaje. La liquidación en sí se hace en [Sueldos y Jornales](/user-guide/sueldos-y-jornales).
 
 Si falta el tipo de empleador y el módulo de sueldos está activo, aparece el triángulo amarillo ⚠️ al lado del nombre. Al abrir la sección, el aviso dice: **Falta el tipo de empleador del F931: sin él, el TXT de la liquidación sale con un valor por defecto.**
 
@@ -625,7 +625,7 @@ Solo tiene enlaces a las listas de datos que usa el sistema. No tiene botón **G
 | **Toqué una sección y no aparece el campo que busco** | El campo depende de un módulo apagado o de otro dato (por ejemplo, el valor del cubierto solo aparece en restaurantes). | Buscalo con el buscador. Si sigue sin aparecer, mirá el cuadro **Módulos** o pedí ayuda al soporte. |
 | **Cambié algo y al volver no está** | Pasaste a otra sección sin tocar **Guardar**. | Volvé a cargarlo y tocá **Guardar** antes de salir de la sección. |
 | **Un triángulo amarillo ⚠️ al lado de una sección** | Falta completar datos (fiscales, o un procesador de cobro sin configurar). | Abrí la sección y leé el aviso amarillo de arriba. |
-| **No puedo cambiar la moneda** | El comercio ya tiene ventas cobradas. | Es a propósito. Para otra moneda hace falta un comercio nuevo. |
+| **No puedo cambiar la moneda** | La organización ya tiene ventas cobradas. | Es a propósito. Para otra moneda hace falta una organización nueva. |
 | **La sección dice "(módulo apagado)"** | El módulo no está activo, así que lo que cargues no tiene efecto. | Activá el módulo desde **Módulos** con ayuda del soporte. |
 | **El correo de prueba no llega** | Datos de SMTP incorrectos o contraseña normal en vez de contraseña de aplicación. | Revisá host, puerto y contraseña. En Gmail usá una contraseña de aplicación. |
 | **Los clientes no pueden pedir online** | **Delivery abierto** está destildado o el **Modo del catálogo online** es solo Menú. | Tildá **Delivery abierto** y elegí **Activar Pedidos Online**. Guardá. |

@@ -3,7 +3,7 @@
 <div id="omnibot-configurar-el-bot"></div>
 
 > **¿Dónde está en el sistema?:** Omnibot → **Configuración** → **Bots** → tu bot.
-> **¿Quién lo usa?:** Dueño o administrador del comercio.
+> **¿Quién lo usa?:** Dueño o administrador de la organización.
 
 > 🎯 **¿Para qué sirve esto?**
 > Para decirle al bot **cómo tiene que atender** y **qué sabe de tu negocio**. Un bot bien configurado responde como lo haría tu mejor empleado; uno sin configurar contesta generalidades.
@@ -71,7 +71,7 @@ Cuanto más concreto, mejor. "Abrimos de martes a domingo de 12 a 15:30 y de 20 
 
 <div id="paso-3-herramientas"></div>
 
-Una **herramienta** le permite al bot consultar un sistema en el momento, por ejemplo el estado de un pedido. Es una función avanzada: en la mayoría de los comercios alcanza con las instrucciones y el conocimiento, o con el agente de PaxaPOS.
+Una **herramienta** le permite al bot consultar un sistema en el momento, por ejemplo el estado de un pedido. Es una función avanzada: en la mayoría de las organizaciones alcanza con las instrucciones y el conocimiento, o con el agente de PaxaPOS.
 
 ---
 

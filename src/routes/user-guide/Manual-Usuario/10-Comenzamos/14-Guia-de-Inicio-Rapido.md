@@ -16,7 +16,7 @@ Entrá a [www.paxapos.com](https://www.paxapos.com) con el usuario y contraseña
 
 ---
 
-## 🧾 Paso 2: Cargar los datos fiscales del comercio
+## 🧾 Paso 2: Cargar los datos fiscales de la organización
 
 <div id="paso-2-cargar-los-datos-fiscales-del-comercio"></div>
 
@@ -34,7 +34,7 @@ Para poder facturar necesitás tus datos fiscales y un **punto de venta** de ARC
 
 <div id="paso-3-cargar-tu-menu-categorias-y-productos"></div>
 
-Tu comercio ya arranca con un menú creado: solo tenés que cargarle los productos.
+Tu organización ya arranca con un menú creado: solo tenés que cargarle los productos.
 
 1. Creá tus **categorías** (ej: Entradas, Platos, Bebidas) en **Productos** → **Categorías**.
 2. Si algún producto tiene opciones (ej: gustos de helado), creá sus **variantes** en **Productos** → **Variantes**. No importa si hacés primero las categorías o las variantes.

@@ -17,7 +17,7 @@
 
 - Tu usuario tiene que tener el permiso de **Pagos** en [Permisos por Rol](/user-guide/permisos-por-rol).
 - Un pago se registra desde una factura. Mirá el Paso 7 de esta página.
-- Los botones **Órdenes Pendientes** y **Compromisos** aparecen si tu comercio usa órdenes de pago. El botón **Retenciones**, si usa retenciones.
+- Los botones **Órdenes Pendientes** y **Compromisos** aparecen si tu organización usa órdenes de pago. El botón **Retenciones**, si usa retenciones.
 
 ---
 
@@ -230,8 +230,8 @@ Los pasos con fotos están en [Resumen de Deuda](/user-guide/resumen-de-deuda).
 
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
-| **No veo los botones Órdenes Pendientes y Compromisos** | Tu comercio no usa órdenes de pago. | Consultá con un administrador. |
-| **No veo el botón Retenciones** | El comercio no tiene activado el módulo de retenciones. | Pedile a un administrador que lo active. |
+| **No veo los botones Órdenes Pendientes y Compromisos** | Tu organización no usa órdenes de pago. | Consultá con un administrador. |
+| **No veo el botón Retenciones** | La organización no tiene activado el módulo de retenciones. | Pedile a un administrador que lo active. |
 | **El menú ⋮ solo tiene Ver Pago Completo** | El pago es de un arqueo de caja ya cerrado. | Pedile a un administrador que lo corrija. |
 | **Pagué una factura y no aparece el pago** | El filtro de arriba oculta el pago. | Borrá los casilleros y tocá **Buscar**. |
 | **Cargué un pago por error** | Se eligió mal la factura o el importe. | Tocá ⋮ → **Eliminar Pago** y volvé a pagar desde [Resumen de Deuda](/user-guide/resumen-de-deuda). |

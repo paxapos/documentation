@@ -6,7 +6,7 @@
 > **¿Quién lo usa?:** Administradores y Tesoreros
 
 > 🎯 **¿Para qué sirve esto?**
-> Acá ves las cajas de tu comercio y creás las que falten. Por ejemplo: *Caja Barra* o *Caja Terraza*.
+> Acá ves las cajas de tu organización y creás las que falten. Por ejemplo: *Caja Barra* o *Caja Terraza*.
 > También elegís qué usuarios pueden trabajar en cada caja.
 
 ---
@@ -71,7 +71,7 @@ Cada renglón es una caja. Las columnas dicen:
 - **Computa Egresos**: tildala si desde esta caja se hacen pagos.
 - **Es Caja Ciega**: tildala si el cajero no tiene que ver cuánto debería haber al cerrar.
 - **Printer**: elegí la impresora que saca el resumen al cerrar. Con **No imprimir Cierre de Arqueo** no se imprime nada.
-- **Usuarios habilitados para usar esta caja**: tildá quién puede abrir y cerrar esta caja. Hay dos listas: los usuarios del comercio (por ejemplo *paxapos@paxapos.com*) y los genéricos (por ejemplo *Mozo 1 (dueño)*).
+- **Usuarios habilitados para usar esta caja**: tildá quién puede abrir y cerrar esta caja. Hay dos listas: los usuarios de la organización (por ejemplo *paxapos@paxapos.com*) y los genéricos (por ejemplo *Mozo 1 (dueño)*).
 - **Guardar**: el botón azul de abajo. Crea la caja.
 
 > ⚠️ **Atención:** un cajero sin permiso para ver todo solo ve las cajas donde lo tildaste.

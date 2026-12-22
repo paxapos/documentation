@@ -1,7 +1,7 @@
 # IA: Pedidos desde asistentes de IA
 
 > **¿Dónde está en el sistema?:** **Configuración** → grupo **Canales e IA** → **Inteligencia Artificial** → bloque **Pedidos desde asistentes de IA**  
-> **¿Quién lo usa?:** Propietario / Administrador del Comercio
+> **¿Quién lo usa?:** Propietario / Administrador de la organización
 
 ---
 
@@ -15,7 +15,7 @@ Tus clientes te pueden hacer pedidos **desde su asistente de inteligencia artifi
 - El cliente recibe el **total que calcula PaxaPos** y, si cobrás online, el **link de pago o el QR**.
 - Cuando paga, la **factura sale sola** (si tenés factura electrónica) y el cliente la ve en la misma conversación.
 
-Cada comercio tiene **su propia dirección**. El cliente la agrega una sola vez como conector en su asistente, y desde ahí ve solo **tu** comercio.
+Cada organización tiene **su propia dirección**. El cliente la agrega una sola vez como conector en su asistente, y desde ahí ve solo **tu** organización.
 
 No hay que instalar nada ni pedírselo a soporte: se activa con un tilde.
 
@@ -48,7 +48,7 @@ https://api.paxapos.com/mcp/publico/tu_comercio
 ```
 
 - **Copiar** la copia para que la mandes por WhatsApp, redes o mail.
-- **Ver la página "Pedí con tu IA" para compartir** abre la página pública de tu comercio en pedimelo (`…/tu_comercio/ia`). Tiene:
+- **Ver la página "Pedí con tu IA" para compartir** abre la página pública de tu organización en pedimelo (`…/tu_comercio/ia`). Tiene:
     - la dirección, con un botón para copiarla;
     - los pasos para Claude y para ChatGPT;
     - ejemplos de qué pedir;
@@ -62,7 +62,7 @@ En tu menú de pedimelo también aparece el acceso **Pedí con tu IA** mientras 
 
 <div id="cliente"></div>
 
-1. Agrega tu dirección como conector en su asistente, con el nombre **Pedidos a** y el de tu comercio.
+1. Agrega tu dirección como conector en su asistente, con el nombre **Pedidos a** y el de tu organización.
 2. La primera vez verifica su celular con un **código por SMS**. No necesita usuario de PaxaPos.
 3. Le pide al asistente lo que quiere. El asistente le muestra el **detalle, el total y el envío**.
 4. Si cobrás online, recibe el **link de pago** (o el QR) y paga desde su celular.
@@ -88,8 +88,8 @@ Si el cliente quiere **Factura A** o una factura a su nombre, le pasa al asisten
 
 - Si tenés **factura electrónica** activa, la factura se emite **sola** cuando se aprueba el pago online, igual que en pedimelo. No tenés que hacer nada.
 - Sin datos fiscales del cliente, sale a **Consumidor Final**.
-- Si tu comercio es **responsable inscripto** y el cliente pasa el CUIT de un responsable inscripto o de un monotributista, sale **Factura A**. Si tu comercio es monotributista, sale **Factura C**, como siempre.
-- Si no tenés factura electrónica, el asistente le dice al cliente que el comercio no la emite automáticamente.
+- Si tu organización es **responsable inscripto** y el cliente pasa el CUIT de un responsable inscripto o de un monotributista, sale **Factura A**. Si tu organización es monotributista, sale **Factura C**, como siempre.
+- Si no tenés factura electrónica, el asistente le dice al cliente que la organización no la emite automáticamente.
 
 > ⚠️ La factura sale con el **primer pago aprobado**. Si después agregás el envío u otro ítem, ese importe no queda facturado: cobralo y facturalo aparte.
 
@@ -99,7 +99,7 @@ Si el cliente quiere **Factura A** o una factura a su nombre, le pasa al asisten
 
 <div id="envio"></div>
 
-El asistente no calcula el costo del envío. Si el pedido es a domicilio y todavía no cargaste el envío, le dice al cliente **"envío a confirmar por el comercio"**, igual que pedimelo web. Cargalo en el pedido como siempre: el cliente ve el total actualizado cuando consulta su pedido.
+El asistente no calcula el costo del envío. Si el pedido es a domicilio y todavía no cargaste el envío, le dice al cliente **"envío a confirmar por la organización"**, igual que pedimelo web. Cargalo en el pedido como siempre: el cliente ve el total actualizado cuando consulta su pedido.
 
 ---
 

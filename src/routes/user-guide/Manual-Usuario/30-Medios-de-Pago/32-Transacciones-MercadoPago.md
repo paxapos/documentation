@@ -94,7 +94,7 @@ Completá solo los casilleros que necesites. Los demás dejalos como están.
 
 ![Lista Todos los tipos de pago](images/manual/30-medios-de-pago/32-09-campo-tipo-de-pago.png)
 
-8. En **Todos los tipos de pago** podés elegir un medio de cobro del comercio.
+8. En **Todos los tipos de pago** podés elegir un medio de cobro de la organización.
 
 ![Casillero Monto desde](images/manual/30-medios-de-pago/32-10-campo-monto-desde.png)
 

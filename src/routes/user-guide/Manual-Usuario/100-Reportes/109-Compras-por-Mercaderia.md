@@ -9,7 +9,7 @@
 > Te muestra cuánto compraste de cada mercadería en un período y cuánto pagaste.
 > Sirve para saber en qué gastás más y cuánto te sale cada kilo o unidad.
 
-> ⚡ **Nota:** el nombre **Mercadería** depende de cómo lo llame tu comercio. Puede decir **Insumo** o **Ítem**. El menú se llama **Compras por** seguido de ese nombre.
+> ⚡ **Nota:** el nombre **Mercadería** depende de cómo lo llame tu organización. Puede decir **Insumo** o **Ítem**. El menú se llama **Compras por** seguido de ese nombre.
 
 ---
 

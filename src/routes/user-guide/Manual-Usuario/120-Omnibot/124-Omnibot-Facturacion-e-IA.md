@@ -3,7 +3,7 @@
 <div id="omnibot-facturacion-e-ia"></div>
 
 > **¿Dónde está en el sistema?:** Omnibot → **Configuración** → **Facturación e IA**.
-> **¿Quién lo usa?:** Dueño o administrador del comercio.
+> **¿Quién lo usa?:** Dueño o administrador de la organización.
 
 > 🎯 **¿Para qué sirve esto?**
 > Para saber si la inteligencia artificial de tu bot está encendida, cómo se cobra, dónde ves lo que llevás gastado y cómo se paga.
@@ -27,7 +27,7 @@
 
 <div id="que-te-dice-la-pantalla"></div>
 
-Arriba de todo, la pantalla muestra en qué estado está la inteligencia artificial de tu comercio.
+Arriba de todo, la pantalla muestra en qué estado está la inteligencia artificial de tu organización.
 
 ### IA apagada: hay que encenderla
 
@@ -60,7 +60,7 @@ Si le pusiste un tope mensual a la inteligencia artificial y lo alcanzaste, el b
 
 <div id="clave-propia"></div>
 
-Si tu comercio usa su propia clave de Gemini, PaxaPOS no te cobra el uso: lo paga tu cuenta de Google directamente.
+Si tu organización usa su propia clave de Gemini, PaxaPOS no te cobra el uso: lo paga tu cuenta de Google directamente.
 
 ---
 
@@ -97,7 +97,7 @@ MercadoPago aparece en dos lugares distintos. Conviene no confundirlos:
 
 En PaxaPOS → **Configuración** → **Inteligencia artificial** → **Apagar**. Desde ese momento no se factura más consumo. El bot deja de responder solo y todo lo que entra queda en la **Bandeja** para tu equipo.
 
-> ⚠️ **Importante:** ese interruptor es de todo el comercio. Si lo apagás, también se apagan las otras funciones de PaxaPOS que usan inteligencia artificial, como la lectura de facturas por foto.
+> ⚠️ **Importante:** ese interruptor es de toda la organización. Si lo apagás, también se apagan las otras funciones de PaxaPOS que usan inteligencia artificial, como la lectura de facturas por foto.
 
 ---
 
@@ -109,6 +109,6 @@ En PaxaPOS → **Configuración** → **Inteligencia artificial** → **Apagar**
 | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
 | Encendí la IA y la pantalla sigue diciendo que está apagada.                             | La pantalla todavía no volvió a consultar.                                 | Tocá **Ya la encendí, actualizar**.                                               |
 | Dice **"No pudimos consultar a PaxaPOS"**.                                               | Un corte momentáneo entre los dos sistemas.                                | Tocá **Reintentar** en un minuto. El bot sigue respondiendo mientras tanto.       |
-| No me deja encender la IA.                                                               | Tu usuario no puede editar la configuración del comercio.                  | Pedile al dueño que lo haga, o que te dé el permiso de Configuración del sistema. |
+| No me deja encender la IA.                                                               | Tu usuario no puede editar la configuración de la organización.                  | Pedile al dueño que lo haga, o que te dé el permiso de Configuración del sistema. |
 | El bot dejó de responder a mitad de mes.                                                 | Llegaste al tope mensual de inteligencia artificial.                       | Subí o quitá el tope en **Cuenta de facturación**, o esperá al día 1.             |
-| No veo el botón de encender, solo **Usar PaxaPOS** y **Usar tu propia clave de Gemini**. | Entraste a Omnibot sin pasar por PaxaPOS y el comercio no quedó vinculado. | Entrá desde la tarjeta **Omnibot (WhatsApp)** de PaxaPOS.                         |
+| No veo el botón de encender, solo **Usar PaxaPOS** y **Usar tu propia clave de Gemini**. | Entraste a Omnibot sin pasar por PaxaPOS y la organización no quedó vinculada. | Entrá desde la tarjeta **Omnibot (WhatsApp)** de PaxaPOS.                         |

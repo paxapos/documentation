@@ -3,7 +3,7 @@
 <div id="permisos-por-rol"></div>
 
 > **¿Dónde está en el sistema?:** Menú principal → **Configuración** → debajo del título **Acceso y Seguridad** → **Permisos por Rol**
-> **¿Quién lo usa?:** El dueño del comercio.
+> **¿Quién lo usa?:** El dueño de la organización.
 
 > 🎯 **¿Para qué sirve esto?**
 > Elegís un rol, por ejemplo Cajero o Mozo, y marcás qué puede hacer en el sistema. Así controlás quién anula, quién cobra y quién ve los reportes.
