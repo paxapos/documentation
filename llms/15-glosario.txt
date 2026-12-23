@@ -1,0 +1,46 @@
+﻿# Glosario
+
+Glosario: las palabras de PaxaPOS que se confunden
+¿Dónde está en el sistema?: No es una pantalla. Es una guía de palabras, con un link a dónde está cada cosa.
+¿Quién lo usa?: Dueños, encargados, cajeros y administración
+🎯 ¿Para qué sirve esto?
+Algunas palabras quieren decir dos cosas distintas según de qué lado está la plata. Por ejemplo, "factura" es la que emitís a tu cliente y también la que te hace un proveedor.
+Acá tenés cada una, cómo se llama en PaxaPOS y dónde está.
+---
+🧾 Factura emitida y factura de un proveedor
+• Factura emitida (a tu cliente): la que vos le hacés a tu cliente por lo que te compró. Sale con CAE de ARCA. Se emite desde la mesa, en el Salón de Ventas, con Imprimir Ticket Fiscal en la Caja Rápida, o sola en los pedidos desde asistentes.
+• Factura de un proveedor: la que un proveedor te hace a vos. En PaxaPOS se llama gasto. Se carga en Compras y pagos → Cargar gasto y se busca en Compras y pagos → Gastos.
+💡 Consejo útil: si alguien te dice "cargá la factura", preguntá de qué lado es. Si la hiciste vos, va por el Salón. Si te la dieron, va por Cargar gasto.
+---
+💵 Cobro y pago
+• Cobro: plata que entra. Es lo que te paga tu cliente. Se hace al cobrar la mesa o la venta, y se ve en Transacciones de Cobro.
+• Pago: plata que sale. Es lo que le pagás a un proveedor. Se hace en Compras y pagos → Pagar y se ve en Pagos hechos.
+• Los medios (efectivo, transferencia, cheque) son los mismos para cobrar y para pagar. Se configuran en Medios de cobro.
+• Lo que vos le pagás a PaxaPOS por el servicio está en Facturación del Servicio.
+---
+↩️ Nota de crédito emitida y nota de crédito recibida
+• Nota de crédito emitida: la hacés vos a tu cliente para anular o corregir una factura que le emitiste. Por ejemplo, si una factura salió B y tenía que salir A. Mirá Salón de Ventas.
+• Nota de crédito recibida: te la hace un proveedor y te descuenta plata. Se carga como un gasto en Cargar gasto. En Gastos figura con el estado Nota de crédito.
+---
+📄 Remito
+"Remito" quiere decir tres cosas distintas:
+• El remito de la mesa (la cuenta): lo que imprimís al cerrar la mesa para que el cliente vea cuánto debe. Dice "Documento no válido como factura". Mirá Salón de Ventas.
+• Remito R: el comprobante para trasladar mercadería, con su propio punto de venta y CAI. Se configura en Configuración General.
+• El remito del proveedor: el papel que trae el proveedor con la mercadería. Se adjunta en el campo Remito del proveedor al editar una orden de compra ya guardada. Mirá Órdenes de compra.
+---
+🏦 Caja, turno y arqueo
+• Caja: el lugar donde se cobra y se guarda la plata. Por ejemplo: _Caja Barra_. Se crean en Listado de Cajas.
+• Arqueo: el turno de una caja, desde que la abrís con el fondo de cambio hasta que la cerrás contando la plata. Se le dice también turno de caja. Se abre y se cierra en Arqueos de Caja.
+• Turno (del local): las franjas del día en que trabaja tu local, como _Almuerzo_ o _Cena_. Le ponen nombre al turno de cada arqueo. Se definen en Turnos de Mesa.
+• Los turnos y horarios de los empleados son otra cosa. Están en Turnos y Horarios.
+---
+📍 Punto de venta
+"Punto de venta" quiere decir tres cosas distintas:
+• El punto de venta de ARCA: el número que ARCA le da a tu comercio para hacer facturas electrónicas. Se carga en Puntos de Venta (PDVs), después del trámite en ARCA.
+• PDV / Centro de costo: un local o un sector de tu negocio, como _Sucursal Centro_ o _Cocina_. Separa gastos y deuda por área. Se crean en Centros de Costo y se ven en Deuda con proveedores.
+• El punto de venta de la factura de un proveedor: el primer número de esa factura. Por ejemplo, _0001_ en _0001-00000557_. Es del proveedor, no tuyo. Se escribe al cargar el gasto.
+---
+📊 "Facturado" en la caja y en el arqueo
+• En la caja y en el arqueo, Facturado Total Mesas quiere decir cobrado: suma las mesas que se cobraron en esa caja, tengan factura de ARCA o no. El nombre de la pantalla no cambia.
+• Por eso puede no coincidir con lo que facturaste ante ARCA. Mirá la diferencia con Abiertas Por Usuario y Arqueos de Caja.
+• Para saber si una mesa tiene factura emitida, mirá la columna CAE Factura en Historico de Mesas.

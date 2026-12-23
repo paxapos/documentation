@@ -10,10 +10,10 @@ El Salón de Ventas (también llamado Adición) es la pantalla donde se atiende 
 2. Cargar los productos que pide el cliente y comandar (mandar el pedido a cocina o barra).
 3. Cerrar la mesa cuando piden la cuenta e imprimir el remito (la cuenta).
 4. Cobrar con uno o varios medios de pago.
-5. Emitir la factura con CAE cuando el cliente la necesita (por ejemplo, una Factura A).
+5. Emitir la factura a tu cliente, con CAE, cuando la necesita (por ejemplo, una Factura A).
 6. Hacer el Checkout para liberar la mesa.
 🧭 El recorrido completo de una mesa es:
-Abrir mesa → Cargar productos → Comandar → Cerrar → Imprimir remito → Cobrar → Emitir factura (solo si hace falta) → Checkout
+Abrir mesa → Cargar productos → Comandar → Cerrar → Imprimir remito → Cobrar → Emitir la factura a tu cliente (solo si hace falta) → Checkout
 ---
 🔑 Requisitos para empezar a usarlo
 • Tener al menos un mozo creado (ver Antes de empezar: configurar los mozos).
@@ -21,6 +21,7 @@ Abrir mesa → Cargar productos → Comandar → Cerrar → Imprimir remito → 
 • Para cobrar en efectivo o con tarjeta cargada a mano, tener la caja abierta (ver Paso 2: Abrí la caja).
 • Para imprimir comandas, remitos y facturas, tener Fiscalberry abierto en la computadora del local (ver Gestión de Impresoras).
 • Para facturar electrónicamente, tener el punto de venta cargado (ver Puntos de Venta).
+• ¿Buscás cargar una factura que te hizo un proveedor? Mirá Cargar gasto.
 ---
 👥 Antes de empezar: configurar los mozos
 Cada mesa pertenece a un mozo. Hay que hacer dos cosas: crear el mozo y darle un usuario con PIN para que pueda entrar al sistema.
@@ -154,15 +155,15 @@ Si un cobro todavía está esperando (en la terminal, con QR o a que un encargad
 Los medios de pago se dan de alta en Configuración → Tablas maestras → Tipos de Pago.
 🔗 Guías completas: Medios de cobro · Cobros y pagos
 ---
-Paso 8: Emití la factura (solo si hace falta)
-Si el cliente te pide factura, hacela desde la sección 🧾 Factura Fiscal de la vista Remito:
+Paso 8: Emití la factura a tu cliente (solo si hace falta)
+Si tu cliente te pide factura, emitísela desde la sección 🧾 Factura Fiscal de la vista Remito:
 • Emitir: hace la factura electrónica en ARCA (con CAE).
 • Imprimir: hace la factura y además la imprime por Fiscalberry.
 Cómo hacer una Factura A
 1. Asigná a la mesa un cliente con Condición IVA: Responsable Inscripto y su CUIT (ver Paso 5).
 2. En 🧾 Factura Fiscal, tocá Imprimir o Emitir.
 3. Como el cliente es Responsable Inscripto, la factura sale A. Si la mesa no tiene cliente, o el cliente no es Responsable Inscripto, la factura no sale A.
-⚠️ Atención: Revisá bien el cliente antes de facturar. Una factura mal hecha no se borra: hay que anularla con una Nota de Crédito.
+⚠️ Atención: Revisá bien el cliente antes de facturar. Una factura mal hecha no se borra: hay que anularla con una Nota de Crédito que emitís vos a tu cliente. No es la nota de crédito que te hace un proveedor (esa se carga en Cargar gasto).
 ---
 Paso 9: Hacé el Checkout (liberá la mesa)
 1. Cuando la mesa está totalmente cobrada, en la vista Remito aparece el botón 👋 Checkout.

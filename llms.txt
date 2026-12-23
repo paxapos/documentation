@@ -1,13 +1,15 @@
 # PaxaPOS LLM Index
-# Updated: 2026-12-22T20:04:14.326Z
+# Updated: 2026-12-23T11:16:41.360Z
 https://doc.paxapos.com/llms/index.txt
 https://doc.paxapos.com/llms/glosario-del-dominio.txt
 https://doc.paxapos.com/llms/11-introduccion.txt
 https://doc.paxapos.com/llms/12-iniciar-sesion.txt
 https://doc.paxapos.com/llms/13-recuperar-contrasena.txt
 https://doc.paxapos.com/llms/14-guia-de-inicio-rapido.txt
+https://doc.paxapos.com/llms/15-glosario.txt
 https://doc.paxapos.com/llms/101-tablero-general.txt
 https://doc.paxapos.com/llms/106-productos-mas-vendidos.txt
+https://doc.paxapos.com/llms/108-precios-de-compra.txt
 https://doc.paxapos.com/llms/109-compras-por-mercaderia.txt
 https://doc.paxapos.com/llms/111-configuracion-general.txt
 https://doc.paxapos.com/llms/120-impresoras.txt
@@ -62,12 +64,15 @@ https://doc.paxapos.com/llms/45-subproductos-elaborados.txt
 https://doc.paxapos.com/llms/46-recetas.txt
 https://doc.paxapos.com/llms/47-como-conectar-carta-digital-pedimelo-online.txt
 https://doc.paxapos.com/llms/48-analisis-duplicados.txt
-https://doc.paxapos.com/llms/52-todas-las-ordenes-compra.txt
-https://doc.paxapos.com/llms/53-crear-orden-compra.txt
-https://doc.paxapos.com/llms/54-ordenes-a-aprobar.txt
-https://doc.paxapos.com/llms/56-mercaderias.txt
+https://doc.paxapos.com/llms/51-mis-pendientes.txt
+https://doc.paxapos.com/llms/52-solicitar-una-compra.txt
+https://doc.paxapos.com/llms/53-solicitudes-de-compra.txt
+https://doc.paxapos.com/llms/54-ordenes-de-compra.txt
+https://doc.paxapos.com/llms/55-nueva-orden-de-compra.txt
+https://doc.paxapos.com/llms/56-para-autorizar.txt
+https://doc.paxapos.com/llms/57-recibir-mercaderia.txt
 https://doc.paxapos.com/llms/58-proveedores.txt
-https://doc.paxapos.com/llms/59-historial-de-compras.txt
+https://doc.paxapos.com/llms/59-mercaderias.txt
 https://doc.paxapos.com/llms/62-stock-mercaderias.txt
 https://doc.paxapos.com/llms/63-stock-subproductos.txt
 https://doc.paxapos.com/llms/64-movimientos-de-stock.txt
@@ -75,10 +80,11 @@ https://doc.paxapos.com/llms/65-stock-nuevo.txt
 https://doc.paxapos.com/llms/71-arqueos-de-caja.txt
 https://doc.paxapos.com/llms/73-listado-de-cajas.txt
 https://doc.paxapos.com/llms/74-transacciones-de-cobro.txt
-https://doc.paxapos.com/llms/76-factura-manual.txt
-https://doc.paxapos.com/llms/77-resumen-de-deuda.txt
-https://doc.paxapos.com/llms/78-pagos.txt
-https://doc.paxapos.com/llms/79-historial-de-facturas.txt
+https://doc.paxapos.com/llms/75-cargar-gasto.txt
+https://doc.paxapos.com/llms/76-gastos.txt
+https://doc.paxapos.com/llms/77-pagar.txt
+https://doc.paxapos.com/llms/78-pagos-hechos.txt
+https://doc.paxapos.com/llms/79-deuda-con-proveedores.txt
 https://doc.paxapos.com/llms/81-historico-de-mesas.txt
 https://doc.paxapos.com/llms/83-puntos-de-venta-pdv.txt
 https://doc.paxapos.com/llms/81-comandero.txt

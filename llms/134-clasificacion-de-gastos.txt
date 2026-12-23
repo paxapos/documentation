@@ -13,8 +13,8 @@ Cuando cargás una factura elegís uno de estos rubros. Después los reportes su
 • El sistema ya trae una lista armada. Antes de crear un rubro nuevo, fijate si ya existe uno parecido.
 ---
 🧭 Para qué se usan las clasificaciones en el resto del sistema
-• Cargar una factura: en Factura Manual elegís la Clasificación (opcional) del gasto. Si no elegís, queda como Sin clasificar.
-• Ver y filtrar gastos: en Historial de Facturas y en los reportes de gastos, el total se reparte por clasificación.
+• Cargar una factura de un proveedor: en Cargar gasto, dentro de Más datos, elegís la Clasificación del gasto. Si no elegís, queda como Sin clasificar.
+• Ver y filtrar gastos: en Gastos filtrás por Clasificación (en Más filtros). En los reportes de gastos, el total se reparte por clasificación.
 • Tablero General: el gráfico de gastos y la Contribución Marginal usan la clasificación. Mirá Tablero General.
 • Mercadería: las facturas clasificadas como MERCADERIAS tratan sus renglones como mercadería.
 💡 Consejo útil: cuanto mejor clasificás las facturas, más claros salen los reportes.

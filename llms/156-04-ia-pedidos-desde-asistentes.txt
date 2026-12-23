@@ -8,7 +8,7 @@ IA: Pedidos desde asistentes de IA
 Tus clientes te pueden hacer pedidos desde su asistente de inteligencia artificial (Claude o ChatGPT). Le escriben, por ejemplo, _"quiero 2 muzzas para retirar a las 21"_, y el asistente arma el pedido con tu menú real.
 • El pedido entra a PaxaPos como cualquier pedido online, con los precios de tu menú.
 • El cliente recibe el total que calcula PaxaPos y, si cobrás online, el link de pago o el QR.
-• Cuando paga, la factura sale sola (si tenés factura electrónica) y el cliente la ve en la misma conversación.
+• Cuando paga, la factura a tu cliente sale sola (si tenés factura electrónica) y él la ve en la misma conversación.
 Cada organización tiene su propia dirección. El cliente la agrega una sola vez como conector en su asistente, y desde ahí ve solo tu organización.
 No hay que instalar nada ni pedírselo a soporte: se activa con un tilde.
 ---
@@ -47,8 +47,8 @@ Si el cliente quiere Factura A o una factura a su nombre, le pasa al asistente s
 • En el detalle del pedido aparece la etiqueta Pedido vía asistente de IA, y la observación dice _"Pedido desde asistente de IA (MCP)"_.
 • El cliente (nombre y celular verificado) queda en Clientes.
 ---
-🧾 La factura
-• Si tenés factura electrónica activa, la factura se emite sola cuando se aprueba el pago online, igual que en pedimelo. No tenés que hacer nada.
+🧾 La factura a tu cliente
+• Si tenés factura electrónica activa, la factura a tu cliente se emite sola cuando se aprueba el pago online, igual que en pedimelo. No tenés que hacer nada.
 • Sin datos fiscales del cliente, sale a Consumidor Final.
 • Si tu organización es responsable inscripto y el cliente pasa el CUIT de un responsable inscripto o de un monotributista, sale Factura A. Si tu organización es monotributista, sale Factura C, como siempre.
 • Si no tenés factura electrónica, el asistente le dice al cliente que la organización no la emite automáticamente.

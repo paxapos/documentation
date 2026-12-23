@@ -241,6 +241,53 @@ Dale acceso a mozos, cajeros y encargados creando sus usuarios (o PIN, para un i
 💡 Antes de abrir la primera mesa, creá tus mozos en Configuración → Tablas del Sistema → Mozos (ver Salón de Ventas).
 🔗 Guías completas: Arqueos de Caja · Salón de Ventas · Caja Rápida
 
+=== Glosario ===
+
+Glosario: las palabras de PaxaPOS que se confunden
+¿Dónde está en el sistema?: No es una pantalla. Es una guía de palabras, con un link a dónde está cada cosa.
+¿Quién lo usa?: Dueños, encargados, cajeros y administración
+🎯 ¿Para qué sirve esto?
+Algunas palabras quieren decir dos cosas distintas según de qué lado está la plata. Por ejemplo, "factura" es la que emitís a tu cliente y también la que te hace un proveedor.
+Acá tenés cada una, cómo se llama en PaxaPOS y dónde está.
+---
+🧾 Factura emitida y factura de un proveedor
+• Factura emitida (a tu cliente): la que vos le hacés a tu cliente por lo que te compró. Sale con CAE de ARCA. Se emite desde la mesa, en el Salón de Ventas, con Imprimir Ticket Fiscal en la Caja Rápida, o sola en los pedidos desde asistentes.
+• Factura de un proveedor: la que un proveedor te hace a vos. En PaxaPOS se llama gasto. Se carga en Compras y pagos → Cargar gasto y se busca en Compras y pagos → Gastos.
+💡 Consejo útil: si alguien te dice "cargá la factura", preguntá de qué lado es. Si la hiciste vos, va por el Salón. Si te la dieron, va por Cargar gasto.
+---
+💵 Cobro y pago
+• Cobro: plata que entra. Es lo que te paga tu cliente. Se hace al cobrar la mesa o la venta, y se ve en Transacciones de Cobro.
+• Pago: plata que sale. Es lo que le pagás a un proveedor. Se hace en Compras y pagos → Pagar y se ve en Pagos hechos.
+• Los medios (efectivo, transferencia, cheque) son los mismos para cobrar y para pagar. Se configuran en Medios de cobro.
+• Lo que vos le pagás a PaxaPOS por el servicio está en Facturación del Servicio.
+---
+↩️ Nota de crédito emitida y nota de crédito recibida
+• Nota de crédito emitida: la hacés vos a tu cliente para anular o corregir una factura que le emitiste. Por ejemplo, si una factura salió B y tenía que salir A. Mirá Salón de Ventas.
+• Nota de crédito recibida: te la hace un proveedor y te descuenta plata. Se carga como un gasto en Cargar gasto. En Gastos figura con el estado Nota de crédito.
+---
+📄 Remito
+"Remito" quiere decir tres cosas distintas:
+• El remito de la mesa (la cuenta): lo que imprimís al cerrar la mesa para que el cliente vea cuánto debe. Dice "Documento no válido como factura". Mirá Salón de Ventas.
+• Remito R: el comprobante para trasladar mercadería, con su propio punto de venta y CAI. Se configura en Configuración General.
+• El remito del proveedor: el papel que trae el proveedor con la mercadería. Se adjunta en el campo Remito del proveedor al editar una orden de compra ya guardada. Mirá Órdenes de compra.
+---
+🏦 Caja, turno y arqueo
+• Caja: el lugar donde se cobra y se guarda la plata. Por ejemplo: _Caja Barra_. Se crean en Listado de Cajas.
+• Arqueo: el turno de una caja, desde que la abrís con el fondo de cambio hasta que la cerrás contando la plata. Se le dice también turno de caja. Se abre y se cierra en Arqueos de Caja.
+• Turno (del local): las franjas del día en que trabaja tu local, como _Almuerzo_ o _Cena_. Le ponen nombre al turno de cada arqueo. Se definen en Turnos de Mesa.
+• Los turnos y horarios de los empleados son otra cosa. Están en Turnos y Horarios.
+---
+📍 Punto de venta
+"Punto de venta" quiere decir tres cosas distintas:
+• El punto de venta de ARCA: el número que ARCA le da a tu comercio para hacer facturas electrónicas. Se carga en Puntos de Venta (PDVs), después del trámite en ARCA.
+• PDV / Centro de costo: un local o un sector de tu negocio, como _Sucursal Centro_ o _Cocina_. Separa gastos y deuda por área. Se crean en Centros de Costo y se ven en Deuda con proveedores.
+• El punto de venta de la factura de un proveedor: el primer número de esa factura. Por ejemplo, _0001_ en _0001-00000557_. Es del proveedor, no tuyo. Se escribe al cargar el gasto.
+---
+📊 "Facturado" en la caja y en el arqueo
+• En la caja y en el arqueo, Facturado Total Mesas quiere decir cobrado: suma las mesas que se cobraron en esa caja, tengan factura de ARCA o no. El nombre de la pantalla no cambia.
+• Por eso puede no coincidir con lo que facturaste ante ARCA. Mirá la diferencia con Abiertas Por Usuario y Arqueos de Caja.
+• Para saber si una mesa tiene factura emitida, mirá la columna CAE Factura en Historico de Mesas.
+
 === Tablero General ===
 
 Tablero General
@@ -493,6 +540,58 @@ Abajo del ranking hay una lista con los productos del menú que no vendieron nad
 | El Margen % da 100% | El producto no tiene costo cargado | Cargale el costo en su receta. |
 | No encuentro "Ordenar por Unidades" | Ese botón no existe | Elegí Cálculo por Unidades y tocá Filtrar. |
 
+=== Precios de Compra ===
+
+Cuánto pagaste cada cosa que compraste (Precios de compra)
+¿Dónde está en el sistema?: Menú principal → Reportes → Precios de compra (debajo del título Gastos y Compras)
+¿Quién lo usa?: Quien compra, encargados de costos, administración y dueños
+🎯 ¿Para qué sirve esto?
+Acá ves lo que se pagó en cada compra, renglón por renglón: qué, a quién, cuándo y a qué precio.
+Te sirve para ver cómo cambió el precio de una mercadería o a quién se la compraste más barata.
+---
+🔑 Antes de empezar
+• Tu usuario tiene que tener el permiso de contabilidad del módulo Finanzas, en Permisos por Rol.
+• Desde PaxaPOS 3.18 este reporte reemplaza a Historial de compras, que estaba en el menú Compras.
+• Si tu usuario ve solo algunos centros de costo, el reporte muestra solo las compras de esos centros.
+---
+📍 Paso 1: Entrá a la pantalla
+1. En el menú de la izquierda, tocá Reportes.
+2. Tocá Precios de compra. Está debajo del título Gastos y Compras.
+Arriba dice Precios de compra y, al lado: Lo que se pagó en cada compra.
+---
+🔎 Paso 2: Buscá lo que querés ver
+• Buscar por mercadería, proveedor o número de orden: escribí, por ejemplo, Harina o el número de una orden de compra.
+• Desde y Hasta: el período de las compras.
+• Más filtros: abre dos listas más, Mercadería (por defecto, Todas) y Proveedor (por defecto, Todos).
+1. Completá lo que necesites.
+2. Tocá Buscar.
+3. Arriba de la tabla ves cuántos renglones encontró. Por ejemplo: 12 renglones comprados.
+4. Para volver a ver todo, tocá Quitar filtros.
+---
+📊 Paso 3: Leé la tabla
+Cada renglón es una cosa comprada. Las columnas son:
+| Columna | Qué muestra |
+|---|---|
+| Fecha | El día de la compra. |
+| Proveedor | A quién se la compraste. |
+| Mercadería | Qué compraste. Tocala para ver la mercadería. Si fue un servicio o un bien de uso, lo dice al lado. |
+| Orden | La orden de compra. Tocala para abrirla. Si no hubo orden, dice Cargado a mano. |
+| Cantidad | Cuánto compraste, en la unidad de compra. |
+| Precio de compra | Lo que pagaste por ese renglón. Si la orden no tenía precio, dice Sin precio. |
+| Costo unitario | Cuánto te salió cada unidad. Por ejemplo: $ 1.200 x Kilo. |
+La lista muestra 25 renglones por página. Abajo están las páginas.
+💡 Consejo útil: para ver cómo cambió el precio de una sola cosa, elegila en Más filtros → Mercadería y mirá la columna Costo unitario.
+---
+⚠️ Resolución de Inconvenientes
+| Problema | Causa más frecuente | Solución recomendada |
+|---|---|---|
+| "No hay compras con esos filtros." | El período o la búsqueda no coinciden con ninguna compra. | Tocá Quitar filtros o ampliá Desde y Hasta. |
+| "Todavía no hay compras." | No se cargó ninguna compra. | Cargá una en Nueva orden de compra o en Cargar gasto. |
+| No aparece Precios de compra en Reportes | Tu usuario no tiene el permiso de contabilidad. | Pedile al dueño que lo habilite en Permisos por Rol. |
+| Dice Sin precio | La orden de compra se guardó sin precio. | Abrila desde la columna Orden y completá el precio, o cargá el gasto del proveedor. |
+| Faltan compras de otro local | Tu usuario ve solo algunos centros de costo. | Pedile a quien tenga acceso a todos que lo revise. |
+| Quiero el total comprado de cada mercadería | Este reporte muestra renglón por renglón. | Mirá Compras por Mercadería. |
+
 === Compras por Mercaderia ===
 
 Compras por Mercadería
@@ -505,7 +604,7 @@ Sirve para saber en qué gastás más y cuánto te sale cada kilo o unidad.
 ---
 🔑 Antes de empezar
 • Tu usuario tiene que tener el permiso de Reportes premium en Permisos por Rol.
-• Tiene que haber órdenes de compra recepcionadas. Mirá Todas las Órdenes de Compra.
+• Tiene que haber órdenes de compra recepcionadas. Mirá Recibir mercadería.
 • Solo se cuentan las compras que tienen precio cargado.
 ---
 📍 Paso 1: Entrá a la pantalla
@@ -1554,6 +1653,7 @@ Los pagos por QR, link o SmartPOS no se cargan acá: se registran solos.
 • Tu usuario necesita el permiso de configurar Cobros. Fijate en Permisos por Rol.
 • Esta pantalla guarda sola. Apenas tildás una casilla o cambiás un dato de un renglón, queda guardado.
 • Por eso, tocá con cuidado: el cambio vale en la caja desde ese momento.
+• Aunque se llama Medios de cobro, también es la lista de medios con los que le pagás a un proveedor. Son los que aparecen en ¿Cómo se paga? de Pagar y en ¿Cómo lo pagaste? de Cargar gasto.
 ---
 📍 Paso 1: Entrá a la pantalla
 !Menú lateral con el grupo Configuración marcado en rojo
@@ -1716,8 +1816,8 @@ Cuando cargás una factura elegís uno de estos rubros. Después los reportes su
 • El sistema ya trae una lista armada. Antes de crear un rubro nuevo, fijate si ya existe uno parecido.
 ---
 🧭 Para qué se usan las clasificaciones en el resto del sistema
-• Cargar una factura: en Factura Manual elegís la Clasificación (opcional) del gasto. Si no elegís, queda como Sin clasificar.
-• Ver y filtrar gastos: en Historial de Facturas y en los reportes de gastos, el total se reparte por clasificación.
+• Cargar una factura de un proveedor: en Cargar gasto, dentro de Más datos, elegís la Clasificación del gasto. Si no elegís, queda como Sin clasificar.
+• Ver y filtrar gastos: en Gastos filtrás por Clasificación (en Más filtros). En los reportes de gastos, el total se reparte por clasificación.
 • Tablero General: el gráfico de gastos y la Contribución Marginal usan la clasificación. Mirá Tablero General.
 • Mercadería: las facturas clasificadas como MERCADERIAS tratan sus renglones como mercadería.
 💡 Consejo útil: cuanto mejor clasificás las facturas, más claros salen los reportes.
@@ -1781,8 +1881,8 @@ Sirve para separar compras, gastos y ventas por área, y para que cada usuario v
 ---
 🧭 Para qué se usan los centros de costo en el resto del sistema
 • Tablero General: cuando hay centros, arriba aparece una pestaña por cada uno. Así ves los números de cada área por separado. Mirá Tablero General.
-• Cargar una factura: en Factura Manual podés elegir el PDV / Centro de costo (opcional) del gasto.
-• Historial de Facturas y deuda: la pantalla de gastos muestra la deuda de cada centro y deja filtrar por uno. Mirá Historial de Facturas.
+• Cargar una factura de un proveedor: en Cargar gasto, dentro de Más datos, podés elegir el PDV / Centro de costo del gasto.
+• Deuda con proveedores: muestra la deuda de cada centro y deja filtrar por uno. Mirá Deuda con proveedores.
 • Usuarios: cada centro tiene sus usuarios. Quien está asignado a un centro ve solo las compras y ventas de su área. Los usuarios con el permiso de ver todo siguen viendo todo.
 ---
 📍 Paso 1: Entrá a la pantalla
@@ -1866,7 +1966,7 @@ Cuánto pagaste y cuánto te queda
 !Línea Ya pagaste 1.640 pesos, Te queda por pagar 27.409,15 pesos, con la aclaración Se factura al cerrar el mes
 Debajo de la tabla está el resumen:
 • Ya pagaste: lo que ya se descontó, como la comisión de MercadoPago en cada cobro.
-• Te queda por pagar: lo que todavía no se pagó. Es una estimación de lo que vas a recibir al cierre.
+• Te queda por pagar: lo que todavía no se pagó. Es una estimación de la factura que PaxaPOS te va a hacer al cierre del mes.
 • "Se factura al cerrar el mes." Estos números son una foto del mes en curso. El cierre y la factura los hace PaxaPOS a fin de mes, como siempre.
 ⚠️ Atención: esta pantalla no cobra nada ni genera un débito. Solo te muestra el consumo para que lo sigas de cerca.
 Si todavía no hubo consumos, el cuadro dice "Todavía no hay consumos este mes."
@@ -2714,7 +2814,7 @@ Cómo Registrar Entradas y Salidas de Dinero del Cajón
 ¿Quién lo usa?: Cajeros y Encargados de Caja
 ---
 🎯 ¿Qué es y para qué sirve esta guía?
-Te enseña a registrar cuando ponés dinero extra en la caja (ejemplo: más billetes para cambio) o cuando sacás dinero del cajón (ejemplo: pago urgente a un proveedor o delivery), para que no tengas diferencias al cerrar el turno.
+Te enseña a registrar cuando ponés dinero extra en la caja (ejemplo: más billetes para cambio) o cuando sacás dinero del cajón (ejemplo: el pago al repartidor), para que no tengas diferencias al cerrar el turno.
 ---
 📑 Guía Paso a Paso: ¿Cómo se usa?
 1. En la barra superior del salón/caja o en la pantalla del arqueo activo, tocá:
@@ -2724,6 +2824,7 @@ Te enseña a registrar cuando ponés dinero extra en la caja (ejemplo: más bill
 3. En la casilla Motivo o Concepto, explicá brevemente la causa (ejemplo: "Fondo para cambio inicial" o "Pago a repartidor").
 4. Tocá el botón Confirmar Movimiento.
 5. Resultado: El sistema actualizará el saldo esperado de la caja para que el arqueo cierre perfecto.
+⚠️ Si la plata es para pagarle a un proveedor, no la anotes como Egreso. El egreso del cajón no baja la deuda con el proveedor. Registrá el pago desde su factura, en Pagar, con la caja abierta: si es en efectivo, ya resta de la caja. Si hacés las dos cosas, la caja descuenta la plata dos veces. Mirá Cuál de las tres formas usar.
 💡 En el Salón (nuevo) el cajón se abre solo. Pasa al tocar Abrir caja y al confirmar un Retiro o un Ingreso: el cajón de dinero se abre después de que el movimiento queda guardado. Usa la impresora de cajón de tu perfil de impresión. En las demás pantallas el cajón no se abre solo.
 ---
 ⚠️ ¿Qué hacer si algo no sale bien? (Problemas Comunes)
@@ -2741,6 +2842,7 @@ Diferencia entre "Facturado Total Mesas" y "Abiertas Por Usuario" en Caja
 🎯 ¿Qué es y para qué sirve este indicador?
 En la pantalla del arqueo de caja, dentro de la sección Resumen de Ventas, vas a encontrar dos totales principales:
 1. Facturado Total Mesas: Es la suma total del dinero de todas las mesas que cobraste en tu caja durante tu turno. No importa quién atendió o abrió la mesa; si la cobraste en tu caja, suma en este casillero.
+Ojo: acá Facturado quiere decir cobrado. No es lo que facturaste ante ARCA: suma las mesas cobradas, tengan factura electrónica o no.
 2. [X] Abiertas Por Usuario: Es el monto total y la cantidad de mesas que abriste vos con tu usuario dentro del horario de tu turno de caja.
 ---
 ❓ ¿Por qué pueden dar números distintos (y mostrarse en rojo)?
@@ -3191,7 +3293,7 @@ IA: Pedidos desde asistentes de IA
 Tus clientes te pueden hacer pedidos desde su asistente de inteligencia artificial (Claude o ChatGPT). Le escriben, por ejemplo, _"quiero 2 muzzas para retirar a las 21"_, y el asistente arma el pedido con tu menú real.
 • El pedido entra a PaxaPos como cualquier pedido online, con los precios de tu menú.
 • El cliente recibe el total que calcula PaxaPos y, si cobrás online, el link de pago o el QR.
-• Cuando paga, la factura sale sola (si tenés factura electrónica) y el cliente la ve en la misma conversación.
+• Cuando paga, la factura a tu cliente sale sola (si tenés factura electrónica) y él la ve en la misma conversación.
 Cada organización tiene su propia dirección. El cliente la agrega una sola vez como conector en su asistente, y desde ahí ve solo tu organización.
 No hay que instalar nada ni pedírselo a soporte: se activa con un tilde.
 ---
@@ -3230,8 +3332,8 @@ Si el cliente quiere Factura A o una factura a su nombre, le pasa al asistente s
 • En el detalle del pedido aparece la etiqueta Pedido vía asistente de IA, y la observación dice _"Pedido desde asistente de IA (MCP)"_.
 • El cliente (nombre y celular verificado) queda en Clientes.
 ---
-🧾 La factura
-• Si tenés factura electrónica activa, la factura se emite sola cuando se aprueba el pago online, igual que en pedimelo. No tenés que hacer nada.
+🧾 La factura a tu cliente
+• Si tenés factura electrónica activa, la factura a tu cliente se emite sola cuando se aprueba el pago online, igual que en pedimelo. No tenés que hacer nada.
 • Sin datos fiscales del cliente, sale a Consumidor Final.
 • Si tu organización es responsable inscripto y el cliente pasa el CUIT de un responsable inscripto o de un monotributista, sale Factura A. Si tu organización es monotributista, sale Factura C, como siempre.
 • Si no tenés factura electrónica, el asistente le dice al cliente que la organización no la emite automáticamente.
@@ -3426,10 +3528,10 @@ El Salón de Ventas (también llamado Adición) es la pantalla donde se atiende 
 2. Cargar los productos que pide el cliente y comandar (mandar el pedido a cocina o barra).
 3. Cerrar la mesa cuando piden la cuenta e imprimir el remito (la cuenta).
 4. Cobrar con uno o varios medios de pago.
-5. Emitir la factura con CAE cuando el cliente la necesita (por ejemplo, una Factura A).
+5. Emitir la factura a tu cliente, con CAE, cuando la necesita (por ejemplo, una Factura A).
 6. Hacer el Checkout para liberar la mesa.
 🧭 El recorrido completo de una mesa es:
-Abrir mesa → Cargar productos → Comandar → Cerrar → Imprimir remito → Cobrar → Emitir factura (solo si hace falta) → Checkout
+Abrir mesa → Cargar productos → Comandar → Cerrar → Imprimir remito → Cobrar → Emitir la factura a tu cliente (solo si hace falta) → Checkout
 ---
 🔑 Requisitos para empezar a usarlo
 • Tener al menos un mozo creado (ver Antes de empezar: configurar los mozos).
@@ -3437,6 +3539,7 @@ Abrir mesa → Cargar productos → Comandar → Cerrar → Imprimir remito → 
 • Para cobrar en efectivo o con tarjeta cargada a mano, tener la caja abierta (ver Paso 2: Abrí la caja).
 • Para imprimir comandas, remitos y facturas, tener Fiscalberry abierto en la computadora del local (ver Gestión de Impresoras).
 • Para facturar electrónicamente, tener el punto de venta cargado (ver Puntos de Venta).
+• ¿Buscás cargar una factura que te hizo un proveedor? Mirá Cargar gasto.
 ---
 👥 Antes de empezar: configurar los mozos
 Cada mesa pertenece a un mozo. Hay que hacer dos cosas: crear el mozo y darle un usuario con PIN para que pueda entrar al sistema.
@@ -3570,15 +3673,15 @@ Si un cobro todavía está esperando (en la terminal, con QR o a que un encargad
 Los medios de pago se dan de alta en Configuración → Tablas maestras → Tipos de Pago.
 🔗 Guías completas: Medios de cobro · Cobros y pagos
 ---
-Paso 8: Emití la factura (solo si hace falta)
-Si el cliente te pide factura, hacela desde la sección 🧾 Factura Fiscal de la vista Remito:
+Paso 8: Emití la factura a tu cliente (solo si hace falta)
+Si tu cliente te pide factura, emitísela desde la sección 🧾 Factura Fiscal de la vista Remito:
 • Emitir: hace la factura electrónica en ARCA (con CAE).
 • Imprimir: hace la factura y además la imprime por Fiscalberry.
 Cómo hacer una Factura A
 1. Asigná a la mesa un cliente con Condición IVA: Responsable Inscripto y su CUIT (ver Paso 5).
 2. En 🧾 Factura Fiscal, tocá Imprimir o Emitir.
 3. Como el cliente es Responsable Inscripto, la factura sale A. Si la mesa no tiene cliente, o el cliente no es Responsable Inscripto, la factura no sale A.
-⚠️ Atención: Revisá bien el cliente antes de facturar. Una factura mal hecha no se borra: hay que anularla con una Nota de Crédito.
+⚠️ Atención: Revisá bien el cliente antes de facturar. Una factura mal hecha no se borra: hay que anularla con una Nota de Crédito que emitís vos a tu cliente. No es la nota de crédito que te hace un proveedor (esa se carga en Cargar gasto).
 ---
 Paso 9: Hacé el Checkout (liberá la mesa)
 1. Cuando la mesa está totalmente cobrada, en la vista Remito aparece el botón 👋 Checkout.
@@ -3705,8 +3808,8 @@ Con la caja abierta, arriba a la derecha vas a ver un botón con el nombre de tu
 • Si todavía no querés cobrar, tocá ← Volver. Volvés a la lista sin cobrar nada.
 🧾 El aviso Venta cobrada
 Lo que dice el aviso depende de lo que tengas elegido en Al cerrar o facturar mesa de tu Perfil de Impresión (si no usás perfiles, en Configuración General):
-• Imprimir Remito: el remito sale solo y el aviso dice Imprimiendo el remito…. Si el cliente pide factura, tocá Imprimir Ticket Fiscal.
-• Directo a la Fiscal: el ticket fiscal sale solo y el aviso dice Emitiendo el ticket fiscal…. Si el cliente pide el remito, tocá Imprimir Remito.
+• Imprimir Remito: el remito sale solo y el aviso dice Imprimiendo el remito…. Si tu cliente pide factura, tocá Imprimir Ticket Fiscal para emitírsela.
+• Directo a la Fiscal: el ticket fiscal (la factura a tu cliente) sale solo y el aviso dice Emitiendo el ticket fiscal…. Si el cliente pide el remito, tocá Imprimir Remito.
 • No hacer nada: el aviso pregunta ¿Querés un comprobante? y ofrece Imprimir Remito, Imprimir Ticket Fiscal o Listo, sin imprimir.
 Tocá Listo (o Listo, sin imprimir) para seguir con la próxima venta. Con el teclado, R imprime el remito y F el ticket fiscal.
 📲 Cobrar con QR o con la terminal de pagos
@@ -5311,291 +5414,637 @@ Arriba ves el producto elegido. Abajo, los productos parecidos. La columna Simil
 | No aparece Refinar con IA | La inteligencia artificial está apagada (IA OFF). | Encendela en Inteligencia Artificial. |
 | Unifiqué dos productos que no eran iguales | Unificar no se puede deshacer. | Creá de nuevo el producto que falta en el Maestro de Productos. |
 
-=== Todas las Ordenes Compra ===
+=== Mis Pendientes ===
 
-Órdenes de Compra
-¿Dónde está en el sistema?: Menú principal → Compras → Seguimiento → Órdenes de compra
-¿Quién lo usa?: Compradores, encargados de depósito y administradores
+Qué tengo pendiente en compras y pagos (Mis pendientes)
+¿Dónde está en el sistema?: Menú principal → Compras y pagos → Mis pendientes (la primera opción, arriba de todo)
+¿Quién lo usa?: Todos los que trabajan con compras: quien pide, quien compra, quien recibe, quien autoriza y quien paga
 🎯 ¿Para qué sirve esto?
-Acá están todas las órdenes de compra, con el estado de cada una: si se aprobó, si se mandó, si llegó, si se facturó y si se pagó.
-Desde acá recibís la mercadería y seguís cada compra hasta el final.
+Es la puerta de entrada a compras y pagos. Te muestra solo lo que te toca resolver a vos.
+Cada cosa pendiente es una tarjeta con un número. Tocás Ver y llegás a la lista con eso mismo.
 ---
 🔑 Antes de empezar
-• Tu usuario tiene que tener el permiso de Compras en Permisos por Rol.
-• Para crear una orden nueva, mirá Crear una Orden de Compra.
+• Tu usuario tiene que tener el permiso Compras (módulo Operaciones), en Permisos por Rol.
+• La organización tiene que tener prendido el módulo de Compras o el de Contabilidad.
+• Cada persona ve tarjetas distintas. Depende de su rol y de lo que usa la organización. Por ejemplo, quien recibe la mercadería no ve los pagos para autorizar.
 ---
 📍 Paso 1: Entrá a la pantalla
-!Menú lateral con el grupo Compras marcado en rojo
-1. En el menú de la izquierda, tocá Compras.
-!Opción Órdenes de compra marcada en rojo, debajo de Seguimiento
-2. Tocá Órdenes de compra. Está debajo del título SEGUIMIENTO.
-!Pantalla Órdenes de Compra con los filtros y la lista de órdenes
-Así se ve la pantalla.
-!Título Órdenes de Compra con los botones de vista, Pedir Ítem, Nueva OC y Aprobaciones
-Arriba tenés:
-• Los tres botones al lado del título cambian la vista: lista, tablero de compras y carrito de pedidos.
-• Pedir Ítem: para pedir una mercadería que falta.
-• Nueva OC: abre Crear una Orden de Compra.
-• Aprobaciones: abre Órdenes a aprobar.
-¿Cómo venimos?
-Arriba de la lista están los números de ¿Cómo venimos?. Cada uno cuenta las órdenes según lo que falta hacer. Tocá un número y la lista de abajo muestra solo esas órdenes.
-Por ejemplo:
-• Falta pagar: las órdenes que tienen una factura con plata sin pagar.
-• Pagadas (últimos 30 días): las órdenes que terminaste de pagar en el último mes. Cuenta también las que cerraste a mano y después pagaste. Al tocarlo, la lista muestra primero la que pagaste más recién.
-💡 Consejo útil: los números que ves dependen de cómo trabaja tu organización. Por ejemplo, Falta recibir aparece si recibís la mercadería a mano.
+1. En el menú de la izquierda, tocá Compras y pagos.
+2. Tocá Mis pendientes. Es la primera opción. El número al lado es la suma de todo lo que tenés pendiente.
+Arriba dice Mis pendientes. Si podés cargar gastos, a la derecha tenés el botón Cargar gasto. Mirá Cargar gasto.
+Si no tenés nada pendiente, la pantalla dice No tenés nada pendiente.
 ---
-🔎 Paso 2: Buscá una orden
-!Recuadro de filtros: proveedor, número de OC, número de factura, fechas, centro de costo y el botón Buscar
-En el recuadro de filtros podés completar:
-• Proveedor: parte del nombre. Por ejemplo: Distribuidora Ejemplo.
-• N° de OC: el número de la orden.
-• N° de Factura: el número de la factura del proveedor.
-• Las dos fechas: desde y hasta qué día se creó.
-• Centro de Costo: si separás las compras por sector.
-• Buscar: el botón azul de la derecha, que aplica los filtros.
-1. Completá lo que necesites y tocá Buscar.
-💡 Consejo útil: si tu organización trabaja con RAFAM, el número principal de la orden es el N° de RAFAM. Lo ves así en el detalle, en la lista, en el portal del proveedor y en los mails. El número de PaxaPos queda al lado, como referencia.
+🗂️ Paso 2: Leé las tarjetas
+Cada tarjeta tiene un título, un número grande y el botón Ver. Solo aparecen las que tienen algo: una tarjeta en cero no se muestra.
+1. Mirá el número de cada tarjeta.
+2. Tocá Ver para abrir la lista con eso mismo. El número de la tarjeta es la cantidad de renglones que vas a ver.
+💡 Consejo útil: si dejás el mouse sobre el título de una tarjeta, aparece una explicación corta.
+Las tarjetas que podés ver
+| Tarjeta | Qué cuenta | Adónde te lleva Ver |
+|---|---|---|
+| Órdenes para autorizar | Órdenes de compra que esperan tu autorización para ir al proveedor. | Para autorizar |
+| Pagos para autorizar | Pagos cargados que esperan que alguien autorice la plata. | Pagos hechos, pestaña Pagos a autorizar |
+| Pagos para hacer | Pagos ya autorizados que falta hacer. | Pagos hechos, pestaña Pagos a autorizar |
+| Gastos vencidos o que vencen esta semana | Gastos de proveedores con plata para pagar. | Pagar |
+| Mercadería por recibir | Órdenes de compra que el proveedor todavía no entregó, o que nadie confirmó que llegaron. | Recibir mercadería |
+| Órdenes para enviar al proveedor | Órdenes autorizadas que todavía no se mandaron. | Órdenes de compra, filtrada en Para enviar |
+| Problemas con órdenes | Órdenes donde el proveedor respondió u observó algo. | Órdenes de compra, filtrada en Con problema |
+| Órdenes que esperan el gasto hace más de 30 días | Órdenes que salieron hace tiempo y todavía no tienen cargado el gasto del proveedor. | Órdenes de compra, filtrada en Falta el gasto hace más de 30 días |
+| Gastos por revisar | Gastos con foto que la IA no pudo leer o todavía no leyó. | Gastos, chip Por revisar |
+| Ítems por vincular | Renglones de facturas de proveedores que no se reconocieron en el catálogo. | Ítems por vincular |
+| Mis solicitudes de compra | Lo que pediste vos y todavía no está en una orden de compra. | Mis solicitudes, en Anotadas |
+⚡ Nota: algunas tarjetas dependen de cómo trabaja tu organización. Por ejemplo, Mercadería por recibir solo aparece si la mercadería se recibe a mano, y Órdenes para autorizar solo si la organización pide autorizar las órdenes de compra.
 ---
-🚦 Paso 3: Entendé el estado de cada orden
-!Lista de órdenes: una rechazada, una aprobada y enviada, y una pendiente
-En la columna Estado, cada orden muestra una fila de círculos. El primero dice cómo está la orden:
-• ✖ rojo: rechazada.
-• ✔ verde: aprobada (o no necesitaba aprobación).
-• 🕓 naranja: esperando aprobación.
-Los círculos que siguen se pintan a medida que avanza: Enviado, Recibido, Facturado y Pagado.
-Si la mercadería ya llegó y falta la factura, el círculo de Facturado se resalta y al lado dice Falta la factura. Cuando se carga la factura, vuelve a decir Facturado.
-A la derecha, en Acciones, cada orden tiene un botón con el paso que sigue y una flechita ▾ con más opciones:
-• Enviar (por mail): la orden todavía no se le mandó al proveedor (Paso 4).
-• Recepcionar (verde): ya se mandó y falta recibir la mercadería (Paso 5).
-• ▾: abre más acciones (Paso 6).
----
-📤 Paso 4: Mandale la orden al proveedor
-1. Tocá Enviar (por mail) en la orden.
-2. El proveedor recibe un mail con un link para ver la orden.
-⚠️ Atención: el mail le llega de verdad al proveedor. Revisá la orden antes de tocarlo.
-💡 Consejo útil: si el proveedor no tiene mail, el botón dice Enviar (por whatsapp) o Enviar (manualmente).
----
-📦 Paso 5: Recibí la mercadería
-1. Cuando llega el pedido, tocá el botón verde Recepcionar de esa orden.
-!Pantalla de recepción: botones Recepcionar y Recepcionar y Generar Gasto, fecha de recepción y lo que llegó
-2. Se abre la pantalla Recepcionar Mercadería:
-• Fecha Recepción: dejá la de hoy o poné el día en que llegó.
-• Cada renglón es lo que pediste. Si llegó otra cantidad o a otro precio, cambialo. La ✖ roja saca un renglón, y en el renglón vacío de abajo podés sumar algo que vino de más.
-• Recepcionar (verde): recibís la mercadería y entra al stock.
-• Recepcionar y Generar Gasto (naranja): además cargás la factura, en un solo paso.
-3. Revisá todo y tocá el botón que corresponda.
----
-⚙️ Paso 6: Usá el botón de más acciones
-1. Tocá la flechita ▾ a la derecha de la orden.
-!Menú de más acciones abierto
-2. Se abre una lista:
-• Ver OC: abre la orden completa (Paso 7).
-• Editar: cambia la orden.
-• Imprimir: la imprime.
-• Completar factura manualmente y Subir factura con archivo: cargan la factura del proveedor.
-• Reenviar a proveedor: la vuelve a mandar por mail.
-• Unificar con otra OC: junta dos órdenes del mismo proveedor en una.
-• Marcar observación: avisa que hubo un problema (ver abajo).
-• Cerrar orden: la cierra, aunque falte algo (ver abajo).
-• Eliminar OC: la borra.
-⚠️ Atención: Eliminar OC no se puede deshacer fácil. Usalo solo si estás seguro.
-Marcar una observación
-!Ventana Observar OC con el motivo escrito y los botones Cancelar y Marcar Observación
-3. Si llegó algo mal (por ejemplo, bolsas rotas), tocá Marcar observación.
-4. En Motivo de la observación, escribí qué pasó y tocá Marcar Observación.
-5. La orden queda marcada hasta que alguien la resuelva. Si te arrepentiste, tocá Cancelar.
-Cerrar una orden
-Cerrá una orden cuando ya no esperás nada más de ella, aunque falte recibir o facturar algo.
-1. Tocá la flechita ▾ de la orden y después Cerrar orden.
-2. Se abre una ventana que explica qué pasa. Si todavía hay plata sin pagar, también te dice cuánto.
-3. Tocá Cerrar orden para confirmar. Si te arrepentís, tocá Cancelar.
-Al cerrarla:
-• El proveedor ya no puede subir facturas nuevas por su link. Las notas de crédito sí las puede subir.
-• Lo que ya se debe no desaparece. La orden sigue en Falta pagar y podés pagarla igual.
-• Si hace falta, la podés abrir de nuevo: en el detalle de la orden, tocá Más ▾ y después Reabrir la orden.
-💡 Consejo útil: si la orden ya está recibida, facturada y pagada, el sistema la cierra solo. No hace falta cerrarla a mano.
----
-📄 Paso 7: Mirá la orden completa
-!Orden de Compra con su estado, botones, totales y link para el proveedor
-Arriba ves el proveedor, la observación y el estado de la orden.
-!Botones de la orden: Recepcionar, Editar, Imprimir, Observación, Finalizar y el tacho
-Los botones de la orden:
-• Recepcionar: recibís la mercadería (Paso 5).
-• Editar: cambiás la orden.
-• Imprimir: la imprimís.
-• Observación: marcás un problema, igual que en el Paso 6.
-• Cerrar orden: cerrás la orden, aunque falte algo. Está en el botón Más ▾, arriba a la derecha (ver Paso 6).
-• El tacho 🗑️ borra la orden.
-Link para el proveedor
-!Link público de la orden, con el botón Copiar
-• El proveedor puede ver la orden con este link. Tocá Copiar para pegarlo en un mensaje.
-• Arriba a la derecha, al lado de Más ▾, está el botón Copiar link para el proveedor. Copia el link de un toque y avisa Link copiado. No aparece si la orden todavía no se autorizó o si el link es solo de consulta.
-• Cuando la mercadería ya llegó y falta la factura, el proveedor ve en su pantalla Recibida · falta tu factura, con el botón Subir factura.
-!Botones Reenviar por mail, Enviar por WhatsApp y Guía para proveedor
-• Reenviar por mail y Enviar por WhatsApp le mandan el link. Guía para proveedor explica cómo lo usa el proveedor.
-• Cuando el proveedor sube una factura por su link, te llega un aviso en la campanita 🔔 del encabezado. Dice quién la subió y de qué orden. Tocalo para abrir la orden y ver la factura. El aviso les llega a las personas que pueden cargar facturas.
-Facturas, pagos e ítems
-!Solapas Facturas, Pagos e Ítems, con los botones Cargar Factura y Digitalizar factura
-• Las solapas muestran las Facturas, los Pagos y los Ítems de la orden.
-• Cargar Factura: cargás la factura del proveedor a mano.
-• Digitalizar factura: subís la foto y el sistema lee los datos.
+⚙️ Paso 3: Mostrá los pasos que tu comercio no usa
+El menú Compras y pagos esconde lo que tu organización no usó en los últimos 12 meses. Por ejemplo, si nunca hiciste una orden de compra, no ves el grupo Comprar.
+1. Al pie de Mis pendientes, tocá Ver todos los pasos de compras.
+2. Se abre la configuración de la organización, en la parte de compras y stock. Ahí lo prendés.
+3. Para volver a esconderlos, el mismo enlace dice Ver solo lo que uso.
+⚡ Nota: el enlace solo lo ve quien puede cambiar la configuración de la organización, y solo si hay algo escondido.
 ---
 ⚠️ Resolución de Inconvenientes
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
-| No aparece el botón Recepcionar | La orden todavía no se le mandó al proveedor. | Mandala primero (Paso 4). |
-| No puedo mandar la orden | Está esperando aprobación o fue rechazada. | Revisala en Órdenes a aprobar. |
-| La columna Estado sale vacía | Las columnas del flujo de compras están apagadas en la configuración. | Pedile a soporte que las active. |
-| No encuentro una orden | Tiene filtros puestos. | Borrá los filtros y tocá Buscar. |
+| No aparece Mis pendientes en el menú | Tu usuario no tiene el permiso Compras, o la organización no tiene Compras ni Contabilidad. | Pedile al dueño que lo revise en Permisos por Rol. |
+| Dice "No tenés nada pendiente" y sé que hay cosas | Lo pendiente es de otra persona o de otro rol. | Cada uno ve lo suyo. Buscalo en la lista correspondiente, por ejemplo en Órdenes de compra. |
+| El número del menú no coincide con el de la pantalla | El número del menú se actualiza cada un minuto. El de las tarjetas es el de ahora. | Esperá un minuto o volvé a abrir la pantalla. |
+| No veo la tarjeta Mercadería por recibir | Tu organización da por recibida la mercadería sola, o no tenés permiso para recibir. | Mirá Recibir mercadería. |
 
-=== Crear Orden Compra ===
+=== Solicitar una Compra ===
 
-Crear una Orden de Compra
-¿Dónde está en el sistema?: Menú principal → Compras → Crear orden de compra
-¿Quién lo usa?: Compradores, encargados y administradores
+Cómo pedir que compren algo que falta (Solicitar una compra)
+¿Dónde está en el sistema?: Menú principal → Compras y pagos → Solicitar una compra (debajo del título Comprar)
+¿Quién lo usa?: Cocineros, encargados de depósito, mozos y cualquiera que note que falta algo
 🎯 ¿Para qué sirve esto?
-Una orden de compra (OC) es el pedido que le hacés a un proveedor: qué mercadería, cuánta y a qué precio.
-Queda guardada para controlar después si te llegó todo y si la factura coincide.
+Anotás lo que necesitás, por ejemplo 2 bolsas de harina. No le llega nada al proveedor.
+Lo ve quien compra, que arma la orden de compra. Vos seguís en qué quedó desde Mis solicitudes.
 ---
 🔑 Antes de empezar
-• El proveedor tiene que estar cargado. Mirá Proveedores.
-• Conviene tener cargadas las mercaderías. Mirá Mercaderías.
-• Tu usuario tiene que tener el permiso de Compras en Permisos por Rol.
-💡 Consejo útil: en la orden de compra va solo mercadería. Un equipo (un horno) o un servicio (un abono) no va acá: se carga como factura cuando llega.
+• Tu usuario tiene que tener el permiso Compras (módulo Operaciones) con la acción Solicitar una compra, en Permisos por Rol. El rol Compras: encargado (pide y recibe) ya lo trae.
+• La organización tiene que tener prendido el módulo de Compras.
+• Pedir no es comprar. Para hacerle el pedido directo a un proveedor, mirá Nueva orden de compra.
 ---
 📍 Paso 1: Entrá a la pantalla
-!Menú lateral con el grupo Compras marcado en rojo
-1. En el menú de la izquierda, tocá Compras.
-!Opción Crear orden de compra marcada en rojo
-2. Tocá Crear orden de compra. Se abre la pantalla Generar Orden de Compra.
+1. En el menú de la izquierda, tocá Compras y pagos.
+2. Tocá Solicitar una compra. Está debajo del título Comprar.
+También llegás con el botón Solicitar una compra de Órdenes de compra, de Solicitudes de compra y de Mis solicitudes.
+Arriba dice Solicitar una compra y, abajo: Anotá lo que necesitás. Quien compra lo ve y arma la orden; vos vas a ver en qué quedó en Mis solicitudes.
 ---
-📝 Paso 2: Completá la orden
-!Formulario Generar Orden de Compra completo: tipo, fecha, proveedor, observaciones y dos mercaderías
-Así se ve la orden completa. De arriba hacia abajo:
-Los datos de la orden
-• Tipo: dejá Orden de Compra. Si solo querés pedir precios, elegí Solicitud Presupuesto.
-• Fecha de entrega esperada: el día en que necesitás la mercadería. El proveedor la ve.
-• Proveedor: escribí parte del nombre o el CUIT y tocalo en la lista que aparece. Abajo se ven su teléfono, su mail y su CUIT.
-• No Enviar Mail: es un interruptor. Si lo tocás cambia a Enviar por Mail y, al guardar, la orden le llega por mail al proveedor. Si queda en No Enviar Mail, no se manda.
-• Subir Remito: si ya tenés el remito, subí la foto. Es opcional.
-• Recepcionado: marcalo solo si la mercadería ya llegó.
-• Imprimir Orden: marcalo si querés que salga impresa al guardar.
-• Observaciones: lo que tenga que saber el proveedor. Por ejemplo: Entregar por la mañana, antes de las 11.
-• El botón con la flechita, arriba de Detalles de la OC, sirve para mandar el pedido por WhatsApp o copiarlo.
-⚠️ Atención: elegí siempre el proveedor de la lista. Si escribís un nombre que no está, el sistema crea un proveedor nuevo.
-Las mercaderías (Detalles de la OC)
-Cada renglón es una mercadería. De izquierda a derecha:
-• Mercadería: escribí el nombre y tocala en la lista. Por ejemplo: Harina 0000 x 25 kg.
+📝 Paso 2: Anotá lo que falta
+Cada renglón es una cosa que pedís.
+1. En Qué, escribí parte del nombre y tocalo en la lista. Por ejemplo: Harina 0000 x 25 kg.
+2. En Cuánto, poné la cantidad. Por ejemplo: 2. Es lo único obligatorio además del nombre.
+3. En U.M., elegí la unidad. Por ejemplo: Bolsa.
+4. En Nota, agregá una aclaración si hace falta. Por ejemplo: la de marca Blancaflor.
+5. Para pedir otra cosa, tocá Agregar otro (el botón dice el nombre que usa tu organización, por ejemplo Agregar otro mercadería).
+💡 Consejo útil: si no la encontrás, usá Buscar por rubro, arriba. En Filtrar por Rubro elegí, por ejemplo, Almacén: la lista te muestra primero lo de ese rubro.
+Para cuándo
+Si lo necesitás para un día, completá Para cuándo, abajo de los renglones. Vale para toda la solicitud. No se puede elegir un día que ya pasó.
+---
+✅ Paso 3: Mandá la solicitud
+1. Tocá el botón verde Solicitar.
+2. Si escribiste algo que no está en el catálogo, primero aparece una ventana que te muestra los nombres nuevos (Paso 4).
+3. Aparece el aviso Listo, quedó anotado. Lo ve y el nombre de quien compra. Si pediste varias cosas, dice quedaron anotados.
+4. Se abre Mis solicitudes (Paso 5).
+---
+🆕 Paso 4: Si escribiste algo que no está en el catálogo
+Antes de guardar, se abre la ventana Se van a crear mercaderías nuevas en el catálogo. Te muestra los nombres que no existen todavía.
+• Si es algo que comprás para el stock o para una receta, tocá Sí, crearlas. Si te lo vuelve a preguntar, tocá Sí, crear y guardar.
+• Si ya existe con otro nombre (por ejemplo, Coca y Coca Cola), tocá Cancelar y elegilo de la lista. Así no se repite.
+• Si es un equipo, un servicio o un gasto (un horno, un abono de mantenimiento), no va por acá. Tocá Cancelar y sacalo de la lista.
+⚠️ Atención: cada nombre nuevo queda en el catálogo de compras. Revisá que esté bien escrito antes de confirmar.
+---
+👀 Paso 5: Mirá en qué quedó (Mis solicitudes)
+Mis solicitudes muestra lo que pediste vos y en qué quedó cada cosa. Llegás desde el enlace Mis solicitudes de esta pantalla o desde la tarjeta Mis solicitudes de compra de Mis pendientes.
+Arriba hay botones para filtrar, cada uno con su cantidad: Todas, Anotadas, En una orden, Llegaron y No se van a comprar.
+Cada renglón muestra Qué, Cuánto, Para cuándo y En qué quedó:
+• Anotado: todavía no está en ninguna orden de compra.
+• En la orden y el número, con el proveedor. Abajo puede decir Espera autorización., La orden no se autorizó. o Enviada al proveedor el y la fecha.
+• Llegó el y la fecha: la mercadería ya se recibió.
+• No se va a comprar: quien compra la descartó. Abajo ves el motivo.
+💡 Consejo útil: de lo que ya llegó o no se compró, se muestran los últimos 60 días.
+---
+⚠️ Resolución de Inconvenientes
+| Problema | Causa más frecuente | Solución recomendada |
+|---|---|---|
+| "Falta decir cuánto: poné la cantidad de lo que necesitás" | Un renglón quedó sin Cuánto. | Completá la cantidad o borrá ese renglón. |
+| "La fecha de Para cuándo ya pasó" | Elegiste un día anterior a hoy. | Elegí hoy o un día que viene. |
+| No aparece Solicitar una compra en el menú | Tu usuario no tiene la acción Solicitar una compra. | Pedile al dueño que la active en Permisos por Rol. |
+| Pedí algo y no llega nunca | Quien compra todavía no armó la orden. | Mirá en qué quedó en Mis solicitudes. Si dice Anotado, avisale a quien compra. |
+| Dice "No se va a comprar" | Quien compra la descartó. | Leé el motivo debajo. Si hace falta igual, hablalo con quien compra. |
+
+=== Solicitudes de Compra ===
+
+Cómo armar la orden de compra con lo que pidieron (Solicitudes de compra)
+¿Dónde está en el sistema?: Menú principal → Compras y pagos → Solicitudes de compra (debajo del título Comprar)
+¿Quién lo usa?: Quien compra: el encargado de compras, el dueño o el administrador
+🎯 ¿Para qué sirve esto?
+Acá ves todo lo que pidieron los demás y todavía no está en una orden de compra.
+Tildás lo que vas a comprar y armás la orden con un solo botón. Lo que no se va a comprar, lo descartás con el motivo.
+---
+🔑 Antes de empezar
+• Tu usuario tiene que tener el permiso Compras (módulo Operaciones) con la acción Crear orden de compra, en Permisos por Rol. El rol Compras: arma y envía órdenes ya lo trae.
+• La entrada aparece en el menú si tu organización usa solicitudes de compra. Las solicitudes se cargan en Solicitar una compra.
+• Si tu usuario solo ve sus centros de costo, arriba dice Mostrando solo lo que pidieron en tus centros de costo.
+---
+📍 Paso 1: Entrá a la pantalla
+1. En el menú de la izquierda, tocá Compras y pagos.
+2. Tocá Solicitudes de compra. Está debajo del título Comprar.
+También llegás desde Órdenes de compra: arriba de la lista hay dos pestañas, Órdenes y Solicitudes.
+Si no hay nada pendiente, la pantalla dice No hay nada para comprar: todo lo que se pidió ya está en una orden.
+---
+📋 Paso 2: Mirá lo que pidieron
+Las solicitudes están agrupadas por proveedor. Es el proveedor habitual de cada mercadería. Lo que no tiene proveedor habitual va al final, en Sin proveedor sugerido.
+Cada renglón muestra:
+• Qué: la mercadería. Tocá el nombre para corregir sus datos.
+• Cuánto: la cantidad y la unidad. Tocala para cambiar la cantidad.
+• Para cuándo: el día en que la necesitan. Si ya pasó, sale en rojo.
+• Lo pidió: quién la pidió y cuándo.
+• Nota: la aclaración de quien la pidió.
+---
+🛒 Paso 3: Armá la orden con lo que tildaste
+1. Tildá la casilla de cada cosa que vas a comprar. La casilla del título del grupo tilda todo lo de ese proveedor.
+2. Tocá Armar orden con los seleccionados. Está arriba y también abajo de la lista.
+3. Se abre Nueva orden de compra con los renglones ya cargados y el proveedor sugerido.
+4. Si alguien pidió para un día, la fecha de Para cuándo de la orden viene con la más próxima.
+5. Revisá la orden, completá los precios y guardala.
+⚠️ Atención: todo lo que tildaste va en una sola orden, aunque sea de distintos proveedores. En ese caso aparece el aviso Elegiste solicitudes de … proveedores y van todas en esta orden. Si querés una orden por proveedor, tildá de a un grupo por vez.
+Cuando la orden se guarda, esas solicitudes salen de esta lista. Quien las pidió ve en Mis solicitudes en qué orden quedaron.
+---
+🚫 Paso 4: Descartá lo que no se va a comprar
+1. Tocá No comprar, a la derecha del renglón.
+2. Se abre la ventana No se va a comprar. En ¿Por qué no se compra?, escribí el motivo. Por ejemplo: ya hay de sobra.
+3. Tocá el botón rojo No se va a comprar. Si te arrepentiste, tocá Cancelar.
+4. Aparece el aviso Listo. Quien la pidió va a ver que no se compra, y por qué.
+💡 Consejo útil: el motivo es obligatorio. Quien pidió lo lee en Mis solicitudes y no tiene que preguntarte.
+---
+⚠️ Resolución de Inconvenientes
+| Problema | Causa más frecuente | Solución recomendada |
+|---|---|---|
+| No aparece Solicitudes de compra en el menú | La organización no usa solicitudes, o tu usuario no puede crear órdenes de compra. | Entrá por la pestaña Solicitudes de Órdenes de compra, o pedile al dueño el permiso. |
+| No veo las casillas ni el botón Armar orden | Tu usuario no tiene la acción Crear orden de compra. | Pedile al dueño que la active en Permisos por Rol. |
+| El botón Armar orden con los seleccionados está gris | No tildaste nada. | Tildá al menos un renglón. |
+| Una solicitud está en "Sin proveedor sugerido" | La mercadería no tiene proveedor habitual. | Elegí el proveedor en la orden, o cargalo en Mercaderías. |
+| Falta una solicitud que alguien hizo | Ya está en una orden, o es de un centro de costo que no ves. | Buscala en Órdenes de compra. |
+
+=== Ordenes de Compra ===
+
+Cómo seguir cada pedido a un proveedor (Órdenes de compra)
+¿Dónde está en el sistema?: Menú principal → Compras y pagos → Órdenes de compra (debajo del título Comprar)
+¿Quién lo usa?: Quien compra, encargados, administración y dueños
+🎯 ¿Para qué sirve esto?
+Acá están todas las órdenes de compra: lo que le pediste a cada proveedor.
+Cada orden te dice en qué paso está y qué sigue: autorizarla, mandarla, recibirla, cargar el gasto o pagarla.
+---
+🔑 Antes de empezar
+• Tu usuario tiene que tener el permiso Compras (módulo Operaciones), en Permisos por Rol.
+• Para hacer una orden nueva, mirá Nueva orden de compra.
+• La factura del proveedor se carga como un gasto. Eso es recibir una factura, no emitirla. Para facturarle a tu cliente, mirá Salón de Ventas.
+---
+📍 Paso 1: Entrá a la pantalla
+1. En el menú de la izquierda, tocá Compras y pagos.
+2. Tocá Órdenes de compra. Está debajo del título Comprar. El número al lado son las órdenes que esperan autorización.
+Arriba a la derecha tenés estos botones (cada uno aparece si tu usuario lo puede usar):
+• Solicitar una compra: anota algo que falta. Mirá Solicitar una compra.
+• Nueva orden de compra: el botón azul. Abre Nueva orden de compra.
+• Para autorizar: las órdenes que esperan autorización, con su cantidad. Mirá Para autorizar.
+Debajo del título están las pestañas Órdenes y Solicitudes. Solicitudes abre Solicitudes de compra.
+---
+📊 Paso 2: Mirá cómo vienen las compras
+Arriba de la lista está el recuadro ¿Cómo venimos?. Al lado del título dice cuántas órdenes están abiertas y por cuánta plata. Por ejemplo: 12 abiertas · $ 1.250.000.
+Cada número cuenta órdenes según lo que les falta. Tocalo y la lista de abajo muestra solo esas:
+• Por autorizar: esperan que alguien las autorice.
+• Para enviar: autorizadas, sin mandar al proveedor.
+• Falta el gasto: todavía no tienen cargada la factura del proveedor. Si alguna espera hace más de 30 días, abajo aparece un aviso en rojo.
+• Falta recibir: falta confirmar que llegó la mercadería.
+• Falta pagar: tienen un gasto con plata sin pagar. Si alguno está vencido, abajo aparece un aviso en rojo.
+• Pagadas (últimos 30 días): las que terminaste de pagar en el último mes.
+Debajo dice cuántas órdenes se cerraron en los últimos 30 días.
+Con un número tocado, arriba de la lista dice Mostrando y el nombre del filtro. Tocá Ver todas para sacarlo.
+💡 Consejo útil: los números que ves dependen de cómo trabaja tu organización. Por ejemplo, Falta recibir aparece solo si recibís la mercadería a mano. Si usás centros de costo, a la derecha podés elegir el Área.
+---
+🔎 Paso 3: Buscá una orden
+1. En el buscador, escribí el proveedor, el número de la orden o el número de la factura. Por ejemplo: Distribuidora Ejemplo.
+2. Tocá Buscar.
+Para buscar con más detalle, tocá Más filtros:
+• Todos los estados: elegí un estado. Por ejemplo: Enviada al Proveedor o Pagada.
+• Solo con un problema o cambios a revisar.
+• Necesita mi aprobación: aparece si podés autorizar órdenes.
+• Desde y Hasta: las fechas en que se crearon.
+• Centro de Costo: si tu organización los usa.
+💡 Consejo útil: si tu organización trabaja con RAFAM, el número principal de la orden es el N° de RAFAM. El número de PaxaPOS queda al lado, como referencia.
+---
+🚦 Paso 4: Entendé cada renglón
+La lista tiene estas columnas: OC N°, Estado, Proveedor, la fecha, el importe, Gasto, Resumen y Qué sigue. En el celular se ven solo el número, el proveedor y Qué sigue.
+Estado
+Es una fila de puntos, uno por paso: OC, Enviado, Recibido, Facturado y Pagado. Cada punto se pinta cuando ese paso se hizo.
+Al lado puede aparecer una etiqueta:
+• Por autorizar (naranja): espera autorización.
+• Rechazada (roja): no se autorizó.
+• Cambios a re-aprobar: el proveedor cambió algo que ya estaba autorizado.
+• Problema con la orden o Revisar factura (rojas): hay algo para revisar. Tocala para verlo.
+• Cerrada: la orden terminó.
+• Falta la factura: la mercadería llegó y falta cargar el gasto del proveedor.
+Gasto
+Dice Sin gasto si todavía no cargaste la factura del proveedor. Si tiene, dice cuántos gastos tiene y, si ya se pagó todo, Pagado.
+Qué sigue
+Es el botón con el paso que falta. Puede decir Autorizar, Enviar, Elegir proveedor, Recibir, Cargar gasto, Pagar, Ver los cambios, Responder, Revisar o Ver.
+1. Tocá el botón para hacer ese paso.
+2. Por ejemplo, Recibir abre Recibir mercadería para esa orden, y Cargar gasto abre Cargar gasto con el proveedor de la orden.
+Si el proveedor ya abrió la orden, al lado aparece un ojo 👁️. Si se la mandaste y todavía no la vio, aparece un avioncito.
+---
+⚙️ Paso 5: Usá el botón de más acciones
+1. Tocá la flechita ▾ a la derecha de la orden.
+2. Se abre una lista. Ves solo lo que tu usuario puede hacer:
+• Ver OC: abre la orden completa (Paso 6).
+• Editar e Imprimir.
+• Cargar el gasto y Cargar el gasto con foto: cargan la factura del proveedor desde esta orden. Si ya tiene un gasto, ves cada gasto y Cargar otro gasto de esta orden.
+• Enviar a proveedor o Reenviar a proveedor.
+• Unificar con otra OC: junta dos órdenes del mismo proveedor en una.
+• Avisar un problema: anota que algo salió mal. Si ya hay uno, dice Marcar resuelto.
+• Cerrar orden: la cierra aunque falte algo (ver abajo).
+• Eliminar OC: la borra.
+⚠️ Atención: Eliminar OC no se puede deshacer. Usalo solo si estás seguro.
+Avisar un problema
+1. Tocá Avisar un problema.
+2. Escribí qué pasó. Por ejemplo: llegaron dos bolsas rotas.
+3. Tocá Avisar el problema. Si te arrepentiste, tocá Cancelar.
+La orden queda marcada con Problema con la orden hasta que alguien toque Marcar resuelto.
+Cerrar una orden
+Cerrá una orden cuando ya no esperás nada más de ella, aunque falte recibir o facturar algo.
+1. Tocá Cerrar orden.
+2. Se abre una ventana que explica qué pasa. Si todavía hay plata sin pagar, también te dice cuánto.
+3. Tocá Cerrar orden para confirmar. Si te arrepentís, tocá Cancelar.
+Al cerrarla:
+• El proveedor ya no puede subir facturas nuevas por su link. Las notas de crédito sí.
+• Lo que ya se debe no desaparece. La orden sigue en Falta pagar y podés pagarla igual.
+• Si hace falta, la podés abrir de nuevo: en el detalle de la orden, tocá Más ▾ y después Reabrir la orden.
+💡 Consejo útil: si la orden ya tiene su gasto y está pagada (y recibida, si tu organización recibe a mano), se cierra sola.
+---
+📄 Paso 6: Mirá la orden completa
+1. Tocá el número de la orden, o ▾ → Ver OC.
+2. Arriba ves el proveedor y el estado. El recuadro Qué sigue te dice qué falta y tiene el botón para hacerlo. Por ejemplo: Autorizar, Enviar al proveedor, Confirmar lo que llegó, Cargar el gasto o Pagar.
+3. Arriba a la derecha está el botón Más ▾, con el resto de las acciones:
+• Editar la orden e Imprimir.
+• Enviar por mail (o Volver a enviar por mail), Enviar por WhatsApp y Guía para el proveedor.
+• Autorizar y enviar al proveedor: si espera autorización y podés hacer las dos cosas.
+• Dividir la orden en dos, Avisar un problema, Cargar el gasto y Cargar un gasto con foto.
+• Pagar un anticipo, Rechazar esta compra y Devolver mercadería, cuando corresponden.
+• Esta orden no necesita recepción (o necesita): cambia, solo para esta orden, si hay que recibir la mercadería.
+• Cerrar orden o Reabrir la orden, y Eliminar la orden.
+Link para el proveedor
+• Al lado de Más ▾ está el botón Copiar link para el proveedor. Copia el link de un toque y avisa Link copiado. No aparece si la orden todavía no se autorizó.
+• Con ese link el proveedor ve la orden. Cuando la mercadería ya llegó y falta la factura, ve Recibida · falta tu factura y el botón Subir factura.
+• Cuando la sube, te llega un aviso en la campanita 🔔 del encabezado. Tocalo para abrir la orden. El aviso les llega a quienes pueden cargar gastos. Si la factura te llegó por otro lado, cargala vos en Cargar gasto.
+---
+⚠️ Resolución de Inconvenientes
+| Problema | Causa más frecuente | Solución recomendada |
+|---|---|---|
+| No puedo mandar la orden | Espera autorización o fue rechazada. Una orden así no se envía. | Revisala en Para autorizar. |
+| No aparece Órdenes de compra en el menú | La organización no hizo órdenes en los últimos 12 meses y no usa la autorización. | Hacé la primera desde Mis pendientes → Ver todos los pasos de compras. |
+| La columna Estado no muestra todos los pasos | Tu organización no usa ese paso. Por ejemplo, no recibe la mercadería a mano. | Es normal. Los pasos que no usás no se muestran. |
+| No encuentro una orden | Hay un número de ¿Cómo venimos? tocado o un filtro puesto. | Tocá Ver todas o Quitar filtro y buscá de nuevo. |
+| Dice "Falta la factura" y el proveedor ya la mandó | Todavía nadie cargó el gasto. | Tocá Cargar gasto en Qué sigue. Mirá Cargar gasto. |
+
+=== Nueva Orden de Compra ===
+
+Cómo pedirle mercadería a un proveedor (Nueva orden de compra)
+¿Dónde está en el sistema?: Menú principal → Compras y pagos → Órdenes de compra (debajo del título Comprar) → botón Nueva orden de compra
+¿Quién lo usa?: Quien compra, encargados, administración y dueños
+🎯 ¿Para qué sirve esto?
+Una orden de compra es el pedido que le hacés a un proveedor: qué mercadería, cuánta y a qué precio.
+Queda guardada para controlar después si llegó todo y si la factura del proveedor coincide.
+---
+🔑 Antes de empezar
+• Tu usuario tiene que tener el permiso Compras (módulo Operaciones) con la acción Crear orden de compra, en Permisos por Rol. El rol Compras: arma y envía órdenes ya lo trae.
+• Conviene tener cargados el proveedor y la mercadería. Mirá Proveedores y Mercaderías.
+• Si alguien ya pidió lo que vas a comprar, armá la orden desde Solicitudes de compra: los renglones vienen cargados.
+• Desde PaxaPOS 3.18 ya no está en el menú Crear orden de compra: es el botón Nueva orden de compra de la lista.
+---
+📍 Paso 1: Entrá a la pantalla
+1. En el menú de la izquierda, tocá Compras y pagos.
+2. Tocá Órdenes de compra. Está debajo del título Comprar.
+3. Tocá el botón azul Nueva orden de compra, arriba a la derecha.
+También llegás con el botón Hacer un pedido de la ficha de un proveedor. Mirá Proveedores. Ahí el proveedor ya viene elegido.
+Arriba dice Nueva orden de compra.
+---
+🏢 Paso 2: Elegí el proveedor
+1. En Proveedor, escribí parte del nombre o el CUIT.
+2. Tocalo en la lista que aparece. Abajo se ven sus datos.
+⚠️ Atención: elegí siempre el proveedor de la lista. Si escribís un nombre que no está, PaxaPOS crea un proveedor nuevo.
+---
+📦 Paso 3: Cargá qué se compra
+En Qué se compra, cada renglón es una cosa que pedís. De izquierda a derecha:
+• Qué se pide: dejá Mercadería. Si es un servicio (un abono) o un equipo (un horno), elegí Servicio o Bien de uso. Esos no entran al catálogo ni al stock.
+• Mercadería: escribí el nombre y tocala en la lista. Por ejemplo: Harina 0000 x 25 kg. Lo de este proveedor aparece primero.
 • Cantidad: cuántas pedís. Por ejemplo: 4.
 • U.M.: la unidad en que la pedís. Por ejemplo: Bolsa.
-• Precio Total s/Imp.: el total de ese renglón, sin impuestos. Por ejemplo: 48000.
-• IVA: elegí el IVA. Por ejemplo: IVA 21%.
-• Precio c/Imp.: se calcula solo.
+• Precio Total s/Imp.: el total de ese renglón, sin impuestos. Por ejemplo: 48000. Si tu organización carga los precios con IVA, dice Precio Total (IVA incl.).
 • Observación: una aclaración, si hace falta.
-• La ✖ roja saca ese renglón.
-Debajo de cada renglón aparece una Sugerencia: el stock actual, cuánto consumís por día y la cantidad sugerida. Tocá Aplicar para usar esa cantidad, o la i para ver cómo se calculó.
-Para sumar otra mercadería, tocá Agregar otro Mercadería, abajo de todo.
+Para sumar otra cosa, tocá Agregar otro mercadería (el botón dice el nombre que usa tu organización).
+Debajo de los renglones ves el total de la orden. Mientras no hay ningún precio, dice Sin precio en la orden.
+💡 Consejo útil: el IVA de cada renglón está escondido. Tocá Mostrar impuestos (IVA) para verlo y elegirlo.
+La sugerencia de la IA
+Al elegir una mercadería puede aparecer el recuadro Sugerencia IA, con el Stock actual, el Consumo/día, los Días de stock y la Cant. sugerida. Tocá Aplicar para usar esa cantidad, o la i para ver cómo se calculó.
 ---
-💾 Paso 3: Guardá la orden
-1. Tocá el botón azul Guardar Orden de Compra, arriba de todo.
-2. Si tu organización pide aprobar las compras, la orden queda a aprobar. Mirá Órdenes a aprobar.
+🗓️ Paso 4: Completá lo demás
+• Para cuándo: el día en que necesitás recibir la orden. El proveedor lo ve en su link.
+• Centro de costo: aparece si tu organización usa centros de costo. A veces es obligatorio.
+• Nota: algo que el proveedor tenga que saber. Por ejemplo: Entregar antes de las 11.
+En Más opciones, plegado, tenés:
+• Recepción de esta orden: si esta orden necesita que alguien reciba la mercadería, o no. Por defecto, Como lo tiene el comercio.
+• Compartir por WhatsApp o copiar la orden: si el proveedor tiene teléfono, abre WhatsApp con la orden escrita. Si no, la copia para que la pegues.
+---
+💾 Paso 5: Guardá la orden
+El botón azul de abajo a la derecha dice qué va a pasar. Debajo tiene una línea que lo explica. Según tu organización, dice:
+• Guardar orden: queda guardada. La mandás después desde su detalle.
+• Guardar y enviar al proveedor: se guarda y le llega al proveedor. Al lado tenés Guardar orden, para guardarla sin mandarla.
+• Guardar y pedir autorización: queda esperando que alguien la autorice. Todavía no se le manda al proveedor. Mirá Para autorizar.
+1. Revisá los renglones y el total.
+2. Tocá el botón azul. Si te arrepentiste, tocá Cancelar, abajo a la izquierda.
+3. Aparece el aviso Se guardó la orden (o Se guardó la orden y quedó esperando autorización).
+⚠️ Atención: Guardar y enviar al proveedor le manda la orden de verdad. Revisala antes.
 Si escribiste una mercadería nueva
-!Ventana Se van a crear mercaderías nuevas en el catálogo, con los botones Cancelar y Sí, crearlas
-Si escribiste una mercadería que no existe, antes de guardar aparece esta ventana. Te muestra los nombres nuevos:
-• Sí, crearlas: si es algo que comprás para el stock o para una receta. Se crea la mercadería y se guarda la orden.
-• Cancelar: si te equivocaste de nombre, o si es un equipo o un servicio. Volvés a la orden para corregir el renglón.
----
-📤 Paso 4: Mandale la orden al proveedor
-• Desde el formulario, con el botón de WhatsApp (Paso 2).
-• O después, por mail, desde Órdenes de compra.
-⚠️ Atención: si la orden está a aprobar, esperá a que la aprueben antes de mandarla.
+Si escribiste un nombre que no existe, antes de guardar se abre la ventana Se van a crear mercaderías nuevas en el catálogo, con los nombres nuevos:
+• Si es algo que comprás para el stock o para una receta, tocá Sí, crearlas. Se crea la mercadería y se guarda la orden.
+• Si es un equipo o un servicio, tocá Es un servicio o Es un bien de uso al lado del nombre. Se pide en esta misma orden y no entra al catálogo.
+• Si te equivocaste de nombre, tocá Cancelar y corregí el renglón.
 ---
 ⚠️ Resolución de Inconvenientes
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
 | Se creó un proveedor repetido | Escribiste el nombre y no lo elegiste de la lista. | Juntalos en Proveedores con Unificar. |
-| No aparece la mercadería al escribir | No está cargada, o está con otro nombre. | Buscala en Mercaderías o cargala nueva. |
-| La orden no se puede mandar al proveedor | Está a aprobar o fue rechazada. | Revisala en Órdenes a aprobar. |
+| No aparece la mercadería al escribir | No está cargada, o tiene otro nombre. | Buscala en Mercaderías o cargala nueva. |
+| "La orden necesita autorización: quedó guardada esperando que alguien la autorice" | Tu organización pide autorizar las órdenes, o la orden supera el monto que se autoriza solo. | Esperá la autorización. Mirá Para autorizar. |
+| "No tenés permiso para enviar órdenes al proveedor: quedó guardada, sin enviar" | Tu usuario puede crear órdenes pero no enviarlas. | Pedile a quien envía que la mande desde Órdenes de compra. |
 | El total no coincide con la factura | El precio del renglón se cargó por unidad y no el total. | En Precio Total s/Imp. va el total del renglón, no el precio unitario. |
 
-=== Ordenes a Aprobar ===
+=== Para Autorizar ===
 
-Órdenes a aprobar
-¿Dónde está en el sistema?: Menú principal → Compras → Órdenes a aprobar
-¿Quién lo usa?: Proveedores que tienen órdenes de compra pendientes de aprobación.
+Cómo autorizar o rechazar una orden de compra (Para autorizar)
+¿Dónde está en el sistema?: Menú principal → Compras y pagos → Órdenes de compra (debajo del título Comprar) → botón Para autorizar
+¿Quién lo usa?: Dueños, encargados y quien autoriza las compras (por ejemplo, el rol Compras: autoriza órdenes y pagos)
 🎯 ¿Para qué sirve esto?
-Si tu organización pide aprobar las compras, cada orden de compra nueva queda esperando acá.
-Un responsable la revisa y la aprueba o la rechaza. Recién aprobada se le puede mandar al proveedor.
+Si tu organización pide autorizar las compras, cada orden de compra nueva espera acá antes de ir al proveedor.
+Ves lo que hace falta para decidir sin abrirla: el importe, el proveedor, quién la pidió y qué se compra. La autorizás o la rechazás.
 ---
 🔑 Antes de empezar
-• Tu usuario tiene que tener el permiso para aprobar y rechazar órdenes de compra, en Permisos por Rol.
-• La organización tiene que tener activada la aprobación de órdenes de compra en su configuración.
+• Tu usuario tiene que tener el permiso Compras (módulo Operaciones) con la acción Autorizar orden de compra, en Permisos por Rol. Para rechazar hace falta Rechazar orden de compra.
+• La organización tiene que tener prendido el control de autorizar las órdenes de compra.
+• Desde PaxaPOS 3.18 esta pantalla reemplaza a Órdenes a aprobar, que estaba en el menú Compras.
 ---
 📍 Paso 1: Entrá a la pantalla
-!Menú lateral con el grupo Compras marcado en rojo
-1. En el menú de la izquierda, tocá Compras.
-!Opción Órdenes a aprobar marcada en rojo
-2. Tocá Órdenes a aprobar.
-!Pantalla OC Pendientes de Aprobación con las órdenes a revisar
-Así se ve la pantalla. El número al lado del título dice cuántas órdenes esperan.
-💡 Consejo útil: si no hay nada para aprobar, la pantalla dice "No hay ordenes pendientes de aprobacion".
+1. En el menú de la izquierda, tocá Compras y pagos.
+2. Tocá Órdenes de compra. Está debajo del título Comprar. El número al lado son las órdenes que esperan autorización.
+3. Tocá el botón Para autorizar, arriba a la derecha.
+También llegás con Ver en la tarjeta Órdenes para autorizar de Mis pendientes.
+Arriba dice Para autorizar. Debajo hay dos pestañas: Órdenes de compra, con la cantidad, y Pagos, si también autorizás pagos. Pagos abre la pestaña Pagos a autorizar de Pagos hechos.
+Si no hay nada, dice No hay órdenes para autorizar y Todas las órdenes de compra ya están revisadas.
 ---
 👁️ Paso 2: Revisá cada orden
-!Renglón de una orden: número, proveedor, mercaderías, prioridad, fecha y los botones Aprobar, Rechazar y Ver
-Cada renglón muestra el número de la orden, el proveedor, qué se pide, la prioridad y la fecha. A la derecha tiene tres botones:
-• Aprobar (verde): aprueba la orden (Paso 3).
-• Rechazar (rojo): la rechaza (Paso 4).
-• Ver: abre la orden completa.
-!Orden de compra con el detalle de lo pedido y el total
-1. Tocá Ver y revisá el proveedor, las cantidades y el total.
+Cada orden es un recuadro con:
+• El título, por ejemplo Orden de compra 1234. Puede llevar la etiqueta Urgente o Prioridad alta.
+• El proveedor y, abajo, La pidió … para … el …: quién la pidió, para qué centro de costo y cuándo.
+• El importe, en grande, a la derecha. Si no tiene precio, dice Sin precio en la orden.
+• Los renglones, con el precio de cada uno. Si algo subió contra la última compra a ese proveedor, al lado aparece, por ejemplo, +15 %.
+Arriba de los renglones pueden aparecer avisos:
+• En rojo, Supera el presupuesto: la orden es más cara que lo presupuestado.
+• En amarillo, una mercadería que subió desde la última compra a este proveedor.
+1. Leé los datos y los avisos.
+2. Si necesitás más detalle, tocá Ver la orden.
 ---
-✅ Paso 3: Aprobá la orden
-1. Tocá el botón verde Aprobar de la orden.
-2. El sistema te pregunta si estás seguro. Tocá Aceptar.
-3. La orden sale de esta lista y ya se le puede mandar al proveedor. Mirá Órdenes de compra.
+✅ Paso 3: Autorizá la orden
+1. Tocá el botón azul Autorizar.
+2. PaxaPOS te pregunta, por ejemplo, ¿Autorizar la Orden de compra 1234 por $ 48.000? Tocá Aceptar.
+3. Aparece el aviso Orden de compra N° … aprobada correctamente. Si tu organización envía las órdenes al autorizarlas, el aviso también lo dice.
+4. La orden sale de esta lista. Ya se le puede mandar al proveedor desde Órdenes de compra.
+⚡ Nota: si la orden la preparaste vos y tu organización pide que la autorice otra persona, en lugar del botón dice La preparaste vos: la tiene que autorizar otra persona.
+Autorizar varias juntas
+Si tu organización fijó un monto, arriba aparece Las órdenes chicas se pueden autorizar juntas. Son las de menos de ese monto.
+1. Tildá Autorizar junto con otras en cada orden chica. O tocá Tildar todas las chicas.
+2. Tocá Autorizar las tildadas.
 ---
 ❌ Paso 4: Rechazá la orden
-1. Tocá el botón rojo Rechazar de la orden.
-!Pantalla Rechazar Orden de Compra: datos de la orden, motivo del rechazo y los botones Cancelar y Confirmar Rechazo
-2. Se abre la pantalla Rechazar Orden de Compra. Arriba repite los datos de la orden y lo que se pidió.
-3. En Motivo del rechazo, escribí por qué. Por ejemplo: El precio subió: pedir otro presupuesto. Quien la cargó lo va a ver.
-4. Tocá el botón rojo Confirmar Rechazo. Si te arrepentiste, tocá Cancelar: la orden sigue esperando.
-⚠️ Atención: una orden rechazada queda cerrada. Si hace falta, hay que cargar una nueva.
+1. Tocá Rechazar, a la derecha de la orden.
+2. Se abre el campo Motivo del rechazo (lo lee quien preparó la orden). Escribí por qué. Por ejemplo: El precio subió: pedir otro presupuesto.
+3. Tocá el botón rojo Rechazar la orden. Si te arrepentiste, tocá No rechazar.
+4. Aparece el aviso Orden de compra N° … rechazada.
+⚠️ Atención: una orden rechazada no se puede mandar al proveedor. Si hace falta, hay que cargar una nueva.
 ---
 ⚠️ Resolución de Inconvenientes
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
-| No aparece Órdenes a aprobar en el menú | La organización no tiene activada la aprobación, o tu usuario no tiene permiso. | Pedile al dueño que revise la configuración y tus permisos. |
-| No veo los botones Aprobar o Rechazar | Tu usuario no tiene permiso para aprobar. | Pedile al dueño el permiso en Permisos por Rol. |
-| La orden no aparece en la lista | Ya la aprobaron o la rechazaron, o es un presupuesto. | Buscala en Órdenes de compra. |
+| No aparece el botón Para autorizar | La organización no pide autorizar las órdenes, o tu usuario no tiene permiso. | Pedile al dueño que revise la configuración y tus permisos en Permisos por Rol. |
+| No veo el botón Autorizar | La orden la preparaste vos, o tu usuario no tiene la acción Autorizar orden de compra. | Pedile a otra persona que la autorice. |
+| "Escribí el motivo del rechazo" | Tocaste Rechazar la orden sin escribir el motivo. | Escribí el motivo y volvé a tocar el botón. |
+| "No se pudo aprobar: la OC no está en estado pendiente" | Otra persona ya la autorizó o la rechazó. | Buscala en Órdenes de compra. |
+| La orden no aparece en la lista | Ya la autorizaron o la rechazaron, o es de un centro de costo que no ves. | Buscala en Órdenes de compra. |
+
+=== Recibir Mercaderia ===
+
+Cómo recibir la mercadería que trajo el proveedor (Recibir mercadería)
+¿Dónde está en el sistema?: Menú principal → Compras y pagos → Recibir mercadería (debajo del título Comprar)
+¿Quién lo usa?: Quien recibe al proveedor: cocina, depósito, encargados
+🎯 ¿Para qué sirve esto?
+Llegó el proveedor con el pedido. Acá ves las órdenes de compra que esperan mercadería y confirmás qué llegó.
+Lo que recibís entra al stock. Lo que falta queda anotado para comprarlo de nuevo.
+---
+🔑 Antes de empezar
+• Tu usuario tiene que tener el permiso Compras (módulo Operaciones) con la acción Recibir mercadería, en Permisos por Rol. El rol Compras: encargado (pide y recibe) ya lo trae.
+• La pantalla existe solo si tu organización recibe la mercadería a mano. Si la da por recibida sola (al autorizar la orden o al cargar el gasto), o si no lleva stock, no hace falta recibir nada.
+• Quien recibe no ve los precios de la orden.
+---
+📍 Paso 1: Entrá a la pantalla
+1. En el menú de la izquierda, tocá Compras y pagos.
+2. Tocá Recibir mercadería. Está debajo del título Comprar. El número al lado son las órdenes que esperan mercadería.
+También llegás con Ver en la tarjeta Mercadería por recibir de Mis pendientes, o con el botón Recibir de una orden en Órdenes de compra.
+Si no hay nada, dice No hay mercadería esperando.
+---
+📋 Paso 2: Elegí la orden que llegó
+Arriba dice cuántas órdenes esperan mercadería. Las más atrasadas van primero.
+Cada orden muestra:
+• El número de la orden y el proveedor.
+• Cuándo tenía que llegar. Por ejemplo: Tiene que llegar hoy, Tiene que llegar mañana o Tenía que llegar el 26/11 (hace 3 días). Si está atrasada, sale en rojo con la etiqueta Atrasada.
+• Cuántos renglones tiene.
+1. Buscá la orden del proveedor que llegó.
+2. Tocá el botón verde Recibir.
+---
+📦 Paso 3: Confirmá lo que llegó
+Se abre la orden con lo que se pidió, renglón por renglón. Si el proveedor ya avisó que entregó, arriba dice El proveedor marcó la orden como entregada. y las cantidades vienen cargadas con lo que informó.
+Si llegó todo
+1. En ¿Llegó todo lo pedido?, tocá el botón verde Sí, llegó todo.
+2. Aparece el aviso Recibimos la orden de compra … llegó todo lo pedido.
+Si llegó otra cantidad
+1. En cada renglón ves lo que se pidió. Por ejemplo: Pedido: 4 Bolsa.
+2. En Llegó, poné cuánto llegó. Usá − y + para bajar o subir de a uno.
+3. En el renglón también tenés:
+• Agregar una nota: por ejemplo, llegó con un golpe.
+• El precio cambió: si te lo dejan, corregís el precio total del renglón.
+4. Tocá Guardar recepción, abajo.
+💡 Consejo útil: si la orden ya se había recibido en parte, el renglón dice Ya habías recibido … ; ahora llegaron…. Poné solo lo que llegó ahora.
+Si falta mercadería
+Si ponés menos de lo pedido, aparece el recuadro Falta mercadería:
+• Lo que falte queda anotado como solicitud de compra. En cada renglón podés destildar Anotar lo que falta como solicitud de compra.
+• Avisarle al proveedor lo que faltó: viene tildado. Destildalo si no querés que le llegue el aviso.
+Lo anotado aparece en Solicitudes de compra, para pedirlo de nuevo.
+Si llegó algo que no estaba en la orden
+1. Tocá Llegó algo que no estaba en la orden.
+2. Elegí qué llegó y cuánto. Para sumar otra cosa, tocá Otro ítem.
+3. Queda anotado en esta orden.
+⚡ Nota: si el proveedor ya confirmó la orden por su link, dice El proveedor ya confirmó esta orden: se recibe lo que llegó, pero no se le pueden sumar ítems.
+Si llegó otro día
+Tocá Cambiar la fecha de recepción y elegí en Fecha Recepción el día en que llegó.
+---
+🧾 Paso 4: Cargá el gasto del proveedor (si te toca)
+Recibir la mercadería no carga la factura del proveedor. Es otro paso.
+• Si podés cargar gastos y la orden todavía no tiene, al lado de Guardar recepción está Guardar y cargar el gasto. Guarda la recepción y abre Cargar gasto con el proveedor de la orden.
+• Si la orden ya estaba recibida, abajo aparece el recuadro con Cargar el gasto y Volver a las órdenes de compra.
+⚠️ Atención: acá recibís la factura de un proveedor, no la emitís. Para facturarle a un cliente, mirá Salón de Ventas.
+---
+⚠️ Resolución de Inconvenientes
+| Problema | Causa más frecuente | Solución recomendada |
+|---|---|---|
+| No aparece Recibir mercadería en el menú | Tu organización da por recibida la mercadería sola, o tu usuario no tiene la acción Recibir mercadería. | Si te toca recibir, pedile al dueño el permiso en Permisos por Rol. |
+| Me lleva a Mis pendientes con un aviso | Tu organización no recibe la mercadería a mano. El aviso explica cómo la da por recibida. | No hace falta recibirla. |
+| No encuentro la orden en la lista | Todavía no se autorizó, ya se recibió o es de un centro de costo que no ves. | Buscala en Órdenes de compra. |
+| "La OC se recepcionó, pero hubo un problema ingresando el stock" | La recepción se guardó, pero falló la carga al stock. | Revisá el stock de esa mercadería en Stock de Mercaderías. |
+| El stock subió 25 veces más (o menos) de lo que llegó | La equivalencia entre la unidad de compra y la de stock está mal. | Revisá Comprás por, Contás por y Equivalencia en Mercaderías. |
+
+=== Proveedores ===
+
+Cómo cargar y buscar a tus proveedores (Proveedores)
+¿Dónde está en el sistema?: Menú principal → Compras y pagos → Proveedores (debajo del título Consultar)
+¿Quién lo usa?: Quien compra, administración, contadores y dueños
+🎯 ¿Para qué sirve esto?
+Es la agenda de las empresas y personas que te venden. Por ejemplo: la distribuidora de bebidas o la carnicería.
+Con cada proveedor guardás su CUIT, su contacto y su cuenta. En su ficha ves lo que le compraste y lo que le debés.
+---
+🔑 Antes de empezar
+• Tu usuario tiene que tener el permiso Proveedores (módulo Finanzas), en Permisos por Rol. Para ver lo que le debés y sus gastos hacen falta las acciones ver_deudas y ver_gastos.
+• Desde PaxaPOS 3.18 Proveedores está en Compras y pagos, debajo del título Consultar. Antes estaba en el menú Compras → Catálogo.
+---
+📍 Paso 1: Entrá a la pantalla
+1. En el menú de la izquierda, tocá Compras y pagos.
+2. Tocá Proveedores. Está debajo del título Consultar.
+Arriba dice Proveedores. A la derecha está el botón verde Nuevo Proveedor. Si tu comercio usa Mi red, también ves Buscar proveedores en PaxaPos.
+Abajo está la lista con el Rubro, el Nombre, la Conexión, el CUIT, el Correo Electrónico, el Teléfono, el Domicilio y cuándo se Creó.
+La columna Conexión dice si el proveedor está en tu red: En mi red, Solicitud enviada o No está en mi red. Un proveedor en tu red te manda facturas y pagos por el sistema, sin cargarlos a mano.
+---
+🔎 Paso 2: Buscá un proveedor
+!Recuadro de búsqueda con Ejemplo escrito, la casilla Nombres Duplicados y los botones Unificar y Buscar
+En el recuadro de búsqueda tenés:
+• Buscar Proveedor: escribí parte del nombre o del CUIT. Por ejemplo: Ejemplo.
+• Nombres Duplicados: marcala para ver solo los proveedores cargados dos veces.
+• En mi red: marcala para ver solo los que están en tu red. Aparece si usás Mi red.
+• Unificar: el botón blanco. Junta dos proveedores repetidos (Paso 6).
+• Buscar: el botón azul. Aplica la búsqueda.
+1. Escribí lo que buscás y tocá Buscar.
+2. La lista muestra solo los que coinciden.
+---
+➕ Paso 3: Cargá un proveedor nuevo
+1. Tocá el botón verde Nuevo Proveedor, arriba a la derecha.
+2. Se abre el formulario. Tiene cinco recuadros.
+Información del Proveedor
+!Recuadro Información del Proveedor completo con los datos de Distribuidora Ejemplo SRL
+• Razón Social: el nombre legal, como sale en la factura. Por ejemplo: Distribuidora Ejemplo SRL.
+• Nombre / Fantasía: el nombre con el que lo conocés.
+• Email y Teléfono: sirven para mandarle las órdenes de compra por mail o por WhatsApp.
+• Tipo Doc. y Número: dejá CUIT y escribí el número, sin guiones.
+• Condición IVA: cómo factura. Por ejemplo: Responsable Inscripto o Monotributista.
+• Nº de inscripción IIBB: es opcional. Si lo dejás vacío, en las retenciones se usa el CUIT.
+• Domicilio, Localidad y Provincia: dónde está.
+• CBU y Alias CBU: la cuenta donde le pagás. El CBU tiene 22 números.
+Rubros y Percepciones e Impuestos en Facturas
+!Recuadros Rubros y Percepciones e Impuestos en Facturas, con los botones Todos y Ninguno
+• Rubros: marcá qué te vende. Por ejemplo: Almacén o Bebidas.
+• Percepciones e Impuestos en Facturas: marcá los impuestos que este proveedor suele cobrarte en la factura. Todos los marca de una vez y Ninguno los desmarca.
+Documentación y Retenciones a Practicar
+!Recuadros Documentación y Retenciones a Practicar, con el botón azul Guardar Proveedor abajo
+• Documentación: tocá Agregar documento para guardar un contrato o una constancia.
+• Retenciones a Practicar: marcá las retenciones que le hacés al pagarle. Al lado podés poner una alícuota propia. Si no sabés cuáles, preguntale a tu contador.
+3. Tocá el botón azul Guardar Proveedor, abajo de todo.
+4. El proveedor aparece en la lista.
+---
+✏️ Paso 4: Cambiá los datos de un proveedor
+A la derecha de cada proveedor hay dos botones: Ver proveedor abre su ficha (Paso 5), y la flechita ▾ abre más opciones.
+1. Tocá la flechita ▾ al lado de Ver proveedor.
+!Menú abierto con las opciones Editar y Borrar
+2. Se abre una lista:
+• Editar: abre el formulario con los datos del proveedor.
+• Borrar: borra el proveedor. PaxaPOS te pregunta si estás seguro.
+3. Tocá Editar, cambiá lo que necesites y tocá Guardar Proveedor.
+⚠️ Atención: Borrar no se puede deshacer. Si el proveedor tiene compras o facturas, conviene no borrarlo.
+---
+👁️ Paso 5: Mirá la ficha del proveedor
+1. Tocá Ver proveedor, a la derecha del proveedor.
+2. Se abre Detalles del Proveedor, con su nombre, su CUIT y sus datos.
+Arriba a la derecha tenés:
+• Hacer un pedido: abre Nueva orden de compra con este proveedor ya elegido. Aparece si podés crear órdenes de compra.
+• Editar Proveedor y Borrar Proveedor (PaxaPOS te pregunta antes de borrar).
+Las tarjetas
+Según lo que tu usuario puede ver del proveedor (su deuda, sus gastos), aparecen estas tarjetas:
+• Cuenta corriente: cuánto le debés y cuántos comprobantes tienen saldo.
+• Gastos: cuánto te facturó y cuántos gastos tiene cargados.
+• Compras: cuánto le compraste, en cuántas órdenes y renglones.
+• Recepción: a qué hora suele llegar y cuándo recibiste mercadería de él por última vez.
+Abajo están Lo más comprado, Señales operativas (la última orden, la última factura, lo vencido y el próximo vencimiento) y Tipos de factura usados.
+Las pestañas
+• Órdenes de compra: lo que le pediste, renglón por renglón.
+• Tabla historica de gastos del proveedor: sus facturas, cargadas como gastos.
+• Cuenta corriente: facturas y pagos, con el saldo.
+• Lista de precios: el último precio de cada cosa que le comprás.
+• Lista publicada y Lo que compartimos: lo que el proveedor comparte con vos si está en tu red.
+La cuenta corriente
+1. Tocá la pestaña Cuenta corriente.
+2. Arriba ves Saldo a pagar, Vencido, Próximos 7 días y Saldo a favor. Cuentan siempre todos los años.
+3. En Año, la lista arranca en el año actual. Elegí otro año, o Todos.
+4. En Mostrar, por defecto ves Con saldo pendiente. Elegí Todos los comprobantes (también los pagados) para ver también lo que ya pagaste.
+5. Si hay deuda de otros años, aparece un aviso. Por ejemplo: Hay $ 50.000,00 de otros años. Tocá ver todos para verla.
+6. Exportar a Excel baja los comprobantes que estás viendo.
+Para volver, tocá Volver a Lista de Proveedores, abajo de todo.
+---
+🔗 Paso 6: Juntá dos proveedores repetidos (Unificar)
+⚠️ Atención: Unificar borra un proveedor y pasa todo lo suyo al otro. No se puede deshacer.
+1. Tocá Unificar, en el recuadro de búsqueda (Paso 2).
+2. En Proveedor a eliminar, elegí el que está repetido.
+3. En Proveedor destino, elegí el que queda.
+4. Revisá bien los dos y tocá el botón azul Unificar.
+Para unificar hace falta la acción unificar del permiso Proveedores.
+---
+⚠️ Resolución de Inconvenientes
+| Problema | Causa más frecuente | Solución recomendada |
+|---|---|---|
+| No encuentro un proveedor | Está cargado con otro nombre. | Buscalo por el CUIT o por parte de la razón social. |
+| El mismo proveedor aparece dos veces | Se cargó dos veces con nombres parecidos. | Marcá Nombres Duplicados, buscá y juntalos con Unificar. |
+| No le puedo mandar la orden de compra por mail | El proveedor no tiene Email cargado. | Editalo y completá el Email. |
+| En la ficha no veo la deuda ni las compras | Tu usuario no tiene ver_deudas o ver_gastos en Proveedores. | Pedile al dueño que los habilite en Permisos por Rol. |
+| Las retenciones no se calculan al pagar | No marcaste la retención en el proveedor. | Editalo y marcá la retención en Retenciones a Practicar. |
+| Quiero ver cuánto le debo a cada proveedor | Esta lista no muestra saldos. | Mirá Deuda con proveedores. |
 
 === Mercaderias ===
 
-Mercaderías
-¿Dónde está en el sistema?: Menú principal → Compras → Catálogo → Mercaderías
-¿Quién lo usa?: Compradores, encargados de depósito y administradores
+Cómo armar el catálogo de lo que comprás (Mercaderías)
+¿Dónde está en el sistema?: Menú principal → Compras y pagos → Mercaderías (debajo del título Catálogo)
+¿Quién lo usa?: Quien compra, encargados de depósito y administradores
 🎯 ¿Para qué sirve esto?
 Una mercadería es algo que le comprás a un proveedor, tal como te lo vende. Por ejemplo: Harina 0000 x 25 kg o Coca Cola pack x 6.
 Acá cargás cómo lo comprás y cómo lo contás en el depósito, para que el stock y los costos den bien.
+⚡ Nota: el nombre Mercadería depende de cómo lo llame tu organización. Puede decir Insumo o Ítem. El menú y los botones usan ese nombre.
 ---
 🔑 Antes de empezar
-• Tu usuario tiene que tener el permiso de Mercaderías en Permisos por Rol.
+• Tu usuario tiene que tener el permiso Compras (módulo Operaciones) con la acción Gestionar el catálogo de mercaderías, en Permisos por Rol.
+• El grupo Catálogo del menú aparece si tu organización compra con órdenes de compra o con solicitudes. Si solo cargás gastos, lo prendés desde Mis pendientes → Ver todos los pasos de compras.
 • Conviene tener cargado el proveedor. Mirá Proveedores.
 ---
 📍 Paso 1: Entrá a la pantalla
-!Menú lateral con el grupo Compras marcado en rojo
-1. En el menú de la izquierda, tocá Compras.
-!Opción Mercaderías marcada en rojo, debajo de Catálogo
-2. Tocá Mercaderías. Está debajo del título CATÁLOGO.
-!Pantalla Mercaderías con el buscador y la lista
-Así se ve la pantalla. Cada renglón es una mercadería, con su unidad de compra, su costo y su proveedor.
-💡 Consejo útil: hacé clic en una celda de la lista (por ejemplo, el costo) para cambiarla al instante.
-!Botones de arriba: Nuevo Mercadería, ayuda y Descargar Excel
-Arriba tenés tres botones:
-• Nuevo Mercadería: carga una mercadería nueva (Paso 3).
+1. En el menú de la izquierda, tocá Compras y pagos.
+2. Tocá Mercaderías. Está debajo del título Catálogo.
+Arriba dice Mercaderías y, al lado: Todo lo que se compra: ingredientes e insumos con sus costos. A la derecha tenés:
 • ?: muestra una explicación corta de la pantalla.
 • Descargar Excel: baja la lista a una planilla.
-!Explicación de la pantalla abierta debajo del botón de ayuda
+• Nuevo Mercadería: carga una mercadería nueva (Paso 3).
+Abajo está la lista. Las columnas son Nombre Compra, Producto, UM Compra, Costo Unitario, Últ. Compra, Desperdicio, UM Stock, Stock × UM, Proveedor, IVA y Rubro.
+💡 Consejo útil: hacé clic en una celda de la lista (por ejemplo, el costo) para cambiarla al instante. El precio va por la unidad de compra: si comprás el maple de 30 huevos, poné el precio del maple.
 ---
 🔎 Paso 2: Buscá una mercadería
 !Recuadro de búsqueda con Harina 0000 escrito, proveedores, rubros y el botón Buscar
@@ -5603,14 +6052,13 @@ En el recuadro de búsqueda tenés:
 • Buscar por nombre...: escribí parte del nombre. Por ejemplo: Harina 0000.
 • Todos los proveedores: mostrá solo lo que le comprás a un proveedor.
 • Todos los rubros: mostrá solo un rubro. Por ejemplo: Almacén.
-• Buscar: el botón azul de la derecha, que aplica la búsqueda.
+• Buscar: el botón azul, que aplica la búsqueda.
 1. Completá lo que necesites y tocá Buscar.
-!Lista con la mercadería Harina 0000 x 25 kg
 2. La lista muestra solo las que coinciden.
 ---
 ➕ Paso 3: Cargá una mercadería nueva
-1. Tocá el botón azul Nuevo Mercadería, arriba a la izquierda.
-2. Se abre el formulario Crear Nuevo Mercadería. Tiene cuatro partes.
+1. Tocá el botón azul Nuevo Mercadería, arriba a la derecha.
+2. Se abre Crear Nuevo Mercadería. Tiene cuatro partes.
 !Formulario, primera parte: PASO 1 Información Básica y PASO 2 Unidades, completos con Harina 0000 x 25 kg
 PASO 1 · Información Básica (obligatoria):
 • Producto: el producto que es. Por ejemplo: Harina 0000. Si no existe, se crea.
@@ -5620,13 +6068,13 @@ PASO 1 · Información Básica (obligatoria):
 PASO 2 · Unidades (cómo lo comprás y cómo lo contás):
 • Comprás por: cómo te lo factura el proveedor. Por ejemplo: Bolsa.
 • Contás por: cómo lo contás en el depósito y en las recetas. Por ejemplo: Kilo.
-• Equivalencia: cuántas unidades de stock trae cada unidad de compra. Por ejemplo: 25, porque 1 Bolsa = 25 Kilo. Abajo el sistema te lo muestra escrito, para que lo revises.
+• Equivalencia: cuántas unidades de stock trae cada unidad de compra. Por ejemplo: 25, porque 1 Bolsa = 25 Kilo. Abajo PaxaPOS te lo muestra escrito, para que lo revises.
 !Formulario, segunda parte: PASO 3 Costos e impuestos, Proveedor habitual y los botones Cancelar y Guardar Mercadería
 PASO 3 · Costos e impuestos:
 • Porcentaje de Desperdicio: cuánto se pierde al usarlo. Por ejemplo: 2.
 • IVA de Compra: el IVA que te cobra el proveedor. Por ejemplo: IVA 21%.
-OPCIONAL · Proveedor habitual: tocá Mostrar/Ocultar y elegí en Proveedor por Defecto a quién se lo comprás siempre. Se usa al armar la orden de compra.
-El recuadro azul ¿Cuántos mercaderías puedo crear? explica cuándo conviene una sola mercadería por producto y cuándo varias (por marca, proveedor o presentación).
+Proveedor habitual (opcional): tocá Mostrar/Ocultar y elegí en Proveedor por Defecto a quién se lo comprás siempre. Se usa para armar la orden de compra y para agrupar las Solicitudes de compra.
+El recuadro ¿Cuántos mercaderías puedo crear? explica cuándo conviene una sola mercadería por producto y cuándo varias (por marca, proveedor o presentación).
 3. Tocá el botón azul Guardar Mercadería, abajo a la derecha. Si te arrepentiste, tocá Cancelar: no se guarda nada.
 ---
 ✏️ Paso 4: Mirá o cambiá una mercadería
@@ -5635,12 +6083,24 @@ A la derecha de cada renglón hay cuatro botones:
 • El ojo 👁️ abre el detalle completo de la mercadería.
 • La hojita 🌿 abre la ficha del producto. Mirá Maestro de Productos.
 • El lápiz ✏️ abre una ventana para cambiar los datos. Cambiá lo que necesites y tocá Guardar Mercadería.
-• El tacho 🗑️ borra la mercadería. El sistema te pregunta si estás seguro.
-!Detalle de la mercadería Harina 0000 x 25 kg
-Así se ve el detalle completo.
-!Ventana Editando Mercadería con los datos de Harina 0000
-Y así, la ventana del lápiz.
+• El tacho 🗑️ borra la mercadería. PaxaPOS te pregunta si estás seguro.
 ⚠️ Atención: si borrás una mercadería que ya compraste, desaparece de las próximas órdenes de compra.
+---
+🔗 Paso 5: Vinculá los ítems de facturas (Ítems por vincular)
+Cuando cargás la factura de un proveedor con foto, la IA lee cada renglón. Si un renglón no coincide con ninguna mercadería, queda por vincular. Desde una factura nunca se crea una mercadería sola.
+1. En el menú, debajo de Catálogo, tocá Ítems por vincular. El número al lado son los renglones que esperan.
+2. Los renglones están agrupados por proveedor. Cada uno muestra Decía la factura, Cantidad, Importe y Gasto (tocalo para ver la factura).
+3. En Resolver, buscá la mercadería en Buscar mercadería… y tocá Vincular.
+4. Si no era mercadería, tocá No es mercadería y elegí qué era: Servicio, Activo / bien de uso, Impuesto o cargo u Otro.
+Si no hay nada, dice No hay ítems pendientes de vincular.
+💡 Consejo útil: si la mercadería no existe todavía, creala en esta pantalla (Paso 3) y después volvé a vincularla.
+---
+🏷️ Paso 6: Poneles rubro a las que no tienen (Mercaderías sin rubro)
+1. En el menú, debajo de Catálogo, tocá Mercaderías sin rubro.
+2. Arriba dice cuántas quedan. Se abre una mercadería por vez.
+3. Elegí el rubro y, si querés, la unidad y el proveedor habitual.
+4. Tocá Guardar. Pasa a la siguiente.
+Cuando no queda ninguna, dice No hay Mercaderias para Asignar Rubro.
 ---
 ⚠️ Resolución de Inconvenientes
 | Problema | Causa más frecuente | Solución recomendada |
@@ -5648,169 +6108,8 @@ Y así, la ventana del lápiz.
 | El stock sube 25 veces más (o menos) de lo que compré | La Equivalencia está mal. | Tocá el lápiz y revisá Comprás por, Contás por y Equivalencia. |
 | La receta usa gramos y la mercadería está en kilos | La unidad de Contás por no coincide con la receta. | Usá la misma unidad en la mercadería y en la receta. |
 | El costo sale en $0 | Todavía no la compraste. | Cargá una orden de compra o hacé clic en el costo y escribilo. |
-| No aparece Mercaderías en el menú | La opción del menú está sin nombre en la configuración de la organización. | Pedile a soporte que revise el título de mercadería de la organización. |
-
-=== Proveedores ===
-
-Proveedores
-¿Dónde está en el sistema?: Menú principal → Compras → Catálogo → Proveedores
-¿Quién lo usa?: Compradores, contadores y administradores
-🎯 ¿Para qué sirve esto?
-Acá tenés la agenda de las empresas y personas que te venden. Por ejemplo: la distribuidora de bebidas o la carnicería.
-Con cada proveedor guardás su CUIT, sus datos de contacto y ves todo lo que le compraste y lo que le debés.
----
-🔑 Antes de empezar
-• Tu usuario tiene que tener el permiso de Proveedores en Permisos por Rol.
----
-📍 Paso 1: Entrá a la pantalla
-!Menú lateral con el grupo Compras marcado en rojo
-1. En el menú de la izquierda, tocá Compras.
-!Opción Proveedores marcada en rojo, debajo de Catálogo
-2. Tocá Proveedores. Está debajo del título CATÁLOGO.
-!Pantalla Proveedores con el buscador arriba y la lista abajo
-Así se ve la pantalla. Arriba está el buscador. Abajo, la lista de proveedores con su CUIT, mail, teléfono y domicilio.
----
-🔎 Paso 2: Buscá un proveedor
-!Recuadro de búsqueda con Ejemplo escrito, la casilla Nombres Duplicados y los botones Unificar y Buscar
-En el recuadro de búsqueda tenés:
-• Buscar Proveedor: escribí parte del nombre o del CUIT. Por ejemplo: Ejemplo.
-• Nombres Duplicados: marcala para ver solo los proveedores cargados dos veces.
-• Unificar: el botón blanco de la izquierda. Sirve para juntar dos proveedores repetidos (Paso 6).
-• Buscar: el botón azul de la derecha. Aplica la búsqueda.
-1. Escribí lo que buscás y tocá Buscar.
-!Lista con un solo proveedor: Distribuidora Ejemplo
-2. La lista muestra solo los que coinciden.
----
-➕ Paso 3: Cargá un proveedor nuevo
-!Pantalla con el botón verde Nuevo Proveedor marcado en rojo
-1. Tocá el botón verde Nuevo Proveedor. Está arriba a la derecha.
-2. Se abre el formulario. Tiene cinco recuadros.
-Información del Proveedor
-!Recuadro Información del Proveedor completo con los datos de Distribuidora Ejemplo SRL
-• Razón Social: el nombre legal, como sale en la factura. Por ejemplo: Distribuidora Ejemplo SRL.
-• Nombre / Fantasía: el nombre con el que lo conocés.
-• Email y Teléfono: sirven para mandarle las órdenes de compra.
-• Tipo Doc. y Número: dejá CUIT y escribí el número, sin guiones.
-• Condición IVA: cómo factura. Por ejemplo: Responsable Inscripto o Monotributista.
-• Nº de inscripción IIBB: es opcional. Si lo dejás vacío, en las retenciones se usa el CUIT.
-• Domicilio, Localidad y Provincia: dónde está.
-• CBU y Alias CBU: la cuenta donde le pagás. El CBU tiene 22 números.
-Rubros y Percepciones e Impuestos en Facturas
-!Recuadros Rubros y Percepciones e Impuestos en Facturas, con los botones Todos y Ninguno
-• Rubros: marcá qué te vende. Por ejemplo: Almacén o Bebidas. Sirve para encontrarlo más rápido.
-• Percepciones e Impuestos en Facturas: marcá los impuestos que este proveedor suele cobrarte en la factura. Abajo dice cuántos marcaste; Todos los marca de una vez y Ninguno los desmarca.
-Documentación y Retenciones a Practicar
-!Recuadros Documentación y Retenciones a Practicar, con el botón azul Guardar Proveedor abajo
-• Documentación: tocá Agregar documento para guardar un contrato o una constancia.
-• Retenciones a Practicar: marcá las retenciones que le hacés al pagarle: Ganancias, IIBB, IVA o SUSS. Al lado podés poner una alícuota propia; el engranaje ⚙️ abre más opciones. Si no sabés, preguntale a tu contador.
-3. Tocá el botón azul Guardar Proveedor, abajo de todo.
-4. El proveedor aparece en la lista.
----
-✏️ Paso 4: Cambiá los datos de un proveedor
-!Renglón del proveedor con los botones Ver proveedor y la flechita ▾
-A la derecha de cada proveedor hay dos botones: Ver proveedor abre su ficha (Paso 5), y la flechita ▾ abre más opciones.
-1. Tocá la flechita ▾ al lado de Ver proveedor.
-!Menú abierto con las opciones Editar y Borrar
-2. Se abre una lista:
-• Editar: abre el formulario con los datos del proveedor.
-• Borrar: borra el proveedor. El sistema te pregunta si estás seguro.
-!Ventana Editar con los datos de Distribuidora Ejemplo
-3. Tocá Editar, cambiá lo que necesites y tocá Guardar Proveedor.
-⚠️ Atención: Borrar no se puede deshacer. Si el proveedor tiene compras o facturas, conviene no borrarlo.
----
-👁️ Paso 5: Mirá la ficha del proveedor
-1. Tocá Ver proveedor, a la derecha del proveedor.
-!Detalles del Proveedor Distribuidora Ejemplo con sus datos y resúmenes
-2. Se abre la ficha con todos sus datos.
-!Tarjetas Cuenta corriente, Facturación, Compras y Recepción
-3. Las tarjetas de colores te muestran de un vistazo:
-• Cuenta corriente: cuánto le debés.
-• Facturación: cuánto te facturó.
-• Compras: cuántas órdenes de compra le hiciste.
-• Recepción: cuándo recibiste mercadería de él por última vez.
-!Solapas Pedidos, Tabla histórica de gastos, Cuenta corriente y Lista de precios
-4. Abajo hay solapas:
-• Pedidos: lo que le pediste, renglón por renglón.
-• Tabla histórica de gastos del proveedor: sus facturas.
-• Cuenta corriente: facturas y pagos, con el saldo.
-• Lista de precios: el último precio de cada cosa que le comprás.
-!Solapa Pedidos con el nombre de la mercadería Harina 0000 marcado en rojo
-5. En Pedidos, tocá el nombre de una mercadería para ver su detalle.
-!Solapa Cuenta corriente del proveedor
-6. Tocá Cuenta corriente para ver lo que le debés. Tenés dos listas para elegir qué ver:
-• Año: la lista arranca en el año actual. Elegí otro año, o Todos.
-• Mostrar: por defecto ves Con saldo pendiente. Elegí Todos los comprobantes (también los pagados) para ver también lo que ya pagaste.
-• Si elegís un año y hay deuda (o saldo a favor) en otros años, aparece un aviso amarillo. Por ejemplo: Hay $ 50.000,00 de otros años. Tocá ver todos para verla.
-• Los cuadros de arriba (Saldo a pagar, Vencido, Próximos 7 días y Saldo a favor) cuentan siempre todos los años.
-• Exportar a Excel baja los comprobantes que estás viendo.
-!Botones Editar Proveedor y Borrar Proveedor
-7. Arriba a la derecha tenés Editar Proveedor, que abre el formulario, y Borrar Proveedor, que lo borra (el sistema te pregunta antes).
-!Ficha con el enlace Volver a Lista de Proveedores marcado en rojo
-8. Para volver, tocá Volver a Lista de Proveedores, abajo de todo.
----
-🔗 Paso 6: Juntá dos proveedores repetidos (Unificar)
-⚠️ Atención: Unificar borra un proveedor y pasa todo lo suyo al otro. No se puede deshacer.
-1. Tocá Unificar, en el recuadro de búsqueda (Paso 2).
-!Pantalla Unificar proveedores con las listas Proveedor a eliminar y Proveedor destino, y el botón Unificar
-2. En Proveedor a eliminar, elegí el que está repetido.
-3. En Proveedor destino, elegí el que queda.
-4. Revisá bien los dos y tocá el botón azul Unificar.
----
-⚠️ Resolución de Inconvenientes
-| Problema | Causa más frecuente | Solución recomendada |
-|---|---|---|
-| No encuentro un proveedor | Está cargado con otro nombre. | Buscalo por el CUIT o por parte de la razón social. |
-| El mismo proveedor aparece dos veces | Se cargó dos veces con nombres parecidos. | Marcá Nombres Duplicados, buscá y juntalos con Unificar. |
-| No le puedo mandar la orden de compra por mail | El proveedor no tiene Email cargado. | Editalo y completá el Email. |
-| Las retenciones no se calculan al pagar | No marcaste la retención en el proveedor. | Editalo y marcá la retención en Retenciones a Practicar. |
-
-=== Historial de Compras ===
-
-Historial de Compras
-¿Dónde está en el sistema?: Menú principal → Compras → Seguimiento → Historial de compras
-¿Quién lo usa?: Compradores, encargados de costos y administradores
-🎯 ¿Para qué sirve esto?
-Acá ves cada mercadería que pediste, renglón por renglón, con su precio y cuánto recibiste.
-Te sirve para ver cómo cambió el precio de algo o a quién se lo compraste.
----
-🔑 Antes de empezar
-• Tu usuario tiene que tener el permiso de Compras en Permisos por Rol.
----
-📍 Paso 1: Entrá a la pantalla
-!Menú lateral con el grupo Compras marcado en rojo
-1. En el menú de la izquierda, tocá Compras.
-!Opción Historial de compras marcada en rojo, debajo de Seguimiento
-2. Tocá Historial de compras. Está debajo del título SEGUIMIENTO.
-!Pantalla Historial de Órdenes de Compra con los renglones de Distribuidora Ejemplo
-Así se ve la pantalla. Cada renglón es una mercadería de una orden de compra.
----
-🔎 Paso 2: Filtrá lo que buscás
-!Recuadro de filtros: número de orden, mercadería, proveedor y el botón Filtrar
-En el recuadro de filtros tenés:
-• Nº Orden de Compra: el número de una orden.
-• Seleccionar: una mercadería. Por ejemplo: Harina 0000 x 25 kg.
-• Todos: un proveedor. Por ejemplo: Distribuidora Ejemplo.
-• Filtrar: el botón azul, que aplica los filtros.
-1. Elegí lo que necesites y tocá Filtrar.
-2. La lista muestra solo lo que coincide.
----
-📋 Paso 3: Leé cada renglón
-!Renglón de la orden con Harina 0000 x 25 kg, su precio, el botón editar y el proveedor
-De izquierda a derecha:
-1. #Orden: el número de la orden de compra. Tocalo para abrir la orden completa. Mirá Órdenes de Compra.
-2. Fecha y Usuario: cuándo y quién la hizo.
-3. Cantidad y Precio de Compra: cuánto pediste y el total del renglón.
-4. Mercadería: tocá el nombre para ver su detalle. El botón editar corrige ese renglón.
-5. Costo Unitario: cuánto te sale cada unidad. Por ejemplo: $ 480 el kilo.
-6. Fecha Recepción y Cantidad Recibida: cuándo y cuánto llegó.
-7. Proveedor y Rubro.
----
-⚠️ Resolución de Inconvenientes
-| Problema | Causa más frecuente | Solución recomendada |
-|---|---|---|
-| La lista sale vacía | Hay un filtro que no coincide con nada. | Dejá los filtros en Seleccionar y Todos y tocá Filtrar. |
-| Cantidad Recibida no coincide con lo pedido | Se cuenta en la unidad de stock (por ejemplo, kilos y no bolsas). | Revisá la Equivalencia en Mercaderías. |
-| Falta la Fecha Recepción | La mercadería todavía no se recibió. | Recibila desde Órdenes de Compra. |
+| No aparece el grupo Catálogo en el menú | Tu organización no compra con órdenes ni con solicitudes, o no tenés el permiso. | Prendelo con Ver todos los pasos de compras en Mis pendientes, o pedile el permiso al dueño. |
+| Una factura cargada no sumó stock en un renglón | Ese renglón quedó en Ítems por vincular. | Vinculalo a su mercadería (Paso 5). |
 
 === Stock Mercaderias ===
 
@@ -5929,7 +6228,7 @@ Hacelo cuando contás la mercadería a mano y el número no coincide con el sist
 |---|---|---|
 | La mercadería no aparece en la lista para stockear | No está cargada en Compras. | Cargala en Mercaderías y volvé a tocar Stockear Mercaderia. |
 | La mercadería aparece dos veces | Se stockeó dos veces. | Mirá cuál tiene los movimientos con Ver y cerrá la otra con Acciones → Cerrar. |
-| La cantidad en stock está en negativo | Se vendió o se usó antes de cargar la compra. | Recibí la compra en Órdenes de Compra o contá y usá Reinicializar. |
+| La cantidad en stock está en negativo | Se vendió o se usó antes de cargar la compra. | Recibí la compra en Recibir mercadería o contá y usá Reinicializar. |
 | El stock sube 25 veces más de lo que compré | La equivalencia entre la unidad de compra y la de stock está mal. | Revisá Comprás por, Contás por y Equivalencia en Mercaderías. |
 | La lista está vacía | Todavía no controlás ninguna mercadería, o la búsqueda es muy estricta. | Borrá lo escrito en el buscador y tocá Buscar. Si sigue vacía, usá Stockear Mercaderia. |
 
@@ -6306,7 +6605,7 @@ Hacer el pedido
 2. Ajustá la cantidad si hace falta. Se pide en la unidad de compra.
 3. Tocá Pedir.
 4. Confirmá.
-El sistema crea solicitudes de compra pendientes. No le manda nada al proveedor. La orden de compra la armás después desde Compras, en Crear Orden de Compra. Desde el aviso de listo tocá Ver las solicitudes para encontrarlas.
+El sistema crea solicitudes de compra pendientes. No le manda nada al proveedor. La orden de compra la armás después en Solicitudes de compra. Desde el aviso de listo tocá Ver las solicitudes para encontrarlas.
 Con ayuda de la IA (opcional)
 El botón Pedirle un análisis a la IA suma una segunda opinión. Puede tardar hasta un minuto.
 Nunca arranca sola. Si no la usás, las sugerencias salen del cálculo propio del sistema.
@@ -6363,7 +6662,7 @@ Mientras tanto, usá el stock desde el navegador del celular.
 
 === Arqueos de Caja ===
 
-Arqueos de Caja
+Cómo abrir y cerrar la caja (Arqueos de caja)
 ¿Dónde está en el sistema?: Menú principal → Finanzas → Caja → Arqueos de Caja
 ¿Quién lo usa?: Cajeros, encargados de turno y contadores
 🎯 ¿Para qué sirve esto?
@@ -6410,7 +6709,7 @@ Cada renglón es un turno terminado. Las columnas dicen:
 • Saldo con Arqueo Ant.: diferencia entre lo que quedó al cerrar el turno anterior y lo que se puso al abrir este.
 • Saldo de caja: diferencia entre lo que debía haber y lo que se contó. Verde es sin diferencia y rojo es diferencia grande.
 • Cobros, Pagos, Ingresos y Egresos: el movimiento de efectivo del turno.
-• Cobrado, Facturado y Anulado: los totales de ventas del turno.
+• Cobrado, Facturado y Anulado: los totales de ventas del turno. Facturado no quiere decir factura de ARCA: son totales de mesas, tengan factura o no.
 • Creador: quién abrió el turno.
 • Acciones: el botón de tres puntitos.
 !Menú del botón de tres puntitos con Ver y Acciones
@@ -6453,7 +6752,7 @@ Arriba a la izquierda dice Arqueo Abierto o Arqueo Cerrado. Después ves:
 • Movimientos de Efectivo: el Importe Inicial, más los cobros y los ingresos, menos los pagos y los retiros.
 • SALDO Faltante: cuánto falta para llegar al importe final que cargues al cerrar.
 • Información del Turno: quién lo abrió y cuándo.
-• Resumen de Ventas: lo facturado, las mesas abiertas y las anulaciones.
+• Resumen de Ventas: Facturado Total Mesas, las mesas abiertas y las anulaciones. Facturado acá es lo cobrado en esta caja, con o sin factura de ARCA. Mirá la diferencia con Abiertas Por Usuario.
 • Detalle de Movimientos: cada ingreso, egreso y retiro del turno.
 • ¿Por qué no cierra?: te ayuda a encontrar diferencias.
 Arriba a la derecha están los botones Ingreso, Retiro y Acciones.
@@ -6475,10 +6774,11 @@ Retiro
 2. Se abre la ventanita Retiro de Dinero.
 • Monto: cuánta plata sale. Por ejemplo: 2000.
 • A Caja (opcional): si la plata va a otra caja, elegila. Esa caja recibe el ingreso sola. Si no, dejá Sin especificar.
-• Observación: el motivo. Por ejemplo: Pago a un proveedor.
+• Observación: el motivo. Por ejemplo: Depósito en el banco.
 • Registrar Retiro: anota el retiro de verdad.
 • Cancelar: cierra la ventanita sin anotar nada.
 ⚠️ Atención: Registrar Ingreso y Registrar Retiro cambian la plata de la caja. Tocalos solo con movimientos reales.
+⚠️ Atención: para pagarle a un proveedor no uses Retiro. El retiro no baja la deuda con el proveedor. Registrá el pago desde su factura, en Pagar, con tu caja abierta: si es en efectivo, ya resta de esta caja. Mirá Cuál de las tres formas usar.
 Acciones
 !Lista Acciones abierta con Editar, Cambiar creador, Cerrar, Imprimir y Borrar
 El botón Acciones abre una lista con:
@@ -6489,7 +6789,7 @@ El botón Acciones abre una lista con:
 • Borrar: elimina el turno. No se puede deshacer.
 En un turno ya cerrado, en vez de Cerrar aparece Reabrir.
 ---
-🔒 Paso 8: Cerrá un arqueo
+🔒 Paso 8: Cerrá la caja (cerrá el arqueo)
 1. En Arqueos Abiertos, tocá el candado 🔒 del turno que querés cerrar. Es el tercer botón del renglón (Paso 4).
 2. Se abre la pantalla Cerrando Arqueo.
 !Pantalla Cerrando Arqueo con el resumen de movimientos, el Importe Final y la lista para contar billetes
@@ -6708,502 +7008,478 @@ Si el cobro no se puede corregir, ves un aviso amarillo y solo el botón Volver.
 | Busco el botón Reimprimir y no está. | Esta pantalla no imprime. | Reimprimí el ticket desde Histórico de Mesas. |
 | No encuentro un cobro por mesa. | En ID Mesa hay que escribir el número interno. | Buscá por fecha y monto, y fijate en la columna Mesa. |
 
-=== Factura Manual ===
+=== Cargar Gasto ===
 
-Factura Manual
-¿Dónde está en el sistema?: Menú principal → Finanzas → Facturas y Pagos → Factura Manual
-¿Quién lo usa?: Encargados de Cuentas a Pagar y Contadores
+Cómo cargar una factura de un proveedor (Cargar gasto)
+¿Dónde está en el sistema?: Menú principal → Compras y pagos → Cargar gasto (debajo del título Gastos y pagos)
+¿Quién lo usa?: Administración, encargados y dueños
 🎯 ¿Para qué sirve esto?
-Sirve para cargar a mano una factura que te hizo un proveedor: luz, alquiler, mercadería.
-Al guardarla, queda la deuda con ese proveedor hasta que la pagues.
+Sirve para cargar lo que te cobró un proveedor: una factura de mercadería, la luz, el alquiler o un gasto sin comprobante.
+Si ya lo pagaste, registrás el pago en el mismo paso. Si no, queda como deuda con ese proveedor.
 ---
 🔑 Antes de empezar
-• Tu usuario tiene que tener el permiso Contabilidad / Gastos con la acción cargar_gasto, en Permisos por Rol.
-• Tené a mano la factura de papel o el PDF. Vas a copiar los datos.
-• El proveedor tiene que estar en Proveedores. Si no está, el sistema lo crea al guardar.
-• Podés cargar poco y completar después. El dato más importante es el Total de la Factura.
+• ¿Buscás emitir una factura a tu cliente? Mirá Emití la factura a tu cliente en el Salón de Ventas. Esta pantalla es para las facturas que te hacen tus proveedores.
+• Tu usuario tiene que tener el permiso Gastos (módulo Finanzas) con la acción cargar_gasto, en Permisos por Rol. El rol Compras: administración (carga gastos y paga) ya lo trae.
+• Para registrar el pago en el mismo paso, también necesitás el permiso Pagos (módulo Finanzas) con la acción crear_egreso. Sin ese permiso, la pregunta ¿Ya lo pagaste? no aparece y el gasto queda a pagar.
+• Tené a mano la factura de papel, la foto o el PDF.
+• Lo único obligatorio es el proveedor, la fecha y el total. Lo demás lo podés completar después.
+• Desde PaxaPOS 3.18 esta pantalla reemplaza a Factura Manual, Subir factura y Nuevo gasto, que estaban en Finanzas → Facturas y Pagos.
 ---
 📍 Paso 1: Entrá a la pantalla
-!Menú lateral con el grupo Finanzas marcado en rojo
-1. En el menú de la izquierda, tocá Finanzas.
-!Opción Factura Manual marcada en rojo, debajo del título Facturas y Pagos
-2. Tocá Factura Manual. Está debajo del título FACTURAS Y PAGOS.
-!Pantalla Factura Manual con la zona para subir la imagen a la izquierda y los datos de la factura a la derecha
-Así se ve la pantalla, con el título Nueva Factura arriba. Es larga: bajá con la rueda del mouse para ver todo.
+1. En el menú de la izquierda, tocá Compras y pagos.
+2. Tocá Cargar gasto. Está debajo del título Gastos y pagos.
+También llegás con el botón verde Cargar gasto de la lista de Gastos.
+Arriba dice Cargar gasto y, abajo del título: _Lo esencial es el proveedor, la fecha y el total. El resto se puede completar después._
 ---
-🖼️ Paso 2: Adjuntá la imagen (si querés)
-!Recuadro punteado con una nube y el texto Arrastrá o hacé clic para adjuntar imagen de la factura
-• Arrastrá o hacé clic: arrastrá la foto de la factura hasta el recuadro, o tocalo y elegí el archivo. Sirve un PDF, JPG o PNG de hasta 10 MB.
-• IA: arriba a la izquierda hay una insignia gris que dice IA OFF cuando la inteligencia artificial está apagada. Si tu organización la tiene prendida, el sistema puede leer la factura solo. Si está apagada, cargás los datos a mano.
-💡 Consejo útil: adjuntar la imagen es opcional, pero después te ahorra buscar el papel.
+🧾 Paso 2: Elegí si tenés el comprobante
+La pantalla pregunta ¿Tenés el comprobante? y ofrece tres botones:
+• Subir foto o PDF: tenés la foto o el PDF de la factura. Aparece un recuadro para adjuntarla.
+• Cargar a mano: tenés la factura de papel y copiás los datos.
+• Sin comprobante: el gasto no tiene factura. No te pide el tipo ni el número.
+Recién al elegir uno aparecen los demás casilleros.
+Si elegiste Subir foto o PDF
+• Arrastrá la foto o el PDF hasta el recuadro que dice Arrastrá la foto o el PDF, o hacé clic, o tocalo y elegí el archivo.
+• Sirve un PDF, JPG o PNG de hasta 10 MB.
+• Si tu organización tiene la lectura con inteligencia artificial, PaxaPOS puede leer los datos de la factura. Si no, los completás vos.
+💡 Consejo útil: el archivo queda guardado con el gasto. Después no tenés que buscar el papel.
 ---
-📝 Paso 3: Completá los datos de la factura
-!Datos de la factura completos: fecha, proveedor Distribuidora Ejemplo, tipo B, número 0001-00000123 y la observación Factura de prueba del manual
-• Fecha de la factura: la fecha que dice el papel. Es obligatoria.
-• Vencimiento (opcional): hasta cuándo tenés para pagarla.
-• Proveedor: escribí parte del nombre o el CUIT y tocá el proveedor en la lista. Por ejemplo: Distribuidora Ejemplo.
-• Tipo de factura: elegí la letra de la factura. Por ejemplo: "B".
-• Número de factura: a la izquierda el punto de venta (por ejemplo 0001) y a la derecha el número (por ejemplo 00000123).
-• Clasificación (opcional): para qué gasto es. Por ejemplo: MANO DE OBRA.
-• PDV / Centro de costo (opcional): a qué local o sector pertenece el gasto.
-• CAPEX / Bien de uso: tildalo solo si es una inversión, como una máquina o equipamiento.
-• Observaciones (opcional): un texto libre. Por ejemplo: Factura de prueba del manual.
-💡 Consejo útil: al guardar, el sistema completa el número con ceros. Por ejemplo, 0001-00000123 se ve como 00001-00000000000000000123.
-💡 Consejo útil: si escribís un número que ya cargaste para ese proveedor, el sistema avisa que ya existe y no la guarda dos veces.
+📝 Paso 3: Completá lo esencial
+• Proveedor: escribí parte del nombre o el CUIT y elegí el proveedor de la lista. Por ejemplo: _Distribuidora Ejemplo_.
+• Fecha: la fecha de la factura. Viene con la de hoy.
+• Total: el total que dice la factura. Por ejemplo: _1500_.
+• Comprobante: el tipo. Por ejemplo: Factura B. No aparece si elegiste Sin comprobante.
+• Punto de venta y Número: los dos números de la factura del proveedor. El punto de venta es el primero (por ejemplo _0001_) y el número, el segundo (por ejemplo _00000557_). Es el punto de venta del proveedor, no el tuyo.
+• Vence: hasta cuándo tenés para pagarla. Si no la completás, vence el mismo día.
+💡 Consejo útil: si el número ya está cargado para ese proveedor, PaxaPOS no la guarda dos veces. Te avisa: Este número de factura ya esta cargada para este mismo proveedor.
+Si es una nota de crédito del proveedor
+Una nota de crédito del proveedor es la que te hace él para descontarte plata, por ejemplo por mercadería que le devolviste. No es la nota de crédito que emitís vos a tu cliente desde el Salón.
+1. En Comprobante, elegí la nota de crédito que corresponde. Por ejemplo: Nota de crédito B.
+2. Aparece Factura que ajusta esta nota. Elegí la factura del proveedor que descuenta. Si no corresponde a ninguna, dejá Sin vincular (nota suelta).
+La nota descuenta (crédito) o suma (débito) al saldo de esa factura.
+Si el proveedor te reconoce un saldo a favor sin una nota de crédito fiscal, elegí Comprobante X (la "nota de crédito X"). Cargá el importe en negativo y contá en Observaciones, dentro de Más datos, de dónde sale. No va al libro de IVA.
 ---
-🧾 Paso 4: Revisá los impuestos
+💸 Paso 4: Contestá si ya lo pagaste
+La pantalla pregunta ¿Ya lo pagaste?:
+• No, queda a pagar: se guarda como deuda con el proveedor. Después la pagás desde Pagar.
+• Sí, ya lo pagué: registra el pago junto con el gasto.
+• Preparar el pago para que lo autorice otra persona: solo aparece si tu organización usa Pagos a autorizar. El pago queda esperando que alguien lo autorice.
+Si elegiste Sí, ya lo pagué o Preparar el pago, completá:
+• ¿Cómo lo pagaste?: el medio. Por ejemplo: _Efectivo_ o _Transferencia_.
+• ¿Qué día?: la fecha del pago. Viene con la de hoy.
+• ¿Cuándo se cobra el cheque o vence el pagaré?: solo aparece si pagás con cheque o pagaré.
+• Número de operación o de cheque (opcional).
+• Comprobante del pago (opcional): la foto o el PDF de la transferencia, del recibo o del cheque. Tocá Adjuntar foto o PDF.
+• Pagar otro importe: tildalo solo si pagaste una parte. Escribí cuánto en Importe. El resto del gasto queda a pagar.
+• Más datos del pago: la cuenta bancaria, el número de operación bancaria y las observaciones.
+⚠️ Atención: si pagaste en efectivo con el cajón de la caja, registrá el pago acá (o en Pagar) y no hagas además un Retiro en el arqueo. El pago ya resta del efectivo de tu caja abierta. Mirá Cuál de las tres formas usar.
+💡 Consejo útil: si al proveedor le corresponden retenciones, se calculan solas al guardar el pago y se descuentan de lo que se le transfiere.
+---
+🗂️ Paso 5: Completá Más datos (opcional)
+Tocá Más datos para abrir el resto: impuestos, clasificación, centro de costo, moneda e ítems.
+Impuestos del proveedor
 !Columna Impuestos del proveedor con retenciones de Ganancias, IIBB, IVA y SUSS, y el botón Agregar Otros Impuestos
-Al elegir el proveedor, abajo de la imagen aparecen sus impuestos.
+Al elegir el proveedor aparecen sus impuestos. Si todavía no lo elegiste, dice Elegí un proveedor para ver sus impuestos.
 • Casillero de cada impuesto: tildalo si la factura lo lleva. Después completá el importe.
 • Agregar Otros Impuestos: abre la lista de los demás impuestos, como IVA 21%.
-• Si todavía no elegiste proveedor, ves el mensaje Seleccioná un proveedor para ver los impuestos.
 !Impuesto IVA 21% tildado, con el neto 1239.67 y el IVA calculado 260,33
 Ejemplo con IVA 21%:
 1. Tocá Agregar Otros Impuestos y tildá IVA 21%.
-2. Escribí el importe sin IVA en Neto. Por ejemplo: 1239.67.
-3. El sistema calcula el Impuesto solo: 260,33.
-4. El Total de la Factura se completa con la suma: 1500.
----
-💵 Paso 5: Escribí el total y guardá
-!Importes: Neto Gravado, Total de la Factura con 1500, Moneda ARS, y los botones Guardar borrador y Guardar y Pagar
-• Neto Gravado: en las facturas A no se escribe. Se calcula solo con los impuestos que tildaste. Por ejemplo: 1239,67. En las facturas B es distinto: mirá "Si la factura es B", más abajo.
-• Total de la Factura: escribí el total del papel. Por ejemplo: 1500.
-• Moneda: dejá ARS (pesos). Si elegís otra, aparece el casillero Cotización.
-• Guardar borrador: guarda la factura sin pagar. Queda la deuda.
-• Guardar y Pagar: guarda la factura y te lleva a pagarla.
-⚠️ Atención: Guardar y Pagar te lleva a registrar un pago de verdad. Si solo querés cargar la deuda, usá Guardar borrador.
-1. Para dejar la factura pendiente de pago, tocá Guardar borrador.
-2. El sistema guarda la factura y vuelve a la pantalla desde donde entraste.
-3. Buscala en Historial de Facturas. Vas a verla con el monto en Falta pagar.
-💡 Consejo útil: el botón Guardar solo aparece al editar una factura que ya está toda pagada.
-Si la factura es B
-En una factura B el total ya trae el IVA adentro. Por eso, cuando elegís el tipo B (también las notas de crédito y de débito B y los tiques B), el sistema separa el neto:
-• El casillero pasa a llamarse Neto sin IVA y se completa solo. Es el total sin el IVA. Por ejemplo, con un total de 1500 el neto es 1239,67.
-• Aparece la lista IVA contenido, con 21 %, 10,5 %, 27 % y Exento (0 %). Viene en 21 %.
-• Si cambiás el Total de la Factura o el IVA contenido, el neto se calcula de nuevo.
-Cuándo cambiar IVA contenido:
-• Si lo que compraste lleva IVA de 10,5 % o de 27 %, elegí esa opción. Por ejemplo, con un producto al 10,5 % y un total de 1105, el neto es 1000.
-• Si la compra es exenta de IVA, elegí Exento (0 %). El neto queda igual al total.
-También podés corregir el neto a mano. Te sirve, por ejemplo, si la factura mezcla productos con distinto IVA. Si lo escribís vos, el sistema ya no lo recalcula. Para volver al cálculo automático, borrá el número.
-💡 Consejo útil: el sistema usa el neto sin IVA para calcular la base de la retención de Ganancias y para controlar la factura contra la orden de compra. Por eso conviene que quede bien.
-En las facturas C, las X, los vales y otros comprobantes sin IVA no ves el casillero del neto. El neto es igual al total.
----
-📦 Paso 6: Cargá los ítems (opcional)
+2. Escribí el importe sin IVA en Neto. Por ejemplo: _1239.67_.
+3. PaxaPOS calcula el Impuesto solo: _260,33_.
+Neto gravado y comprobantes B
+• Neto gravado: se calcula con los impuestos que tildaste.
+• En una factura B el total ya trae el IVA adentro. Aparece la lista IVA contenido con 21 %, 10,5 %, 27 % y Exento (0 %), y el neto es el total sin ese IVA. Por ejemplo, con un total de _1500_ y 21 %, el neto es _1239,67_. Lo podés corregir a mano.
+• En las facturas C y en los comprobantes sin IVA, el neto es igual al total.
+💡 Consejo útil: el neto sin IVA se usa para la retención de Ganancias y para controlar la factura contra la orden de compra. Conviene que quede bien.
+Clasificación, centro de costo y moneda
+• Clasificación: para qué es el gasto. Por ejemplo: _MANO DE OBRA_. Si no elegís, queda Sin clasificar. Mirá Clasificación de Gastos.
+• PDV / Centro de costo: a qué local o sector pertenece el gasto. Solo aparece si tu organización tiene centros de costo. Mirá Centros de Costo.
+• Es un bien de uso (equipo, mueble, obra): tildalo si es una inversión. Solo aparece si tu organización usa CAPEX/OPEX.
+• Moneda: dejá la de tu organización. Si elegís otra, aparece Cotización.
+• Observaciones: un texto libre. Por ejemplo: _Factura de prueba del manual_.
+Ítems: lo que compraste
 !Panel Ítems de la factura con un renglón Harina 0000 x 25 kg, cantidad 1 e importe 1500, y el botón Agregar ítem
-Es el detalle de lo que compraste. Sirve si querés que cuente para el stock.
-• Mercadería: escribí el nombre y elegí de la lista. Por ejemplo: Harina 0000 x 25 kg.
-• Cantidad: cuántas unidades vinieron.
-• Unidad: la unidad de medida, si el sistema la ofrece.
-• Importe de línea: cuánto costó ese renglón.
-• Quitar: tildalo para sacar el renglón de la factura.
+En el panel Ítems de la factura cargás el detalle de lo que compraste. Sirve si querés que cuente para el stock.
+• Mercadería: escribí el nombre y elegí de la lista. Por ejemplo: _Harina 0000 x 25 kg_.
+• Cantidad, Unidad e Importe de línea: lo que dice ese renglón de la factura.
+• Quitar: tildalo para sacar el renglón.
 • Agregar ítem: suma un renglón nuevo.
-• Suma de los ítems: el sistema la compara con el total y avisa si no coinciden.
-💡 Consejo útil: si no elegís una mercadería de la lista, el renglón se guarda igual y queda pendiente de vincular. Nunca se crea una mercadería nueva desde una factura.
+• Suma de los ítems: PaxaPOS la compara con el neto y avisa si no coinciden.
+💡 Consejo útil: si no elegís una mercadería de la lista, el renglón se guarda igual y queda pendiente de vincular. Desde una factura nunca se crea una mercadería nueva.
+---
+💾 Paso 6: Guardá
+El botón azul de abajo cambia según lo que contestaste en ¿Ya lo pagaste?:
+• Guardar gasto: queda como deuda con el proveedor.
+• Guardar y registrar el pago: guarda el gasto y el pago juntos.
+• Guardar y preparar el pago: guarda el gasto y deja el pago para que lo autoricen.
+Al guardar se abre el gasto que cargaste. Si entraste desde la lista de Gastos, volvés a la lista.
+Cancelar sale sin guardar nada.
+⚠️ Atención: Guardar y registrar el pago registra un pago de verdad y baja la deuda. Revisá el medio y el importe antes de tocarlo.
 ---
 ⚠️ Resolución de Inconvenientes
 | Problema | Causa más frecuente | Solución recomendada |
-|---|---|---|
-| "Número de Factura: Este número de factura ya esta cargada para este mismo proveedor" | Esa factura ya se cargó antes. | Buscala en Historial de Facturas. Si es otra, revisá el número. |
-| No aparece el menú Factura Manual | Tu usuario no tiene el permiso de cargar facturas. | Pedile a un administrador que lo active en Permisos por Rol. |
-| No aparece el proveedor en la lista | Está escrito distinto o no existe. | Escribí menos letras o el CUIT. Si no existe, se crea al guardar. |
-| No puedo guardar | Falta la Fecha de la factura. | Elegí la fecha y tocá Guardar borrador otra vez. |
-| Se guardó pero no sé si está paga | Se usó Guardar borrador: queda sin pagar. | Mirá la columna Falta pagar en Historial de Facturas. |
-| Me equivoqué en un dato | Se guardó con un error. | Abrí la factura con Editar en el Historial de Facturas y corregila. |
+| ---------------------------------------------------------------------- | -------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| "Este número de factura ya esta cargada para este mismo proveedor" | Esa factura ya se cargó antes. | Buscala en Gastos con el número. Si es otra, revisá el número. |
+| Dice "Falta el proveedor.", "Falta la fecha." o "Falta el total." | Falta uno de los tres datos obligatorios. | Completalo y volvé a guardar. |
+| No aparece Cargar gasto en el menú | Tu usuario no tiene el permiso de cargar gastos. | Pedile a un administrador que lo active en Permisos por Rol. |
+| No aparece la pregunta ¿Ya lo pagaste? | Tu usuario no tiene permiso de pagos. | Guardá el gasto como deuda. Lo paga alguien con permiso desde Pagar. |
+| "Un saldo a favor no se paga al cargarlo" | Cargaste una nota de crédito o un total negativo y elegiste Sí, ya lo pagué. | Elegí No, queda a pagar. Se descuenta cuando le pagues otra factura a ese proveedor. |
+| Me equivoqué en un dato | Se guardó con un error. | En Gastos, abrí el menú del gasto y tocá Editar. |
 
-=== Resumen de Deuda ===
+=== Gastos ===
 
-Resumen de Deuda
-¿Dónde está en el sistema?: Menú principal → Finanzas → Facturas y Pagos → Resumen de Deuda
-¿Quién lo usa?: Encargados de Cuentas a Pagar, Tesoreros y Contadores
+Cómo ver lo que te cobraron tus proveedores (Gastos)
+¿Dónde está en el sistema?: Menú principal → Compras y pagos → Gastos (debajo del título Gastos y pagos)
+¿Quién lo usa?: Administración, contadores, encargados y dueños
 🎯 ¿Para qué sirve esto?
-Te muestra cuánta plata le debés a cada proveedor y hace cuánto tiempo.
-Desde acá llegás a las facturas que faltan pagar y las pagás.
+Es la lista de todo lo que te cobraron tus proveedores: facturas, notas de crédito y gastos sin comprobante, pagos y sin pagar.
+Buscás un gasto, ves cuánto falta pagar, lo corregís, lo pagás o lo ponés en un cierre.
 ---
 🔑 Antes de empezar
-• Tu usuario tiene que tener el permiso de Finanzas en Permisos por Rol.
-• La deuda sale de las facturas cargadas sin pagar. Mirá Factura Manual.
-• Para pagar una factura, tu usuario también necesita permiso de pagos. Mirá Pagos (Egresos).
+• Tu usuario tiene que tener el permiso Gastos (módulo Finanzas) en Permisos por Rol.
+• Los gastos se cargan en Cargar gasto. Los que vienen de una orden de compra también aparecen acá.
+• Las facturas que emitís a tus clientes no están en esta lista. Están en la mesa del Salón de Ventas.
+• Para ver cuánto le debés a cada proveedor, mirá Deuda con proveedores.
+• Desde PaxaPOS 3.18 esta lista reemplaza a Historial de Facturas, Pendientes de pago y las facturas por digitalizar. Hoy son chips de esta lista.
 ---
 📍 Paso 1: Entrá a la pantalla
-!Menú lateral con el grupo Finanzas marcado en rojo
-1. En el menú de la izquierda, tocá Finanzas.
-!Opción Resumen de Deuda marcada en rojo, debajo del título Facturas y Pagos
-2. Tocá Resumen de Deuda. Está debajo del título FACTURAS Y PAGOS.
-!Pantalla Resumen de Deuda con el total de deuda arriba, tarjetas, aging y la tabla por proveedor
-Así se ve la pantalla. Arriba, al lado del título, está la deuda total. Por ejemplo: Resumen de Deuda: $1.500,00.
+1. En el menú de la izquierda, tocá Compras y pagos.
+2. Tocá Gastos. Está debajo del título Gastos y pagos.
+Arriba dice Gastos y, al lado: _Lo que se compró y lo que se debe._ A la derecha están los botones:
+• Exportar: baja la lista a Excel, con todas las columnas.
+• Cargar gasto: abre Cargar gasto. Al guardar, volvés a esta lista.
 ---
-🔘 Paso 2: Conocé los botones de arriba
-!Tres botones juntos: Nuevo Gasto en verde, Gasto Manual y Descargar
-• Nuevo Gasto: abre la pantalla para subir la foto de una factura y cargar sus datos.
-• Gasto Manual: abre Factura Manual, para escribir los datos a mano.
-• Descargar: baja esta tabla en una planilla de Excel.
----
-📊 Paso 3: Leé los números
-!Recuadro Deuda por PDV / Centro de costo con un casillero por cada local y el monto de deuda de cada uno
-Este recuadro aparece si tu organización usa PDV / Centro de costo. Muestra cuánto se debe en cada uno.
-• Tocá un nombre para ver la tabla solo de ese local.
-• Sin centro junta las facturas que no tienen local asignado.
-• Para volver a ver todo, tocá Quitar filtro.
-!Cuatro tarjetas y el cuadro Aging de deuda con los rangos 0-30, 31-60, 61-90 y mayor a 90
-Las tarjetas de arriba dicen:
-• Proveedores con deuda: a cuántos proveedores les debés hoy.
-• Deuda promedio: cuánto le debés en promedio a cada uno.
-• Mayor deudor: el proveedor al que más le debés, y cuánto.
-• Deuda vencida (+30): lo que tiene más de 30 días, y qué parte del total es.
-El cuadro Aging de deuda separa la deuda por antigüedad de la factura:
-• 0-30: de hasta 30 días.
-• 31-60: de 31 a 60 días.
-• 61-90: de 61 a 90 días.
-• >90: de más de 90 días.
-💡 Consejo útil: mientras más plata hay en >90, más atrasado estás con tus proveedores.
----
-📋 Paso 4: Mirá la deuda de cada proveedor
-!Tabla con una fila del proveedor Distribuidora Ejemplo: importe total 1500, pagado 0, deuda 1500 en rojo
-Hay un renglón por cada proveedor con deuda. Las columnas dicen:
-• Nombre y CUIT: quién es el proveedor.
-• Importe Sin Imp.: lo que suman sus facturas sin impuestos.
-• Importe Total: lo que suman sus facturas con impuestos.
-• Pagado: lo que ya le pagaste.
-• Deuda: lo que todavía le debés. Va en rojo.
-• % Deuda/Total: qué parte de tu deuda total es de este proveedor.
-• 0-30, 31-60, 61-90 y >90: su deuda separada por antigüedad.
-Si un proveedor tiene saldo a favor, aparece en verde y arriba se muestra Saldo a favor y Deuda neta. Un proveedor sin deuda no aparece.
----
-🧾 Paso 5: Abrí las facturas pendientes de un proveedor
-!Tabla de deuda con el nombre azul Distribuidora Ejemplo marcado en rojo
-1. Tocá el nombre del proveedor, en azul. Por ejemplo: Distribuidora Ejemplo.
-2. Se abre Pendientes de Pago, con las facturas sin pagar de ese proveedor.
-!Pantalla Pendientes de Pago del proveedor Distribuidora Ejemplo con los filtros y una factura
-Abajo del título se lee el nombre del proveedor que estás mirando.
-!Panel de filtros con Estado, Con Deuda, Proveedor, Clasificacion, Tipo Factura, Num Factura, Neto, Total, N° de OC, Desde, Hasta y los botones Descargar Excel y Buscar
-Para buscar una factura usá los filtros y tocá Buscar:
-• Estado: facturas Abierto o Cerrado (cerradas por un cierre contable).
-• Con Deuda, Sin Clasificar y Sin OC: tildalos para ver solo esas.
-• Proveedor: elegí otro proveedor.
-• Clasificacion y Tipo Factura: el tipo de gasto y la letra de la factura.
-• CAPEX/OPEX y Tipo Costo: si es inversión o gasto operativo, y si el costo es fijo o variable.
-• Num Factura, Neto y Total: escribí el dato exacto.
-• N° de OC: el número de la orden de compra.
-• Desde y Hasta: el rango de fechas de la factura.
-• Descargar Excel: baja el resultado en una planilla.
-Abajo del buscador está la lista (se ve en la primera foto de este paso). Cada renglón muestra la fecha, lo que falta pagar, el tipo, el número, el proveedor, la observación y el botón Acciones.
----
-💸 Paso 6: Pagá una factura
-En esta pantalla no hay un botón Registrar Pago. El pago se hace con el link Pagar del menú Acciones.
-!Menú Acciones abierto con Pagar marcado en rojo, y debajo Ver, Añadir items, Editar, Duplicar y Borrar
-1. En el renglón de la factura, tocá Acciones.
-2. Se abre una lista. Tocá Pagar.
-Las otras opciones de la lista son:
-• Ver: muestra el detalle de la factura.
-• Añadir items: carga lo que compraste en esa factura.
-• Editar: corrige los datos de la factura.
-• Duplicar: hace una copia para cargar otra parecida.
-• Borrar: elimina la factura.
-⚠️ Atención: Borrar saca la factura y su deuda. Usalo solo si la cargaste por error.
-!Ventanita Nuevo Pago con fecha de pago, método, importe 1500, retenciones y el botón verde Pagar Ahora
-Se abre la ventanita Nuevo Pago. Ya trae el importe que falta pagar.
-• Fecha de Pago: cuándo pagaste. Si la dejás vacía, se crea una orden de pago que necesita aprobación.
-• Fecha Programada: solo para cheques o pagarés que se cobran más adelante.
-• Método: cómo pagás. Por ejemplo: efectivo o transferencia.
-• Importe: cuánto pagás. Podés escribir menos si pagás una parte.
-• ID Pago (opcional): el número del cheque o de la tarjeta.
-• Comprobante: adjuntá la foto o el PDF del comprobante.
-• Observaciones: cualquier detalle que quieras anotar.
-• Retenciones: si el proveedor tiene retenciones, aparecen acá.
-• Pagar Ahora: confirma el pago.
-⚠️ Atención: Pagar Ahora registra el pago de verdad y baja la deuda. Revisá el Método y el Importe antes de tocarlo.
-Para cerrar la ventanita sin pagar, tocá la × de arriba a la derecha.
-Más detalles del pago en Pagos (Egresos).
----
-☑️ Paso 7: Pagá varias facturas juntas
-!Pantalla con la casilla Seleccionar Todos tildada y el botón azul Pagar 1.500 marcado en rojo
-1. Tildá la casilla de cada factura que querés pagar. O tocá Seleccionar Todos.
-2. Aparece el botón azul Pagar con el total. Por ejemplo: Pagar $1.500.
-3. Tocalo para abrir la pantalla de pago de esas facturas.
-⚠️ Atención: revisá qué facturas tildaste antes de tocar Pagar. El total del botón es la suma de todas.
----
-⚠️ Resolución de Inconvenientes
-| Problema | Causa más frecuente | Solución recomendada |
-|---|---|---|
-| El proveedor no aparece en la tabla | No tiene deuda. Los proveedores saldados no se muestran. | Buscá sus facturas en Historial de Facturas. |
-| La deuda total es $0,00 | Todas las facturas están pagas o no hay ninguna cargada. | Cargá una en Factura Manual. |
-| Cargué una factura y no suma deuda | La factura se guardó con Guardar y Pagar y ya se pagó. | Miralo en Historial de Facturas, columna Falta pagar. |
-| No veo el link Pagar en Acciones | Tu usuario no tiene permiso de pagos. | Pedile a un administrador que lo active en Permisos por Rol. |
-| Pendientes de Pago dice "No hay gastos pendientes de pago" | El proveedor no tiene facturas sin pagar. | Tocá Buscar con los filtros vacíos, o volvé al Resumen de Deuda. |
-| Quiero ver la deuda de un solo local | Estás mirando el total de todos. | Tocá el nombre del local en el recuadro Deuda por PDV / Centro de costo. |
-
-=== Pagos ===
-
-Pagos
-¿Dónde está en el sistema?: Menú principal → Finanzas → Facturas y Pagos → Pagos
-¿Quién lo usa?: Tesoreros, cajeros y administradores
-🎯 ¿Para qué sirve esto?
-Es la lista de todos los pagos que hiciste a tus proveedores.
-Podés buscar un pago, ver qué facturas pagó y corregirlo si hizo falta.
----
-🔑 Antes de empezar
-• Tu usuario tiene que tener el permiso de Pagos en Permisos por Rol.
-• Un pago se registra desde una factura. Mirá el Paso 7 de esta página.
-• Los botones Órdenes Pendientes y Compromisos aparecen si tu organización usa órdenes de pago. El botón Retenciones, si usa retenciones.
----
-📍 Paso 1: Entrá a la pantalla
-!Menú lateral con el grupo Finanzas marcado en rojo
-1. En el menú de la izquierda, tocá Finanzas.
-!Opción Pagos marcada en rojo, debajo del título Facturas y Pagos
-2. Tocá Pagos. Está debajo del título FACTURAS Y PAGOS.
-!Pantalla Listado de Pagos con los botones de arriba, el buscador y la lista de pagos realizados
-Así se ve la pantalla. Arriba están los botones y el buscador. Abajo, la lista con los pagos más nuevos primero.
----
-🔘 Paso 2: Conocé los botones de arriba
-!Tres botones juntos: Retenciones en rojo, Órdenes Pendientes en naranja y Compromisos en azul
-• Retenciones: abre el libro con las retenciones que se descontaron a tus proveedores.
-• Órdenes Pendientes: abre los pagos que esperan aprobación.
-• Compromisos: abre los cheques y pagos que se cobran más adelante.
-Cada uno se explica en el Paso 6.
----
-🔎 Paso 3: Buscá un pago
-!Buscador con Importe, Identificador Pago, Tipo de Pago, Proveedor, Estado, Sin Clasificar, Clasificación, cuatro fechas y los botones Descargar Excel y Buscar
-Completá lo que sepas y tocá Buscar. Podés usar uno o varios casilleros:
-• Importe: cuánto se pagó. Escribí el número exacto. Por ejemplo: 33100.
-• Identificador Pago: el número del cheque o de la transferencia.
-• Tipo de Pago: cómo se pagó. Por ejemplo: Cheque.
-• Proveedor: a quién se le pagó.
-• Estado: Pendiente, Aprobado, Rechazado o Pagado.
-• Sin Clasificar: tildalo para ver los pagos de facturas que no tienen clasificación.
-• Clasificación: el tipo de gasto que pagó.
-• Pago desde y Pago hasta: el rango de fechas en que hiciste el pago.
-• Gasto desde y Gasto hasta: el rango de fechas de la factura pagada.
-• Descargar Excel: baja la lista de pagos en una planilla. Respeta los filtros que pusiste.
-• Buscar: muestra solo los pagos que cumplen lo que pediste.
-💡 Consejo útil: para ver todo otra vez, borrá los casilleros y tocá Buscar.
----
-📋 Paso 4: Leé la lista de pagos
-!Lista de pagos realizados con el primer pago desplegado, que muestra la factura que pagó
-Arriba a la derecha de la lista se lee cuántos pagos hay. Cada renglón es un pago. Las columnas dicen:
-• #ID: el número del pago.
-• Fecha de Pago: cuándo se hizo. Si tiene fecha programada, aparece abajo con un calendario.
-• Tipo de Pago: cómo se pagó. Debajo puede estar el código del cheque o transferencia.
-• Importe Total: cuánto se pagó en total.
-• Observación: la nota que se escribió al pagar.
-• Gastos: a cuántas facturas se aplicó el pago.
-• Arqueo: el arqueo de caja donde salió la plata. Si no salió de la caja, hay un guion. Mirá Arqueos de Caja.
-• Creador: quién cargó el pago y cuándo.
-• Acciones: el botón de los tres puntitos (⋮). Se explica en el Paso 5.
-Si un pago no está confirmado, arriba de su fecha se ve una etiqueta con su estado. Por ejemplo: Pendiente.
-Para ver qué facturas pagó un pago, tocá el triángulo ▶ de su renglón, o cualquier parte del renglón. Se despliega una tarjeta por cada factura, con estos datos:
-• Proveedor: a quién se le pagó.
-• Factura: la letra y el número.
-• Fecha Gasto: la fecha de la factura.
-• Total Gasto: cuánto vale la factura.
-• Pagado: cuánto de esa factura se pagó con este pago.
-• Ver Detalle Completo: abre el pago con todos sus datos.
-Volvé a tocar el renglón para cerrarlo.
----
-⋮ Paso 5: Abrí el menú de un pago
-!Lista de pagos con el menú del primer pago abierto: Ver Pago Completo, Cambiar Creador, Asignar Arqueo, Editar Pago y Eliminar Pago
-1. En el renglón del pago, tocá el botón de los tres puntitos (⋮), en la columna Acciones.
-2. Se abre una lista. Tocá lo que necesites:
-• Ver Pago Completo: muestra todos los datos del pago y sus facturas.
-• Cambiar Creador: cambia quién figura como creador del pago.
-• Asignar Arqueo: elige en qué arqueo de caja queda el pago.
-• Editar Pago: corrige los datos del pago.
-• Eliminar Pago: borra el pago. Pregunta antes de borrar.
-⚠️ Atención: Eliminar Pago saca el pago y la factura vuelve a figurar como deuda. Usalo solo si lo cargaste por error.
-Solo ves las opciones que están debajo de Ver Pago Completo si el pago es del arqueo de caja actual, o si sos administrador. Los pagos de arqueos ya cerrados solo se pueden mirar.
-Si el pago es una orden pendiente, la lista suma Aprobar Orden y Rechazar Orden. Si ya está aprobada, suma Ejecutar Pago.
-Avisale al proveedor por WhatsApp
-Cuando le pagás a un proveedor, podés avisarle por WhatsApp con el mensaje ya escrito.
-1. Abrí el pago completo (Paso 5).
-2. Arriba a la derecha, al lado de Más ▾, tocá el botón verde Avisar por WhatsApp.
-3. Se abre WhatsApp con el mensaje listo. Revisalo y mandalo vos.
-El mensaje dice cuánto se pagó, cómo y cuándo, y por qué factura u orden de compra. Si hubo retenciones, también dice cuánto se retuvo y cuánto se transfirió. Si el pago es de una orden de compra, trae el link para que el proveedor vea el detalle y los certificados.
-💡 Consejo útil: si el proveedor no tiene teléfono cargado, WhatsApp te deja elegir a quién mandárselo.
-⚠️ Atención: el botón aparece solo en pagos ya hechos, que sean a un solo proveedor, y solo si tu usuario puede cargar pagos. En una orden de pago pendiente o aprobada no aparece.
----
-🗂️ Paso 6: Recorré las tres solapas
-Órdenes Pendientes
-Tocá Órdenes Pendientes arriba a la derecha.
-!Pantalla Órdenes de Pago Pendientes con el mensaje No hay órdenes de pago pendientes y los botones Ver Todos los Pagos y Compromisos
-Acá están los pagos que cargó alguien y todavía nadie aprobó. Si no hay ninguno, ves el cartel No hay órdenes de pago pendientes, como en la foto. Cada orden es un renglón con estos datos:
-• #ID, Estado, Tipo de Pago, Importe y Proveedor.
-• Fecha Programada: cuándo hay que pagar. En rojo si ya venció.
-• Creado, Creador y Observación.
-• Acciones: el ojo para ver el detalle. Y, si tu usuario tiene permiso, los botones Aprobar y Rechazar.
-Si hay órdenes que vencen en los próximos 7 días, arriba aparece un aviso amarillo que las lista.
-⚠️ Atención: Aprobar deja la orden lista para pagar. Confirmá el importe y el proveedor antes de tocarlo. Un pago aprobado se cobra con Ejecutar Pago.
-Arriba a la derecha, Ver Todos los Pagos vuelve a la lista y Compromisos abre la solapa siguiente.
-Compromisos
-Tocá Compromisos arriba a la derecha.
-!Pantalla Compromisos de Pago con los botones Todos, Pendiente, Aprobado, Rechazado y Pagado, y el mensaje No hay compromisos de pago
-Acá están los cheques, pagarés y pagos que se cobran más adelante. Si no hay ninguno, ves el cartel No hay compromisos de pago, como en la foto.
-• Arriba hay una tarjeta por cada estado, con el total y la cantidad de compromisos.
-• Los botones Todos, Pendiente, Aprobado, Rechazado y Pagado muestran solo los de ese estado.
-• Cada renglón muestra el Identificador, el Importe, la Fecha Programada y la Fecha Pagado.
-• Si un compromiso no está pagado y venció, la fecha sale en rojo con el aviso Vencido.
-• Los botones Pendientes y Todos los Pagos de arriba te llevan a las otras pantallas.
-Retenciones
-Tocá Retenciones arriba a la derecha.
-!Pantalla Libro de Retenciones con el buscador Desde, Hasta, Proveedor, Régimen y Estado, tres tarjetas con totales y una tabla vacía
-Es el libro de las retenciones que descontaste a tus proveedores al pagarles. Sirve para tu contador.
-• Desde y Hasta: el rango de fechas. Trae el mes actual.
-• Proveedor: solo las retenciones de ese proveedor.
-• Régimen: el tipo de retención. Por ejemplo: Retención de Ganancias o Retención de IIBB.
-• Estado: Estimada, Confirmada o Anulada.
-• Filtrar: aplica los filtros.
-• Las tres tarjetas dicen la Base Imponible Total, el Total Retenido y cuántas Retenciones hay.
-• En la tabla, tocá el # de la columna Pago para ver el pago. Tocá PDF para bajar el certificado.
-• Volver a Pagos te lleva a la lista.
----
-💸 Paso 7: Cómo se paga una factura
-Los pagos no se crean desde esta pantalla. Se crean desde la factura:
-1. Andá a Resumen de Deuda y tocá el nombre del proveedor.
-2. En la factura, tocá Acciones y después Pagar.
-3. Se abre la ventanita Nuevo Pago. Completá Fecha de Pago, Método e Importe.
-4. Tocá Pagar Ahora.
-El pago aparece acá, en Pagos, y la deuda baja. Si dejás vacía la Fecha de Pago, se crea una orden que aparece en Órdenes Pendientes.
-⚠️ Atención: Pagar Ahora registra un pago de verdad. Revisá el Método y el Importe antes de tocarlo.
-Los pasos con fotos están en Resumen de Deuda.
----
-⚠️ Resolución de Inconvenientes
-| Problema | Causa más frecuente | Solución recomendada |
-|---|---|---|
-| No veo los botones Órdenes Pendientes y Compromisos | Tu organización no usa órdenes de pago. | Consultá con un administrador. |
-| No veo el botón Retenciones | La organización no tiene activado el módulo de retenciones. | Pedile a un administrador que lo active. |
-| El menú ⋮ solo tiene Ver Pago Completo | El pago es de un arqueo de caja ya cerrado. | Pedile a un administrador que lo corrija. |
-| Pagué una factura y no aparece el pago | El filtro de arriba oculta el pago. | Borrá los casilleros y tocá Buscar. |
-| Cargué un pago por error | Se eligió mal la factura o el importe. | Tocá ⋮ → Eliminar Pago y volvé a pagar desde Resumen de Deuda. |
-| No encuentro la orden que creé | La orden espera aprobación. | Buscala en Órdenes Pendientes. |
-| Compromisos aparece vacío | Ningún pago tiene fecha programada. | Los cheques y pagarés diferidos se cargan con Fecha Programada en la ventanita Nuevo Pago. |
-
-=== Historial de Facturas ===
-
-Historial de Facturas
-¿Dónde está en el sistema?: Menú principal → Finanzas → Facturas y Pagos → Historial de Facturas
-¿Quién lo usa?: Contadores, Encargados de Cuentas a Pagar y Administradores
-🎯 ¿Para qué sirve esto?
-Es la lista de todas las facturas de tus proveedores, pagas y sin pagar.
-Buscás una factura, ves cuánto falta pagar, la corregís, la pagás o la cerrás.
----
-🔑 Antes de empezar
-• Tu usuario tiene que tener el permiso Contabilidad / Gastos en Permisos por Rol.
-• Las facturas llegan desde Factura Manual o desde Nueva Factura.
-• Para ver la deuda por proveedor, mirá Resumen de Deuda.
----
-📍 Paso 1: Entrá a la pantalla
-!Menú lateral con el grupo Finanzas marcado en rojo
-1. En el menú de la izquierda, tocá Finanzas.
-!Opción Historial de Facturas marcada en rojo, debajo del título Facturas y Pagos
-2. Tocá Historial de Facturas. Está debajo del título FACTURAS Y PAGOS.
-!Pantalla Historial de Facturas con los botones de arriba, el buscador, el resumen y la lista
-Así se ve la pantalla. Arriba están los botones, después el buscador, el resumen de la búsqueda y la lista de facturas.
----
-🔘 Paso 2: Conocé los botones de arriba
-!Cinco botones juntos: Nueva Factura en verde, Factura Manual, Facturas directas, CAPEX y Exportar XLSX
-• Nueva Factura: para subir la foto de una factura y cargar sus datos.
-• Factura Manual: abre Factura Manual, para escribir los datos a mano.
-• Facturas directas: deja solo las facturas sin orden de compra.
-• CAPEX: deja solo las facturas de inversión (bienes de uso). Aparece si tu organización usa CAPEX/OPEX.
-• Exportar XLSX: baja la lista, con los filtros que hayas puesto, en una planilla de Excel.
-Si elegís Facturas directas o CAPEX, arriba de la lista aparece un aviso. Tocá Quitar filtro para volver a ver todo.
-💡 Consejo útil: si tu organización tiene lectura con IA, aparece también un recuadro para arrastrar una factura y digitalizarla.
----
-🔎 Paso 3: Buscá una factura
-!Panel de búsqueda con todos los filtros, el número 123 escrito en Num Factura y los botones Descargar Excel y Buscar
-Completá lo que sepas y tocá Buscar. Los casilleros son:
-• Estado: Abierto (se puede modificar) o Cerrado (ya está en un cierre).
-• Con Deuda: tildalo para ver solo las que faltan pagar.
-• Proveedor: escribí el nombre y elegí uno. Usá el casillero de arriba (abajo hay otro Proveedor que hoy no filtra).
-• Clasificacion: el tipo de gasto.
-• Sin Clasificar: solo las que no tienen clasificación.
-• Sin OC: solo las que no vienen de una orden de compra.
-• CAPEX/OPEX: inversión o gasto operativo.
-• Tipo Costo: costo fijo o variable.
-• Tipo Factura: la letra. Por ejemplo: "B".
-• Num Factura: escribí parte del número. Por ejemplo: 123.
-• Neto y Total: el importe exacto.
-• N° de OC: el número de la orden de compra.
-• Desde y Hasta: el rango de fechas de la factura.
-• Cargada desde y Cargada hasta: el rango de fechas en que se cargó la factura en el sistema, no la fecha que dice el papel. Cargada hasta incluye todo ese día.
-• Descargar Excel: baja el resultado en una planilla.
-• Buscar: aplica los filtros.
-💡 Consejo útil: para ver todo un mes, poné el primer día en Desde y el último en Hasta.
-!Lista con una sola factura, la número 51 de Distribuidora Ejemplo, tipo B, por 1.500 pesos
-La lista muestra solo lo que coincide. Arriba dice cuántas facturas encontró. Por ejemplo: Se encontraron 1 Facturas en el historial.
-Mirá lo que se cargó hace poco
-Arriba de la lista hay botones con filtros rápidos, como A pagar o Vencidos. Tocá Recién cargadas para ver las facturas que se cargaron en los últimos 7 días, la más nueva primero. Aparecen aunque la fecha de la factura sea vieja.
-En esa vista la lista suma:
-• Cargado el: el día y la hora en que se cargó cada factura.
-• Descargada o Sin descargar: debajo del estado, en las facturas que tienen archivo. Te dice si alguien ya bajó el archivo.
+🏷️ Paso 2: Elegí un chip
+Debajo del título hay una fila de botones, los chips. Cada uno muestra una parte de los gastos. El número del chip es cuántos gastos piden que hagas algo.
+• A pagar: los que tienen saldo. Ordenados por vencimiento.
+• Vencidos: pasó el vencimiento y todavía no se ordenó pagarlos.
+• Vence esta semana: vencen hoy o en los próximos 6 días.
+• Por revisar: tienen foto o PDF y la inteligencia artificial todavía no los leyó, o no pudo.
+• Recién cargadas: las que se cargaron en los últimos 7 días, la más nueva primero, aunque la fecha de la factura sea vieja.
+• Leídos por IA, sin QR: los datos los leyó la inteligencia artificial y la factura no tenía un QR de ARCA legible. Conviene revisarlos a mano.
+• Sin orden de compra: solo aparece si tu organización usa órdenes de compra.
+• Del mes: los del mes en curso.
+• Todos: todos los gastos. Sin otro filtro, muestra los de los últimos 3 meses.
+Solo ves los chips que corresponden a tus permisos. Por ejemplo, A pagar, Vencidos y Vence esta semana aparecen si podés ver lo que hay que pagar.
 💡 Consejo útil: si un proveedor sube hoy una factura con fecha del mes pasado, la encontrás en Recién cargadas.
 ---
-📊 Paso 4: Leé el resumen y la lista
-!Resumen de Búsqueda con Total General 1.500, Total Sin IVA 1.239,67 y Saldo o Falta de pagar 1.500
-El Resumen de Búsqueda suma todas las facturas que encontró, no solo las de la pantalla:
-• Total General: lo que suman con impuestos.
-• Total Sin IVA: lo que suman sin impuestos. En las facturas B es el total sin el IVA contenido; en las C, las X y los vales es igual al total.
-• Saldo / Falta de pagar: lo que todavía no pagaste. En rojo si hay deuda, en verde si no.
-Las columnas de la lista dicen:
-• Casilla: para elegir la factura (Paso 7). Si la factura está cerrada, ves un candado.
-• #: el número interno. Debajo dice Directa (sin orden de compra) o el número de la orden.
-• Clasificación y CAPEX/OPEX: para qué gasto es.
-• Fecha, Proveedor, Imagen y Tipo: cuándo, de quién, si tiene foto y qué letra.
-• N° Comprobante: punto de venta y número.
-• Total Sin IVA y Total: los importes.
-• Falta pagar: naranja si hay deuda. Una tilde verde si está paga.
-• Vence: la fecha de vencimiento. Si todavía se debe, debajo dice en chico cuánto pasó o cuánto falta: hace 3 días, hoy, mañana o en 4 días. Si ya venció, ese texto va en rojo.
-• Observación y Creado: la nota y cuándo se cargó.
-Abajo de la lista, la línea Resumen cuenta las facturas, el total y lo pendiente.
+🔎 Paso 3: Buscá una factura de un proveedor
+Completá lo que sepas y tocá Buscar:
+• Buscar por proveedor o número de comprobante: parte del nombre o del CUIT del proveedor, o del número de la factura. Por ejemplo: _557_ o _0001-00000557_.
+• Desde y Hasta: el rango de fechas de la factura.
+• Cargada desde y Cargada hasta: el rango de fechas en que se cargó en PaxaPOS, no la fecha que dice el papel. Cargada hasta incluye todo ese día.
+Tocá Más filtros para ver el resto:
+• Clasificación, Tipo de comprobante y Cierre (Abiertos o Cerrados).
+• N° de orden de compra: aparece si tu organización usa órdenes de compra.
+• Total y Neto (sin IVA): el importe exacto.
+• Bien de uso y Tipo de costo.
+• Solo los que no tienen clasificación.
+Si no encuentra nada, dice No hay gastos con estos filtros. Tocá Quitar los filtros para volver a ver todo.
+💡 Consejo útil: si entraste tocando un proveedor en Deuda con proveedores, arriba de la lista dice Proveedor: y su nombre. Tocá Ver todos los proveedores para sacar ese filtro.
 ---
-⚙️ Paso 5: Usá el menú de cada factura
-!Menú de la rueda abierto con Pagar, Ver, Añadir items, Editar, Duplicar y Borrar, marcado en rojo
-1. Al final del renglón, tocá el botón con la rueda ⚙. Es azul si la factura tiene deuda.
-2. Se abre una lista con las opciones:
-• Pagar: abre la ventanita para pagar. Solo aparece si falta pagar. Mirá Resumen de Deuda.
-• Ver: muestra el detalle de la factura. También podés tocar cualquier lugar vacío del renglón.
-• Añadir items: carga lo que compraste en esa factura.
+📊 Paso 4: Leé los totales y la lista
+Arriba de la lista, tres números suman todos los gastos que coinciden, no solo los de la página:
+• Total: lo que suman con impuestos.
+• Sin IVA: lo que suman sin IVA.
+• Falta pagar: lo que todavía no pagaste. En rojo si hay deuda, en verde si no.
+Las columnas de la lista son:
+• Casilla: para elegir gastos (Paso 6). Un candado indica que el gasto está en un cierre.
+• Fecha, Proveedor y Comprobante: cuándo, de quién y qué factura. Si es de una orden de compra, abajo dice el número de la orden.
+• Total y Falta pagar.
+• Vence: la fecha y, si todavía se debe, cuánto falta o cuánto pasó. Por ejemplo: _hace 3 días_, _hoy_, _mañana_ o _en 4 días_. En rojo si venció.
+• Estado: A pagar, Vencido, Pago en preparación, Pagado en parte, Pagado, Por revisar, Nota de crédito o Anulado por nota de crédito.
+• Acción: el botón de lo que hay que hacer con ese gasto (Paso 5).
+Con Columnas podés sumar Clasificación, Bien de uso, Imagen, Impuestos, Observación y Cargado el. La elección queda guardada en tu navegador.
+---
+⚙️ Paso 5: Usá el botón de cada gasto
+Cada renglón tiene un botón con lo que hay que hacer:
+• Pagar: si falta pagar y tenés permiso. Abre el formulario de pago. Mirá Pagar.
+• Revisar: si el gasto está Por revisar. Abre el gasto para completar los datos.
+• Ver: si no hay nada pendiente. Abre el gasto.
+Al lado, la flechita ▾ abre el resto de las opciones, según tus permisos:
+• Ver y Pagar, si no son el botón principal.
+• Leer con IA o Volver a leer con IA: en el chip Por revisar, si tu organización tiene la lectura con IA.
 • Editar: corrige los datos.
-• Duplicar: hace una copia para cargar otra parecida.
-• Borrar: elimina la factura.
-• Descargar Archivo o Subir Archivo: bajan o suben la foto de la factura, si corresponde.
-⚠️ Atención: Pagar registra un pago de verdad. Borrar elimina la factura. Tocalos solo si estás seguro.
-💡 Consejo útil: Editar, Duplicar y Borrar no aparecen en facturas cerradas ni en las pagadas antes del último arqueo de caja. Un administrador siempre las ve.
+• Duplicar: hace una copia para cargar otro parecido.
+• Borrar: elimina el gasto. Pregunta antes.
+• Añadir ítems (o Añadir o editar ítems): carga lo que se compró en ese gasto.
+• Descargar el comprobante: baja la foto o el PDF del gasto.
+• Adjuntar comprobante: sube la foto o el PDF a un gasto que está en un cierre y no tiene archivo.
+⚠️ Atención: Borrar saca el gasto y su deuda. Usalo solo si lo cargaste por error.
+💡 Consejo útil: Editar, Duplicar y Borrar no aparecen en un gasto que está en un cierre. Un administrador siempre los ve.
+En el chip Por revisar también está el botón Leer con IA los que faltan (hasta 10).
 ---
-🧾 Paso 6: Mostrá los impuestos
-!Pantalla con el botón Mostrar Impuestos marcado en rojo, arriba a la derecha de la lista
-1. Tocá Mostrar Impuestos, arriba a la derecha de la lista.
-2. Aparecen las columnas de impuestos de cada factura.
-!Lista con las columnas IVA 21% con neto 1.239,67 e impuesto 260,33
-Cada impuesto muestra dos números: Neto (el importe sobre el que se calcula) e Imp. (el impuesto). El botón pasa a decir Ocultar Impuestos: tocalo para volver.
-💡 Consejo útil: este botón solo aparece si alguna de las facturas de la lista tiene impuestos.
----
-☑️ Paso 7: Pagá o cerrá varias facturas juntas
-!Panel Gastos Seleccionados con un gasto elegido, Total de Facturas 1.500, Total a Pagar 1.500 y los botones Pagar y Aplicar Cierre
-1. Tildá la casilla de cada factura. Para elegir todas, tildá la de la fila de títulos.
-2. Arriba de la lista aparece el panel Gastos Seleccionados.
-3. Ahí ves cuántas elegiste, el Total de Facturas y el Total a Pagar.
-Tenés dos botones:
-• Pagar Facturas: abre el pago de todas las que tildaste. El botón muestra el total. Por ejemplo: Pagar 1.500,00.
-• Aplicar Cierre: junta las facturas en un cierre, para que nadie las modifique.
-⚠️ Atención: revisá qué facturas tildaste antes de tocar Pagar Facturas. El pago es por la suma de todas.
-Aplicar un cierre
-!Ventanita con Crear Nuevo Cierre, Asignar a uno de los últimos cierres, y los botones Cancelar y Guardar
-Al tocar Aplicar Cierre se abre esta ventanita:
-• breve descripción del periodo: escribí un nombre. Por ejemplo: Cierre de Abril.
-• Selecccione un cierre (así está escrito en pantalla): si sos administrador, tildalo para sumar las facturas a un cierre que ya existe. Después elegí cuál en la lista.
+☑️ Paso 6: Pagá o cerrá varias facturas de un proveedor juntas
+1. Tildá la casilla de cada gasto. Para elegir todos los de la página, tildá la casilla de la fila de títulos.
+2. Abajo aparece una barra con lo que elegiste.
+3. Tocá Pagar para pagarlos juntos, o Aplicar a un cierre para ponerlos en un cierre.
+⚠️ Atención: un pago tiene un solo destinatario. Para pagar juntos, elegí gastos de un mismo proveedor. Si mezclás proveedores, PaxaPOS te pide que pagues a cada uno por separado.
+💡 Consejo útil: una nota de crédito del proveedor con saldo se puede tildar junto con su factura. Su saldo se descuenta del pago.
+Aplicar a un cierre
+Un cierre junta gastos de un período para que nadie los modifique. Por ejemplo, el mes que ya le pasaste al contador.
+Al tocar Aplicar a un cierre se abre una ventanita:
+• Nombre del cierre nuevo: por ejemplo, _Cierre de abril_.
+• Ponerlos en un cierre que ya existe: solo para administradores. Elegí el cierre, o dejá No, crear uno nuevo.
 • Cancelar: cierra la ventanita sin hacer nada.
 • Guardar: aplica el cierre.
-⚠️ Atención: al Guardar, las facturas quedan cerradas y ya no se pueden modificar. Un cierre solo se deshace con permiso de administrador.
+⚠️ Atención: un gasto en un cierre ya no se puede modificar. Un cierre solo lo deshace un administrador. Un gasto cerrado que todavía se debe se puede pagar igual.
 ---
 ⚠️ Resolución de Inconvenientes
 | Problema | Causa más frecuente | Solución recomendada |
-|---|---|---|
-| No encuentro una factura | Hay un filtro puesto que la esconde. | Vaciá los casilleros y tocá Buscar. Probá con menos del número. |
-| No aparece el botón Mostrar Impuestos | Ninguna factura de la lista tiene impuestos. | Es normal. Aparece solo si alguna los tiene. |
-| No veo Editar ni Borrar | La factura está en un cierre o se pagó antes del último arqueo de caja. | Un administrador puede modificarla. Un candado en la primera columna indica un cierre. |
-| Falta pagar dice $ pero ya pagué | El pago se hizo por menos, o todavía no se cargó. | Abrí la rueda ⚙ → Ver y revisá los pagos. Mirá también Pagos (Egresos). |
-| El Saldo del resumen no coincide con mi lista | El resumen suma todas las páginas, no solo la que ves. | Es normal. Usá los filtros para achicar el resultado. |
-| Necesito la lista en Excel | — | Tocá Exportar XLSX arriba, o Descargar Excel en el buscador. |
-| Me equivoqué al aplicar un cierre | Se tocó Guardar con las facturas equivocadas. | Pedile a un administrador que las saque del cierre. |
+| --------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| No encuentro una factura de un proveedor | Estás en un chip o hay un filtro que la esconde. | Tocá Todos, vaciá el buscador y tocá Buscar. Probá con menos números. |
+| En Todos no aparecen gastos viejos | Sin filtros, Todos muestra los últimos 3 meses. | Poné las fechas en Desde y Hasta, o buscá por proveedor. |
+| No veo Editar ni Borrar | El gasto está en un cierre, o tu usuario no tiene ese permiso. | El candado de la primera columna indica un cierre. Un administrador puede modificarlo. |
+| "Un pago tiene un solo destinatario" | Elegiste gastos de más de un proveedor. | Pagá a cada proveedor por separado. |
+| Falta pagar dice un importe pero ya pagué | El pago fue por una parte, o todavía no se cargó. | Abrí el gasto con Ver y revisá sus pagos. Mirá también Pagos hechos. |
+| Los totales no coinciden con lo que veo | Los totales suman todas las páginas, no solo la que ves. | Es normal. Usá los filtros para achicar el resultado. |
+| Me equivoqué al aplicar un cierre | Se tocó Guardar con los gastos equivocados. | Pedile a un administrador que los saque del cierre. |
+
+=== Pagar ===
+
+Cómo pagar a tus proveedores (Pagar)
+¿Dónde está en el sistema?: Menú principal → Compras y pagos → Pagar (debajo del título Gastos y pagos)
+¿Quién lo usa?: Administración, tesorería, encargados y dueños
+🎯 ¿Para qué sirve esto?
+Te muestra lo que tenés que pagarles a tus proveedores, ordenado por fecha de vencimiento.
+Elegís qué pagar y registrás el pago. La deuda con ese proveedor baja.
+---
+🔑 Antes de empezar
+• Para ver la pantalla, tu usuario tiene que tener el permiso Pagos (módulo Finanzas) con la acción crear_egreso, o el permiso Gastos con la acción ver_pendientes_pago. Se activan en Permisos por Rol.
+• Para pagar, hace falta crear_egreso. Sin ese permiso ves la lista pero no las casillas ni el botón Pagar.
+• Acá aparecen los gastos con saldo. Se cargan en Cargar gasto.
+• Si pagás en efectivo con la plata del cajón, abrí antes tu caja. Mirá Cuál de las tres formas usar.
+---
+📍 Paso 1: Entrá a la pantalla
+1. En el menú de la izquierda, tocá Compras y pagos.
+2. Tocá Pagar. Está debajo del título Gastos y pagos. El número al lado son los gastos vencidos.
+Arriba dice Pagar y, al lado: _lo que hay que pagar, por fecha de vencimiento_. A la derecha está Exportar a Excel.
+También llegás a pagar desde el botón Pagar de un gasto en la lista de Gastos.
+---
+📊 Paso 2: Mirá cuánto tenés que pagar
+Tres recuadros te dicen lo importante:
+• Vencido: lo que ya venció. Va en rojo si hay algo.
+• Vencen esta semana: lo que vence hoy o en los próximos 6 días. Abajo dice hasta qué fecha cuenta.
+• Total a pagar: todo lo que se debe, con la cantidad de gastos.
+Si no se debe nada, dice No hay nada para pagar y _Estás al día con los proveedores._
+---
+📅 Paso 3: Elegí qué facturas de proveedores pagar
+Hay dos formas de ver la lista. Cambiás con los botones Por vencimiento y Por proveedor.
+Por vencimiento
+Los gastos están agrupados en Vencidos, Vencen esta semana, Próximos y Sin vencimiento. Cada renglón dice cuándo vence, el proveedor, el comprobante y lo que Falta pagar.
+1. Tildá la casilla de cada gasto que querés pagar.
+2. Abajo aparece una barra con el total. Tocá Pagar.
+Si un gasto ya tiene un pago preparado, lo dice debajo. Por ejemplo: Pago preparado · para autorizar.
+Si tu organización usa los controles de compras, algunos gastos dicen Todavía no se puede pagar: y el motivo. No tienen casilla.
+Por proveedor
+Hay un renglón por proveedor, con lo Vencido, el Total a pagar y el Primer vencimiento.
+• Pagar todo lo de este proveedor: abre el pago de todos sus gastos juntos.
+• Elegir gastos: muestra los gastos de ese proveedor, uno por uno, para tildar solo algunos.
+Tocá el nombre del proveedor para ver solo lo suyo. Arriba dice Mostrando solo los gastos de y su nombre. Ver todos los proveedores saca ese filtro.
+⚠️ Atención: un pago tiene un solo destinatario. Si tildás gastos de dos proveedores, PaxaPOS te pide que pagues a cada uno por separado.
+---
+💸 Paso 4: Completá el pago
+Se abre la pantalla Pagar. Arriba dice a quién le pagás, por ejemplo Vas a pagarle a Distribuidora Ejemplo, con cada gasto, su importe y el Total.
+• ¿Cómo se paga?: el medio. Por ejemplo: _Efectivo_ o _Transferencia_. Son los medios de Medios de cobro.
+• Fecha de pago: cuándo pagaste. Si tu organización usa Pagos a autorizar, dice Fecha de pago (solo si ya lo pagaste).
+• ¿Cuándo se cobra el cheque o vence el pagaré?: solo con cheque o pagaré.
+• Número de operación o de cheque (opcional).
+• Comprobante (opcional): la foto o el PDF de la transferencia o del recibo.
+• Más datos: la Cuenta bancaria, el Número de operación bancaria y las Observaciones.
+• Importe a pagar: viene con todo lo que se debe. Para pagar una parte, tildá Pagar otro importe y escribí cuánto.
+Si tu organización tiene retenciones, aparece el recuadro Retenciones con cada régimen, el Bruto (cancela deuda), el Total Retenciones y el Neto a transferir: lo que le pasás de verdad al proveedor.
+Para terminar:
+• Registrar pago: registra el pago. Si tu organización usa Pagos a autorizar, en su lugar ves Preparar pago (queda para que otra persona lo autorice) y Registrar como ya pagado.
+• Cancelar: sale sin pagar.
+⚠️ Atención: Registrar pago y Registrar como ya pagado registran un pago de verdad y bajan la deuda. Revisá el medio y el importe antes de tocarlos.
+Después, el pago aparece en Pagos hechos. Ahí podés avisarle al proveedor por WhatsApp.
+---
+🧭 Cuál de las tres formas usar
+Hay tres lugares donde parece que podés anotar que le pagaste a un proveedor. No hacen lo mismo:
+| Forma | ¿Baja la deuda con el proveedor? | ¿Resta del efectivo de la caja? |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Pago desde el gasto: esta pantalla, el botón Pagar de Gastos o Sí, ya lo pagué en Cargar gasto. | Sí. | Sí, si pagás en Efectivo y tenés tu caja abierta: el pago queda en tu arqueo. Con otro medio, no toca el efectivo. |
+| Retiro en el arqueo. Mirá Arqueos de Caja. | No. El retiro no queda vinculado a ningún gasto ni proveedor. | Sí. |
+| Retiro (o egreso) del cajón desde la pantalla de ventas. Mirá Entradas y salidas del cajón. | No. Es el mismo retiro de caja. | Sí. |
+Para pagarle a un proveedor, usá siempre el pago desde el gasto. Si la plata sale del cajón, pagá con tu caja abierta y elegí Efectivo: el pago ya resta del efectivo de tu arqueo.
+⚠️ Atención: no lo cargues dos veces. Si además hacés un Retiro por el mismo pago, el arqueo descuenta esa plata dos veces y al cerrar te da un sobrante. Y si solo hacés el Retiro, la deuda con el proveedor sigue igual.
+Usá el Retiro para lo que no es un pago a un proveedor: pasar plata a otra caja o sacar la recaudación para depositarla.
+💡 Consejo útil: si pagaste en efectivo sin tener la caja abierta, el pago queda sin caja. Quien tenga permiso lo puede pasar a una caja abierta con Cambiar de caja, en Pagos hechos.
+---
+⚠️ Resolución de Inconvenientes
+| Problema | Causa más frecuente | Solución recomendada |
+| ----------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| No veo las casillas ni el botón Pagar | Tu usuario puede ver lo que hay que pagar, pero no pagar. | Pedile a un administrador el permiso Pagos con crear_egreso, en Permisos por Rol. |
+| "Un pago tiene un solo destinatario" | Elegiste gastos de más de un proveedor. | Pagá a cada proveedor por separado. |
+| "Este gasto ya tiene un pago en preparación o ya está pagado" | Ya hay un pago preparado para ese gasto. | Buscalo en Pagos hechos, pestaña Pagos a autorizar. |
+| Un gasto dice "Todavía no se puede pagar" | Tu organización no deja pagar sin la recepción de la mercadería, o si la factura no coincide con la orden. | Completá la recepción o revisá la orden de compra. |
+| Una factura que cargué no aparece | Ya está pagada. | Buscala en Gastos, chip Todos. |
+| La caja me da un sobrante después de pagarle a un proveedor | El pago se cargó desde el gasto y además como Retiro. | Consultá con tu encargado para corregir el retiro. Mirá Cuál de las tres formas usar. |
+
+=== Pagos Hechos ===
+
+Cómo ver lo que les pagaste a tus proveedores (Pagos hechos)
+¿Dónde está en el sistema?: Menú principal → Compras y pagos → Pagos hechos (debajo del título Gastos y pagos)
+¿Quién lo usa?: Administración, tesorería, contadores y dueños
+🎯 ¿Para qué sirve esto?
+Es la lista de los pagos que les hiciste a tus proveedores: a quién, cuánto, cómo y qué facturas canceló cada uno.
+Podés buscar un pago, verlo como recibo, avisarle al proveedor y corregirlo si hizo falta.
+---
+🔑 Antes de empezar
+• Tu usuario tiene que tener el permiso Pagos (módulo Finanzas) en Permisos por Rol.
+• Los pagos no se crean acá. Se hacen desde Pagar o al guardar un gasto en Cargar gasto.
+• Lo que cobrás a tus clientes no está acá. Eso está en Transacciones de Cobro.
+• Las pestañas Pagos a autorizar y Cheques y pagarés aparecen si tu organización usa órdenes de pago. Retenciones, si tu organización tiene retenciones.
+• Antes de PaxaPOS 3.18 esta pantalla se llamaba Pagos y estaba en Finanzas → Facturas y Pagos.
+---
+📍 Paso 1: Entrá a la pantalla
+1. En el menú de la izquierda, tocá Compras y pagos.
+2. Tocá Pagos hechos. Está debajo del título Gastos y pagos.
+Arriba dice Pagos y, al lado: _A quién se le pagó, cuánto y cómo._ A la derecha, Exportar baja la lista a Excel.
+Debajo están las pestañas Pagos hechos, Pagos a autorizar, Cheques y pagarés y Retenciones. Se explican en el Paso 5.
+---
+🔎 Paso 2: Buscá un pago que le hiciste a un proveedor
+Completá lo que sepas y tocá Buscar:
+• Proveedor: a quién se le pagó.
+• Año: el año del pago.
+• Pago desde y Pago hasta: el rango de fechas en que se hizo el pago.
+Tocá Más filtros para ver el resto:
+• Importe: cuánto se pagó. Escribí el número exacto.
+• Identificador del pago: el número del cheque o de la transferencia.
+• Medio de pago: por ejemplo, Cheque.
+• Estado: Preparado, Autorizado, Rechazado o Pagado.
+• Clasificación del gasto: el tipo de gasto que pagó.
+• Gasto desde y Gasto hasta: el rango de fechas de la factura que se pagó.
+Si no hay nada, dice No hay pagos con estos filtros. Tocá Quitar los filtros para ver todo otra vez.
+---
+📋 Paso 3: Leé la lista de pagos
+Cada renglón es un pago. Las columnas dicen:
+• Fecha: cuándo se hizo. Si es un cheque o pagaré con fecha programada, abajo dice para el y esa fecha.
+• Proveedor: a quién se le pagó.
+• Medio: cómo se pagó.
+• Importe: cuánto se pagó.
+• Qué canceló: la factura que pagó, o cuántas. Tocala para ver la factura.
+• Estado: Preparado (para autorizar), Autorizado (para hacer), Rechazado o Pagado.
+• Acción: el botón Ver y la flechita ▾ (Paso 4).
+Con Columnas podés sumar Arqueo (la caja de la que salió la plata), Cargado por, Identificador del pago y Observación.
+---
+⚙️ Paso 4: Usá el menú de un pago
+• Ver: abre el pago como un recibo: a quién, cuánto, cómo, cuándo y qué gastos cancela.
+La flechita ▾ abre el resto, según tus permisos y el estado del pago:
+• Aprobar orden y Rechazar orden: en un pago Preparado.
+• Hacer el pago: en un pago Autorizado.
+• Editar: corrige los datos del pago.
+• Cambiar quién lo cargó.
+• Cambiar de caja: pasa el pago a otro arqueo de caja abierto.
+• Eliminar: borra el pago. Pregunta antes.
+⚠️ Atención: Eliminar saca el pago y la factura vuelve a figurar como deuda. Usalo solo si lo cargaste por error.
+Editar, Cambiar quién lo cargó, Cambiar de caja y Eliminar no aparecen en un pago cargado antes del cierre del último arqueo de caja. Un administrador siempre los ve.
+Avisale al proveedor por WhatsApp
+Cuando le pagás a un proveedor, podés avisarle por WhatsApp con el mensaje ya escrito.
+1. Tocá Ver en el pago.
+2. Tocá el botón verde Avisar por WhatsApp.
+3. Se abre WhatsApp con el mensaje listo. Revisalo y mandalo vos.
+El mensaje dice cuánto se pagó, cómo, cuándo y por qué factura u orden de compra. Si hubo retenciones, también dice cuánto se retuvo y cuánto se transfirió.
+💡 Consejo útil: si el proveedor no tiene teléfono cargado, WhatsApp te deja elegir a quién mandárselo.
+⚠️ Atención: el botón aparece solo en pagos ya hechos. En un pago preparado o autorizado no aparece.
+---
+🗂️ Paso 5: Recorré las pestañas
+Pagos a autorizar
+Son los pagos que alguien preparó y todavía no se hicieron. Arriba hay tres pestañas más: Para autorizar, Autorizados, para hacer y Rechazados, cada una con su cantidad.
+• En cada pago ves el proveedor, las facturas, el medio y el vencimiento.
+• Ver detalle abre el pago.
+• Autorizar y Rechazar: para quien autoriza pagos.
+• Hacer el pago: en un pago autorizado. Recién ahí se paga de verdad.
+• Ir a Pagar: te lleva a Pagar.
+Si hay cheques o pagarés que vencen en los próximos 7 días, arriba aparece el aviso Cheques y pagarés próximos a vencer.
+⚠️ Atención: Autorizar deja el pago listo para hacer. Confirmá el importe y el proveedor antes de tocarlo. Un pago autorizado se paga con Hacer el pago.
+Quien autoriza o hace estos pagos también la tiene en el menú: Pagos a autorizar, debajo de Pagar, con un número de los que esperan.
+Cheques y pagarés
+Son los pagos que hacés más adelante: cheques y pagarés con fecha programada.
+• Arriba hay una tarjeta por estado, con el total y la cantidad de pagos diferidos.
+• Los botones Todos, Preparado, Autorizado, Rechazado y Pagado muestran solo los de ese estado.
+• Cada renglón muestra el Identificador, el Importe, el Proveedor, la Fecha Programada y la Fecha Pagado.
+Si no hay ninguno, dice No hay compromisos de pago.
+Retenciones
+Es el Libro de Retenciones: lo que les retuviste a tus proveedores al pagarles. Sirve para tu contador.
+• Desde, Hasta, Proveedor, Régimen y Estado: los filtros. Tocá Filtrar.
+• Tres recuadros dicen la Base Imponible Total, el Total Retenido y cuántas Retenciones hay.
+• En la tabla, la columna Pago lleva al pago y PDF baja el certificado.
+---
+⚠️ Resolución de Inconvenientes
+| Problema | Causa más frecuente | Solución recomendada |
+| ------------------------------------------------------------- | ------------------------------------------------------------------ | ----------------------------------------------------------------------------------------- |
+| No veo las pestañas Pagos a autorizar y Cheques y pagarés | Tu organización no usa órdenes de pago. | Consultá con un administrador. |
+| No veo la pestaña Retenciones | Tu organización no tiene activadas las retenciones. | Pedile a un administrador que las active. |
+| La flechita solo deja Ver | El pago es de antes del último cierre de caja, o no tenés permiso. | Pedile a un administrador que lo corrija. |
+| Pagué una factura y no aparece el pago | Hay un filtro puesto. | Tocá Quitar los filtros o vaciá los casilleros y tocá Buscar. |
+| Cargué un pago por error | Se eligió mal la factura o el importe. | Tocá ▾ → Eliminar y volvé a pagar desde Pagar. |
+| No encuentro un pago que preparé | Espera que lo autoricen. | Buscalo en la pestaña Pagos a autorizar. |
+| Cheques y pagarés aparece vacío | Ningún pago tiene fecha programada. | Al pagar con cheque o pagaré, completá ¿Cuándo se cobra el cheque o vence el pagaré?. |
+
+=== Deuda con Proveedores ===
+
+Cómo ver cuánto les debés a tus proveedores (Deuda con proveedores)
+¿Dónde está en el sistema?: Menú principal → Compras y pagos → Deuda con proveedores (debajo del título Consultar)
+¿Quién lo usa?: Administración, tesorería, contadores y dueños
+🎯 ¿Para qué sirve esto?
+Te muestra cuánta plata le debés a cada proveedor y hace cuánto venció.
+Desde acá llegás a las facturas que le faltan pagar a cada uno.
+---
+🔑 Antes de empezar
+• Tu usuario tiene que tener el permiso Gastos (módulo Finanzas) en Permisos por Rol.
+• La deuda sale de los gastos cargados que todavía no se pagaron. Se cargan en Cargar gasto.
+• Para pagar, usá Pagar.
+• Es lo que vos les debés a tus proveedores. Lo que te deben tus clientes no está acá.
+• Antes de PaxaPOS 3.18 esta pantalla se llamaba Resumen de Deuda y estaba en Finanzas → Facturas y Pagos.
+---
+📍 Paso 1: Entrá a la pantalla
+1. En el menú de la izquierda, tocá Compras y pagos.
+2. Tocá Deuda con proveedores. Está debajo del título Consultar.
+Arriba, al lado del título, está la deuda total. Por ejemplo: Deuda con proveedores: $1.500,00. Abajo dice _Lo que le debés a cada proveedor._
+A la derecha, Exportar baja la tabla a Excel.
+---
+📊 Paso 2: Leé los números
+Tres tarjetas dicen:
+• Proveedores con deuda: a cuántos proveedores les debés hoy.
+• A quién más le debés: el proveedor al que más le debés, y cuánto.
+• Vencida hace más de 30 días: la deuda que venció hace más de 30 días, y qué parte del total es.
+El recuadro Antigüedad de la deuda separa lo que debés según los días desde el vencimiento:
+• 0-30: venció hace 30 días o menos (o todavía no venció).
+• 31-60, 61-90 y Más de 90: venció hace más tiempo.
+💡 Consejo útil: mientras más plata hay en Más de 90, más atrasado estás con tus proveedores.
+Deuda por local o sector
+!Recuadro Deuda por PDV / Centro de costo con un casillero por cada local y el monto de deuda de cada uno
+El recuadro Deuda por PDV / Centro de costo aparece si tu organización reparte la deuda entre centros de costo. Muestra cuánto se debe en cada uno.
+• Tocá un nombre para ver la tabla solo de ese local o sector.
+• Sin centro junta los gastos que no tienen centro de costo asignado.
+• Para volver a ver todo, tocá Quitar filtro.
+---
+📋 Paso 3: Mirá cuánto le debés a cada proveedor
+Hay un renglón por cada proveedor con saldo. Las columnas dicen:
+• Proveedor: el nombre. Si pasás el mouse por encima, ves el CUIT.
+• Total: lo que suman sus gastos.
+• Pagado: lo que ya le pagaste.
+• Debe: lo que todavía le debés. En rojo.
+• 0-30, 31-60, 61-90 y Más de 90: su deuda, según los días desde el vencimiento.
+Si un proveedor tiene saldo a favor (por ejemplo, por una nota de crédito que te hizo o porque le pagaste de más), Debe sale en verde. Un proveedor sin saldo no aparece.
+---
+🧾 Paso 4: Abrí las facturas que le debés a un proveedor
+1. Tocá el nombre del proveedor.
+2. Se abre la lista de Gastos en el chip A pagar, solo con los gastos de ese proveedor.
+3. Desde ahí lo pagás con el botón Pagar de cada gasto, o tildás varios y tocás Pagar en la barra de abajo.
+El nombre es un link solo si tu usuario puede ver lo que hay que pagar (acción ver_pendientes_pago del permiso Gastos).
+💡 Consejo útil: para ver todo lo que hay que pagar, de todos los proveedores y ordenado por vencimiento, usá Pagar.
+---
+⚠️ Resolución de Inconvenientes
+| Problema | Causa más frecuente | Solución recomendada |
+| ---------------------------------------------- | ----------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| El proveedor no aparece en la tabla | No tiene saldo. Los proveedores saldados no se muestran. | Buscá sus facturas en Gastos, chip Todos. |
+| La deuda total es $0,00 | Todos los gastos están pagos o no hay ninguno cargado. | Cargá uno en Cargar gasto. |
+| Cargué una factura y no suma deuda | Al guardarla elegiste Sí, ya lo pagué. | Mirala en Gastos, columna Falta pagar. |
+| El nombre del proveedor no es un link | Tu usuario no puede ver lo que hay que pagar. | Pedile a un administrador que lo active en Permisos por Rol. |
+| No aparece el recuadro por centro de costo | Toda la deuda está Sin centro, o tu organización no usa centros de costo. | Es normal. Mirá Centros de Costo. |
+| Quiero ver la deuda de un solo local | Estás mirando el total de todos. | Tocá el nombre del local en el recuadro Deuda por PDV / Centro de costo. |
 
 === Historico de Mesas ===
 
@@ -7312,7 +7588,7 @@ Se abre la pantalla Agregar Mesa. Completala así:
 • Es Reserva: tildalo si es una reserva.
 • Checkin y Checkout: la fecha y hora de entrada y de salida.
 • Cliente: elegí uno si querés. Puede quedar sin elegir.
-• Fecha de Facturación: cuándo se cerró la cuenta.
+• Fecha de Facturación: cuándo se cerró la cuenta. No quiere decir que se haya emitido una factura de ARCA.
 • Importe Total: cuánto se cobró. Por ejemplo: 1500.
 • Salon Mesa: la mesa del salón donde estuvo.
 • Estado: por ejemplo Cobrada. Al elegir Cobrada aparecen dos casilleros más.

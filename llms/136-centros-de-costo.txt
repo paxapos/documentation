@@ -14,8 +14,8 @@ Sirve para separar compras, gastos y ventas por área, y para que cada usuario v
 ---
 🧭 Para qué se usan los centros de costo en el resto del sistema
 • Tablero General: cuando hay centros, arriba aparece una pestaña por cada uno. Así ves los números de cada área por separado. Mirá Tablero General.
-• Cargar una factura: en Factura Manual podés elegir el PDV / Centro de costo (opcional) del gasto.
-• Historial de Facturas y deuda: la pantalla de gastos muestra la deuda de cada centro y deja filtrar por uno. Mirá Historial de Facturas.
+• Cargar una factura de un proveedor: en Cargar gasto, dentro de Más datos, podés elegir el PDV / Centro de costo del gasto.
+• Deuda con proveedores: muestra la deuda de cada centro y deja filtrar por uno. Mirá Deuda con proveedores.
 • Usuarios: cada centro tiene sus usuarios. Quien está asignado a un centro ve solo las compras y ventas de su área. Los usuarios con el permiso de ver todo siguen viendo todo.
 ---
 📍 Paso 1: Entrá a la pantalla

@@ -10,7 +10,7 @@ Sirve para saber en qué gastás más y cuánto te sale cada kilo o unidad.
 ---
 🔑 Antes de empezar
 • Tu usuario tiene que tener el permiso de Reportes premium en Permisos por Rol.
-• Tiene que haber órdenes de compra recepcionadas. Mirá Todas las Órdenes de Compra.
+• Tiene que haber órdenes de compra recepcionadas. Mirá Recibir mercadería.
 • Solo se cuentan las compras que tienen precio cargado.
 ---
 📍 Paso 1: Entrá a la pantalla

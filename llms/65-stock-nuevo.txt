@@ -209,7 +209,7 @@ Hacer el pedido
 2. Ajustá la cantidad si hace falta. Se pide en la unidad de compra.
 3. Tocá Pedir.
 4. Confirmá.
-El sistema crea solicitudes de compra pendientes. No le manda nada al proveedor. La orden de compra la armás después desde Compras, en Crear Orden de Compra. Desde el aviso de listo tocá Ver las solicitudes para encontrarlas.
+El sistema crea solicitudes de compra pendientes. No le manda nada al proveedor. La orden de compra la armás después en Solicitudes de compra. Desde el aviso de listo tocá Ver las solicitudes para encontrarlas.
 Con ayuda de la IA (opcional)
 El botón Pedirle un análisis a la IA suma una segunda opinión. Puede tardar hasta un minuto.
 Nunca arranca sola. Si no la usás, las sugerencias salen del cálculo propio del sistema.

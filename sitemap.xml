@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://doc.paxapos.com/user-guide</loc>
-    <lastmod>2026-12-22T16:47:08-03:00</lastmod>
+    <lastmod>2026-12-23T07:09:51-03:00</lastmod>
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/introduccion</loc>
@@ -21,12 +21,20 @@
     <lastmod>2026-12-19T21:18:49Z</lastmod>
   </url>
   <url>
+    <loc>https://doc.paxapos.com/user-guide/glosario</loc>
+    <lastmod>2026-12-03T00:10:00Z</lastmod>
+  </url>
+  <url>
     <loc>https://doc.paxapos.com/user-guide/tablero-general</loc>
     <lastmod>2026-12-19T21:04:29Z</lastmod>
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/productos-mas-vendidos</loc>
     <lastmod>2026-09-28T21:37:09-03:00</lastmod>
+  </url>
+  <url>
+    <loc>https://doc.paxapos.com/user-guide/precios-de-compra</loc>
+    <lastmod>2026-12-03T00:10:00Z</lastmod>
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/compras-por-mercaderia</loc>
@@ -70,15 +78,15 @@
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/clasificacion-de-gastos</loc>
-    <lastmod>2026-09-29T11:27:46-03:00</lastmod>
+    <lastmod>2026-11-26T15:39:21Z</lastmod>
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/centros-de-costo</loc>
-    <lastmod>2026-09-29T11:27:46-03:00</lastmod>
+    <lastmod>2026-11-26T15:39:21Z</lastmod>
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/facturacion-del-servicio</loc>
-    <lastmod>2026-11-13T12:56:23-03:00</lastmod>
+    <lastmod>2026-11-26T15:39:29Z</lastmod>
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/omnibot-primeros-pasos</loc>
@@ -134,15 +142,15 @@
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/faq-mozo-reabrir-mesa-anulada</loc>
-    <lastmod>2026-10-02T11:35:10-03:00</lastmod>
+    <lastmod>2026-11-23T02:35:35Z</lastmod>
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/faq-cajero-ingreso-egreso-cajon</loc>
-    <lastmod>2026-11-16T08:03:07-03:00</lastmod>
+    <lastmod>2026-11-26T15:39:29Z</lastmod>
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/faq-cajero-diferencia-facturado-vs-abiertas</loc>
-    <lastmod>2026-10-02T11:35:10-03:00</lastmod>
+    <lastmod>2026-11-26T15:39:29Z</lastmod>
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/buchon-bot</loc>
@@ -170,7 +178,7 @@
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/novedades</loc>
-    <lastmod>2026-12-22T16:47:08-03:00</lastmod>
+    <lastmod>2026-12-23T07:09:51-03:00</lastmod>
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/salon-de-ventas</loc>
@@ -190,7 +198,7 @@
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/descuentos</loc>
-    <lastmod>2026-09-28T15:02:14-03:00</lastmod>
+    <lastmod>2026-11-23T03:12:14Z</lastmod>
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/nueva-reserva</loc>
@@ -198,7 +206,7 @@
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/listado-de-reservas</loc>
-    <lastmod>2026-09-28T15:02:14-03:00</lastmod>
+    <lastmod>2026-11-23T03:12:14Z</lastmod>
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/grilla-de-reservas</loc>
@@ -245,32 +253,44 @@
     <lastmod>2026-09-29T11:27:46-03:00</lastmod>
   </url>
   <url>
-    <loc>https://doc.paxapos.com/user-guide/todas-las-ordenes-compra</loc>
-    <lastmod>2026-12-19T21:04:29Z</lastmod>
+    <loc>https://doc.paxapos.com/user-guide/mis-pendientes</loc>
+    <lastmod>2026-12-03T00:10:00Z</lastmod>
   </url>
   <url>
-    <loc>https://doc.paxapos.com/user-guide/crear-orden-compra</loc>
-    <lastmod>2026-12-19T21:04:29Z</lastmod>
+    <loc>https://doc.paxapos.com/user-guide/solicitar-una-compra</loc>
+    <lastmod>2026-12-03T00:10:00Z</lastmod>
   </url>
   <url>
-    <loc>https://doc.paxapos.com/user-guide/ordenes-a-aprobar</loc>
-    <lastmod>2026-12-19T21:04:29Z</lastmod>
+    <loc>https://doc.paxapos.com/user-guide/solicitudes-de-compra</loc>
+    <lastmod>2026-12-03T00:10:00Z</lastmod>
   </url>
   <url>
-    <loc>https://doc.paxapos.com/user-guide/mercaderias</loc>
-    <lastmod>2026-12-19T21:04:29Z</lastmod>
+    <loc>https://doc.paxapos.com/user-guide/ordenes-de-compra</loc>
+    <lastmod>2026-12-03T00:10:00Z</lastmod>
+  </url>
+  <url>
+    <loc>https://doc.paxapos.com/user-guide/nueva-orden-de-compra</loc>
+    <lastmod>2026-12-03T00:10:00Z</lastmod>
+  </url>
+  <url>
+    <loc>https://doc.paxapos.com/user-guide/para-autorizar</loc>
+    <lastmod>2026-12-03T00:10:00Z</lastmod>
+  </url>
+  <url>
+    <loc>https://doc.paxapos.com/user-guide/recibir-mercaderia</loc>
+    <lastmod>2026-12-03T00:10:00Z</lastmod>
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/proveedores</loc>
-    <lastmod>2026-10-27T21:44:56-03:00</lastmod>
+    <lastmod>2026-12-03T00:10:00Z</lastmod>
   </url>
   <url>
-    <loc>https://doc.paxapos.com/user-guide/historial-de-compras</loc>
-    <lastmod>2026-09-28T16:32:24-03:00</lastmod>
+    <loc>https://doc.paxapos.com/user-guide/mercaderias</loc>
+    <lastmod>2026-12-03T00:10:00Z</lastmod>
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/stock-mercaderias</loc>
-    <lastmod>2026-11-27T23:31:41-03:00</lastmod>
+    <lastmod>2026-12-03T00:10:00Z</lastmod>
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/stock-subproductos</loc>
@@ -286,7 +306,7 @@
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/arqueos-de-caja</loc>
-    <lastmod>2026-11-16T15:17:55-03:00</lastmod>
+    <lastmod>2026-12-08T17:27:02Z</lastmod>
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/listado-de-cajas</loc>
@@ -297,20 +317,24 @@
     <lastmod>2026-12-19T21:04:29Z</lastmod>
   </url>
   <url>
-    <loc>https://doc.paxapos.com/user-guide/factura-manual</loc>
-    <lastmod>2026-12-19T21:04:29Z</lastmod>
+    <loc>https://doc.paxapos.com/user-guide/cargar-gasto</loc>
+    <lastmod>2026-11-26T15:39:21Z</lastmod>
   </url>
   <url>
-    <loc>https://doc.paxapos.com/user-guide/resumen-de-deuda</loc>
-    <lastmod>2026-12-19T21:04:29Z</lastmod>
+    <loc>https://doc.paxapos.com/user-guide/gastos</loc>
+    <lastmod>2026-11-26T15:39:21Z</lastmod>
   </url>
   <url>
-    <loc>https://doc.paxapos.com/user-guide/pagos</loc>
-    <lastmod>2026-12-19T21:04:29Z</lastmod>
+    <loc>https://doc.paxapos.com/user-guide/pagar</loc>
+    <lastmod>2026-12-23T07:09:51-03:00</lastmod>
   </url>
   <url>
-    <loc>https://doc.paxapos.com/user-guide/historial-de-facturas</loc>
-    <lastmod>2026-12-19T21:04:29Z</lastmod>
+    <loc>https://doc.paxapos.com/user-guide/pagos-hechos</loc>
+    <lastmod>2026-12-23T07:09:51-03:00</lastmod>
+  </url>
+  <url>
+    <loc>https://doc.paxapos.com/user-guide/deuda-con-proveedores</loc>
+    <lastmod>2026-12-23T07:09:51-03:00</lastmod>
   </url>
   <url>
     <loc>https://doc.paxapos.com/user-guide/historico-de-mesas</loc>
