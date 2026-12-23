@@ -64,7 +64,7 @@ Sin Fiscalberry **no sale impreso nada**: ni comandas, ni remitos, ni facturas.
 <!-- FOTO: 149-06-app-fiscalberry -->
 2. **No la cierres** mientras estés trabajando.
 
-### Paso 4: Vinculá Fiscalberry con tu comercio
+### Paso 4: Vinculá Fiscalberry con tu organización
 
 <div id="paso-4-vincula-fiscalberry-con-tu-comercio"></div>
 
@@ -74,7 +74,7 @@ Sin Fiscalberry **no sale impreso nada**: ni comandas, ni remitos, ni facturas.
 3. Si te pide **Inicio de sesión requerido**, tocá **Iniciar Sesión** y entrá con tu usuario y contraseña de PaxaPOS.
 4. En **Alias para identificar el servidor de impresión**, escribí un nombre para reconocer el equipo (ejemplo: *Tablet Salón*).
 <!-- FOTO: 149-08-campo-alias -->
-5. En **Seleccione el sitio**, elegí tu comercio.
+5. En **Seleccione el sitio**, elegí tu organización.
 6. Tocá **Adoptar Servidor de Impresión**.
 <!-- FOTO: 149-09-boton-adoptar -->
 

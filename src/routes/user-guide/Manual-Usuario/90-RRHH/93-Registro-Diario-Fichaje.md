@@ -26,6 +26,8 @@
 
 <div id="paso-1-elegi-el-dia"></div>
 
+![Registro diario de fichaje: barra para cambiar de día, filtros y fichadas](images/pantallas/rrhh/registro-diario.desktop.webp)
+
 Al entrar, la pantalla abre el día de hoy.
 
 Arriba, con el título **Fichajes**, ves un resumen. Por ejemplo: *12 registros · 10 completos · 2 sin egreso*. Los "sin egreso" son personas que entraron y todavía no salieron.

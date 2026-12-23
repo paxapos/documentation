@@ -1,7 +1,7 @@
 # IA: Conectar PaxaPos con ChatGPT
 
 > **¿Dónde está en el sistema?:** En **ChatGPT** (chatgpt.com o la app de escritorio) → **Plugins** → **Add** (Agregar)  
-> **¿Quién lo usa?:** Propietario / Administrador del Comercio (o cualquier usuario de PaxaPos que quiera consultar su comercio desde ChatGPT)
+> **¿Quién lo usa?:** Propietario / Administrador de la organización (o cualquier usuario de PaxaPos que quiera consultar su organización desde ChatGPT)
 
 ---
 
@@ -9,7 +9,7 @@
 
 <div id="que-es"></div>
 
-PaxaPos tiene un **servidor MCP**: una "puerta" que permite que asistentes de inteligencia artificial como ChatGPT lean y operen los datos de tu comercio (ventas, stock, compras, caja, etc.).
+PaxaPos tiene un **servidor MCP**: una "puerta" que permite que asistentes de inteligencia artificial como ChatGPT lean y operen los datos de tu organización (ventas, stock, compras, caja, etc.).
 
 Una vez conectado, podés pedirle a ChatGPT cosas como _"¿cuánto vendí ayer?"_ o _"pasame las órdenes de compra pendientes"_ y te responde con los datos reales de PaxaPos.
 
@@ -85,9 +85,9 @@ ChatGPT te redirige a la pantalla de login de **PaxaPos**:
 
 ![Pantalla de login de PaxaPos pidiendo email y contraseña con el botón Iniciar sesión y autorizar](images/manual/150-extra/ia/156-02-04-paxapos-login-autorizar.png)
 
-✅ **¡Listo!** PaxaPos queda conectado a ChatGPT. Ya podés abrir un chat nuevo y preguntarle sobre tu comercio.
+✅ **¡Listo!** PaxaPos queda conectado a ChatGPT. Ya podés abrir un chat nuevo y preguntarle sobre tu organización.
 
-> 🔒 **Tranquilo:** ChatGPT solo puede operar sobre los comercios y con los permisos que tu usuario ya tiene en PaxaPos. Si tu usuario no puede ver la caja, ChatGPT tampoco.
+> 🔒 **Tranquilo:** ChatGPT solo puede operar sobre las organizaciones y con los permisos que tu usuario ya tiene en PaxaPos. Si tu usuario no puede ver la caja, ChatGPT tampoco.
 
 > ⚠️ **Tu contraseña de PaxaPos se escribe solo en la pantalla de login de PaxaPos.** Nunca se la pegues a ChatGPT en el chat.
 
@@ -116,7 +116,7 @@ PaxaPos no tiene un solo conector: tiene **uno por trabajo**, con las herramient
 | Finanzas       | `https://api.paxapos.com/mcp/finanzas`       | Gastos y facturas de proveedor, deudas, pagos y cierres contables.                                     |
 | Catálogo       | `https://api.paxapos.com/mcp/catalogo`       | Productos, categorías, precios (también en lote), descuentos, cupones, sectores y salones.             |
 | RRHH           | `https://api.paxapos.com/mcp/rrhh`           | Empleados, fichajes, liquidación de sueldos, vacaciones y licencias.                                   |
-| Administración | `https://api.paxapos.com/mcp/admin`          | Datos del comercio, usuarios, roles y permisos, **solo para consultar**.                               |
+| Administración | `https://api.paxapos.com/mcp/admin`          | Datos de la organización, usuarios, roles y permisos, **solo para consultar**.                               |
 | Todo           | `https://api.paxapos.com/mcp`                | Lo de todos los días en un solo conector; busca y usa el resto de las herramientas cuando se lo pedís. |
 
 ### ¿Cuál elijo?
@@ -139,7 +139,7 @@ Las direcciones de siempre (`/mcp`, `/mcp/salon`, `/mcp/caja`, `/mcp/compras`, `
 - Si usabas **Compras** para cargar facturas de proveedor o pagar, sumá **Finanzas**.
 - Si usabas **Salón** para reservas, pedidos online o clientes, sumá **Clientes**.
 - Si usabas **Salón** para reabrir o corregir una mesa ya cobrada, sumá **Caja**.
-- **Administración** pasó a ser de consulta (datos del comercio, usuarios, roles y permisos). Los clientes están en **Clientes**, y los descuentos, cupones y sectores en **Catálogo**.
+- **Administración** pasó a ser de consulta (datos de la organización, usuarios, roles y permisos). Los clientes están en **Clientes**, y los descuentos, cupones y sectores en **Catálogo**.
 
 ---
 
@@ -191,7 +191,7 @@ ChatGPT **puede leer y también modificar** datos de PaxaPos, siempre dentro de 
 
 <div id="deep-research"></div>
 
-ChatGPT tiene un modo de **investigación profunda** que junta información de varias fuentes y arma un informe con citas. PaxaPos está preparado para eso: ChatGPT puede **buscar** en tu comercio (productos, clientes, proveedores, órdenes de compra, facturas, gastos y mesas) y **abrir** cada registro para citarlo.
+ChatGPT tiene un modo de **investigación profunda** que junta información de varias fuentes y arma un informe con citas. PaxaPos está preparado para eso: ChatGPT puede **buscar** en tu organización (productos, clientes, proveedores, órdenes de compra, facturas, gastos y mesas) y **abrir** cada registro para citarlo.
 
 - **Solo lee**: la investigación profunda no modifica nada en PaxaPos.
 - **Usá el conector de Todo**: es el que trae la búsqueda completa. Los conectores de área traen solo una parte.
@@ -214,7 +214,7 @@ Si querés volver a usarla, repetí los pasos de esta guía.
 
 > 🔐 **Si sospechás que alguien más usó tu cuenta** o cambió de manos tu computadora o tu celular, además de desconectar la app **cambiá tu contraseña de PaxaPos** y escribinos por soporte (abajo) para que lo revisemos.
 
-> 🧑‍💼 **Si una persona deja de trabajar en tu comercio**, desactivá o cambiá su usuario en PaxaPos como siempre: ChatGPT trabaja con ese usuario y sus permisos.
+> 🧑‍💼 **Si una persona deja de trabajar en tu organización**, desactivá o cambiá su usuario en PaxaPos como siempre: ChatGPT trabaja con ese usuario y sus permisos.
 
 ---
 
@@ -229,10 +229,10 @@ Si querés volver a usarla, repetí los pasos de esta guía.
 | ChatGPT dice que la URL no es válida.                            | La dirección está mal escrita o no empieza con `https://`.                                                      | Copiá y pegá exactamente la URL del conector que elegiste (por ejemplo `https://api.paxapos.com/mcp/compras`).            |
 | El login de PaxaPos me da error.                                 | Email o contraseña incorrectos.                                                                                 | Usá los mismos datos con los que entrás a PaxaPos. Si no los recordás, recuperá la contraseña desde PaxaPos.              |
 | ChatGPT me vuelve a pedir que inicie sesión.                     | La conexión venció o se cortó.                                                                                  | Iniciá sesión de nuevo con tu usuario de PaxaPos. Si insiste, desconectá la app y conectala otra vez.                     |
-| ChatGPT no usa PaxaPos en el chat.                               | La app no está activada en esa conversación, o el pedido no deja claro que es de tu comercio.                   | Activá la app en el chat si tu versión de ChatGPT lo pide, y nombrala en el pedido (_"Con PaxaPos, ..."_).                |
-| ChatGPT no encuentra datos de mi comercio.                       | Tu usuario no tiene permisos sobre ese comercio o esa sección.                                                  | Pedile al administrador del comercio que revise tu rol en PaxaPos.                                                        |
+| ChatGPT no usa PaxaPos en el chat.                               | La app no está activada en esa conversación, o el pedido no deja claro que es de tu organización.                   | Activá la app en el chat si tu versión de ChatGPT lo pide, y nombrala en el pedido (_"Con PaxaPos, ..."_).                |
+| ChatGPT no encuentra datos de mi organización.                       | Tu usuario no tiene permisos sobre esa organización o esa sección.                                                  | Pedile al administrador de la organización que revise tu rol en PaxaPos.                                                        |
 | ChatGPT dice que la herramienta está en otro conector.           | Estás usando el conector de otra área: PaxaPos le avisa en cuál está.                                           | Agregá ese conector con la URL que te indica (ver [¿Qué conector elijo?](#que-conector-elijo)), o usá el de **Todo**.     |
-| ChatGPT dice que no tiene una herramienta para lo que le pido.   | Tu rol no incluye esa acción, o la herramienta no existe en PaxaPos.                                            | Revisá tu rol con el administrador del comercio. Si es algo que PaxaPos no hace todavía, escribinos por soporte.          |
+| ChatGPT dice que no tiene una herramienta para lo que le pido.   | Tu rol no incluye esa acción, o la herramienta no existe en PaxaPos.                                            | Revisá tu rol con el administrador de la organización. Si es algo que PaxaPos no hace todavía, escribinos por soporte.          |
 | Cambié de usuario en PaxaPos pero ChatGPT sigue con el anterior. | La app quedó conectada con el primer usuario.                                                                   | Desconectá la app (ver [Cómo revocar el acceso](#revocar)) y conectala de nuevo iniciando sesión con el usuario correcto. |
 | Agregaron herramientas nuevas a PaxaPos y ChatGPT no las ve.     | ChatGPT guarda la lista de herramientas de cuando conectaste.                                                   | Actualizá la app desde Plugins o desconectala y volvela a conectar.                                                       |
 | La respuesta viene cortada o incompleta.                         | Pediste demasiados datos juntos.                                                                                | Acotá el pedido (fecha, proveedor, producto) o pedile que siga con la página siguiente.                                   |

@@ -66,7 +66,7 @@ Los gastos están agrupados en **Vencidos**, **Vencen esta semana**, **Próximos
 
 Si un gasto ya tiene un pago preparado, lo dice debajo. Por ejemplo: **Pago preparado · para autorizar**.
 
-Si tu comercio usa los controles de compras, algunos gastos dicen **Todavía no se puede pagar:** y el motivo. No tienen casilla.
+Si tu organización usa los controles de compras, algunos gastos dicen **Todavía no se puede pagar:** y el motivo. No tienen casilla.
 
 ### Por proveedor
 
@@ -90,18 +90,18 @@ Tocá el nombre del proveedor para ver solo lo suyo. Arriba dice **Mostrando sol
 Se abre la pantalla **Pagar**. Arriba dice a quién le pagás, por ejemplo **Vas a pagarle a Distribuidora Ejemplo**, con cada gasto, su importe y el **Total**.
 
 - **¿Cómo se paga?**: el medio. Por ejemplo: _Efectivo_ o _Transferencia_. Son los medios de [Medios de cobro](/user-guide/medios-de-cobro).
-- **Fecha de pago**: cuándo pagaste. Si tu comercio usa **Pagos a autorizar**, dice **Fecha de pago (solo si ya lo pagaste)**.
+- **Fecha de pago**: cuándo pagaste. Si tu organización usa **Pagos a autorizar**, dice **Fecha de pago (solo si ya lo pagaste)**.
 - **¿Cuándo se cobra el cheque o vence el pagaré?**: solo con cheque o pagaré.
 - **Número de operación o de cheque (opcional)**.
 - **Comprobante (opcional)**: la foto o el PDF de la transferencia o del recibo.
 - **Más datos**: la **Cuenta bancaria**, el **Número de operación bancaria** y las **Observaciones**.
 - **Importe a pagar**: viene con todo lo que se debe. Para pagar una parte, tildá **Pagar otro importe** y escribí cuánto.
 
-Si tu comercio tiene retenciones, aparece el recuadro **Retenciones** con cada régimen, el **Bruto (cancela deuda)**, el **Total Retenciones** y el **Neto a transferir**: lo que le pasás de verdad al proveedor.
+Si tu organización tiene retenciones, aparece el recuadro **Retenciones** con cada régimen, el **Bruto (cancela deuda)**, el **Total Retenciones** y el **Neto a transferir**: lo que le pasás de verdad al proveedor.
 
 Para terminar:
 
-- **Registrar pago**: registra el pago. Si tu comercio usa **Pagos a autorizar**, en su lugar ves **Preparar pago** (queda para que otra persona lo autorice) y **Registrar como ya pagado**.
+- **Registrar pago**: registra el pago. Si tu organización usa **Pagos a autorizar**, en su lugar ves **Preparar pago** (queda para que otra persona lo autorice) y **Registrar como ya pagado**.
 - **Cancelar**: sale sin pagar.
 
 > ⚠️ **Atención:** **Registrar pago** y **Registrar como ya pagado** registran un pago de verdad y bajan la deuda. Revisá el medio y el importe antes de tocarlos.
@@ -141,6 +141,6 @@ Usá el **Retiro** para lo que no es un pago a un proveedor: pasar plata a otra 
 | **No veo las casillas ni el botón Pagar**                         | Tu usuario puede ver lo que hay que pagar, pero no pagar.                                              | Pedile a un administrador el permiso **Pagos** con **crear_egreso**, en [Permisos por Rol](/user-guide/permisos-por-rol). |
 | **"Un pago tiene un solo destinatario"**                          | Elegiste gastos de más de un proveedor.                                                                | Pagá a cada proveedor por separado.                                                                                       |
 | **"Este gasto ya tiene un pago en preparación o ya está pagado"** | Ya hay un pago preparado para ese gasto.                                                               | Buscalo en [Pagos hechos](/user-guide/pagos-hechos), pestaña **Pagos a autorizar**.                                       |
-| **Un gasto dice "Todavía no se puede pagar"**                     | Tu comercio no deja pagar sin la recepción de la mercadería, o si la factura no coincide con la orden. | Completá la recepción o revisá la orden de compra.                                                                        |
+| **Un gasto dice "Todavía no se puede pagar"**                     | Tu organización no deja pagar sin la recepción de la mercadería, o si la factura no coincide con la orden. | Completá la recepción o revisá la orden de compra.                                                                        |
 | **Una factura que cargué no aparece**                             | Ya está pagada.                                                                                        | Buscala en [Gastos](/user-guide/gastos), chip **Todos**.                                                                  |
 | **La caja me da un sobrante después de pagarle a un proveedor**   | El pago se cargó desde el gasto y además como **Retiro**.                                              | Consultá con tu encargado para corregir el retiro. Mirá [Cuál de las tres formas usar](#cual-de-las-tres-formas-usar).    |

@@ -2,13 +2,13 @@
 
 <div id="mozos-del-salon"></div>
 
-> **¿Dónde está en el sistema?:** Menú principal → **Ventas** → (parte **Reservas Hoteleras**) → **Mozos**  
+> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → debajo del título **Tablas del Sistema** → **Mozos** (si tenés Reservas Hoteleras, también en **Ventas** → parte **Reservas Hoteleras** → **Mozos**)  
 > **¿Quién lo usa?:** Encargados de salón y administradores
 
 > 🎯 **¿Para qué sirve esto?**
 > Cada mesa pertenece a un mozo. Acá cargás los mozos, les elegís con qué impresora y punto de venta trabajan, y los activás o desactivás.
 
-> ℹ️ En algunos comercios el mozo tiene otro nombre (por ejemplo, *Camarero*). La pantalla usa el nombre de tu comercio.
+> ℹ️ En algunas organizaciones el mozo tiene otro nombre (por ejemplo, *Camarero*). La pantalla usa el nombre de tu organización.
 
 ---
 
@@ -93,11 +93,11 @@ En la lista vas a ver, para cada mozo: si está **Activo**, su **Punto de Venta*
 
 ![Lista Servidor de Impresión con Usar el del comercio elegido](images/manual/20-ventas/24-18-campo-servidor-de-impresion.png)
 
-7. En **Servidor de Impresión**, dejá **Usar el del comercio**, salvo que este mozo imprima en otro lugar.
+7. En **Servidor de Impresión**, dejá **Usar el de la organización**, salvo que este mozo imprima en otro lugar.
 
 ![Lista Perfil de Impresión con Usar perfil default del comercio elegido](images/manual/20-ventas/24-19-campo-perfil-de-impresion.png)
 
-8. En **Perfil de Impresión**, dejá **Usar perfil default del comercio**, salvo que use otras impresoras.
+8. En **Perfil de Impresión**, dejá **Usar perfil default de la organización**, salvo que use otras impresoras.
 
 ![Lista Centro de Costo](images/manual/20-ventas/24-22-campo-centro-de-costo.png)
 
@@ -183,6 +183,6 @@ A la derecha de cada mozo hay tres botones.
 |---|---|---|
 | **El mozo no aparece al abrir una mesa** | Está desactivado. | Tocá el **ojo** 👁️ en la lista para activarlo. |
 | **Un usuario no ve al mozo** | En **Visibilidad por Usuarios** hay otros usuarios tildados y ese no. | Editá el mozo y tildá también ese usuario. |
-| **No aparece Mozos en el menú Ventas** | Tu usuario no tiene el permiso **Mozos**, o el comercio no tiene activas las reservas hoteleras. | Pedile al administrador que lo revise en [Permisos por Rol](/user-guide/permisos-por-rol). |
+| **No aparece Mozos en el menú Ventas** | Tu usuario no tiene el permiso **Mozos**, o la organización no tiene activas las reservas hoteleras. | Pedile al administrador que lo revise en [Permisos por Rol](/user-guide/permisos-por-rol). |
 | **Sale una pantalla de error al crear el mozo** | Quedó **-- Sin centro de costo --** en **Centro de Costo**. | Volvé atrás, elegí un centro de costo y guardá de nuevo. |
 | **No me deja guardar** | Falta el **Alias / Identificador**. | Escribí un alias y probá de nuevo. |

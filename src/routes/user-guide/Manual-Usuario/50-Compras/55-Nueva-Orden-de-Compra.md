@@ -57,10 +57,10 @@ En **Qué se compra**, cada renglón es una cosa que pedís. De izquierda a dere
 - **Mercadería**: escribí el nombre y tocala en la lista. Por ejemplo: *Harina 0000 x 25 kg*. Lo de este proveedor aparece primero.
 - **Cantidad**: cuántas pedís. Por ejemplo: *4*.
 - **U.M.**: la unidad en que la pedís. Por ejemplo: *Bolsa*.
-- **Precio Total s/Imp.**: el total de ese renglón, sin impuestos. Por ejemplo: *48000*. Si tu comercio carga los precios con IVA, dice **Precio Total (IVA incl.)**.
+- **Precio Total s/Imp.**: el total de ese renglón, sin impuestos. Por ejemplo: *48000*. Si tu organización carga los precios con IVA, dice **Precio Total (IVA incl.)**.
 - **Observación**: una aclaración, si hace falta.
 
-Para sumar otra cosa, tocá **Agregar otro mercadería** (el botón dice el nombre que usa tu comercio).
+Para sumar otra cosa, tocá **Agregar otro mercadería** (el botón dice el nombre que usa tu organización).
 
 Debajo de los renglones ves el total de la orden. Mientras no hay ningún precio, dice **Sin precio en la orden**.
 
@@ -79,7 +79,7 @@ Al elegir una mercadería puede aparecer el recuadro **Sugerencia IA**, con el *
 <div id="paso-4-completa-lo-demas"></div>
 
 - **Para cuándo**: el día en que necesitás recibir la orden. El proveedor lo ve en su link.
-- **Centro de costo**: aparece si tu comercio usa centros de costo. A veces es obligatorio.
+- **Centro de costo**: aparece si tu organización usa centros de costo. A veces es obligatorio.
 - **Nota**: algo que el proveedor tenga que saber. Por ejemplo: *Entregar antes de las 11*.
 
 En **Más opciones**, plegado, tenés:
@@ -93,7 +93,7 @@ En **Más opciones**, plegado, tenés:
 
 <div id="paso-5-guarda-la-orden"></div>
 
-El botón azul de abajo a la derecha dice qué va a pasar. Debajo tiene una línea que lo explica. Según tu comercio, dice:
+El botón azul de abajo a la derecha dice qué va a pasar. Debajo tiene una línea que lo explica. Según tu organización, dice:
 
 - **Guardar orden**: queda guardada. La mandás después desde su detalle.
 - **Guardar y enviar al proveedor**: se guarda y le llega al proveedor. Al lado tenés **Guardar orden**, para guardarla sin mandarla.
@@ -125,6 +125,6 @@ Si escribiste un nombre que no existe, antes de guardar se abre la ventana **Se 
 |---|---|---|
 | **Se creó un proveedor repetido** | Escribiste el nombre y no lo elegiste de la lista. | Juntalos en [Proveedores](/user-guide/proveedores#paso-6-junta-dos-proveedores-repetidos-unificar) con **Unificar**. |
 | **No aparece la mercadería al escribir** | No está cargada, o tiene otro nombre. | Buscala en [Mercaderías](/user-guide/mercaderias) o cargala nueva. |
-| **"La orden necesita autorización: quedó guardada esperando que alguien la autorice"** | Tu comercio pide autorizar las órdenes, o la orden supera el monto que se autoriza solo. | Esperá la autorización. Mirá [Para autorizar](/user-guide/para-autorizar). |
+| **"La orden necesita autorización: quedó guardada esperando que alguien la autorice"** | Tu organización pide autorizar las órdenes, o la orden supera el monto que se autoriza solo. | Esperá la autorización. Mirá [Para autorizar](/user-guide/para-autorizar). |
 | **"No tenés permiso para enviar órdenes al proveedor: quedó guardada, sin enviar"** | Tu usuario puede crear órdenes pero no enviarlas. | Pedile a quien envía que la mande desde [Órdenes de compra](/user-guide/ordenes-de-compra). |
 | **El total no coincide con la factura** | El precio del renglón se cargó por unidad y no el total. | En **Precio Total s/Imp.** va el total del renglón, no el precio unitario. |

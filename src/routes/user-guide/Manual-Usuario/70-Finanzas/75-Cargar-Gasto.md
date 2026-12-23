@@ -55,7 +55,7 @@ Recién al elegir uno aparecen los demás casilleros.
 
 - Arrastrá la foto o el PDF hasta el recuadro que dice **Arrastrá la foto o el PDF, o hacé clic**, o tocalo y elegí el archivo.
 - Sirve un PDF, JPG o PNG de hasta 10 MB.
-- Si tu comercio tiene la lectura con inteligencia artificial, PaxaPOS puede leer los datos de la factura. Si no, los completás vos.
+- Si tu organización tiene la lectura con inteligencia artificial, PaxaPOS puede leer los datos de la factura. Si no, los completás vos.
 
 > 💡 **Consejo útil:** el archivo queda guardado con el gasto. Después no tenés que buscar el papel.
 
@@ -97,7 +97,7 @@ La pantalla pregunta **¿Ya lo pagaste?**:
 
 - **No, queda a pagar**: se guarda como deuda con el proveedor. Después la pagás desde [Pagar](/user-guide/pagar).
 - **Sí, ya lo pagué**: registra el pago junto con el gasto.
-- **Preparar el pago para que lo autorice otra persona**: solo aparece si tu comercio usa **Pagos a autorizar**. El pago queda esperando que alguien lo autorice.
+- **Preparar el pago para que lo autorice otra persona**: solo aparece si tu organización usa **Pagos a autorizar**. El pago queda esperando que alguien lo autorice.
 
 Si elegiste **Sí, ya lo pagué** o **Preparar el pago**, completá:
 
@@ -155,9 +155,9 @@ Ejemplo con **IVA 21%**:
 <div id="clasificacion-centro-de-costo-y-moneda"></div>
 
 - **Clasificación**: para qué es el gasto. Por ejemplo: _MANO DE OBRA_. Si no elegís, queda **Sin clasificar**. Mirá [Clasificación de Gastos](/user-guide/clasificacion-de-gastos).
-- **PDV / Centro de costo**: a qué local o sector pertenece el gasto. Solo aparece si tu comercio tiene centros de costo. Mirá [Centros de Costo](/user-guide/centros-de-costo).
-- **Es un bien de uso (equipo, mueble, obra)**: tildalo si es una inversión. Solo aparece si tu comercio usa CAPEX/OPEX.
-- **Moneda**: dejá la de tu comercio. Si elegís otra, aparece **Cotización**.
+- **PDV / Centro de costo**: a qué local o sector pertenece el gasto. Solo aparece si tu organización tiene centros de costo. Mirá [Centros de Costo](/user-guide/centros-de-costo).
+- **Es un bien de uso (equipo, mueble, obra)**: tildalo si es una inversión. Solo aparece si tu organización usa CAPEX/OPEX.
+- **Moneda**: dejá la de tu organización. Si elegís otra, aparece **Cotización**.
 - **Observaciones**: un texto libre. Por ejemplo: _Factura de prueba del manual_.
 
 ### Ítems: lo que compraste

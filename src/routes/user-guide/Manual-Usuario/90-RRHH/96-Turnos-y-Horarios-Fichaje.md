@@ -17,7 +17,7 @@
 
 <div id="antes-de-empezar"></div>
 
-- Si no ves **RRHH** en el menú, el módulo no está activo en tu comercio. Pedíselo a soporte.
+- Si no ves **RRHH** en el menú, el módulo no está activo en tu organización. Pedíselo a soporte.
 - Tu usuario necesita el permiso de fichaje. Mirá [Permisos por Rol](/user-guide/permisos-por-rol).
 - Primero creás los turnos. Después se los asignás a cada persona en su ficha de [Empleados](/user-guide/empleados).
 
@@ -26,6 +26,8 @@
 ## 📍 Ver la lista de turnos — Paso 1
 
 <div id="ver-la-lista-de-turnos-paso-1"></div>
+
+![Turnos de fichaje con ingreso, egreso, tolerancia y días](images/pantallas/rrhh/turnos-fichaje.desktop.webp)
 
 1. En el menú de la izquierda, tocá **RRHH**.
 2. Tocá **Turnos y Horarios**.

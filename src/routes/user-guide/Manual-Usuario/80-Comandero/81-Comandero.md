@@ -2,7 +2,7 @@
 
 <div id="comandero"></div>
 
-> **¿Dónde está en el sistema?:** Menú principal → **Comandero** → **Comandas Activas**, **Comandas Terminadas**, **Sectores**, **Puestos**, **Estados de Comanda** y **Estados de Items**
+> **¿Dónde está en el sistema?:** Menú principal → **Comandero** → **Comandas Activas**, **Comandas Terminadas**, **Sectores**, **Puestos** y **Flujo del comandero**
 > **¿Quién lo usa?:** Cocina, barra y encargados. La configuración la hace un administrador.
 
 > 🎯 **¿Para qué sirve esto?**
@@ -15,9 +15,9 @@
 
 <div id="antes-de-empezar"></div>
 
-- El módulo Comandero tiene que estar activo en tu comercio. Si no ves **Comandero** en el menú, pedíselo a soporte.
+- El módulo Comandero tiene que estar activo en tu organización. Si no ves **Comandero** en el menú, pedíselo a soporte.
 - Para usar **Comandas Activas** y **Comandas Terminadas** necesitás el permiso de comandas. Mirá [Permisos por Rol](/user-guide/permisos-por-rol).
-- **Sectores**, **Puestos** y los estados los ve solo un administrador.
+- **Sectores**, **Puestos** y **Flujo del comandero** los ve solo un administrador.
 - Conviene tener una pantalla o tablet en la cocina, con el navegador abierto en **Comandas Activas**.
 
 ---
@@ -31,8 +31,8 @@ Se configura una sola vez, en este orden:
 1. **Sectores**: las zonas del local donde se prepara. Por ejemplo: *Cocina* y *Barra*.
 2. **Puestos**: los lugares de trabajo de cada sector. Por ejemplo: *Parrilla* y *Pastas*, dentro de *Cocina*.
 3. **Cada producto** se asigna a un puesto. Así el sistema sabe a qué pantalla mandarlo.
-4. **Estados de Comanda**: los pasos de un pedido completo. Por ejemplo: *Confirmada*, *Lista* y *Entregada*.
-5. **Estados de Items**: los pasos de cada plato en cada puesto. Por ejemplo: *Pendiente*, *Elaborando* y *Listo*.
+4. **Los estados de la comanda**: los pasos de un pedido completo. Por ejemplo: *Confirmada*, *Lista* y *Entregada*.
+5. **Los estados de cada plato**: los pasos de cada plato en cada puesto. Por ejemplo: *Pendiente*, *Elaborando* y *Listo*.
 
 Después, todos los días, la cocina usa **Comandas Activas**. Lo que ya se entregó queda en **Comandas Terminadas**.
 
@@ -43,6 +43,8 @@ Después, todos los días, la cocina usa **Comandas Activas**. Lo que ya se entr
 ## 🗺️ Paso 1: Creá los sectores
 
 <div id="paso-1-crea-los-sectores"></div>
+
+![Lista de sectores del comandero con el botón Crear Sector](images/pantallas/comandero/comandero-sectores.desktop.webp)
 
 1. En el menú de la izquierda, tocá **Comandero** y después **Sectores**.
 2. Tocá el botón verde **Crear Sector**, arriba a la derecha.
@@ -103,29 +105,25 @@ El puesto se elige en cada producto del menú, no en la categoría.
 
 <div id="paso-4-revisa-los-estados-de-la-comanda"></div>
 
+![Pantalla Flujo del comandero con el recorrido de la comanda completa](images/pantallas/comandero/comandero-flujo.desktop.webp)
+
 Una comanda es el pedido completo de una mesa. Pasa por varios estados, de izquierda a derecha.
 
-1. En el menú **Comandero**, tocá **Estados de Comanda**.
-2. Vas a ver el cuadro **Flujo de Estados de Comanda**. El sistema trae estos:
-   - **Borrador**: el mozo todavía no la mandó. No se ve en la cocina.
-   - **Confirmada**: el mozo la mandó. Aparece en la cocina.
-   - **Lista**: la cocina la terminó. Espera que el mozo la retire.
-   - **Entregada**: el mozo la retiró. Sale de la pantalla de cocina.
+1. En el menú **Comandero**, tocá **Flujo del comandero**.
+2. Mirá la primera parte: **1. La comanda completa**. Los estados fijos son:
+   - **Borrador**: la comanda se está armando y todavía no llega a la cocina.
+   - **Confirmada**: la comanda entra al comandero.
+   - **Entregada**: la comanda sale del comandero.
 
-Cada estado dice su lugar. Por ejemplo: *2 de 4*. Sobre cada uno tenés:
+Los que tienen un candado y dicen **Fijo** no se pueden cambiar de lugar. En los del medio tenés:
 
-- El **lápiz** ✏️: cambiá el estado.
-- La **cruz** ✖: borrá el estado. No aparece en **Borrador**, **Confirmada** ni **Entregada**, porque el sistema los necesita.
+- Las **flechas** ← →: mueven el estado un lugar.
+- **Editar**: cambiale el nombre o el color.
+- **Quitar**: sacalo del recorrido.
 
-Para sumar un paso, tocá **Agregar Estado**, arriba a la derecha. Completá:
+Para sumar un paso, tocá **Agregar estado**. El color es solo visual: te ayuda a reconocer cada estado y no cambia el recorrido.
 
-- **Nombre**: por ejemplo, *Marchando*.
-- **Estado anterior** y **Estado posterior**: entre qué estados va.
-- **Colores**: el color con el que se ve.
-
-Después tocá **Guardar**.
-
-> ⚠️ **Atención:** si ves el aviso **Estados desconectados del flujo**, hay estados sueltos. Editalos para ubicarlos entre dos estados, o borralos.
+> ⚠️ **Atención:** si ves el aviso de que el orden está desarmado, mirá cómo quedan los estados abajo y tocá **Reparar el orden**.
 
 ---
 
@@ -135,29 +133,20 @@ Después tocá **Guardar**.
 
 Cada plato, dentro de la comanda, también avanza por pasos. Cada puesto tiene los suyos.
 
-1. En el menú **Comandero**, tocá **Estados de Items**.
-2. Vas a ver **Flujo de Estados por Puesto**: un recuadro por puesto con sus pasos.
-3. Los pasos de siempre son **Pendiente** → **Elaborando** → **Listo** → **Saliendo**.
+1. En la misma pantalla **Flujo del comandero**, bajá hasta **2. Los ítems de cada puesto**.
+2. Vas a ver una tarjeta por puesto. El plato nace en el primer estado y termina en el último.
 
-En cada recuadro tenés:
+Para armar un puesto rápido, tocá **Usar un modelo de flujo** y elegí uno. Sirve, por ejemplo, para que una bebida en lata no pase por **Elaborando**.
 
-- **Agregar estado**: el botón verde. Suma un paso a ese puesto.
-- El **lápiz** ✏️ de cada paso: cambialo.
-- La **cruz** ✖ de cada paso: borralo.
-
-Al agregar o cambiar un paso completás:
-
-- **Nombre**: elegilo de la lista. Por ejemplo: *En preparación*.
-- **Estado anterior**: el paso que va antes. Si lo dejás vacío, va primero.
-- **Color del estado**: gris, naranja, verde, azul, rojo, amarillo o violeta. Abajo ves cómo queda.
-
-Tocá **Guardar**. Si el puesto no tiene pasos, aparece en **Puestos sin flujo de estados configurado**. Tocá **Crear flujo por defecto** para armarle los de siempre.
+Si el puesto todavía no tiene estados, tocá **Crear los estados de siempre**. Mientras tanto, sus platos usan **Pendiente** → **Listo**.
 
 ---
 
 ## 📺 Paso 6: Abrí la pantalla de cocina
 
 <div id="paso-6-abri-la-pantalla-de-cocina"></div>
+
+![Pantalla de cocina con las comandas activas, sus platos y los minutos de espera](images/pantallas/comandero/kds.desktop.webp)
 
 1. En el menú **Comandero**, tocá **Comandas Activas**.
 2. Se abre la pantalla de cocina, a pantalla completa y sin el menú.
@@ -181,20 +170,23 @@ Si no hay pedidos, dice **No hay comandas activas**. Si elegiste un filtro, dice
 
 <div id="paso-7-lee-una-comanda"></div>
 
-Cada pedido es una tarjeta. Las nuevas se suman al final.
+Cada pedido es una tarjeta. La que más espera va primero y las nuevas se suman al final.
 
-- **Arriba a la izquierda**: el mozo, hace cuánto llegó (por ejemplo, *hace 5 minutos*) y el número de comanda.
-- **Arriba a la derecha**: el número de mesa, en grande, y el estado de la comanda. Por ejemplo: **CONFIRMADA**.
-- **El color de arriba** cambia con el estado: azul si está confirmada, naranja si está en marcha y verde si está lista.
+- **Arriba a la izquierda**: el número de mesa, en grande. Al lado, el mozo y el número de comanda.
+- **Los minutos** que lleva esperando. A los 10 minutos se ponen en amarillo. A los 20 se ponen en rojo y dicen **DEMORADA**.
+- **El estado** de la comanda, a la derecha. Por ejemplo: **Confirmada**.
+- **El color de arriba** cambia con el estado: azul si está confirmada, naranja si está marchando y verde si está lista.
+- **El avance**: cuántos platos están listos, en total y en cada puesto. Por ejemplo: *0 de 4 listos*, *Barra 0/2* y *Parrilla 0/2*.
 - **La observación** del pedido, si el mozo escribió una.
-- **ENTRADAS** y **PRINCIPALES**: los platos, separados.
+- **ENTRADAS** y **PRINCIPALES**: los platos, separados. Aparecen solo si la comanda tiene de los dos.
 
 Cada plato muestra:
 
-- La **cantidad**, en un círculo.
+- La **cantidad**, en un recuadro.
 - El **nombre** y sus **sabores** o variantes. Por ejemplo: *2x Muzzarella*.
 - La **observación** del plato. Por ejemplo: *sin sal*.
-- **Arriba a la derecha**, un punto de color con su paso. Por ejemplo: **PENDIENTE** en gris.
+- **Abajo a la izquierda**, su puesto. Por ejemplo: *Parrilla*.
+- **Abajo a la derecha**, un punto de color con su paso. Por ejemplo: **Pendiente**.
 
 Cuando llega un pedido nuevo, suena un aviso y una voz lee la mesa y los platos.
 
@@ -208,11 +200,11 @@ Cuando llega un pedido nuevo, suena un aviso y una voz lee la mesa y los platos.
 
 <div id="cada-plato"></div>
 
-1. Tocá el plato para pasarlo al paso siguiente. Por ejemplo: de **PENDIENTE** a **ELABORANDO**.
-2. Volvé a tocarlo cuando avance otra vez. Por ejemplo: a **LISTO**.
+1. Tocá el plato para pasarlo al paso siguiente. Por ejemplo: de **Pendiente** a **Elaborando**.
+2. Volvé a tocarlo cuando avance otra vez. Por ejemplo: a **Listo**.
 3. En el último paso ya no cambia más.
 
-> ⚠️ **Atención:** desde la pantalla no se puede volver un plato para atrás. Tocalo con cuidado.
+> 💡 **Consejo útil:** si te equivocaste, mantené apretado el plato y tocá **Volver al estado anterior**. Si el plato tiene receta, ahí también está **Ver receta**.
 
 Si elegiste un puesto, solo podés tocar los platos de tu puesto. Los demás se ven más apagados.
 
@@ -220,19 +212,20 @@ Si elegiste un puesto, solo podés tocar los platos de tu puesto. Los demás se 
 
 <div id="la-comanda-entera"></div>
 
-- Abajo de la tarjeta está la barra **CAMBIAR A** con el paso siguiente. Por ejemplo: **CAMBIAR A LISTA ▸**. Tocala para avanzar la comanda.
-- Cuando todos los platos terminan, aparece la barra verde **TODOS LISTOS — MARCAR COMO** y el paso. Tocala para pasar la comanda a ese paso.
+- Abajo de la tarjeta está el botón con el paso siguiente. Por ejemplo: **Pasar a Marchando ▸**. Tocalo para avanzar la comanda.
+- Si elegiste un puesto, el botón dice, por ejemplo, **Todo lo de Parrilla listo ▸**. Termina de una vez todos los platos de ese puesto.
+- Cuando se termina el último plato, la comanda se entrega sola y sale de la pantalla. Es lo que viene configurado, y también podés tocar **Deshacer**.
+- Si apagaste la entrega automática, aparece la barra verde **TODOS LISTOS — MARCAR COMO** y el paso. Tocala para pasar la comanda a ese paso.
 
 ### Cuando el mozo retira
 
 <div id="cuando-el-mozo-retira"></div>
 
-1. Con la comanda en **Lista**, tocá la barra de abajo.
-2. Se abre la ventanita **Mesa** y el número: **¿Confirma que el mozo retiró esta comanda?**
-3. Tocá **Retirada**. La comanda pasa a **Entregada** y sale de la pantalla.
-4. Si te equivocaste, tocá **Cancelar**.
+1. Con la comanda en el último paso antes de **Entregada**, tocá el botón de abajo.
+2. La comanda pasa a **Entregada** y sale de la pantalla. No pregunta nada.
+3. Si te equivocaste, tocá **Deshacer** en el aviso que aparece. Dura unos segundos.
 
-> ⚠️ **Atención:** si mantenés apretada una tarjeta 3 segundos, la comanda pasa directo a **Entregada** y sale de la pantalla.
+> ⚠️ **Atención:** si mantenés apretada la parte de arriba de una tarjeta 3 segundos, la comanda pasa directo a **Entregada** y sale de la pantalla.
 
 ### Los tres puntitos ⋮
 
@@ -321,7 +314,7 @@ Si una comanda se entregó por error, tocá **‹ Atrás** en su tarjeta. Vuelve
 | **El mozo no ve en el salón el estado de las comandas** | El módulo Comandero no está activo. | Pedile a soporte que lo active. Con el Comandero activo, el estado se ve solo (Paso 8). |
 | **No suena nada cuando llega un pedido** | El sonido está apagado, o el navegador bloqueó el audio. | Tocá el engranaje y prendé **Sonido**. Tocá la pantalla una vez para habilitar el audio. |
 | **Dice Sin conexión** | La pantalla perdió internet. | Revisá la conexión. Cuando vuelva, los pedidos se actualizan solos. |
-| **Toqué un plato por error** | Desde la pantalla los platos no vuelven para atrás. | Avisale a un encargado. Seguí con el paso que corresponde. |
-| **Entregué una comanda por error** | Se tocó **Retirada**, **Entregar todo** o se mantuvo apretada la tarjeta. | Buscala en **Comandas Terminadas** y tocá **‹ Atrás** (Paso 11). |
+| **Toqué un plato por error** | El plato avanzó un paso de más. | Mantenelo apretado y tocá **Volver al estado anterior** (Paso 8). |
+| **Entregué una comanda por error** | Se tocó el botón de abajo, **Entregar todo** o se mantuvo apretada la parte de arriba de la tarjeta. | Tocá **Deshacer** en el aviso. Si ya no está, buscala en **Comandas Terminadas** y tocá **‹ Atrás** (Paso 11). |
 | **No puedo cambiar nada en la pantalla** | Tu usuario no tiene permiso para cambiar comandas. | Pedile a un administrador que revise [Permisos por Rol](/user-guide/permisos-por-rol). |
 | **No puedo borrar un estado de comanda** | **Borrador**, **Confirmada** y **Entregada** los necesita el sistema. | Dejalos. Podés agregar otros estados entre ellos. |

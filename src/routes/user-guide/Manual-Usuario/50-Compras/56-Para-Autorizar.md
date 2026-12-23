@@ -6,7 +6,7 @@
 > **¿Quién lo usa?:** Dueños, encargados y quien autoriza las compras (por ejemplo, el rol **Compras: autoriza órdenes y pagos**)
 
 > 🎯 **¿Para qué sirve esto?**
-> Si tu comercio pide autorizar las compras, cada orden de compra nueva espera acá antes de ir al proveedor.
+> Si tu organización pide autorizar las compras, cada orden de compra nueva espera acá antes de ir al proveedor.
 > Ves lo que hace falta para decidir sin abrirla: el importe, el proveedor, quién la pidió y qué se compra. La **autorizás** o la **rechazás**.
 
 ---
@@ -16,7 +16,7 @@
 <div id="antes-de-empezar"></div>
 
 - Tu usuario tiene que tener el permiso **Compras** (módulo Operaciones) con la acción **Autorizar orden de compra**, en [Permisos por Rol](/user-guide/permisos-por-rol). Para rechazar hace falta **Rechazar orden de compra**.
-- El comercio tiene que tener prendido el control de autorizar las órdenes de compra.
+- La organización tiene que tener prendido el control de autorizar las órdenes de compra.
 - Desde PaxaPOS 3.18 esta pantalla reemplaza a **Órdenes a aprobar**, que estaba en el menú **Compras**.
 
 ---
@@ -64,16 +64,16 @@ Arriba de los renglones pueden aparecer avisos:
 
 1. Tocá el botón azul **Autorizar**.
 2. PaxaPOS te pregunta, por ejemplo, **¿Autorizar la Orden de compra 1234 por $ 48.000?** Tocá **Aceptar**.
-3. Aparece el aviso **Orden de compra N°** … **aprobada correctamente**. Si tu comercio envía las órdenes al autorizarlas, el aviso también lo dice.
+3. Aparece el aviso **Orden de compra N°** … **aprobada correctamente**. Si tu organización envía las órdenes al autorizarlas, el aviso también lo dice.
 4. La orden sale de esta lista. Ya se le puede mandar al proveedor desde [Órdenes de compra](/user-guide/ordenes-de-compra).
 
-> ⚡ **Nota:** si la orden la preparaste vos y tu comercio pide que la autorice otra persona, en lugar del botón dice **La preparaste vos: la tiene que autorizar otra persona.**
+> ⚡ **Nota:** si la orden la preparaste vos y tu organización pide que la autorice otra persona, en lugar del botón dice **La preparaste vos: la tiene que autorizar otra persona.**
 
 ### Autorizar varias juntas
 
 <div id="autorizar-varias-juntas"></div>
 
-Si tu comercio fijó un monto, arriba aparece **Las órdenes chicas se pueden autorizar juntas.** Son las de menos de ese monto.
+Si tu organización fijó un monto, arriba aparece **Las órdenes chicas se pueden autorizar juntas.** Son las de menos de ese monto.
 
 1. Tildá **Autorizar junto con otras** en cada orden chica. O tocá **Tildar todas las chicas**.
 2. Tocá **Autorizar las tildadas**.
@@ -99,7 +99,7 @@ Si tu comercio fijó un monto, arriba aparece **Las órdenes chicas se pueden au
 
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
-| **No aparece el botón Para autorizar** | El comercio no pide autorizar las órdenes, o tu usuario no tiene permiso. | Pedile al dueño que revise la configuración y tus permisos en [Permisos por Rol](/user-guide/permisos-por-rol). |
+| **No aparece el botón Para autorizar** | La organización no pide autorizar las órdenes, o tu usuario no tiene permiso. | Pedile al dueño que revise la configuración y tus permisos en [Permisos por Rol](/user-guide/permisos-por-rol). |
 | **No veo el botón Autorizar** | La orden la preparaste vos, o tu usuario no tiene la acción **Autorizar orden de compra**. | Pedile a otra persona que la autorice. |
 | **"Escribí el motivo del rechazo"** | Tocaste **Rechazar la orden** sin escribir el motivo. | Escribí el motivo y volvé a tocar el botón. |
 | **"No se pudo aprobar: la OC no está en estado pendiente"** | Otra persona ya la autorizó o la rechazó. | Buscala en [Órdenes de compra](/user-guide/ordenes-de-compra). |

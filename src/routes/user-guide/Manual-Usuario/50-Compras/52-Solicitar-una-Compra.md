@@ -16,7 +16,7 @@
 <div id="antes-de-empezar"></div>
 
 - Tu usuario tiene que tener el permiso **Compras** (módulo Operaciones) con la acción **Solicitar una compra**, en [Permisos por Rol](/user-guide/permisos-por-rol). El rol **Compras: encargado (pide y recibe)** ya lo trae.
-- El comercio tiene que tener prendido el módulo de Compras.
+- La organización tiene que tener prendido el módulo de Compras.
 - Pedir no es comprar. Para hacerle el pedido directo a un proveedor, mirá [Nueva orden de compra](/user-guide/nueva-orden-de-compra).
 
 ---
@@ -44,7 +44,7 @@ Cada renglón es una cosa que pedís.
 2. En **Cuánto**, poné la cantidad. Por ejemplo: *2*. Es lo único obligatorio además del nombre.
 3. En **U.M.**, elegí la unidad. Por ejemplo: *Bolsa*.
 4. En **Nota**, agregá una aclaración si hace falta. Por ejemplo: *la de marca Blancaflor*.
-5. Para pedir otra cosa, tocá **Agregar otro** (el botón dice el nombre que usa tu comercio, por ejemplo **Agregar otro mercadería**).
+5. Para pedir otra cosa, tocá **Agregar otro** (el botón dice el nombre que usa tu organización, por ejemplo **Agregar otro mercadería**).
 
 > 💡 **Consejo útil:** si no la encontrás, usá **Buscar por rubro**, arriba. En **Filtrar por Rubro** elegí, por ejemplo, *Almacén*: la lista te muestra primero lo de ese rubro.
 

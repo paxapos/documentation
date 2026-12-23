@@ -6,7 +6,7 @@
 > **¿Quién lo usa?:** Cajeros, encargados y contadores
 
 > 🎯 **¿Para qué sirve esto?**
-> Acá ves todos los cobros que entraron al comercio, uno por renglón. Podés buscar por fecha, por medio de pago o por mesa.
+> Acá ves todos los cobros que entraron a la organización, uno por renglón. Podés buscar por fecha, por medio de pago o por mesa.
 > También podés abrir un cobro para ver el detalle, o corregir con qué pagó el cliente.
 
 ---

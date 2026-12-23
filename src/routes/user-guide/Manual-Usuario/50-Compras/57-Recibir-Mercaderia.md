@@ -16,7 +16,7 @@
 <div id="antes-de-empezar"></div>
 
 - Tu usuario tiene que tener el permiso **Compras** (módulo Operaciones) con la acción **Recibir mercadería**, en [Permisos por Rol](/user-guide/permisos-por-rol). El rol **Compras: encargado (pide y recibe)** ya lo trae.
-- La pantalla existe solo si tu comercio recibe la mercadería a mano. Si la da por recibida sola (al autorizar la orden o al cargar el gasto), o si no lleva stock, no hace falta recibir nada.
+- La pantalla existe solo si tu organización recibe la mercadería a mano. Si la da por recibida sola (al autorizar la orden o al cargar el gasto), o si no lleva stock, no hace falta recibir nada.
 - Quien recibe no ve los precios de la orden.
 
 ---
@@ -125,8 +125,8 @@ Recibir la mercadería no carga la factura del proveedor. Es otro paso.
 
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
-| **No aparece Recibir mercadería en el menú** | Tu comercio da por recibida la mercadería sola, o tu usuario no tiene la acción **Recibir mercadería**. | Si te toca recibir, pedile al dueño el permiso en [Permisos por Rol](/user-guide/permisos-por-rol). |
-| **Me lleva a Mis pendientes con un aviso** | Tu comercio no recibe la mercadería a mano. El aviso explica cómo la da por recibida. | No hace falta recibirla. |
+| **No aparece Recibir mercadería en el menú** | Tu organización da por recibida la mercadería sola, o tu usuario no tiene la acción **Recibir mercadería**. | Si te toca recibir, pedile al dueño el permiso en [Permisos por Rol](/user-guide/permisos-por-rol). |
+| **Me lleva a Mis pendientes con un aviso** | Tu organización no recibe la mercadería a mano. El aviso explica cómo la da por recibida. | No hace falta recibirla. |
 | **No encuentro la orden en la lista** | Todavía no se autorizó, ya se recibió o es de un centro de costo que no ves. | Buscala en [Órdenes de compra](/user-guide/ordenes-de-compra). |
 | **"La OC se recepcionó, pero hubo un problema ingresando el stock"** | La recepción se guardó, pero falló la carga al stock. | Revisá el stock de esa mercadería en [Stock de Mercaderías](/user-guide/stock-mercaderias). |
 | **El stock subió 25 veces más (o menos) de lo que llegó** | La equivalencia entre la unidad de compra y la de stock está mal. | Revisá **Comprás por**, **Contás por** y **Equivalencia** en [Mercaderías](/user-guide/mercaderias). |

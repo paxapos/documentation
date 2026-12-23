@@ -10,6 +10,8 @@ export const MANUAL_REDIRECT_CASES: ReadonlyArray<readonly [string, string]> = [
 	['/user-guide/config-del-comercio', '/user-guide/configuracion-general'],
 	['/user-guide/crear-usuarios', '/user-guide/usuarios-del-sistema'],
 	['/user-guide/agregar-personal', '/user-guide/empleados'],
+	['/user-guide/info-fiscal-comercio', '/user-guide/configuracion-general#fiscal-y-arca'],
+	['/user-guide/mis-sesiones-activas', '/user-guide/configuracion-general#usuarios-y-acceso'],
 	['/user-guide/factura-manual', '/user-guide/cargar-gasto'],
 	['/user-guide/historial-de-facturas', '/user-guide/gastos'],
 	['/user-guide/pagos', '/user-guide/pagos-hechos'],

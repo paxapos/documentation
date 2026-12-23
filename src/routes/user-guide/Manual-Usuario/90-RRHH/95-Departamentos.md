@@ -6,7 +6,7 @@
 > **¿Quién lo usa?:** Encargados de personal y administradores
 
 > 🎯 **¿Para qué sirve esto?**
-> Acá armás la lista de áreas de tu comercio. Por ejemplo: *Cocina*, *Salón*, *Caja* y *Administración*.
+> Acá armás la lista de áreas de tu organización. Por ejemplo: *Cocina*, *Salón*, *Caja* y *Administración*.
 > Después elegís el área de cada persona en su ficha de [Empleados](/user-guide/empleados). Así podés filtrar al personal por área.
 
 ---
@@ -15,7 +15,7 @@
 
 <div id="antes-de-empezar"></div>
 
-- Si no ves **RRHH** en el menú, el módulo no está activo en tu comercio. Pedíselo a soporte.
+- Si no ves **RRHH** en el menú, el módulo no está activo en tu organización. Pedíselo a soporte.
 - Tu usuario necesita el permiso de RRHH. Mirá [Permisos por Rol](/user-guide/permisos-por-rol).
 - Un departamento solo tiene dos datos: el nombre y una descripción.
 
@@ -24,6 +24,8 @@
 ## 📍 Ver la lista — Paso 1
 
 <div id="ver-la-lista-paso-1"></div>
+
+![Lista de departamentos con los botones editar y eliminar](images/pantallas/rrhh/departamentos.desktop.webp)
 
 1. En el menú de la izquierda, tocá **RRHH**.
 2. Tocá **Departamentos**.

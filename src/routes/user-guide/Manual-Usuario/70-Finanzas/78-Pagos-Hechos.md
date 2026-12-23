@@ -18,7 +18,7 @@
 - Tu usuario tiene que tener el permiso **Pagos** (módulo Finanzas) en [Permisos por Rol](/user-guide/permisos-por-rol).
 - Los pagos no se crean acá. Se hacen desde [Pagar](/user-guide/pagar) o al guardar un gasto en [Cargar gasto](/user-guide/cargar-gasto).
 - Lo que **cobrás** a tus clientes no está acá. Eso está en [Transacciones de Cobro](/user-guide/transacciones-de-cobro).
-- Las pestañas **Pagos a autorizar** y **Cheques y pagarés** aparecen si tu comercio usa órdenes de pago. **Retenciones**, si tu comercio tiene retenciones.
+- Las pestañas **Pagos a autorizar** y **Cheques y pagarés** aparecen si tu organización usa órdenes de pago. **Retenciones**, si tu organización tiene retenciones.
 - Antes de PaxaPOS 3.18 esta pantalla se llamaba **Pagos** y estaba en **Finanzas** → **Facturas y Pagos**.
 
 ---
@@ -166,8 +166,8 @@ Es el **Libro de Retenciones**: lo que les retuviste a tus proveedores al pagarl
 
 | Problema                                                      | Causa más frecuente                                                | Solución recomendada                                                                      |
 | ------------------------------------------------------------- | ------------------------------------------------------------------ | ----------------------------------------------------------------------------------------- |
-| **No veo las pestañas Pagos a autorizar y Cheques y pagarés** | Tu comercio no usa órdenes de pago.                                | Consultá con un administrador.                                                            |
-| **No veo la pestaña Retenciones**                             | Tu comercio no tiene activadas las retenciones.                    | Pedile a un administrador que las active.                                                 |
+| **No veo las pestañas Pagos a autorizar y Cheques y pagarés** | Tu organización no usa órdenes de pago.                                | Consultá con un administrador.                                                            |
+| **No veo la pestaña Retenciones**                             | Tu organización no tiene activadas las retenciones.                    | Pedile a un administrador que las active.                                                 |
 | **La flechita solo deja Ver**                                 | El pago es de antes del último cierre de caja, o no tenés permiso. | Pedile a un administrador que lo corrija.                                                 |
 | **Pagué una factura y no aparece el pago**                    | Hay un filtro puesto.                                              | Tocá **Quitar los filtros** o vaciá los casilleros y tocá **Buscar**.                     |
 | **Cargué un pago por error**                                  | Se eligió mal la factura o el importe.                             | Tocá **▾** → **Eliminar** y volvé a pagar desde [Pagar](/user-guide/pagar).               |

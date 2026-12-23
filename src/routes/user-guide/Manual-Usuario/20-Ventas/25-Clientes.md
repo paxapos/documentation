@@ -6,7 +6,7 @@
 > **¿Quién lo usa?:** Cajeros, encargados y administradores
 
 > 🎯 **¿Para qué sirve esto?**
-> Acá cargás, buscás y corregís los clientes de tu comercio. Con los clientes cargados podés asignarlos a una mesa, hacerles la factura con sus datos y darles un descuento.
+> Acá cargás, buscás y corregís los clientes de tu organización. Con los clientes cargados podés asignarlos a una mesa, hacerles la factura con sus datos y darles un descuento.
 
 ---
 

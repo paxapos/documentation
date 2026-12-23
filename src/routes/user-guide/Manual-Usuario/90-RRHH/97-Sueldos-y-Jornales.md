@@ -15,7 +15,7 @@
 
 <div id="antes-de-empezar"></div>
 
-- El módulo de sueldos tiene que estar activo en tu comercio. Si no ves **Sueldos y Jornales**, pedíselo a soporte.
+- El módulo de sueldos tiene que estar activo en tu organización. Si no ves **Sueldos y Jornales**, pedíselo a soporte.
 - Tu usuario necesita el permiso para **liquidar sueldos**. Mirá [Permisos por Rol](/user-guide/permisos-por-rol).
 - Los empleados se cargan primero en [Empleados](/user-guide/empleados).
 - En [Configuración general](/user-guide/configuracion-general#rrhh) completá el **Tipo de empleador (F931)**. Sale en el archivo de AFIP de cada liquidación.
@@ -34,7 +34,7 @@ Es una aplicación aparte, con su propio menú y otro diseño. No es una pantall
 
 Si tu usuario no tiene permiso, aparece el mensaje **No tiene permisos para liquidar sueldos**.
 
-> 💡 **Consejo útil:** en algunos comercios la opción también está entre los íconos de la pantalla de inicio, con el nombre **Sueldos y Jornales**.
+> 💡 **Consejo útil:** en algunas organizaciones la opción también está entre los íconos de la pantalla de inicio, con el nombre **Sueldos y Jornales**.
 
 ---
 
@@ -64,7 +64,7 @@ Una persona con rol de empleado ve un menú corto, con solo **Recibos** y **Perf
 <div id="tu-sesion"></div>
 
 - Para salir, tocá tu nombre, arriba a la derecha, y elegí **Cerrar sesión**.
-- Si tu cuenta tiene varios comercios, ese menú te deja cambiar de comercio.
+- Si tu cuenta tiene varias organizaciones, ese menú te deja cambiar de organización.
 - Si más tarde entrás directo y te pide usuario, volvé a PaxaPOS y tocá **Sueldos y Jornales** otra vez.
 
 ---
@@ -78,5 +78,5 @@ Una persona con rol de empleado ve un menú corto, con solo **Recibos** y **Perf
 | No aparece **Sueldos y Jornales** en el menú. | El módulo no está activo o tu usuario no tiene permiso. | Pedile a un administrador el permiso de liquidar sueldos. Si el módulo no está activo, consultá con soporte. |
 | Dice **No tiene permisos para liquidar sueldos**. | Tu rol no puede liquidar. | Un administrador tiene que darte el permiso en [Permisos por Rol](/user-guide/permisos-por-rol). |
 | La aplicación te pide usuario y contraseña. | La sesión venció o entraste directo, sin pasar por PaxaPOS. | Volvé a PaxaPOS y tocá **Sueldos y Jornales** desde el menú. |
-| Ves una página de error o **404**. | Tu usuario no pertenece a ese comercio en la aplicación. | Consultá con soporte para que revisen tu acceso. |
+| Ves una página de error o **404**. | Tu usuario no pertenece a esa organización en la aplicación. | Consultá con soporte para que revisen tu acceso. |
 | La liquidación sale con un tipo de empleador que no corresponde. | Falta cargar el **Tipo de empleador (F931)**. | Cargalo en [Configuración general](/user-guide/configuracion-general#rrhh) y consultalo con tu contador. |

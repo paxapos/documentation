@@ -26,7 +26,7 @@
 - Para elegir la impresora de cada producto, tenerlas cargadas. Mirá [Impresoras](/user-guide/impresoras).
 - Tu usuario tiene que tener el permiso del **Menú** en [Permisos por Rol](/user-guide/permisos-por-rol).
 
-> 💡 **Consejo útil:** tu comercio ya arranca con un menú creado. No hace falta crear otro: solo cargale los productos.
+> 💡 **Consejo útil:** tu organización ya arranca con un menú creado. No hace falta crear otro: solo cargale los productos.
 
 ---
 

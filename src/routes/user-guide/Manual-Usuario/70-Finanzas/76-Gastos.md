@@ -49,7 +49,7 @@ Debajo del título hay una fila de botones, los **chips**. Cada uno muestra una 
 - **Por revisar**: tienen foto o PDF y la inteligencia artificial todavía no los leyó, o no pudo.
 - **Recién cargadas**: las que se cargaron en los últimos 7 días, la más nueva primero, aunque la fecha de la factura sea vieja.
 - **Leídos por IA, sin QR**: los datos los leyó la inteligencia artificial y la factura no tenía un QR de ARCA legible. Conviene revisarlos a mano.
-- **Sin orden de compra**: solo aparece si tu comercio usa órdenes de compra.
+- **Sin orden de compra**: solo aparece si tu organización usa órdenes de compra.
 - **Del mes**: los del mes en curso.
 - **Todos**: todos los gastos. Sin otro filtro, muestra los de los últimos 3 meses.
 
@@ -72,7 +72,7 @@ Completá lo que sepas y tocá **Buscar**:
 Tocá **Más filtros** para ver el resto:
 
 - **Clasificación**, **Tipo de comprobante** y **Cierre** (**Abiertos** o **Cerrados**).
-- **N° de orden de compra**: aparece si tu comercio usa órdenes de compra.
+- **N° de orden de compra**: aparece si tu organización usa órdenes de compra.
 - **Total** y **Neto (sin IVA)**: el importe exacto.
 - **Bien de uso** y **Tipo de costo**.
 - **Solo los que no tienen clasificación**.
@@ -119,7 +119,7 @@ Cada renglón tiene un botón con lo que hay que hacer:
 Al lado, la flechita **▾** abre el resto de las opciones, según tus permisos:
 
 - **Ver** y **Pagar**, si no son el botón principal.
-- **Leer con IA** o **Volver a leer con IA**: en el chip **Por revisar**, si tu comercio tiene la lectura con IA.
+- **Leer con IA** o **Volver a leer con IA**: en el chip **Por revisar**, si tu organización tiene la lectura con IA.
 - **Editar**: corrige los datos.
 - **Duplicar**: hace una copia para cargar otro parecido.
 - **Borrar**: elimina el gasto. Pregunta antes.

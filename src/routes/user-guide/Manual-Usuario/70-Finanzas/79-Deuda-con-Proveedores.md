@@ -59,7 +59,7 @@ El recuadro **Antigüedad de la deuda** separa lo que debés según los **días 
 
 ![Recuadro Deuda por PDV / Centro de costo con un casillero por cada local y el monto de deuda de cada uno](images/manual/70-finanzas/77-03-deuda-por-centro-de-costo.png)
 
-El recuadro **Deuda por PDV / Centro de costo** aparece si tu comercio reparte la deuda entre centros de costo. Muestra cuánto se debe en cada uno.
+El recuadro **Deuda por PDV / Centro de costo** aparece si tu organización reparte la deuda entre centros de costo. Muestra cuánto se debe en cada uno.
 
 - Tocá un nombre para ver la tabla solo de ese local o sector.
 - **Sin centro** junta los gastos que no tienen centro de costo asignado.
@@ -107,5 +107,5 @@ El nombre es un link solo si tu usuario puede ver lo que hay que pagar (acción 
 | **La deuda total es $0,00**                    | Todos los gastos están pagos o no hay ninguno cargado.                    | Cargá uno en [Cargar gasto](/user-guide/cargar-gasto).                                       |
 | **Cargué una factura y no suma deuda**         | Al guardarla elegiste **Sí, ya lo pagué**.                                | Mirala en [Gastos](/user-guide/gastos), columna **Falta pagar**.                             |
 | **El nombre del proveedor no es un link**      | Tu usuario no puede ver lo que hay que pagar.                             | Pedile a un administrador que lo active en [Permisos por Rol](/user-guide/permisos-por-rol). |
-| **No aparece el recuadro por centro de costo** | Toda la deuda está **Sin centro**, o tu comercio no usa centros de costo. | Es normal. Mirá [Centros de Costo](/user-guide/centros-de-costo).                            |
+| **No aparece el recuadro por centro de costo** | Toda la deuda está **Sin centro**, o tu organización no usa centros de costo. | Es normal. Mirá [Centros de Costo](/user-guide/centros-de-costo).                            |
 | **Quiero ver la deuda de un solo local**       | Estás mirando el total de todos.                                          | Tocá el nombre del local en el recuadro **Deuda por PDV / Centro de costo**.                 |

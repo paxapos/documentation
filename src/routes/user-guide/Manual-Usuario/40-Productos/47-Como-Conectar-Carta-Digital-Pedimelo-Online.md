@@ -16,7 +16,7 @@ Hay dos formas de usarla. Elegí una antes de empezar:
 
 Esta guía tiene tres partes: qué tocar en la **Configuración general**, qué tocar en el **Menú** y de dónde sacar el **link** y el **QR**.
 
-> ✅ **¿Ya lo tengo disponible?:** sí, si tu comercio tiene el módulo **Delivery**. Tu link ya existe y no hay que escribirlo en ningún lado: es `https://pedimelo.online/tu-comercio`. Lo copiás desde la configuración ([Paso 3](#paso-3-copia-tu-link)) o desde el menú ([Parte 3](#parte-3-el-link-y-el-codigo-qr)).
+> ✅ **¿Ya lo tengo disponible?:** sí, si tu organización tiene el módulo **Delivery**. Tu link ya existe y no hay que escribirlo en ningún lado: es `https://pedimelo.online/tu-comercio`. Lo copiás desde la configuración ([Paso 3](#paso-3-copia-tu-link)) o desde el menú ([Parte 3](#parte-3-el-link-y-el-codigo-qr)).
 
 ---
 
@@ -24,7 +24,7 @@ Esta guía tiene tres partes: qué tocar en la **Configuración general**, qué 
 
 <div id="antes-de-empezar"></div>
 
-- Tu comercio tiene que tener activo el módulo **Delivery**. Con el módulo activo, el link de tu carta ya está listo. Si no lo tenés, pedilo al soporte de PaxaPOS por [WhatsApp]({{WHATSAPP_URL}}).
+- Tu organización tiene que tener activo el módulo **Delivery**. Con el módulo activo, el link de tu carta ya está listo. Si no lo tenés, pedilo al soporte de PaxaPOS por [WhatsApp]({{WHATSAPP_URL}}).
 - Tu usuario tiene que tener permiso para configurar **Delivery** y para editar el **Menú**. Mirá [Permisos por Rol](/user-guide/permisos-por-rol).
 - Tu menú tiene que tener productos cargados con precio. Mirá [Menú de Productos](/user-guide/menu).
 - Para cobrar online, tener configurado MercadoPago. Mirá [Configuración de Procesadores](/user-guide/configuracion-procesadores). Para la carta solo para ver no hace falta.
@@ -70,7 +70,7 @@ No hay nada para completar: el sistema arma solo la dirección de tu carta.
 
 ![Cuadro Tu carta online con el link de la carta y los botones Copiar, Abrir y Ver QR marcados en rojo](images/manual/40-productos/47-04-bloque-tu-carta-online.png)
 
-1. Arriba de todo está el cuadro **Tu carta online**, con el link de tu comercio. Por ejemplo: `https://pedimelo.online/tu-comercio`.
+1. Arriba de todo está el cuadro **Tu carta online**, con el link de tu organización. Por ejemplo: `https://pedimelo.online/tu-comercio`.
 2. Tocá **Copiar**. Aparece **Copiado** por un momento. Ahora pegalo donde quieras: WhatsApp, Instagram, tu web o Google.
 3. Tocá **Abrir** para ver tu carta como la ve tu cliente.
 
@@ -83,7 +83,7 @@ Este link y este QR abren la carta que elijas en el [Paso 6](#paso-6-elegi-el-me
 
 > 💡 **Consejo útil:** también abrís tu carta desde el menú de la izquierda: **Delivery** → **Delivery App**.
 
-> ℹ️ **¿Tu comercio usa una dirección propia?** (por ejemplo `pedidos.tucomercio.com`). Esa dirección la configura el soporte de PaxaPOS. Si la tenés, el cuadro muestra esa dirección y avisa que tu comercio usa un dominio propio. Para cambiarla, escribinos por [WhatsApp]({{WHATSAPP_URL}}).
+> ℹ️ **¿Tu organización usa una dirección propia?** (por ejemplo `pedidos.tucomercio.com`). Esa dirección la configura el soporte de PaxaPOS. Si la tenés, el cuadro muestra esa dirección y avisa que tu organización usa un dominio propio. Para cambiarla, escribinos por [WhatsApp]({{WHATSAPP_URL}}).
 
 ---
 
@@ -124,7 +124,7 @@ En este mismo cuadro podés cargar también el **Teléfono de WhatsApp para pedi
 1. Bajá hasta el cuadro **Entrega y cobertura**.
 2. En **Menú por default al ir al link pedimelo.online**, elegí tu menú.
 
-Es la carta que ve el cliente cuando entra a la dirección de tu comercio. Si tenés un solo menú, elegí ese.
+Es la carta que ve el cliente cuando entra a la dirección de tu organización. Si tenés un solo menú, elegí ese.
 
 ---
 
@@ -200,7 +200,7 @@ Saltealo si solo querés la carta para ver.
    - **Delivery**: se lo llevás a su casa.
    - **Take Away**: lo retira en el local.
    - **Salón**: pide desde la mesa con el QR de la mesa (Paso 15).
-3. Si querés cobrar online, dejá tildado **Pago Online Habilitado**. Usa el MercadoPago de tu comercio.
+3. Si querés cobrar online, dejá tildado **Pago Online Habilitado**. Usa el MercadoPago de tu organización.
 4. **Login Obligatorio**: tildalo solo si querés que el cliente se registre antes de pedir.
 
 > 💡 **Consejo útil:** los pedidos entran al sistema como **pedido online**. Cómo llegan a la cocina se elige en **Configuración general** → **Delivery y pedidos online** → **Cómo entran las comandas que piden tus clientes**. Mirá [Configuración General](/user-guide/configuracion-general#delivery-y-pedidos-online).
@@ -300,7 +300,7 @@ Necesita **Con Carrito de Compras** y el tipo de servicio **Salón** tildados (P
 - **No aparece "Código QR del menú" en los tres puntitos.** El menú no está publicado. Hacé el [Paso 10](#paso-10-publica-el-menu).
 - **El QR abre una página que no es la mía.** Si lo imprimiste hace tiempo, puede tener una dirección vieja. Sacalo de nuevo desde el [Paso 3](#paso-3-copia-tu-link) o el [Paso 14](#paso-14-saca-el-qr-del-menu) y reemplazalo.
 - **No encuentro dónde escribir la dirección de mi carta.** No hace falta: el sistema la arma sola. Copiala desde el [Paso 3](#paso-3-copia-tu-link).
-- **No veo el cuadro Tu carta online.** Tu comercio no tiene el módulo **Delivery** o tu usuario no tiene permiso para configurarlo. Mirá [Antes de empezar](#antes-de-empezar).
+- **No veo el cuadro Tu carta online.** Tu organización no tiene el módulo **Delivery** o tu usuario no tiene permiso para configurarlo. Mirá [Antes de empezar](#antes-de-empezar).
 - **pedimelo.online dice que no se aceptan pedidos.** Tildá **Delivery abierto** ([Paso 4](#paso-4-deja-el-delivery-abierto)).
 - **El cliente no ve el botón para comprar.** Tildá **Con Carrito de Compras** ([Paso 11](#paso-11-activa-el-carrito)).
 - **Cambié un precio y no se ve.** Esperá hasta 5 minutos y recargá la página.
@@ -308,6 +308,6 @@ Necesita **Con Carrito de Compras** y el tipo de servicio **Salón** tildados (P
 
 ---
 
-Las fotos de este artículo muestran el comercio de prueba.
+Las fotos de este artículo muestran la organización de prueba.
 
 ¿Necesitás ayuda? Escribinos por [WhatsApp]({{WHATSAPP_URL}}).

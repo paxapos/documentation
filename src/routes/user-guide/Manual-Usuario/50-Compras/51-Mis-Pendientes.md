@@ -16,8 +16,8 @@
 <div id="antes-de-empezar"></div>
 
 - Tu usuario tiene que tener el permiso **Compras** (módulo Operaciones), en [Permisos por Rol](/user-guide/permisos-por-rol).
-- El comercio tiene que tener prendido el módulo de Compras o el de Contabilidad.
-- Cada persona ve tarjetas distintas. Depende de su rol y de lo que usa el comercio. Por ejemplo, quien recibe la mercadería no ve los pagos para autorizar.
+- La organización tiene que tener prendido el módulo de Compras o el de Contabilidad.
+- Cada persona ve tarjetas distintas. Depende de su rol y de lo que usa la organización. Por ejemplo, quien recibe la mercadería no ve los pagos para autorizar.
 
 ---
 
@@ -63,7 +63,7 @@ Cada tarjeta tiene un título, un número grande y el botón **Ver**. Solo apare
 | **Ítems por vincular** | Renglones de facturas de proveedores que no se reconocieron en el catálogo. | [Ítems por vincular](/user-guide/mercaderias#items-por-vincular) |
 | **Mis solicitudes de compra** | Lo que pediste vos y todavía no está en una orden de compra. | [Mis solicitudes](/user-guide/solicitar-una-compra#mis-solicitudes), en **Anotadas** |
 
-> ⚡ **Nota:** algunas tarjetas dependen de cómo trabaja tu comercio. Por ejemplo, **Mercadería por recibir** solo aparece si la mercadería se recibe a mano, y **Órdenes para autorizar** solo si el comercio pide autorizar las órdenes de compra.
+> ⚡ **Nota:** algunas tarjetas dependen de cómo trabaja tu organización. Por ejemplo, **Mercadería por recibir** solo aparece si la mercadería se recibe a mano, y **Órdenes para autorizar** solo si la organización pide autorizar las órdenes de compra.
 
 ---
 
@@ -71,13 +71,13 @@ Cada tarjeta tiene un título, un número grande y el botón **Ver**. Solo apare
 
 <div id="paso-3-mostra-los-pasos-que-tu-comercio-no-usa"></div>
 
-El menú **Compras y pagos** esconde lo que tu comercio no usó en los últimos 12 meses. Por ejemplo, si nunca hiciste una orden de compra, no ves el grupo **Comprar**.
+El menú **Compras y pagos** esconde lo que tu organización no usó en los últimos 12 meses. Por ejemplo, si nunca hiciste una orden de compra, no ves el grupo **Comprar**.
 
 1. Al pie de **Mis pendientes**, tocá **Ver todos los pasos de compras**.
-2. Se abre la configuración del comercio, en la parte de compras y stock. Ahí lo prendés.
+2. Se abre la configuración de la organización, en la parte de compras y stock. Ahí lo prendés.
 3. Para volver a esconderlos, el mismo enlace dice **Ver solo lo que uso**.
 
-> ⚡ **Nota:** el enlace solo lo ve quien puede cambiar la configuración del comercio, y solo si hay algo escondido.
+> ⚡ **Nota:** el enlace solo lo ve quien puede cambiar la configuración de la organización, y solo si hay algo escondido.
 
 ---
 
@@ -87,7 +87,7 @@ El menú **Compras y pagos** esconde lo que tu comercio no usó en los últimos 
 
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
-| **No aparece Mis pendientes en el menú** | Tu usuario no tiene el permiso **Compras**, o el comercio no tiene Compras ni Contabilidad. | Pedile al dueño que lo revise en [Permisos por Rol](/user-guide/permisos-por-rol). |
+| **No aparece Mis pendientes en el menú** | Tu usuario no tiene el permiso **Compras**, o la organización no tiene Compras ni Contabilidad. | Pedile al dueño que lo revise en [Permisos por Rol](/user-guide/permisos-por-rol). |
 | **Dice "No tenés nada pendiente" y sé que hay cosas** | Lo pendiente es de otra persona o de otro rol. | Cada uno ve lo suyo. Buscalo en la lista correspondiente, por ejemplo en [Órdenes de compra](/user-guide/ordenes-de-compra). |
 | **El número del menú no coincide con el de la pantalla** | El número del menú se actualiza cada un minuto. El de las tarjetas es el de ahora. | Esperá un minuto o volvé a abrir la pantalla. |
-| **No veo la tarjeta Mercadería por recibir** | Tu comercio da por recibida la mercadería sola, o no tenés permiso para recibir. | Mirá [Recibir mercadería](/user-guide/recibir-mercaderia). |
+| **No veo la tarjeta Mercadería por recibir** | Tu organización da por recibida la mercadería sola, o no tenés permiso para recibir. | Mirá [Recibir mercadería](/user-guide/recibir-mercaderia). |

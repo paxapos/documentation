@@ -23,9 +23,9 @@
 
 <div id="metodo-1-ingreso-rapido-con-pin"></div>
 
-> ℹ️ **Importante:** el acceso por PIN se ofrece solo en los comercios que tienen usuarios con PIN. Si el tuyo no tiene ninguno, la pantalla de ingreso muestra solamente usuario y contraseña (ver [Método 2](#metodo-2-ingreso-con-correo-y-contrasena)).
+> ℹ️ **Importante:** el acceso por PIN se ofrece solo en las organizaciones que tienen usuarios con PIN. Si la tuya no tiene ninguno, la pantalla de ingreso muestra solamente usuario y contraseña (ver [Método 2](#metodo-2-ingreso-con-correo-y-contrasena)).
 
-Si tu comercio tiene usuarios con PIN, al abrir la página de inicio, por defecto se presenta el teclado táctil numérico de acceso rápido:
+Si tu organización tiene usuarios con PIN, al abrir la página de inicio, por defecto se presenta el teclado táctil numérico de acceso rápido:
 
 ![Pantalla de ingreso rápido por PIN](images/manual/10-comenzamos/02-login-pin.png)
 
@@ -59,8 +59,8 @@ Para usuarios con perfil de Administrador, Cajero o Encargado, o cuando se requi
 
 <div id="pasos-ingreso-con-correo"></div>
 
-1. En la parte superior de la ventana de acceso, hacé clic en la pestaña **"Usuario y contraseña"**. Si tu comercio no usa PIN, no hay pestañas: el formulario ya aparece solo.
-2. **Campo "Email":** Escribí tu dirección de correo electrónico registrada en el comercio (ejemplo: *gerencia@milocal.com*).
+1. En la parte superior de la ventana de acceso, hacé clic en la pestaña **"Usuario y contraseña"**. Si tu organización no usa PIN, no hay pestañas: el formulario ya aparece solo.
+2. **Campo "Email":** Escribí tu dirección de correo electrónico registrada en la organización (ejemplo: *gerencia@milocal.com*).
 3. **Campo "Contraseña":** Ingresá tu clave de seguridad (los caracteres se ocultarán automáticamente con puntos por protección).
 4. Hacé clic en el botón azul **"Iniciar sesión"**.
 
@@ -77,17 +77,17 @@ Una vez validadas tus credenciales (por PIN o por correo), el sistema abrirá la
 - Si tu usuario tiene perfil de salón, accederás directamente a la **vista de mesas y adición**.
 - Si tenés rol administrativo o de caja, ingresarás al **panel de control y menú principal**, desde donde podrás monitorear ventas, abrir turnos de caja y acceder a todos los módulos de gestión.
 
-> 🏪 **¿Tenés más de un comercio?** Con un solo comercio, el sistema te lleva directo a él. Con más de uno, primero ves la pantalla **Mis comercios** y elegís a cuál entrar (ver [más abajo](#mis-comercios-una-tarjeta-por-comercio)).
+> 🏪 **¿Tenés más de una organización?** Con una sola organización, el sistema te lleva directo a ella. Con más de una, primero ves la pantalla **Mis organizaciones** y elegís a cuál entrar (ver [más abajo](#mis-comercios-una-tarjeta-por-comercio)).
 
 ---
 
-## 🏪 **Mis comercios: una tarjeta por comercio**
+## 🏪 **Mis organizaciones: una tarjeta por organización**
 
 <div id="mis-comercios-una-tarjeta-por-comercio"></div>
 
-Esta pantalla aparece cuando tu usuario tiene **más de un comercio**. Arriba ves un saludo con tu nombre y, debajo, una tarjeta por cada comercio.
+Esta pantalla aparece cuando tu usuario tiene **más de una organización**. Arriba ves un saludo con tu nombre y, debajo, una tarjeta por cada organización.
 
-Todas las tarjetas tienen el nombre del comercio y el botón **"Entrar ›"**. Tocalo para abrir ese comercio. Según el tipo de comercio, la tarjeta suma además los números del día.
+Todas las tarjetas tienen el nombre de la organización y el botón **"Entrar ›"**. Tocalo para abrir esa organización. Según el tipo de comercio, la tarjeta suma además los números del día.
 
 ### 🏨 Hoteles y balnearios con unidades
 
@@ -96,7 +96,7 @@ Todas las tarjetas tienen el nombre del comercio y el botón **"Entrar ›"**. T
 La tarjeta muestra la ocupación:
 
 - **Ocupación esta noche**: el porcentaje de unidades ocupadas. Por ejemplo, **32 %**.
-- **Debajo del número**: cuántas unidades están ocupadas y cuántas hay en total. Por ejemplo, "8 de 25 habitaciones". La palabra depende de cómo llama tu comercio a sus unidades: habitaciones, cabañas, carpas. Ese nombre se cambia en [Terminología](/user-guide/configuracion-general#ventas-y-salon).
+- **Debajo del número**: cuántas unidades están ocupadas y cuántas hay en total. Por ejemplo, "8 de 25 habitaciones". La palabra depende de cómo llama tu organización a sus unidades: habitaciones, cabañas, carpas. Ese nombre se cambia en [Terminología](/user-guide/configuracion-general#ventas-y-salon).
 - **Próximos 7 días**: una tira de 7 barras. La primera es esta noche (se ve resaltada) y las otras seis son las noches siguientes. Cuanto más alta la barra, más ocupado está ese día.
 
 > ⚠️ **Importante:** un balneario muestra esta tarjeta solo si trabaja con unidades. Un hotel o un balneario que todavía no cargó sus unidades muestra solamente la entrada.
@@ -107,7 +107,7 @@ La tarjeta muestra la ocupación:
 
 La tarjeta muestra lo cobrado:
 
-- **Cobrado hoy**: lo que ya se cobró en el día, con el símbolo de la moneda de tu comercio. Por ejemplo, **$1.234.500**.
+- **Cobrado hoy**: lo que ya se cobró en el día, con el símbolo de la moneda de tu organización. Por ejemplo, **$1.234.500**.
 - **Debajo del número**: los cubiertos del día. Por ejemplo, "142 cubiertos". Si en [Terminología](/user-guide/configuracion-general#ventas-y-salon) le pusiste otro nombre a los cubiertos, se usa ese. Si hoy no hay cubiertos cargados, muestra los tickets: "51 tickets". Cada venta cobrada es un ticket.
 - **Últimos 7 días**: una tira de 7 barras, una por día. La última es hoy (se ve resaltada). La barra más alta es el mejor día de la semana y las demás se miden contra ella. A la derecha del título ves el total de la semana, abreviado. Por ejemplo, "7 días $1,7 M". Los miles se abrevian "mil" ("$950 mil") y los millones, "M" ("$6,8 M").
 
@@ -126,18 +126,18 @@ Estas tarjetas tienen únicamente el nombre y el botón **"Entrar ›"**:
 - **Municipios.**
 - **Mutuales, sindicatos y obras sociales.**
 - **Balnearios sin unidades**, y hoteles que todavía no cargaron las suyas.
-- **Comercios donde no sos el dueño.** Los números del día los ve solamente el dueño del comercio.
+- **Organizaciones donde no sos el dueño.** Los números del día los ve solamente el dueño de la organización.
 
-Si en algún momento no se pueden leer los números de un comercio, esa tarjeta también muestra solo la entrada. Las demás siguen igual.
+Si en algún momento no se pueden leer los números de una organización, esa tarjeta también muestra solo la entrada. Las demás siguen igual.
 
-> 💡 **Consejo útil:** si ninguno de tus comercios tiene números para mostrar, la pantalla es una lista simple: una tarjeta por comercio con su nombre y tus roles. Tocá la tarjeta para entrar.
+> 💡 **Consejo útil:** si ninguna de tus organizaciones tiene números para mostrar, la pantalla es una lista simple: una tarjeta por organización con su nombre y tus roles. Tocá la tarjeta para entrar.
 
 ### 🧮 Cómo se cuentan los números
 
 <div id="como-se-cuentan-los-numeros"></div>
 
-- **"Cobrado hoy" cuenta lo que ya se cobró** del día comercial. El día comercial empieza en la **hora de corte** que tiene tu comercio (se cambia en [Ventas y salón](/user-guide/configuracion-general#ventas-y-salon)). Por ejemplo, con corte a las 6, las ventas de las 2 de la madrugada cuentan para el día anterior.
-- **Puede dar un poco menos que el tablero del comercio.** El tablero suma también las mesas cerradas que todavía no se cobraron.
+- **"Cobrado hoy" cuenta lo que ya se cobró** del día comercial. El día comercial empieza en la **hora de corte** que tiene tu organización (se cambia en [Ventas y salón](/user-guide/configuracion-general#ventas-y-salon)). Por ejemplo, con corte a las 6, las ventas de las 2 de la madrugada cuentan para el día anterior.
+- **Puede dar un poco menos que el tablero de la organización.** El tablero suma también las mesas cerradas que todavía no se cobraron.
 - **Una tarjeta en cero se ve igual.** Si hoy todavía no hubo nada (0 % de ocupación o $0 cobrado), la tarjeta tiene el mismo formato y el número aparece en gris.
 
 ---
@@ -148,11 +148,11 @@ Si en algún momento no se pueden leer los números de un comercio, esa tarjeta 
 
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
-| **No veo la solapa "PIN rápido"** | Tu comercio no tiene usuarios con PIN. | Ingresá con **Usuario y contraseña**. Si querés usar PIN, el dueño o un encargado puede crearlos (ver [Usuarios con PIN](/user-guide/usuarios-con-pin)). |
+| **No veo la solapa "PIN rápido"** | Tu organización no tiene usuarios con PIN. | Ingresá con **Usuario y contraseña**. Si querés usar PIN, el dueño o un encargado puede crearlos (ver [Usuarios con PIN](/user-guide/usuarios-con-pin)). |
 | **"PIN o datos incorrectos"** | Se ingresó un número erróneo o el usuario fue deshabilitado. | Borrá los números con *Backspace* y reintentá. Si persiste, solicitale al administrador del local que verifique o reasigne tu PIN. |
 | **Olvidé mi contraseña de administrador** | No recuerdas la clave asignada a tu correo. | Hacé clic en el enlace **"¿Olvidaste tu contraseña?"** debajo del botón de ingreso (ver guía: [Recuperar Contraseña](/user-guide/recuperar-contrasena)). |
 | **La página no carga** | Falta de conexión a internet o error en la URL del local. | Verificá que la terminal tenga conexión a internet activa y que el nombre del local en la barra de direcciones esté bien escrito. |
-| **Al ingresar no veo la pantalla Mis comercios** | Tu usuario tiene un solo comercio y el sistema entra directo a él. | No hace falta hacer nada. La pantalla aparece cuando tenés más de un comercio. |
-| **No veo los números de un comercio** | No sos el dueño de ese comercio, o es de un tipo que no muestra números (municipio, mutual o sindicato, balneario sin unidades). | Es normal. Entrá con **"Entrar ›"**: los números del día en esta pantalla los ve solo el dueño del comercio. |
-| **"Cobrado hoy" no coincide con el tablero del comercio** | "Cobrado hoy" suma solo lo que ya se cobró. El tablero suma también las mesas cerradas que todavía no se cobraron. | Es esperable. Si además el día comercial no es el que esperás, revisá la hora de corte en [Ventas y salón](/user-guide/configuracion-general#ventas-y-salon). |
+| **Al ingresar no veo la pantalla Mis organizaciones** | Tu usuario tiene una sola organización y el sistema entra directo a ella. | No hace falta hacer nada. La pantalla aparece cuando tenés más de una organización. |
+| **No veo los números de una organización** | No sos el dueño de esa organización, o es de un tipo que no muestra números (municipio, mutual o sindicato, balneario sin unidades). | Es normal. Entrá con **"Entrar ›"**: los números del día en esta pantalla los ve solo el dueño de la organización. |
+| **"Cobrado hoy" no coincide con el tablero de la organización** | "Cobrado hoy" suma solo lo que ya se cobró. El tablero suma también las mesas cerradas que todavía no se cobraron. | Es esperable. Si además el día comercial no es el que esperás, revisá la hora de corte en [Ventas y salón](/user-guide/configuracion-general#ventas-y-salon). |
 

@@ -236,6 +236,14 @@ describe('resolveRequest', () => {
 		});
 	});
 
+	it('URL vieja que ahora es una sección → 301 con el ancla sin codificar', () => {
+		expect(resolveRequest('/user-guide/info-fiscal-comercio', env)).toMatchObject({
+			type: 'redirect',
+			status: 301,
+			location: '/user-guide/configuracion-general#fiscal-y-arca',
+		});
+	});
+
 	it('/x/ y /x.html → 301 /x conservando la query', () => {
 		expect(resolveRequest('/user-guide/', env)).toMatchObject({
 			type: 'redirect',

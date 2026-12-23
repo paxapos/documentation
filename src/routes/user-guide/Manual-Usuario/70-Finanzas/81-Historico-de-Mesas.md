@@ -9,7 +9,7 @@
 > Acá ves todas las mesas que ya pasaron, una por renglón, con su mozo, su total y cómo se cobraron.
 > Podés buscar una mesa vieja, ver su detalle, bajar la lista a Excel o cargar a mano una mesa que faltó.
 
-> 💡 **Ojo con los nombres:** el menú y los botones usan el nombre que tenga tu comercio. Si tu comercio usa "Pedido" en vez de "Mesa", vas a leer **Abrir Pedido**.
+> 💡 **Ojo con los nombres:** el menú y los botones usan el nombre que tenga tu organización. Si tu organización usa "Pedido" en vez de "Mesa", vas a leer **Abrir Pedido**.
 
 ---
 
@@ -68,7 +68,7 @@ En el recuadro **Filtros de Búsqueda** tenés estos casilleros:
 - **Mozo**: elegí quién la atendió.
 - **Estado**: elegí **Abierta**, **Facturada**, **Cobrada**, etc.
 - **Cliente**: elegí un cliente.
-- **Centro de Costo**: aparece solo si tu comercio los usa.
+- **Centro de Costo**: aparece solo si tu organización los usa.
 - **Filtrar por fechas**: tocalo para abrir los casilleros de fechas. Cada uno tiene **Desde** y **Hasta**:
   - **Creada**: cuándo se abrió la mesa.
   - **Checkin**: cuándo empezó.

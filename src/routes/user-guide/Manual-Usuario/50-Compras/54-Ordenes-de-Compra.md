@@ -57,7 +57,7 @@ Debajo dice cuántas órdenes se cerraron en los últimos 30 días.
 
 Con un número tocado, arriba de la lista dice **Mostrando** y el nombre del filtro. Tocá **Ver todas** para sacarlo.
 
-> 💡 **Consejo útil:** los números que ves dependen de cómo trabaja tu comercio. Por ejemplo, **Falta recibir** aparece solo si recibís la mercadería a mano. Si usás centros de costo, a la derecha podés elegir el **Área**.
+> 💡 **Consejo útil:** los números que ves dependen de cómo trabaja tu organización. Por ejemplo, **Falta recibir** aparece solo si recibís la mercadería a mano. Si usás centros de costo, a la derecha podés elegir el **Área**.
 
 ---
 
@@ -74,9 +74,9 @@ Para buscar con más detalle, tocá **Más filtros**:
 - **Solo con un problema o cambios a revisar**.
 - **Necesita mi aprobación**: aparece si podés autorizar órdenes.
 - **Desde** y **Hasta**: las fechas en que se crearon.
-- **Centro de Costo**: si tu comercio los usa.
+- **Centro de Costo**: si tu organización los usa.
 
-> 💡 **Consejo útil:** si tu comercio trabaja con RAFAM, el número principal de la orden es el **N° de RAFAM**. El número de PaxaPOS queda al lado, como referencia.
+> 💡 **Consejo útil:** si tu organización trabaja con RAFAM, el número principal de la orden es el **N° de RAFAM**. El número de PaxaPOS queda al lado, como referencia.
 
 ---
 
@@ -163,7 +163,7 @@ Al cerrarla:
 - Lo que ya se debe no desaparece. La orden sigue en **Falta pagar** y podés pagarla igual.
 - Si hace falta, la podés abrir de nuevo: en el detalle de la orden, tocá **Más ▾** y después **Reabrir la orden**.
 
-> 💡 **Consejo útil:** si la orden ya tiene su gasto y está pagada (y recibida, si tu comercio recibe a mano), se cierra sola.
+> 💡 **Consejo útil:** si la orden ya tiene su gasto y está pagada (y recibida, si tu organización recibe a mano), se cierra sola.
 
 ---
 
@@ -199,7 +199,7 @@ Al cerrarla:
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
 | **No puedo mandar la orden** | Espera autorización o fue rechazada. Una orden así no se envía. | Revisala en [Para autorizar](/user-guide/para-autorizar). |
-| **No aparece Órdenes de compra en el menú** | El comercio no hizo órdenes en los últimos 12 meses y no usa la autorización. | Hacé la primera desde [Mis pendientes](/user-guide/mis-pendientes#paso-3-mostra-los-pasos-que-tu-comercio-no-usa) → **Ver todos los pasos de compras**. |
-| **La columna Estado no muestra todos los pasos** | Tu comercio no usa ese paso. Por ejemplo, no recibe la mercadería a mano. | Es normal. Los pasos que no usás no se muestran. |
+| **No aparece Órdenes de compra en el menú** | La organización no hizo órdenes en los últimos 12 meses y no usa la autorización. | Hacé la primera desde [Mis pendientes](/user-guide/mis-pendientes#paso-3-mostra-los-pasos-que-tu-comercio-no-usa) → **Ver todos los pasos de compras**. |
+| **La columna Estado no muestra todos los pasos** | Tu organización no usa ese paso. Por ejemplo, no recibe la mercadería a mano. | Es normal. Los pasos que no usás no se muestran. |
 | **No encuentro una orden** | Hay un número de **¿Cómo venimos?** tocado o un filtro puesto. | Tocá **Ver todas** o **Quitar filtro** y buscá de nuevo. |
 | **Dice "Falta la factura" y el proveedor ya la mandó** | Todavía nadie cargó el gasto. | Tocá **Cargar gasto** en **Qué sigue**. Mirá [Cargar gasto](/user-guide/cargar-gasto). |

@@ -1,7 +1,7 @@
 # IA: Cargar y reorganizar tu menú con un asistente
 
 > **¿Dónde está en el sistema?:** En tu asistente de IA (Claude o ChatGPT), con el conector de PaxaPos agregado. Lo que se carga lo ves después en **Productos** → **Menú** y **Categorías**.  
-> **¿Quién lo usa?:** Propietario / Administrador del Comercio (o quien arma la carta)
+> **¿Quién lo usa?:** Propietario / Administrador de la organización (o quien arma la carta)
 
 > 🎯 **¿Para qué sirve esto?**
 > Para cargar tu carta en PaxaPos sin escribir producto por producto. Le pasás el PDF, el Excel o una foto a tu asistente de IA y él arma las categorías y los productos con sus precios. También lo podés usar para reordenar un menú que ya tenés.
@@ -34,7 +34,7 @@
 2. Adjuntá tu carta (PDF, Excel, CSV o foto) o pegá el texto.
 3. Escribile lo que querés, con tus palabras. Por ejemplo: _"Quiero cargar mi carta en PaxaPos. Te adjunto el PDF."_
 
-Si tu asistente muestra los comandos del conector de PaxaPos (Claude lo hace), podés elegir **cargar_menu**. Si no, alcanza con escribirlo. Si tenés más de un comercio, el asistente te pregunta en cuál cargar.
+Si tu asistente muestra los comandos del conector de PaxaPos (Claude lo hace), podés elegir **cargar_menu**. Si no, alcanza con escribirlo. Si tenés más de una organización, el asistente te pregunta en cuál cargar.
 
 > 💡 **Consejo útil:** el asistente lee el archivo por su cuenta. Lo que no entiende (una foto borrosa, un precio ilegible) lo marca como duda: no lo inventa.
 
@@ -109,7 +109,7 @@ Podés volver a pedir la misma carga sin miedo:
 
 - El asistente **nunca deja un producto sin IVA**. Si tu carta no lo dice, **te pregunta qué IVA usar**.
 - Podés decirle un IVA para todo (por ejemplo, 21 %) o uno distinto por producto o categoría.
-- Las alícuotas posibles son 0, 2,5, 5, 10,5, 21 y 27 %. Si elegís una que tu comercio no tiene cargada en PaxaPos, el asistente te avisa y te muestra las que sí.
+- Las alícuotas posibles son 0, 2,5, 5, 10,5, 21 y 27 %. Si elegís una que tu organización no tiene cargada en PaxaPos, el asistente te avisa y te muestra las que sí.
 - Si falta el IVA en medio de la carga, frena y te pregunta. Lo que ya se cargó se conserva.
 
 ---
@@ -194,7 +194,7 @@ Además de cargar, el asistente puede **aconsejarte cómo armar y ordenar tu car
 
 > ⚠️ **Para analizar ventas y margen hace falta que tengas datos.** El asistente necesita las ventas del período y el **costo de cada producto** (por ejemplo, con sus [Recetas](/user-guide/recetas) cargadas). Si no hay costos, no arma los cuatro grupos y te lo dice: te da solo consejos de estructura y orden. Si hay muy pocas ventas (menos de 50 unidades) o menos de 5 productos con costo, te avisa que no alcanza para sacar conclusiones. Para leer las ventas, además del conector **Catálogo** activá el de **Reportes**, o usá el de **Todo**.
 
-> 💡 **Consejo útil:** si en tu comercio la comanda se pasa a mano y no se imprime en cocina, el asesor no arma los cuatro grupos (salvo que se lo pidas) y se queda en estructura y orden.
+> 💡 **Consejo útil:** si en tu organización la comanda se pasa a mano y no se imprime en cocina, el asesor no arma los cuatro grupos (salvo que se lo pidas) y se queda en estructura y orden.
 
 El asesor te da hasta unos 10 consejos, ordenados por impacto. Cada uno dice qué cambiaría, por qué y qué dato lo justifica. **Vos decidís:** cuáles aceptar, cuáles editar y cuáles descartar. Son recomendaciones generales de cada rubro: si no encajan con tu negocio, manda tu criterio.
 
@@ -206,7 +206,7 @@ El asesor te da hasta unos 10 consejos, ordenados por impacto. Cada uno dice qu�
 
 Todo lo que el asistente cambia en tu menú **queda registrado**: quién lo pidió, cuándo, qué hizo y qué resultado tuvo. Se guarda durante **90 días**.
 
-Si sos dueño o administrador del comercio, podés pedirle al asistente que te muestre los últimos cambios hechos por IA, por ejemplo: _"Mostrame qué cambios se hicieron con IA en mi comercio esta semana."_ Sirve para revisar una carga. Las vistas previas también aparecen en el registro, aunque no hayan cambiado nada.
+Si sos dueño o administrador de la organización, podés pedirle al asistente que te muestre los últimos cambios hechos por IA, por ejemplo: _"Mostrame qué cambios se hicieron con IA en mi organización esta semana."_ Sirve para revisar una carga. Las vistas previas también aparecen en el registro, aunque no hayan cambiado nada.
 
 ---
 

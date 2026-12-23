@@ -3,10 +3,10 @@
 <div id="usuarios-del-sistema"></div>
 
 > **¿Dónde está en el sistema?:** Menú principal → **Configuración** → debajo del título **Acceso y Seguridad** → **Usuarios del Sistema**
-> **¿Quién lo usa?:** El dueño y los encargados del comercio.
+> **¿Quién lo usa?:** El dueño y los encargados de la organización.
 
 > 🎯 **¿Para qué sirve esto?**
-> Acá ves quién puede entrar a PaxaPOS en tu comercio y con qué rol. Vas a poder darle acceso a una persona nueva o sumar a alguien que ya usa PaxaPOS en otro comercio.
+> Acá ves quién puede entrar a PaxaPOS en tu organización y con qué rol. Vas a poder darle acceso a una persona nueva o sumar a alguien que ya usa PaxaPOS en otra organización.
 
 ---
 
@@ -24,13 +24,13 @@
 
 ![Pantalla Usuarios de mi comercio con la lista de usuarios](images/manual/110-configuracion/123-01-pantalla-usuarios-de-mi-comercio.png)
 
-Ves la lista **Usuarios de mi comercio**. Cada renglón muestra:
+Ves la lista **Usuarios de mi organización**. Cada renglón muestra:
 
 - **Nombre de usuario**: el email o nombre con el que entra la persona.
 - **Roles**: lo que puede hacer en el sistema.
 - **Activo**: si puede entrar (**Yes**) o no (**No**).
 - **en PaxaPos desde** y **Ultima vez conectado**: cuándo se creó la cuenta y cuándo entró por última vez.
-- **Acciones**: los botones para editar al usuario o quitarlo del comercio.
+- **Acciones**: los botones para editar al usuario o quitarlo de la organización.
 
 ---
 
@@ -74,7 +74,7 @@ Después de filtrar aparece el botón **Limpiar**. Tocalo para volver a ver a to
 Arriba a la derecha hay dos botones. Elegí bien para no duplicar cuentas:
 
 - **Crear usuario nuevo** (verde): para alguien que todavía no tiene cuenta en PaxaPOS.
-- **Vincular usuario existente** (azul): para alguien que ya usa PaxaPOS en otro comercio.
+- **Vincular usuario existente** (azul): para alguien que ya usa PaxaPOS en otra organización.
 
 > 💡 **Consejo útil:** si dudás, primero probá **Vincular usuario existente** con el email de la persona. Así no se crea una cuenta repetida.
 
@@ -99,7 +99,7 @@ Tocá **Crear usuario nuevo**. Se abre una ventanita con los datos.
 ![Bloques Centros de Costo y Perfil de Impresión, con los botones Cancelar y Registrar nuevo usuario abajo](images/manual/110-configuracion/123-03-formulario-crear-usuario-nuevo-parte-3.png)
 
 - **Centros de Costo**: a qué áreas pertenece. Define qué compras y ventas ve.
-- **Perfil de Impresión**: a qué impresoras imprime. Si no elegís, usa el del comercio. **Gestionar Perfiles** te lleva a [Perfiles de Impresión](/user-guide/perfiles-de-impresion).
+- **Perfil de Impresión**: a qué impresoras imprime. Si no elegís, usa el de la organización. **Gestionar Perfiles** te lleva a [Perfiles de Impresión](/user-guide/perfiles-de-impresion).
 - **Cancelar**: cierra sin crear nada.
 
 > ⚠️ **Atención:** el botón **Registrar nuevo usuario** crea la cuenta de verdad. Revisá el email y el rol antes de tocarlo.
@@ -117,11 +117,11 @@ Tocá **Vincular usuario existente**. Se abre otra ventanita.
 ![Ventanita Vincular usuario existente con un email de ejemplo y los botones Cancelar y Vincular a mi comercio](images/manual/110-configuracion/123-04-ventanita-vincular-usuario-existente.png)
 
 - **Email o nombre de usuario completo**: escribí el dato exacto. No se muestran sugerencias por seguridad.
-- **Rol en el comercio**: elegí qué rol tendrá acá.
+- **Rol en la organización**: elegí qué rol tendrá acá.
 - **Cancelar**: cierra sin hacer nada.
-- **Vincular a mi comercio**: suma a la persona a tu comercio.
+- **Vincular a mi organización**: suma a la persona a tu organización.
 
-> ⚠️ **Atención:** **Vincular a mi comercio** le da acceso real a tu comercio a esa cuenta. Confirmá que es la persona correcta.
+> ⚠️ **Atención:** **Vincular a mi organización** le da acceso real a tu organización a esa cuenta. Confirmá que es la persona correcta.
 
 Si no existe ninguna cuenta con ese dato, aparece un aviso amarillo con el botón **Crear una cuenta nueva con este email**. Tocalo para seguir por el Paso 5.
 
@@ -134,9 +134,9 @@ Si no existe ninguna cuenta con ese dato, aparece un aviso amarillo con el botó
 En la lista del Paso 1, la columna **Acciones** de cada renglón tiene dos botones juntos:
 
 - **Lápiz azul (Editar)**: abre la pantalla para cambiar el usuario.
-- **Botón con la X (Quitar de mi comercio)**: le saca el acceso a tu comercio.
+- **Botón con la X (Quitar de mi organización)**: le saca el acceso a tu organización.
 
-> ⚠️ **Atención:** **Quitar de mi comercio** hace que la persona pierda el acceso. Su cuenta de PaxaPOS no se borra. Te pide confirmar antes.
+> ⚠️ **Atención:** **Quitar de mi organización** hace que la persona pierda el acceso. Su cuenta de PaxaPOS no se borra. Te pide confirmar antes.
 
 Al tocar el lápiz se abre la pantalla de edición:
 
@@ -156,7 +156,7 @@ Tiene los mismos bloques que el alta, sin usuario ni contraseña. Tocá **Guarda
 |---|---|---|
 | No veo los botones **Crear usuario nuevo** ni **Vincular usuario existente**. | Tu usuario no tiene permiso para administrar usuarios. | Pedile al dueño que revise tu rol en [Permisos por Rol](/user-guide/permisos-por-rol). |
 | **Vincular usuario existente** no encuentra a la persona. | El email o usuario no está escrito completo y exacto. | Escribilo de nuevo sin espacios. Si no existe, usá **Crear una cuenta nueva con este email**. |
-| No puedo darle el rol Dueño a alguien. | Solo el Dueño puede crear o asignar ese rol. | Pedile al dueño del comercio que lo haga. |
+| No puedo darle el rol Dueño a alguien. | Solo el Dueño puede crear o asignar ese rol. | Pedile al dueño de la organización que lo haga. |
 | La persona no puede entrar. | La contraseña está mal escrita o la cuenta está inactiva. | Revisá la columna **Activo** y editá al usuario. |
-| Quité a alguien por error. | Se tocó **Quitar de mi comercio**. | Volvé a sumarlo con **Vincular usuario existente**. |
+| Quité a alguien por error. | Se tocó **Quitar de mi organización**. | Volvé a sumarlo con **Vincular usuario existente**. |
 | Un mozo de PIN no aparece acá. | Los accesos por PIN están en otra pantalla. | Mirá [Usuarios con PIN](/user-guide/usuarios-con-pin). |

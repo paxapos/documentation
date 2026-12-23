@@ -16,7 +16,7 @@
 <div id="antes-de-empezar"></div>
 
 - Tu usuario tiene que tener el permiso **Compras** (módulo Operaciones) con la acción **Crear orden de compra**, en [Permisos por Rol](/user-guide/permisos-por-rol). El rol **Compras: arma y envía órdenes** ya lo trae.
-- La entrada aparece en el menú si tu comercio usa solicitudes de compra. Las solicitudes se cargan en [Solicitar una compra](/user-guide/solicitar-una-compra).
+- La entrada aparece en el menú si tu organización usa solicitudes de compra. Las solicitudes se cargan en [Solicitar una compra](/user-guide/solicitar-una-compra).
 - Si tu usuario solo ve sus centros de costo, arriba dice **Mostrando solo lo que pidieron en tus centros de costo.**
 
 ---
@@ -85,7 +85,7 @@ Cuando la orden se guarda, esas solicitudes salen de esta lista. Quien las pidi�
 
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
-| **No aparece Solicitudes de compra en el menú** | El comercio no usa solicitudes, o tu usuario no puede crear órdenes de compra. | Entrá por la pestaña **Solicitudes** de [Órdenes de compra](/user-guide/ordenes-de-compra), o pedile al dueño el permiso. |
+| **No aparece Solicitudes de compra en el menú** | La organización no usa solicitudes, o tu usuario no puede crear órdenes de compra. | Entrá por la pestaña **Solicitudes** de [Órdenes de compra](/user-guide/ordenes-de-compra), o pedile al dueño el permiso. |
 | **No veo las casillas ni el botón Armar orden** | Tu usuario no tiene la acción **Crear orden de compra**. | Pedile al dueño que la active en [Permisos por Rol](/user-guide/permisos-por-rol). |
 | **El botón Armar orden con los seleccionados está gris** | No tildaste nada. | Tildá al menos un renglón. |
 | **Una solicitud está en "Sin proveedor sugerido"** | La mercadería no tiene proveedor habitual. | Elegí el proveedor en la orden, o cargalo en [Mercaderías](/user-guide/mercaderias). |

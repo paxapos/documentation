@@ -2,8 +2,8 @@
 
 <div id="buchon-bot"></div>
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Sistema** → **Inteligencia Artificial** (solapa **Buchón Bot**)  
-> **¿Quién lo usa?:** Propietario / Administrador del Comercio
+> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Configuración general** → **Mensajería y notificaciones** → **Alertas del Buchón**  
+> **¿Quién lo usa?:** Propietario / Administrador de la organización
 
 > 🎯 **¿Para qué sirve esto?**  
 > Es tu "espía digital" que te avisa por Telegram cuando pasa algo raro en tu negocio. Desde que se acaba el stock hasta si alguien hace movimientos sospechosos. ¡Tus ojos cuando no estás!
@@ -76,27 +76,19 @@ Este módulo es **exclusivo del propietario**. Los empleados NO pueden acceder a
 <div id="paso-2-configurar-alertas"></div>
 
 1. **Entrá al sistema** con tu usuario de propietario.
-2. **Dirigite a:** Menú principal → **Configuración** → **Sistema** → **Inteligencia Artificial** (solapa **Buchón Bot**) o **Configuración** → **Buchón Bot**.
+2. **Dirigite a:** Menú principal → **Configuración** → **Configuración general** → **Mensajería y notificaciones** → **Alertas del Buchón**.
 3. **Pegar tu Chat ID** de Telegram.
 4. **Elegir qué alertas querés:**
 
-**⚙️ Tipos de alertas recomendadas:**
+**⚙️ Alertas que podés tildar:**
 
-**🔹 Stock bajo**  
-💡 _Recomendación:_ ✅ Activar  
-❓ _Por qué:_ Evitás quedarte sin productos
-
-**🔹 Ventas grandes**  
-💡 _Recomendación:_ ✅ Activar  
-❓ _Por qué:_ Control de caja
-
-**🔹 Anulaciones**  
-💡 _Recomendación:_ ✅ Activar  
-❓ _Por qué:_ Detectar irregularidades
-
-**🔹 Accesos fuera de hora**  
-💡 _Recomendación:_ ⚠️ Opcional  
-❓ _Por qué:_ Si tenés personal de confianza
+- **Notifica cierre de caja** (si usás arqueo de caja).
+- **Notifica cada mesa abierta**.
+- **Notifica cada mesa eliminada**.
+- **Notifica cada vez que eliminan productos en una comanda**.
+- **Notifica cada vez que eliminan una comanda**.
+- **Notifica cada vez que el stock alcanza el mínimo** (si usás Stock).
+- **Notifica OC pendientes de aprobación y cuando se aprueban/rechazan** (si usás Compras).
 
 ### **🎯 Paso 3: Ajustar umbrales**
 

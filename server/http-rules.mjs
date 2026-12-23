@@ -45,6 +45,13 @@ export const MANUAL_REDIRECTS = Object.freeze([
 	[/^\/user-guide\/config-del-comercio\/?$/, '/user-guide/configuracion-general'],
 	[/^\/user-guide\/crear-usuarios\/?$/, '/user-guide/usuarios-del-sistema'],
 	[/^\/user-guide\/agregar-personal\/?$/, '/user-guide/empleados'],
+	// Pantallas que pasaron a ser secciones de Configuración general: el ancla viaja en el
+	// `Location` y el navegador cae en la sección (paxapos/documentation#241, #252).
+	[/^\/user-guide\/info-fiscal-comercio\/?$/, '/user-guide/configuracion-general#fiscal-y-arca'],
+	[
+		/^\/user-guide\/mis-sesiones-activas\/?$/,
+		'/user-guide/configuracion-general#usuarios-y-acceso',
+	],
 
 	// "Compras y pagos" de PaxaPOS 3.18: los artículos de proveedores llevan el nombre de la pantalla
 	// actual (paxapos/documentation#247).
@@ -266,7 +273,13 @@ export function resolveRequest(url, env) {
 	}
 
 	const old = manualRedirect(decoded);
-	if (old) return { type: 'redirect', status: 301, location: encodePath(old), headers };
+	if (old) {
+		// El destino puede traer un ancla (`/x#seccion`): se codifica solo la ruta.
+		const hash = old.indexOf('#');
+		const location =
+			hash === -1 ? encodePath(old) : encodePath(old.slice(0, hash)) + old.slice(hash);
+		return { type: 'redirect', status: 301, location, headers };
+	}
 
 	if (decoded === '/' || decoded === '/index.html') {
 		return { type: 'redirect', status: 301, location: '/user-guide', headers };

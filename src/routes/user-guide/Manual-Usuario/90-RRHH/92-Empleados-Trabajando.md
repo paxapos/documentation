@@ -6,7 +6,7 @@
 > **¿Quién lo usa?:** Encargados, jefes de turno y recursos humanos.
 
 > 🎯 **¿Para qué sirve esto?**
-> Muestra quién está trabajando ahora mismo en tu comercio: todos los que marcaron el ingreso y todavía no marcaron la salida.
+> Muestra quién está trabajando ahora mismo en tu organización: todos los que marcaron el ingreso y todavía no marcaron la salida.
 > Desde acá también podés fichar un ingreso, marcar una salida o cerrar la jornada de todos juntos.
 
 ---
@@ -26,6 +26,8 @@
 ## 👀 Paso 1: Mirá quién está presente
 
 <div id="paso-1-mira-quien-esta-presente"></div>
+
+![Tarjetas de los empleados presentes con su hora de ingreso y el botón Egreso](images/pantallas/rrhh/trabajando-ahora.desktop.webp)
 
 Arriba a la izquierda ves un título grande. Por ejemplo: *8 Presentes*. Ese número son las personas con ingreso y sin salida.
 

@@ -9,7 +9,7 @@
 > Una mercadería es algo que le comprás a un proveedor, tal como te lo vende. Por ejemplo: *Harina 0000 x 25 kg* o *Coca Cola pack x 6*.
 > Acá cargás cómo lo comprás y cómo lo contás en el depósito, para que el stock y los costos den bien.
 
-> ⚡ **Nota:** el nombre **Mercadería** depende de cómo lo llame tu comercio. Puede decir **Insumo** o **Ítem**. El menú y los botones usan ese nombre.
+> ⚡ **Nota:** el nombre **Mercadería** depende de cómo lo llame tu organización. Puede decir **Insumo** o **Ítem**. El menú y los botones usan ese nombre.
 
 ---
 
@@ -18,7 +18,7 @@
 <div id="antes-de-empezar"></div>
 
 - Tu usuario tiene que tener el permiso **Compras** (módulo Operaciones) con la acción **Gestionar el catálogo de mercaderías**, en [Permisos por Rol](/user-guide/permisos-por-rol).
-- El grupo **Catálogo** del menú aparece si tu comercio compra con órdenes de compra o con solicitudes. Si solo cargás gastos, lo prendés desde [Mis pendientes](/user-guide/mis-pendientes#paso-3-mostra-los-pasos-que-tu-comercio-no-usa) → **Ver todos los pasos de compras**.
+- El grupo **Catálogo** del menú aparece si tu organización compra con órdenes de compra o con solicitudes. Si solo cargás gastos, lo prendés desde [Mis pendientes](/user-guide/mis-pendientes#paso-3-mostra-los-pasos-que-tu-comercio-no-usa) → **Ver todos los pasos de compras**.
 - Conviene tener cargado el proveedor. Mirá [Proveedores](/user-guide/proveedores).
 
 ---
@@ -153,5 +153,5 @@ Cuando no queda ninguna, dice **No hay Mercaderias para Asignar Rubro**.
 | **El stock sube 25 veces más (o menos) de lo que compré** | La **Equivalencia** está mal. | Tocá el lápiz y revisá **Comprás por**, **Contás por** y **Equivalencia**. |
 | **La receta usa gramos y la mercadería está en kilos** | La unidad de **Contás por** no coincide con la receta. | Usá la misma unidad en la mercadería y en la receta. |
 | **El costo sale en $0** | Todavía no la compraste. | Cargá una orden de compra o hacé clic en el costo y escribilo. |
-| **No aparece el grupo Catálogo en el menú** | Tu comercio no compra con órdenes ni con solicitudes, o no tenés el permiso. | Prendelo con **Ver todos los pasos de compras** en [Mis pendientes](/user-guide/mis-pendientes#paso-3-mostra-los-pasos-que-tu-comercio-no-usa), o pedile el permiso al dueño. |
+| **No aparece el grupo Catálogo en el menú** | Tu organización no compra con órdenes ni con solicitudes, o no tenés el permiso. | Prendelo con **Ver todos los pasos de compras** en [Mis pendientes](/user-guide/mis-pendientes#paso-3-mostra-los-pasos-que-tu-comercio-no-usa), o pedile el permiso al dueño. |
 | **Una factura cargada no sumó stock en un renglón** | Ese renglón quedó en **Ítems por vincular**. | Vinculalo a su mercadería (Paso 5). |
