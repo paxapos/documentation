@@ -7,7 +7,7 @@
 		"dev": "pnpm run generate && vite dev",
 		"dev:clean": "vite dev",
 		"build": "pnpm run generate && vite build",
-		"build:pages": "pnpm run generate && MANUAL_TARGET=pages vite build",
+		"build:pages": "MANUAL_TARGET=pages pnpm run generate && MANUAL_TARGET=pages vite build && node scripts/generate-pages-redirects.mjs",
 		"preview": "vite preview",
 		"start": "node server.js",
 		"prepare": "svelte-kit sync || echo ''",

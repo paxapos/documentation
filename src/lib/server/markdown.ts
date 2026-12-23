@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { fileNameToSlug, extractMarkdownTitle, extractDescription } from '$lib/utils/contentUtils';
 import { applyContactPlaceholders } from '$lib/config/contact';
 import type { ModuleCategory, ModuleSeo } from '$lib/types';
+import { sePublica } from '../../../server/pages-target.mjs';
 
 interface ContentDates {
 	modified: string;
@@ -74,7 +75,7 @@ async function buildIndex(): Promise<MarkdownIndex> {
 
 	for (const [path, loader] of Object.entries(modules)) {
 		const fileName = path.split('/').pop();
-		if (!fileName) continue;
+		if (!fileName || !sePublica(fileName)) continue;
 
 		const content = applyContactPlaceholders(String(await loader()));
 		const slug = fileNameToSlug(fileName);

@@ -14,6 +14,7 @@ import { execFileSync } from 'child_process';
 import { join, extname, relative } from 'path';
 import { fileURLToPath } from 'url';
 import { dirname } from 'path';
+import { sePublica } from '../server/pages-target.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -143,7 +144,7 @@ export function findAllMarkdownFiles(dir) {
 				const stat = statSync(fullPath);
 				if (stat.isDirectory()) {
 					searchDir(fullPath);
-				} else if (extname(item) === '.md') {
+				} else if (extname(item) === '.md' && sePublica(item)) {
 					files.push(fullPath);
 				}
 			}

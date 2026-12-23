@@ -13,8 +13,9 @@ const config = {
 		// existe: la página de error con status 404 real (+error.svelte).
 		//
 		// `MANUAL_TARGET=pages` (script `build:pages`) arma en `build-pages/` el sitio estático
-		// que se publica en la rama gh-pages: mismas páginas, sin server.js. Ahí no hay 301 de
-		// URLs viejas, headers ni `/mcp`; `404.html` es la página de error de GitHub Pages.
+		// que se publica en la rama gh-pages: mismas páginas, sin server.js. Ahí no hay
+		// headers ni `/mcp`, y las URLs viejas son páginas de reenvío (server/pages-target.mjs).
+		// `404.html` es la página de error de GitHub Pages.
 		adapter: paraPages
 			? adapterStatic({
 					pages: 'build-pages',
