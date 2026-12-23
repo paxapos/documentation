@@ -198,6 +198,8 @@ Cuando llega un pedido nuevo, suena un aviso y una voz lee la mesa y los platos.
 
 ### Cada plato
 
+<div id="cada-plato"></div>
+
 1. Tocá el plato para pasarlo al paso siguiente. Por ejemplo: de **Pendiente** a **Elaborando**.
 2. Volvé a tocarlo cuando avance otra vez. Por ejemplo: a **Listo**.
 3. En el último paso ya no cambia más.
@@ -208,12 +210,16 @@ Si elegiste un puesto, solo podés tocar los platos de tu puesto. Los demás se 
 
 ### La comanda entera
 
+<div id="la-comanda-entera"></div>
+
 - Abajo de la tarjeta está el botón con el paso siguiente. Por ejemplo: **Pasar a Marchando ▸**. Tocalo para avanzar la comanda.
 - Si elegiste un puesto, el botón dice, por ejemplo, **Todo lo de Parrilla listo ▸**. Termina de una vez todos los platos de ese puesto.
 - Cuando se termina el último plato, la comanda se entrega sola y sale de la pantalla. Es lo que viene configurado, y también podés tocar **Deshacer**.
 - Si apagaste la entrega automática, aparece la barra verde **TODOS LISTOS — MARCAR COMO** y el paso. Tocala para pasar la comanda a ese paso.
 
 ### Cuando el mozo retira
+
+<div id="cuando-el-mozo-retira"></div>
 
 1. Con la comanda en el último paso antes de **Entregada**, tocá el botón de abajo.
 2. La comanda pasa a **Entregada** y sale de la pantalla. No pregunta nada.
@@ -223,9 +229,13 @@ Si elegiste un puesto, solo podés tocar los platos de tu puesto. Los demás se 
 
 ### Los tres puntitos ⋮
 
+<div id="los-tres-puntitos"></div>
+
 Algunos usuarios ven **⋮** arriba a la derecha de la tarjeta. Abre la lista de estados. Tocá uno para pasar la comanda directo a ese estado. Si elegís **Borrador** o **Entregada**, sale de la pantalla.
 
 ### Lo que ve el mozo en el salón
+
+<div id="lo-que-ve-el-mozo-en-el-salon"></div>
 
 Con el Comandero activo, el [Salón de Ventas](/user-guide/salon-de-ventas) muestra el estado de cada comanda. El mozo ve si está **Confirmada**, **Lista** o **Entregada** sin ir a la cocina. No hay que configurar nada más.
 

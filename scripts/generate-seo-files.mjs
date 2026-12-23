@@ -18,6 +18,7 @@ import {
 	PROJECT_DIR,
 	loadContentDates,
 } from './shared-utils.mjs';
+import { PARA_PAGES } from '../server/pages-target.mjs';
 
 console.log('Generando archivos optimizados para SEO e IA...');
 
@@ -241,6 +242,7 @@ function generateLlmsTxt(contentIndex) {
 	const lines = [
 		'# PaxaPOS LLM Index',
 		`# Updated: ${contentIndex.generated_at}`,
+		...(PARA_PAGES ? [] : [`# MCP: ${BASE_SITE_URL}/mcp`]),
 		`${BASE_SITE_URL}/llms/index.txt`,
 	];
 
