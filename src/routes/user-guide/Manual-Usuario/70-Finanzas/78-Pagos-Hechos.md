@@ -166,8 +166,8 @@ Es el **Libro de Retenciones**: lo que les retuviste a tus proveedores al pagarl
 
 | Problema                                                      | Causa más frecuente                                                | Solución recomendada                                                                      |
 | ------------------------------------------------------------- | ------------------------------------------------------------------ | ----------------------------------------------------------------------------------------- |
-| **No veo las pestañas Pagos a autorizar y Cheques y pagarés** | Tu organización no usa órdenes de pago.                                | Consultá con un administrador.                                                            |
-| **No veo la pestaña Retenciones**                             | Tu organización no tiene activadas las retenciones.                    | Pedile a un administrador que las active.                                                 |
+| **No veo las pestañas Pagos a autorizar y Cheques y pagarés** | Tu organización no usa órdenes de pago.                            | Consultá con un administrador.                                                            |
+| **No veo la pestaña Retenciones**                             | Tu organización no tiene activadas las retenciones.                | Pedile a un administrador que las active.                                                 |
 | **La flechita solo deja Ver**                                 | El pago es de antes del último cierre de caja, o no tenés permiso. | Pedile a un administrador que lo corrija.                                                 |
 | **Pagué una factura y no aparece el pago**                    | Hay un filtro puesto.                                              | Tocá **Quitar los filtros** o vaciá los casilleros y tocá **Buscar**.                     |
 | **Cargué un pago por error**                                  | Se eligió mal la factura o el importe.                             | Tocá **▾** → **Eliminar** y volvé a pagar desde [Pagar](/user-guide/pagar).               |

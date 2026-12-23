@@ -101,11 +101,11 @@ El nombre es un link solo si tu usuario puede ver lo que hay que pagar (acción 
 
 <div id="resolucion-de-inconvenientes"></div>
 
-| Problema                                       | Causa más frecuente                                                       | Solución recomendada                                                                         |
-| ---------------------------------------------- | ------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| **El proveedor no aparece en la tabla**        | No tiene saldo. Los proveedores saldados no se muestran.                  | Buscá sus facturas en [Gastos](/user-guide/gastos), chip **Todos**.                          |
-| **La deuda total es $0,00**                    | Todos los gastos están pagos o no hay ninguno cargado.                    | Cargá uno en [Cargar gasto](/user-guide/cargar-gasto).                                       |
-| **Cargué una factura y no suma deuda**         | Al guardarla elegiste **Sí, ya lo pagué**.                                | Mirala en [Gastos](/user-guide/gastos), columna **Falta pagar**.                             |
-| **El nombre del proveedor no es un link**      | Tu usuario no puede ver lo que hay que pagar.                             | Pedile a un administrador que lo active en [Permisos por Rol](/user-guide/permisos-por-rol). |
+| Problema                                       | Causa más frecuente                                                           | Solución recomendada                                                                         |
+| ---------------------------------------------- | ----------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| **El proveedor no aparece en la tabla**        | No tiene saldo. Los proveedores saldados no se muestran.                      | Buscá sus facturas en [Gastos](/user-guide/gastos), chip **Todos**.                          |
+| **La deuda total es $0,00**                    | Todos los gastos están pagos o no hay ninguno cargado.                        | Cargá uno en [Cargar gasto](/user-guide/cargar-gasto).                                       |
+| **Cargué una factura y no suma deuda**         | Al guardarla elegiste **Sí, ya lo pagué**.                                    | Mirala en [Gastos](/user-guide/gastos), columna **Falta pagar**.                             |
+| **El nombre del proveedor no es un link**      | Tu usuario no puede ver lo que hay que pagar.                                 | Pedile a un administrador que lo active en [Permisos por Rol](/user-guide/permisos-por-rol). |
 | **No aparece el recuadro por centro de costo** | Toda la deuda está **Sin centro**, o tu organización no usa centros de costo. | Es normal. Mirá [Centros de Costo](/user-guide/centros-de-costo).                            |
-| **Quiero ver la deuda de un solo local**       | Estás mirando el total de todos.                                          | Tocá el nombre del local en el recuadro **Deuda por PDV / Centro de costo**.                 |
+| **Quiero ver la deuda de un solo local**       | Estás mirando el total de todos.                                              | Tocá el nombre del local en el recuadro **Deuda por PDV / Centro de costo**.                 |
