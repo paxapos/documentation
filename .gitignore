@@ -7,6 +7,7 @@ node_modules
 .wrangler
 /.svelte-kit
 /build
+/build-pages
 
 # Archivos generados por `pnpm generate` (scripts/generate-*.mjs)
 /static/ai-metadata.json
