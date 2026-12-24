@@ -27,6 +27,10 @@
 
 <div id="paso-1-entra-a-la-pantalla"></div>
 
+![Menú Compras y pagos con la opción Gastos resaltada debajo del título Gastos y pagos](images/manual/70-finanzas/76-01-menu-gastos.png)
+
+![Pantalla Gastos con los botones Exportar y Cargar gasto, la fila de chips, el buscador, los totales y la lista de gastos](images/manual/70-finanzas/76-02-pantalla-gastos.png)
+
 1. En el menú de la izquierda, tocá **Compras y pagos**.
 2. Tocá **Gastos**. Está debajo del título **Gastos y pagos**.
 
@@ -40,6 +44,8 @@ Arriba dice **Gastos** y, al lado: _Lo que se compró y lo que se debe._ A la de
 ## 🏷️ Paso 2: Elegí un chip
 
 <div id="paso-2-elegi-un-chip"></div>
+
+![Fila de chips: A pagar, Vencidos, Vence esta semana, Por revisar, Recién cargadas, Leídos por IA sin QR, Sin orden de compra, Del mes y Todos](images/manual/70-finanzas/76-03-chips.png)
 
 Debajo del título hay una fila de botones, los **chips**. Cada uno muestra una parte de los gastos. El número del chip es cuántos gastos piden que hagas algo.
 
@@ -62,6 +68,8 @@ Solo ves los chips que corresponden a tus permisos. Por ejemplo, **A pagar**, **
 ## 🔎 Paso 3: Buscá una factura de un proveedor
 
 <div id="paso-3-busca-una-factura-de-un-proveedor"></div>
+
+![Buscador de gastos con Desde, Hasta, Cargada desde, Cargada hasta, el botón Buscar y los Más filtros abiertos](images/manual/70-finanzas/76-04-buscador.png)
 
 Completá lo que sepas y tocá **Buscar**:
 
@@ -93,6 +101,10 @@ Arriba de la lista, tres números suman **todos** los gastos que coinciden, no s
 - **Sin IVA**: lo que suman sin IVA.
 - **Falta pagar**: lo que todavía no pagaste. En rojo si hay deuda, en verde si no.
 
+![Recuadro con los tres totales de la búsqueda: Total, Sin IVA y Falta pagar en rojo](images/manual/70-finanzas/76-05-totales.png)
+
+![Renglón de un gasto con casilla, fecha, proveedor, comprobante, total, falta pagar, vencimiento, estado A pagar y el botón Pagar con su flechita](images/manual/70-finanzas/76-06-renglon-gasto.png)
+
 Las columnas de la lista son:
 
 - **Casilla**: para elegir gastos (Paso 6). Un candado indica que el gasto está en un cierre.
@@ -109,6 +121,8 @@ Con **Columnas** podés sumar **Clasificación**, **Bien de uso**, **Imagen**, *
 ## ⚙️ Paso 5: Usá el botón de cada gasto
 
 <div id="paso-5-usa-el-boton-de-cada-gasto"></div>
+
+![Menú desplegable de un gasto con las opciones Ver, Editar, Duplicar y Borrar](images/manual/70-finanzas/76-07-menu-de-un-gasto.png)
 
 Cada renglón tiene un botón con lo que hay que hacer:
 

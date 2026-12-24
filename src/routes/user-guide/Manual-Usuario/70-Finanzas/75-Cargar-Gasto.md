@@ -28,6 +28,10 @@
 
 <div id="paso-1-entra-a-la-pantalla"></div>
 
+![Menú Compras y pagos con la opción Cargar gasto resaltada debajo del título Gastos y pagos](images/manual/70-finanzas/75-01-menu-cargar-gasto.png)
+
+![Pantalla Cargar gasto con la pregunta ¿Tenés el comprobante? y los botones Subir foto o PDF, Cargar a mano y Sin comprobante](images/manual/70-finanzas/75-02-pantalla-cargar-gasto.png)
+
 1. En el menú de la izquierda, tocá **Compras y pagos**.
 2. Tocá **Cargar gasto**. Está debajo del título **Gastos y pagos**.
 
@@ -41,6 +45,8 @@ Arriba dice **Cargar gasto** y, abajo del título: _Lo esencial es el proveedor,
 
 <div id="paso-2-elegi-si-tenes-el-comprobante"></div>
 
+![Recuadro ¿Tenés el comprobante? con los tres botones Subir foto o PDF, Cargar a mano y Sin comprobante](images/manual/70-finanzas/75-03-tenes-el-comprobante.png)
+
 La pantalla pregunta **¿Tenés el comprobante?** y ofrece tres botones:
 
 - **Subir foto o PDF**: tenés la foto o el PDF de la factura. Aparece un recuadro para adjuntarla.
@@ -53,6 +59,8 @@ Recién al elegir uno aparecen los demás casilleros.
 
 <div id="si-elegiste-subir-foto-o-pdf"></div>
 
+![Recuadro punteado con la nube de subida y el texto Arrastrá la foto o el PDF, o hacé clic, para PDF, JPG o PNG de hasta 10 MB](images/manual/70-finanzas/75-04-subir-foto-o-pdf.png)
+
 - Arrastrá la foto o el PDF hasta el recuadro que dice **Arrastrá la foto o el PDF, o hacé clic**, o tocalo y elegí el archivo.
 - Sirve un PDF, JPG o PNG de hasta 10 MB.
 - Si tu organización tiene la lectura con inteligencia artificial, PaxaPOS puede leer los datos de la factura. Si no, los completás vos.
@@ -64,6 +72,8 @@ Recién al elegir uno aparecen los demás casilleros.
 ## 📝 Paso 3: Completá lo esencial
 
 <div id="paso-3-completa-lo-esencial"></div>
+
+![Casilleros de lo esencial: Proveedor, Fecha, Total, Comprobante, Punto de venta, Número y Vence, con un aviso que ofrece vincular la factura a una orden de compra](images/manual/70-finanzas/75-05-lo-esencial.png)
 
 - **Proveedor**: escribí parte del nombre o el CUIT y elegí el proveedor de la lista. Por ejemplo: _Distribuidora Ejemplo_.
 - **Fecha**: la fecha de la factura. Viene con la de hoy.
@@ -92,6 +102,8 @@ Si el proveedor te reconoce un saldo a favor sin una nota de crédito fiscal, el
 ## 💸 Paso 4: Contestá si ya lo pagaste
 
 <div id="paso-4-contesta-si-ya-lo-pagaste"></div>
+
+![Pregunta ¿Ya lo pagaste? con las opciones No, queda a pagar, Sí, ya lo pagué y Preparar el pago para que lo autorice otra persona](images/manual/70-finanzas/75-06-ya-lo-pagaste.png)
 
 La pantalla pregunta **¿Ya lo pagaste?**:
 
@@ -181,6 +193,8 @@ En el panel **Ítems de la factura** cargás el detalle de lo que compraste. Sir
 ## 💾 Paso 6: Guardá
 
 <div id="paso-6-guarda"></div>
+
+![Botón azul Guardar gasto al final de la pantalla](images/manual/70-finanzas/75-07-boton-guardar.png)
 
 El botón azul de abajo cambia según lo que contestaste en **¿Ya lo pagaste?**:
 

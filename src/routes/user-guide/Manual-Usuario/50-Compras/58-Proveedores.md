@@ -24,8 +24,12 @@
 
 <div id="paso-1-entra-a-la-pantalla"></div>
 
+![Pantalla Proveedores con el botón verde Nuevo Proveedor, el recuadro de búsqueda y la lista con los botones Ver proveedor y la flechita](images/manual/50-compras/58-02-pantalla-proveedores.png)
+
 1. En el menú de la izquierda, tocá **Compras y pagos**.
 2. Tocá **Proveedores**. Está debajo del título **Consultar**.
+
+   ![Menú Compras y pagos con la opción Proveedores resaltada, debajo del título Consultar](images/manual/50-compras/58-01-menu-proveedores.png)
 
 Arriba dice **Proveedores**. A la derecha está el botón verde **Nuevo Proveedor**. Si tu comercio usa **Mi red**, también ves **Buscar proveedores en PaxaPos**.
 
@@ -59,6 +63,9 @@ En el recuadro de búsqueda tenés:
 <div id="paso-3-carga-un-proveedor-nuevo"></div>
 
 1. Tocá el botón verde **Nuevo Proveedor**, arriba a la derecha.
+
+   ![Botón verde Nuevo Proveedor](images/manual/50-compras/58-03-boton-nuevo-proveedor.png)
+
 2. Se abre el formulario. Tiene cinco recuadros.
 
 ### Información del Proveedor
@@ -122,6 +129,8 @@ A la derecha de cada proveedor hay dos botones: **Ver proveedor** abre su ficha 
 
 <div id="paso-5-mira-la-ficha-del-proveedor"></div>
 
+![Pantalla Detalles del Proveedor con los botones Editar Proveedor, Borrar Proveedor y Hacer un pedido, los datos del proveedor y las tarjetas de resumen](images/manual/50-compras/58-05-ficha-del-proveedor.png)
+
 1. Tocá **Ver proveedor**, a la derecha del proveedor.
 2. Se abre **Detalles del Proveedor**, con su nombre, su CUIT y sus datos.
 
@@ -133,6 +142,8 @@ Arriba a la derecha tenés:
 ### Las tarjetas
 
 <div id="las-tarjetas"></div>
+
+![Tarjetas Cuenta corriente, Gastos, Compras y Recepción de la ficha del proveedor](images/manual/50-compras/58-09-tarjetas.png)
 
 Según lo que tu usuario puede ver del proveedor (su deuda, sus gastos), aparecen estas tarjetas:
 
@@ -147,6 +158,8 @@ Abajo están **Lo más comprado**, **Señales operativas** (la última orden, la
 
 <div id="las-pestanas"></div>
 
+![Pestañas de la ficha: Órdenes de compra, Tabla historica de gastos del proveedor, Cuenta corriente, Lista de precios, Lista publicada y Lo que compartimos](images/manual/50-compras/58-06-pestanas.png)
+
 - **Órdenes de compra**: lo que le pediste, renglón por renglón.
 - **Tabla historica de gastos del proveedor**: sus facturas, cargadas como gastos.
 - **Cuenta corriente**: facturas y pagos, con el saldo.
@@ -156,6 +169,8 @@ Abajo están **Lo más comprado**, **Señales operativas** (la última orden, la
 ### La cuenta corriente
 
 <div id="la-cuenta-corriente"></div>
+
+![Pestaña Cuenta corriente con las tarjetas Saldo a pagar, Vencido, Próximos 7 días y Saldo a favor, los filtros Año y Mostrar y el enlace Volver a Lista de Proveedores](images/manual/50-compras/58-07-cuenta-corriente.png)
 
 1. Tocá la pestaña **Cuenta corriente**.
 2. Arriba ves **Saldo a pagar**, **Vencido**, **Próximos 7 días** y **Saldo a favor**. Cuentan siempre todos los años.
@@ -171,6 +186,8 @@ Para volver, tocá **Volver a Lista de Proveedores**, abajo de todo.
 ## 🔗 Paso 6: Juntá dos proveedores repetidos (Unificar)
 
 <div id="paso-6-junta-dos-proveedores-repetidos-unificar"></div>
+
+![Pantalla Unificar proveedores con los campos Proveedor a eliminar y Proveedor destino y el botón azul Unificar](images/manual/50-compras/58-08-pantalla-unificar.png)
 
 > ⚠️ **Atención:** **Unificar** borra un proveedor y pasa todo lo suyo al otro. No se puede deshacer.
 

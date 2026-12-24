@@ -26,6 +26,8 @@
 
 <div id="paso-1-entra-a-la-pantalla"></div>
 
+![Menú Compras y pagos con la opción Pagar resaltada debajo del título Gastos y pagos](images/manual/70-finanzas/77-01-menu-pagar.png)
+
 1. En el menú de la izquierda, tocá **Compras y pagos**.
 2. Tocá **Pagar**. Está debajo del título **Gastos y pagos**. El número al lado son los gastos vencidos.
 
@@ -64,6 +66,8 @@ Los gastos están agrupados en **Vencidos**, **Vencen esta semana**, **Próximos
 1. Tildá la casilla de cada gasto que querés pagar.
 2. Abajo aparece una barra con el total. Tocá **Pagar**.
 
+   ![Barra de abajo con el proveedor elegido, la cantidad de gastos, el total y el botón verde Pagar](images/manual/70-finanzas/77-05-barra-pagar.png)
+
 Si un gasto ya tiene un pago preparado, lo dice debajo. Por ejemplo: **Pago preparado · para autorizar**.
 
 Si tu organización usa los controles de compras, algunos gastos dicen **Todavía no se puede pagar:** y el motivo. No tienen casilla.
@@ -87,6 +91,8 @@ Tocá el nombre del proveedor para ver solo lo suyo. Arriba dice **Mostrando sol
 
 <div id="paso-4-completa-el-pago"></div>
 
+![Pantalla Pagar con el encabezado Vas a pagarle a Distribuidora Ejemplo, el gasto con su importe y los casilleros de medio de pago, fecha, número de operación, comprobante e importe a pagar](images/manual/70-finanzas/77-06-pantalla-completar-el-pago.png)
+
 Se abre la pantalla **Pagar**. Arriba dice a quién le pagás, por ejemplo **Vas a pagarle a Distribuidora Ejemplo**, con cada gasto, su importe y el **Total**.
 
 - **¿Cómo se paga?**: el medio. Por ejemplo: _Efectivo_ o _Transferencia_. Son los medios de [Medios de cobro](/user-guide/medios-de-cobro).
@@ -103,6 +109,8 @@ Para terminar:
 
 - **Registrar pago**: registra el pago. Si tu organización usa **Pagos a autorizar**, en su lugar ves **Preparar pago** (queda para que otra persona lo autorice) y **Registrar como ya pagado**.
 - **Cancelar**: sale sin pagar.
+
+![Botones del final del pago: Preparar pago, Registrar como ya pagado y Cancelar](images/manual/70-finanzas/77-07-botones-preparar-pago.png)
 
 > ⚠️ **Atención:** **Registrar pago** y **Registrar como ya pagado** registran un pago de verdad y bajan la deuda. Revisá el medio y el importe antes de tocarlos.
 

@@ -27,8 +27,12 @@
 
 <div id="paso-1-entra-a-la-pantalla"></div>
 
+![Pantalla Mercaderías con el botón Nuevo Mercadería, el botón de ayuda, Descargar Excel, el recuadro de búsqueda y la lista](images/manual/50-compras/59-02-pantalla-mercaderias.png)
+
 1. En el menú de la izquierda, tocá **Compras y pagos**.
 2. Tocá **Mercaderías**. Está debajo del título **Catálogo**.
+
+   ![Menú Compras y pagos con la opción Mercaderías resaltada, debajo del título Catálogo de compras](images/manual/50-compras/59-01-menu-mercaderias.png)
 
 Arriba dice **Mercaderías** y, al lado: *Todo lo que se compra: ingredientes e insumos con sus costos*. A la derecha tenés:
 
@@ -101,7 +105,7 @@ El recuadro **¿Cuántos mercaderías puedo crear?** explica cuándo conviene un
 
 <div id="paso-4-mira-o-cambia-una-mercaderia"></div>
 
-![Los cuatro botones de un renglón: ojo, hojita, lápiz y tacho](images/manual/50-compras/56-42-botones-del-renglon.png)
+![Los cuatro botones de un renglón: ojo, hojita, lápiz y tacho](images/manual/50-compras/59-05-botones-del-renglon.png)
 
 A la derecha de cada renglón hay cuatro botones:
 
@@ -127,6 +131,8 @@ Cuando cargás la factura de un proveedor con foto, la IA lee cada renglón. Si 
 
 Si no hay nada, dice **No hay ítems pendientes de vincular.**
 
+![Pantalla Ítems por vincular con el aviso verde No hay ítems pendientes de vincular](images/manual/50-compras/59-03-items-por-vincular.png)
+
 > 💡 **Consejo útil:** si la mercadería no existe todavía, creala en esta pantalla (Paso 3) y después volvé a vincularla.
 
 ---
@@ -137,6 +143,9 @@ Si no hay nada, dice **No hay ítems pendientes de vincular.**
 
 1. En el menú, debajo de **Catálogo**, tocá **Mercaderías sin rubro**.
 2. Arriba dice cuántas quedan. Se abre una mercadería por vez.
+
+   ![Pantalla Mercaderías sin rubro con el cartel Quedan, el formulario con Unidad De Medida, Rubro y Default Proveedor y el botón Guardar](images/manual/50-compras/59-04-mercaderias-sin-rubro.png)
+
 3. Elegí el rubro y, si querés, la unidad y el proveedor habitual.
 4. Tocá **Guardar**. Pasa a la siguiente.
 

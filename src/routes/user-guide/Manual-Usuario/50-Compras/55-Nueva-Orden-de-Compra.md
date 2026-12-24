@@ -30,15 +30,21 @@
 2. Tocá **Órdenes de compra**. Está debajo del título **Comprar**.
 3. Tocá el botón azul **Nueva orden de compra**, arriba a la derecha.
 
+   ![Botón azul Nueva orden de compra, arriba a la derecha de la lista de órdenes](images/manual/50-compras/55-01-boton-nueva-orden-de-compra.png)
+
 También llegás con el botón **Hacer un pedido** de la ficha de un proveedor. Mirá [Proveedores](/user-guide/proveedores#paso-5-mira-la-ficha-del-proveedor). Ahí el proveedor ya viene elegido.
 
 Arriba dice **Nueva orden de compra**.
+
+![Pantalla Nueva orden de compra con el campo Proveedor, la sección Qué se compra con su primer renglón, Para cuándo y Centro de costo](images/manual/50-compras/55-02-pantalla-nueva-orden-de-compra.png)
 
 ---
 
 ## 🏢 Paso 2: Elegí el proveedor
 
 <div id="paso-2-elegi-el-proveedor"></div>
+
+![Campo Proveedor con un proveedor elegido y sus datos debajo: teléfono, email, CUIT y rubros](images/manual/50-compras/55-03-campo-proveedor.png)
 
 1. En **Proveedor**, escribí parte del nombre o el CUIT.
 2. Tocalo en la lista que aparece. Abajo se ven sus datos.
@@ -50,6 +56,8 @@ Arriba dice **Nueva orden de compra**.
 ## 📦 Paso 3: Cargá qué se compra
 
 <div id="paso-3-carga-que-se-compra"></div>
+
+![Sección Qué se compra con un renglón cargado: Qué se pide, Mercadería, Cantidad, U.M., Precio Total s/Imp. y Observación](images/manual/50-compras/55-04-que-se-compra.png)
 
 En **Qué se compra**, cada renglón es una cosa que pedís. De izquierda a derecha:
 
@@ -92,6 +100,8 @@ En **Más opciones**, plegado, tenés:
 ## 💾 Paso 5: Guardá la orden
 
 <div id="paso-5-guarda-la-orden"></div>
+
+![Botones Cancelar y Guardar y pedir autorización, con la línea que explica que la orden queda esperando autorización](images/manual/50-compras/55-05-boton-guardar.png)
 
 El botón azul de abajo a la derecha dice qué va a pasar. Debajo tiene una línea que lo explica. Según tu organización, dice:
 

@@ -27,6 +27,10 @@
 
 <div id="paso-1-entra-a-la-pantalla"></div>
 
+![Menú Compras y pagos con la opción Pagos hechos resaltada debajo del título Gastos y pagos](images/manual/70-finanzas/78-01-menu-pagos-hechos.png)
+
+![Pantalla Pagos con las pestañas Pagos hechos, Pagos a autorizar, Cheques y pagarés y Retenciones, el buscador y la lista de pagos](images/manual/70-finanzas/78-02-pantalla-pagos-hechos.png)
+
 1. En el menú de la izquierda, tocá **Compras y pagos**.
 2. Tocá **Pagos hechos**. Está debajo del título **Gastos y pagos**.
 
@@ -100,6 +104,8 @@ La flechita **▾** abre el resto, según tus permisos y el estado del pago:
 
 <div id="avisale-al-proveedor-por-whatsapp"></div>
 
+![Pago abierto como recibo, con a quién se pagó, cuánto, cómo, cuándo y qué gasto canceló, y el botón verde Avisar por WhatsApp](images/manual/70-finanzas/78-08-recibo-del-pago.png)
+
 Cuando le pagás a un proveedor, podés avisarle por WhatsApp con el mensaje ya escrito.
 
 1. Tocá **Ver** en el pago.
@@ -122,6 +128,8 @@ El mensaje dice cuánto se pagó, cómo, cuándo y por qué factura u orden de c
 
 <div id="pagos-a-autorizar"></div>
 
+![Pestaña Pagos a autorizar, solapa Para autorizar, con un pago preparado y los botones Ver detalle, Rechazar y Autorizar](images/manual/70-finanzas/78-05-pagos-a-autorizar.png)
+
 Son los pagos que alguien preparó y todavía no se hicieron. Arriba hay tres pestañas más: **Para autorizar**, **Autorizados, para hacer** y **Rechazados**, cada una con su cantidad.
 
 - En cada pago ves el proveedor, las facturas, el medio y el vencimiento.
@@ -129,6 +137,10 @@ Son los pagos que alguien preparó y todavía no se hicieron. Arriba hay tres pe
 - **Autorizar** y **Rechazar**: para quien autoriza pagos.
 - **Hacer el pago**: en un pago autorizado. Recién ahí se paga de verdad.
 - **Ir a Pagar**: te lleva a [Pagar](/user-guide/pagar).
+
+![Solapa Autorizados, para hacer con un pago autorizado y los botones Ver detalle y Hacer el pago](images/manual/70-finanzas/78-06-autorizados-para-hacer.png)
+
+![Ventana Hacer el pago con el resumen del pago, la Fecha de Pago Efectivo y el botón Confirmar Pago Ejecutado](images/manual/70-finanzas/78-07-ventana-hacer-el-pago.png)
 
 Si hay cheques o pagarés que vencen en los próximos 7 días, arriba aparece el aviso **Cheques y pagarés próximos a vencer**.
 

@@ -25,6 +25,8 @@
 
 <div id="paso-1-entra-a-la-pantalla"></div>
 
+![Menú Compras y pagos con la opción Solicitar una compra resaltada, debajo del título Comprar](images/manual/50-compras/52-01-menu-solicitar-una-compra.png)
+
 1. En el menú de la izquierda, tocá **Compras y pagos**.
 2. Tocá **Solicitar una compra**. Está debajo del título **Comprar**.
 
@@ -32,11 +34,15 @@ También llegás con el botón **Solicitar una compra** de [Órdenes de compra](
 
 Arriba dice **Solicitar una compra** y, abajo: *Anotá lo que necesitás. Quien compra lo ve y arma la orden; vos vas a ver en qué quedó en Mis solicitudes.*
 
+![Pantalla Solicitar una compra con el filtro Buscar por rubro, un renglón vacío con Qué, Cuánto, U.M. y Nota, el botón Agregar otro mercadería, el campo Para cuándo y el botón verde Solicitar](images/manual/50-compras/52-02-pantalla-solicitar-una-compra.png)
+
 ---
 
 ## 📝 Paso 2: Anotá lo que falta
 
 <div id="paso-2-anota-lo-que-falta"></div>
+
+![Tres renglones completos de la solicitud, con Qué, Cuánto, U.M. y Nota, y una X roja para borrar cada uno](images/manual/50-compras/52-03-renglones-completos.png)
 
 Cada renglón es una cosa que pedís.
 
@@ -52,6 +58,8 @@ Cada renglón es una cosa que pedís.
 
 <div id="para-cuando"></div>
 
+![Campo Para cuándo con un selector de fecha para elegir el día](images/manual/50-compras/52-04-campo-para-cuando.png)
+
 Si lo necesitás para un día, completá **Para cuándo**, abajo de los renglones. Vale para toda la solicitud. No se puede elegir un día que ya pasó.
 
 ---
@@ -60,9 +68,14 @@ Si lo necesitás para un día, completá **Para cuándo**, abajo de los renglone
 
 <div id="paso-3-manda-la-solicitud"></div>
 
+![Botón verde Solicitar](images/manual/50-compras/52-05-boton-solicitar.png)
+
 1. Tocá el botón verde **Solicitar**.
 2. Si escribiste algo que no está en el catálogo, primero aparece una ventana que te muestra los nombres nuevos (Paso 4).
 3. Aparece el aviso **Listo, quedó anotado. Lo ve** y el nombre de quien compra. Si pediste varias cosas, dice **quedaron anotados**.
+
+   ![Aviso verde Éxito arriba a la derecha de Mis solicitudes: Listo, quedaron anotados, y quién lo ve](images/manual/50-compras/52-07-aviso-quedo-anotado.png)
+
 4. Se abre **Mis solicitudes** (Paso 5).
 
 ---
@@ -70,6 +83,8 @@ Si lo necesitás para un día, completá **Para cuándo**, abajo de los renglone
 ## 🆕 Paso 4: Si escribiste algo que no está en el catálogo
 
 <div id="paso-4-si-escribiste-algo-que-no-esta-en-el-catalogo"></div>
+
+![Ventana Se van a crear mercaderías nuevas en el catálogo, con el nombre nuevo y los botones Cancelar y Sí, crearlas](images/manual/50-compras/52-06-ventana-mercaderias-nuevas.png)
 
 Antes de guardar, se abre la ventana **Se van a crear mercaderías nuevas en el catálogo**. Te muestra los nombres que no existen todavía.
 
@@ -84,6 +99,8 @@ Antes de guardar, se abre la ventana **Se van a crear mercaderías nuevas en el 
 ## 👀 Paso 5: Mirá en qué quedó (Mis solicitudes)
 
 <div id="mis-solicitudes"></div>
+
+![Pantalla Mis solicitudes con los filtros Todas, Anotadas, En una orden, Llegaron y No se van a comprar, y la lista con Qué, Cuánto, Para cuándo y En qué quedó](images/manual/50-compras/52-08-mis-solicitudes.png)
 
 **Mis solicitudes** muestra lo que pediste vos y en qué quedó cada cosa. Llegás desde el enlace **Mis solicitudes** de esta pantalla o desde la tarjeta **Mis solicitudes de compra** de [Mis pendientes](/user-guide/mis-pendientes).
 

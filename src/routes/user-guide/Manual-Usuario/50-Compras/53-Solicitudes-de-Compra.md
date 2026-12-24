@@ -25,6 +25,8 @@
 
 <div id="paso-1-entra-a-la-pantalla"></div>
 
+![Menú Compras y pagos con la opción Solicitudes de compra resaltada, debajo del título Comprar](images/manual/50-compras/53-01-menu-solicitudes-de-compra.png)
+
 1. En el menú de la izquierda, tocá **Compras y pagos**.
 2. Tocá **Solicitudes de compra**. Está debajo del título **Comprar**.
 
@@ -37,6 +39,8 @@ Si no hay nada pendiente, la pantalla dice **No hay nada para comprar: todo lo q
 ## 📋 Paso 2: Mirá lo que pidieron
 
 <div id="paso-2-mira-lo-que-pidieron"></div>
+
+![Pantalla Solicitudes de compra con las pestañas Órdenes y Solicitudes y la lista de pedidos agrupada, con casillas y el botón No comprar en cada renglón](images/manual/50-compras/53-02-pantalla-solicitudes-de-compra.png)
 
 Las solicitudes están agrupadas por proveedor. Es el proveedor habitual de cada mercadería. Lo que no tiene proveedor habitual va al final, en **Sin proveedor sugerido**.
 
@@ -55,7 +59,13 @@ Cada renglón muestra:
 <div id="paso-3-arma-la-orden-con-lo-que-tildaste"></div>
 
 1. Tildá la casilla de cada cosa que vas a comprar. La casilla del título del grupo tilda todo lo de ese proveedor.
+
+   ![Renglón de una solicitud con su casilla tildada y el botón No comprar a la derecha](images/manual/50-compras/53-03-solicitud-tildada.png)
+
 2. Tocá **Armar orden con los seleccionados**. Está arriba y también abajo de la lista.
+
+   ![Botón azul Armar orden con los seleccionados, con un 1 que indica cuántas solicitudes están tildadas](images/manual/50-compras/53-04-boton-armar-orden.png)
+
 3. Se abre [Nueva orden de compra](/user-guide/nueva-orden-de-compra) con los renglones ya cargados y el proveedor sugerido.
 4. Si alguien pidió para un día, la fecha de **Para cuándo** de la orden viene con la más próxima.
 5. Revisá la orden, completá los precios y guardala.
@@ -71,7 +81,13 @@ Cuando la orden se guarda, esas solicitudes salen de esta lista. Quien las pidi�
 <div id="paso-4-descarta-lo-que-no-se-va-a-comprar"></div>
 
 1. Tocá **No comprar**, a la derecha del renglón.
+
+   ![Botón No comprar, a la derecha de un renglón](images/manual/50-compras/53-05-boton-no-comprar.png)
+
 2. Se abre la ventana **No se va a comprar**. En **¿Por qué no se compra?**, escribí el motivo. Por ejemplo: *ya hay de sobra*.
+
+   ![Ventana No se va a comprar con el campo ¿Por qué no se compra? completo y los botones Cancelar y No se va a comprar](images/manual/50-compras/53-06-ventana-no-se-va-a-comprar.png)
+
 3. Tocá el botón rojo **No se va a comprar**. Si te arrepentiste, tocá **Cancelar**.
 4. Aparece el aviso **Listo. Quien la pidió va a ver que no se compra, y por qué.**
 

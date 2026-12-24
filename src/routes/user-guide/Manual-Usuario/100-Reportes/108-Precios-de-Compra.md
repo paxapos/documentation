@@ -25,6 +25,10 @@
 
 <div id="paso-1-entra-a-la-pantalla"></div>
 
+![Menú Reportes con la opción Precios de compra resaltada debajo del título Gastos y Compras](images/manual/100-reportes/108-01-menu-precios-de-compra.png)
+
+![Pantalla Precios de compra con el buscador, Desde, Hasta, Más filtros y la tabla de renglones comprados](images/manual/100-reportes/108-02-pantalla-precios-de-compra.png)
+
 1. En el menú de la izquierda, tocá **Reportes**.
 2. Tocá **Precios de compra**. Está debajo del título **Gastos y Compras**.
 
@@ -35,6 +39,8 @@ Arriba dice **Precios de compra** y, al lado: *Lo que se pagó en cada compra.*
 ## 🔎 Paso 2: Buscá lo que querés ver
 
 <div id="paso-2-busca-lo-que-queres-ver"></div>
+
+![Buscador con Desde, Hasta, el botón Buscar y Más filtros abierto con las listas Mercadería y Proveedor](images/manual/100-reportes/108-03-buscador.png)
 
 - **Buscar por mercadería, proveedor o número de orden**: escribí, por ejemplo, *Harina* o el número de una orden de compra.
 - **Desde** y **Hasta**: el período de las compras.
@@ -50,6 +56,8 @@ Arriba dice **Precios de compra** y, al lado: *Lo que se pagó en cada compra.*
 ## 📊 Paso 3: Leé la tabla
 
 <div id="paso-3-lee-la-tabla"></div>
+
+![Tabla con las columnas Fecha, Proveedor, Mercadería, Orden, Cantidad, Precio de compra y Costo unitario](images/manual/100-reportes/108-04-tabla.png)
 
 Cada renglón es una cosa comprada. Las columnas son:
 

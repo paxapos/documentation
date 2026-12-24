@@ -25,10 +25,14 @@
 
 <div id="paso-1-entra-a-la-pantalla"></div>
 
+![Menú Compras y pagos desplegado con la opción Mis pendientes resaltada, arriba de las opciones del grupo Comprar](images/manual/50-compras/51-01-menu-mis-pendientes.png)
+
 1. En el menú de la izquierda, tocá **Compras y pagos**.
 2. Tocá **Mis pendientes**. Es la primera opción. El número al lado es la suma de todo lo que tenés pendiente.
 
 Arriba dice **Mis pendientes**. Si podés cargar gastos, a la derecha tenés el botón **Cargar gasto**. Mirá [Cargar gasto](/user-guide/cargar-gasto).
+
+![Pantalla Mis pendientes con tarjetas de números, un botón Ver en cada una, el botón Cargar gasto arriba a la derecha y el enlace Ver todos los pasos de compras al pie](images/manual/50-compras/51-02-pantalla-mis-pendientes.png)
 
 Si no tenés nada pendiente, la pantalla dice **No tenés nada pendiente**.
 
@@ -37,6 +41,8 @@ Si no tenés nada pendiente, la pantalla dice **No tenés nada pendiente**.
 ## 🗂️ Paso 2: Leé las tarjetas
 
 <div id="paso-2-lee-las-tarjetas"></div>
+
+![Tarjeta de Mis pendientes con su título, un número grande, la descripción y el botón azul Ver](images/manual/50-compras/51-03-tarjeta-pendiente.png)
 
 Cada tarjeta tiene un título, un número grande y el botón **Ver**. Solo aparecen las que tienen algo: una tarjeta en cero no se muestra.
 
@@ -74,6 +80,9 @@ Cada tarjeta tiene un título, un número grande y el botón **Ver**. Solo apare
 El menú **Compras y pagos** esconde lo que tu organización no usó en los últimos 12 meses. Por ejemplo, si nunca hiciste una orden de compra, no ves el grupo **Comprar**.
 
 1. Al pie de **Mis pendientes**, tocá **Ver todos los pasos de compras**.
+
+   ![Enlace Ver todos los pasos de compras, al pie de la pantalla Mis pendientes](images/manual/50-compras/51-04-link-ver-todos-los-pasos.png)
+
 2. Se abre la configuración de la organización, en la parte de compras y stock. Ahí lo prendés.
 3. Para volver a esconderlos, el mismo enlace dice **Ver solo lo que uso**.
 

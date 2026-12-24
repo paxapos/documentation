@@ -25,6 +25,8 @@
 
 <div id="paso-1-entra-a-la-pantalla"></div>
 
+![Menú Compras y pagos con la opción Órdenes de compra resaltada, debajo del título Comprar](images/manual/50-compras/54-01-menu-ordenes-de-compra.png)
+
 1. En el menú de la izquierda, tocá **Compras y pagos**.
 2. Tocá **Órdenes de compra**. Está debajo del título **Comprar**. El número al lado son las órdenes que esperan autorización.
 
@@ -65,6 +67,8 @@ Con un número tocado, arriba de la lista dice **Mostrando** y el nombre del fil
 
 <div id="paso-3-busca-una-orden"></div>
 
+![Buscador de órdenes con el botón Buscar y los Más filtros desplegados: estado, solo con un problema, necesita mi aprobación, fechas y Centro de Costo](images/manual/50-compras/54-04-buscador.png)
+
 1. En el buscador, escribí el proveedor, el número de la orden o el número de la factura. Por ejemplo: *Distribuidora Ejemplo*.
 2. Tocá **Buscar**.
 
@@ -83,6 +87,8 @@ Para buscar con más detalle, tocá **Más filtros**:
 ## 🚦 Paso 4: Entendé cada renglón
 
 <div id="paso-4-entende-cada-renglon"></div>
+
+![Renglón de una orden con su número, la fila de puntos de Estado, el proveedor, el importe, la columna Gasto, el resumen y el botón Cargar gasto con la flechita de más acciones](images/manual/50-compras/54-05-renglon-de-la-orden.png)
 
 La lista tiene estas columnas: **OC N°**, **Estado**, **Proveedor**, la fecha, el importe, **Gasto**, **Resumen** y **Qué sigue**. En el celular se ven solo el número, el proveedor y **Qué sigue**.
 
@@ -123,6 +129,8 @@ Si el proveedor ya abrió la orden, al lado aparece un ojo 👁️. Si se la man
 ## ⚙️ Paso 5: Usá el botón de más acciones
 
 <div id="paso-5-usa-el-boton-de-mas-acciones"></div>
+
+![Menú de más acciones de una orden con Ver OC, Editar, Imprimir, Cargar el gasto, Enviar a proveedor, Unificar con otra OC, Avisar un problema, Cerrar orden y Eliminar OC](images/manual/50-compras/54-06-menu-mas-acciones.png)
 
 1. Tocá la flechita **▾** a la derecha de la orden.
 2. Se abre una lista. Ves solo lo que tu usuario puede hacer:
@@ -171,9 +179,17 @@ Al cerrarla:
 
 <div id="paso-6-mira-la-orden-completa"></div>
 
+![Pantalla de una orden de compra con el proveedor y el estado, los botones Copiar link para el proveedor y Más, el recuadro de lo que falta y la lista Lo que se compró](images/manual/50-compras/54-07-pantalla-ver-orden.png)
+
 1. Tocá el número de la orden, o **▾** → **Ver OC**.
 2. Arriba ves el proveedor y el estado. El recuadro **Qué sigue** te dice qué falta y tiene el botón para hacerlo. Por ejemplo: **Autorizar**, **Enviar al proveedor**, **Confirmar lo que llegó**, **Cargar el gasto** o **Pagar**.
+
+   ![Recuadro celeste del detalle de la orden que dice Falta el gasto, con el botón Cargar el gasto](images/manual/50-compras/54-08-que-sigue.png)
+
 3. Arriba a la derecha está el botón **Más ▾**, con el resto de las acciones:
+
+   ![Menú Más del detalle de la orden con Editar la orden, Imprimir, Guía para el proveedor, Avisar un problema, Cargar el gasto, Pagar un anticipo, Cerrar orden y Eliminar la orden](images/manual/50-compras/54-09-menu-mas-del-detalle.png)
+
    - **Editar la orden** e **Imprimir**.
    - **Enviar por mail** (o **Volver a enviar por mail**), **Enviar por WhatsApp** y **Guía para el proveedor**.
    - **Autorizar y enviar al proveedor**: si espera autorización y podés hacer las dos cosas.
@@ -185,6 +201,8 @@ Al cerrarla:
 ### Link para el proveedor
 
 <div id="link-para-el-proveedor"></div>
+
+![Botón Copiar link para el proveedor](images/manual/50-compras/54-10-boton-copiar-link.png)
 
 - Al lado de **Más ▾** está el botón **Copiar link para el proveedor**. Copia el link de un toque y avisa **Link copiado**. No aparece si la orden todavía no se autorizó.
 - Con ese link el proveedor ve la orden. Cuando la mercadería ya llegó y falta la factura, ve **Recibida · falta tu factura** y el botón **Subir factura**.

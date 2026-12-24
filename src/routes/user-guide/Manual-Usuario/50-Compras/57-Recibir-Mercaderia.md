@@ -28,6 +28,8 @@
 1. En el menú de la izquierda, tocá **Compras y pagos**.
 2. Tocá **Recibir mercadería**. Está debajo del título **Comprar**. El número al lado son las órdenes que esperan mercadería.
 
+   ![Menú Compras y pagos con la opción Recibir mercadería resaltada, debajo del título Comprar](images/manual/50-compras/57-01-menu-recibir-mercaderia.png)
+
 También llegás con **Ver** en la tarjeta **Mercadería por recibir** de [Mis pendientes](/user-guide/mis-pendientes), o con el botón **Recibir** de una orden en [Órdenes de compra](/user-guide/ordenes-de-compra).
 
 Si no hay nada, dice **No hay mercadería esperando**.
@@ -37,6 +39,8 @@ Si no hay nada, dice **No hay mercadería esperando**.
 ## 📋 Paso 2: Elegí la orden que llegó
 
 <div id="paso-2-elegi-la-orden-que-llego"></div>
+
+![Pantalla Recibir mercadería con una orden de compra esperando y el botón verde Recibir](images/manual/50-compras/57-02-pantalla-recibir-mercaderia.png)
 
 Arriba dice cuántas órdenes esperan mercadería. Las más atrasadas van primero.
 
@@ -49,11 +53,15 @@ Cada orden muestra:
 1. Buscá la orden del proveedor que llegó.
 2. Tocá el botón verde **Recibir**.
 
+   ![Orden de compra por recibir, con el proveedor y el botón verde Recibir](images/manual/50-compras/57-03-orden-por-recibir.png)
+
 ---
 
 ## 📦 Paso 3: Confirmá lo que llegó
 
 <div id="paso-3-confirma-lo-que-llego"></div>
+
+![Pantalla de recepción de la orden, con la pregunta ¿Llegó todo lo pedido?, el renglón con su cantidad y el botón Llegó algo que no estaba en la orden](images/manual/50-compras/57-04-pantalla-recepcion.png)
 
 Se abre la orden con lo que se pidió, renglón por renglón. Si el proveedor ya avisó que entregó, arriba dice **El proveedor marcó la orden como entregada.** y las cantidades vienen cargadas con lo que informó.
 
@@ -62,6 +70,9 @@ Se abre la orden con lo que se pidió, renglón por renglón. Si el proveedor ya
 <div id="si-llego-todo"></div>
 
 1. En **¿Llegó todo lo pedido?**, tocá el botón verde **Sí, llegó todo**.
+
+   ![Botón verde Sí, llegó todo](images/manual/50-compras/57-05-boton-si-llego-todo.png)
+
 2. Aparece el aviso **Recibimos la orden de compra** … **llegó todo lo pedido.**
 
 ### Si llegó otra cantidad
@@ -70,10 +81,15 @@ Se abre la orden con lo que se pidió, renglón por renglón. Si el proveedor ya
 
 1. En cada renglón ves lo que se pidió. Por ejemplo: **Pedido: 4 Bolsa**.
 2. En **Llegó**, poné cuánto llegó. Usá **−** y **+** para bajar o subir de a uno.
+
+   ![Renglón con lo pedido, el campo Llegó con los botones menos y más, el aviso de lo que falta y los enlaces Agregar una nota y El precio cambió](images/manual/50-compras/57-06-renglon-llego.png)
+
 3. En el renglón también tenés:
    - **Agregar una nota**: por ejemplo, *llegó con un golpe*.
    - **El precio cambió**: si te lo dejan, corregís el precio total del renglón.
 4. Tocá **Guardar recepción**, abajo.
+
+   ![Botones Guardar recepción y Guardar y cargar el gasto](images/manual/50-compras/57-08-botones-guardar.png)
 
 > 💡 **Consejo útil:** si la orden ya se había recibido en parte, el renglón dice **Ya habías recibido** … **; ahora llegaron…**. Poné solo lo que llegó ahora.
 
@@ -82,6 +98,8 @@ Se abre la orden con lo que se pidió, renglón por renglón. Si el proveedor ya
 <div id="si-falta-mercaderia"></div>
 
 Si ponés menos de lo pedido, aparece el recuadro **Falta mercadería**:
+
+![Recuadro naranja Falta mercadería que avisa que lo que falte queda anotado como solicitud de compra](images/manual/50-compras/57-07-falta-mercaderia.png)
 
 - Lo que falte queda anotado como solicitud de compra. En cada renglón podés destildar **Anotar lo que falta como solicitud de compra**.
 - **Avisarle al proveedor lo que faltó**: viene tildado. Destildalo si no querés que le llegue el aviso.
