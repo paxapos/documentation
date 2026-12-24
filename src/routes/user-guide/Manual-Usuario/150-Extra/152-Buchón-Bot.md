@@ -6,7 +6,7 @@
 > **¿Quién lo usa?:** Propietario / Administrador de la organización
 
 > 🎯 **¿Para qué sirve esto?**  
-> Es tu "espía digital" que te avisa por Telegram cuando pasa algo raro en tu negocio. Desde que se acaba el stock hasta si alguien hace movimientos sospechosos. ¡Tus ojos cuando no estás!
+> Es tu "espía digital" que te avisa por Telegram cuando pasa algo raro en tu negocio. Desde que se acaba el stock hasta si alguien elimina una comanda. ¡Tus ojos cuando no estás!
 
 ---
 
@@ -51,10 +51,6 @@ Este módulo es **exclusivo del propietario**. Los empleados NO pueden acceder a
 **🔹 Stock agotado**  
 📨 _Ejemplo de mensaje:_ "🚨 Se acabó el Asado!"  
 💡 _Por qué es importante:_ Para avisar a los mozos que no lo ofrezcan
-
-**🔹 Movimiento raro**  
-📨 _Ejemplo de mensaje:_ "👀 Se descontaron 50 empanadas sin venta"  
-💡 _Por qué es importante:_ Posible error o irregularidad
 
 ---
 
