@@ -69,7 +69,7 @@ Este módulo es **exclusivo del propietario**. Los empleados NO pueden acceder a
 1. **Abrir Telegram** en tu celular
 2. **Buscar el bot** de PaxaPOS (te lo da soporte técnico)
 3. **Escribir /start** para activarlo
-4. **Copiar tu Chat ID** (aparece automáticamente)
+4. **Escribir /login** y tocar **Iniciar sesión en PaxaPos**: se abre el sitio oficial, donde ingresás con tu usuario y contraseña y confirmás la vinculación. El enlace vence en 10 minutos.
 
 ### **🔧 Paso 2: Configurar alertas**
 
@@ -77,8 +77,7 @@ Este módulo es **exclusivo del propietario**. Los empleados NO pueden acceder a
 
 1. **Entrá al sistema** con tu usuario de propietario.
 2. **Dirigite a:** Menú principal → **Configuración** → **Configuración general** → **Mensajería y notificaciones** → **Alertas del Buchón**.
-3. **Pegar tu Chat ID** de Telegram.
-4. **Elegir qué alertas querés:**
+3. **Elegir qué alertas querés:**
 
 **⚙️ Alertas que podés tildar:**
 
@@ -90,23 +89,11 @@ Este módulo es **exclusivo del propietario**. Los empleados NO pueden acceder a
 - **Notifica cada vez que el stock alcanza el mínimo** (si usás Stock).
 - **Notifica OC pendientes de aprobación y cuando se aprueban/rechazan** (si usás Compras).
 
-### **🎯 Paso 3: Ajustar umbrales**
+### **🎯 Paso 3: Definir el stock mínimo**
 
 <div id="paso-3-ajustar-umbrales"></div>
 
-**⚙️ Configuraciones importantes:**
-
-**🔹 Stock mínimo**  
-📝 _Qué significa:_ Cuando avisar que se acaba  
-📋 _Ejemplo:_ 5 unidades
-
-**🔹 Descuento máximo**  
-📝 _Qué significa:_ % máximo sin alerta  
-📋 _Ejemplo:_ 50%
-
-**🔹 Horario permitido**  
-📝 _Qué significa:_ Cuándo puede haber movimiento  
-📋 _Ejemplo:_ 8 AM a 12 AM
+Para la alerta de stock, cargá el **stock mínimo** de cada producto: es la cantidad a partir de la cual te avisa que se está acabando.
 
 ---
 
@@ -139,10 +126,9 @@ Este módulo es **exclusivo del propietario**. Los empleados NO pueden acceder a
 
 <div id="problemas-comunes"></div>
 
-- **"No me llegan mensajes"** → Verificá el Chat ID y que el bot esté activo
-- **"Llegan demasiados mensajes"** → Ajustá los umbrales y filtros
+- **"No me llegan mensajes"** → Escribile **/comercios** al bot y fijate que tu organización aparezca vinculada; si no, escribí **/login**
+- **"Llegan demasiados mensajes"** → Destildá las alertas que no quieras recibir
 - **"Alertas falsas de stock"** → Revisá que el inventario esté bien configurado
-- **"No funciona fuera del horario"** → Verificá la configuración de horarios permitidos
 
 ### **📞 ¿Necesitás ayuda?**
 

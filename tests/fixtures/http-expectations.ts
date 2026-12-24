@@ -8,6 +8,7 @@ export const MANUAL_REDIRECT_CASES: ReadonlyArray<readonly [string, string]> = [
 	['/user-guide/configuracion-impresion', '/user-guide/perfiles-de-impresion'],
 	['/user-guide/configuracion-de-impresoras', '/user-guide/impresoras'],
 	['/user-guide/config-del-comercio', '/user-guide/configuracion-general'],
+	['/user-guide/modulo-delivery', '/user-guide/configuracion-general#delivery-y-pedidos-online'],
 	['/user-guide/crear-usuarios', '/user-guide/usuarios-del-sistema'],
 	['/user-guide/agregar-personal', '/user-guide/empleados'],
 	['/user-guide/info-fiscal-comercio', '/user-guide/configuracion-general#fiscal-y-arca'],

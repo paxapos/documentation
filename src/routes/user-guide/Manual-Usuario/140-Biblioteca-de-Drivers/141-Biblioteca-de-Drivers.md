@@ -135,7 +135,5 @@
 **💬 WhatsApp Business**
 
 - **Número:** <a href="{{WHATSAPP_URL}}?" target="_blank">{{WHATSAPP_DISPLAY}}</a>
-- **Horario:** Lunes a Viernes de 9:00 a 18:00 hs
-- **Respuesta:** Inmediata durante horario de atención
 
 > 🚀 **Tip:** _¡Hacé clic en WhatsApp para chatear directamente en una nueva pestaña!_

@@ -271,8 +271,9 @@ Fiscalberry es el programa que corre en tu local y recibe lo que hay que imprimi
 **Descargar Fiscalberry**
 
 - **Windows (con interfaz)**, **Windows sin interfaz (consola)**, **Linux (con interfaz)** y **Linux sin interfaz (consola / Raspberry)**: cada botón baja el programa para ese equipo.
+- **Android (celular o tablet)**: baja el instalador (**.apk**). En Android solo se puede imprimir en impresoras de red (ver [Fiscalberry en Android](/user-guide/fiscalberry-android)).
 - **verificar integridad (SHA256SUMS)** y **Todas las versiones**: para técnicos.
-- Se descarga, se ejecuta en la PC del local y aparece con el punto verde en la lista de arriba.
+- En Windows y Linux se descarga, se ejecuta en la PC del local y aparece con el punto verde en la lista de arriba. En Android se instala en la tablet o el celular.
 
 **Perfiles de impresión**
 
