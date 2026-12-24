@@ -43,6 +43,10 @@ export const MANUAL_REDIRECTS = Object.freeze([
 	[/^\/user-guide\/configuracion-impresion\/?$/, '/user-guide/perfiles-de-impresion'],
 	[/^\/user-guide\/configuracion-de-impresoras\/?$/, '/user-guide/impresoras'],
 	[/^\/user-guide\/config-del-comercio\/?$/, '/user-guide/configuracion-general'],
+	[
+		/^\/user-guide\/modulo-delivery\/?$/,
+		'/user-guide/configuracion-general#delivery-y-pedidos-online',
+	],
 	[/^\/user-guide\/crear-usuarios\/?$/, '/user-guide/usuarios-del-sistema'],
 	[/^\/user-guide\/agregar-personal\/?$/, '/user-guide/empleados'],
 	// Pantallas que pasaron a ser secciones de Configuración general: el ancla viaja en el
@@ -239,8 +243,8 @@ export function finalHeaders({ cache, status, contentType, now }) {
  * challenge/dotfiles → URLs viejas → `/` e `/index.html` → /health → `/x/` y `/x.html` →
  * delegar en SvelteKit.
  *
- * - Los redirects son relativos (como `absolute_redirect off`). Los 301 del mapa y de la raíz
- *   descartan la query; los de `/x/` y `/x.html` la conservan (como `return` vs. `rewrite`).
+ * - Los redirects son relativos (como `absolute_redirect off`). El 301 de la raíz descarta la
+ *   query; los del mapa, `/x/` y `/x.html` la conservan.
  * - `/health` es un prefijo, como el `location /health` de nginx: `/healthz` también responde.
  *   Los índices generados y los assets no pasan por `/health` ni por los redirects de barra
  *   final y `.html` (en nginx eran locations regex, que le ganan al prefijo).
@@ -277,7 +281,9 @@ export function resolveRequest(url, env) {
 		// El destino puede traer un ancla (`/x#seccion`): se codifica solo la ruta.
 		const hash = old.indexOf('#');
 		const location =
-			hash === -1 ? encodePath(old) : encodePath(old.slice(0, hash)) + old.slice(hash);
+			hash === -1
+				? encodePath(old) + search
+				: encodePath(old.slice(0, hash)) + search + old.slice(hash);
 		return { type: 'redirect', status: 301, location, headers };
 	}
 

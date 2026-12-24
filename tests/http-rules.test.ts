@@ -229,10 +229,14 @@ describe('resolveRequest', () => {
 		}
 	});
 
-	it('URLs viejas → 301 al artículo actual, sin query', () => {
+	it('URLs viejas → 301 al artículo actual, conservando la query', () => {
 		expect(resolveRequest('/user-guide/roles/?a=1', env)).toMatchObject({
 			type: 'redirect',
-			location: '/user-guide/permisos-por-rol',
+			location: '/user-guide/permisos-por-rol?a=1',
+		});
+		expect(resolveRequest('/user-guide/modulo-delivery?a=1', env)).toMatchObject({
+			type: 'redirect',
+			location: '/user-guide/configuracion-general?a=1#delivery-y-pedidos-online',
 		});
 	});
 
