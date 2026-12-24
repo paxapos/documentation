@@ -28,6 +28,8 @@
 
 ![Menú Compras y pagos con la opción Pagar resaltada debajo del título Gastos y pagos](images/manual/70-finanzas/77-01-menu-pagar.png)
 
+![Pantalla Pagar con los tres recuadros de importes, los botones Por vencimiento y Por proveedor, y la lista de gastos vencidos con sus casillas](images/manual/70-finanzas/77-02-pantalla-pagar.png)
+
 1. En el menú de la izquierda, tocá **Compras y pagos**.
 2. Tocá **Pagar**. Está debajo del título **Gastos y pagos**. El número al lado son los gastos vencidos.
 
@@ -75,6 +77,8 @@ Si tu organización usa los controles de compras, algunos gastos dicen **Todaví
 ### Por proveedor
 
 <div id="por-proveedor"></div>
+
+![Vista Por proveedor con un renglón por proveedor, sus columnas Vencido, Total a pagar y Primer vencimiento, y un botón para pagar todo lo de ese proveedor](images/manual/70-finanzas/77-04-vista-por-proveedor.png)
 
 Hay un renglón por proveedor, con lo **Vencido**, el **Total a pagar** y el **Primer vencimiento**.
 

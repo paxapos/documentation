@@ -29,6 +29,8 @@
 
 ![Menú Compras y pagos con la opción Deuda con proveedores resaltada debajo del título Consultar](images/manual/70-finanzas/79-01-menu-deuda-con-proveedores.png)
 
+![Pantalla Deuda con proveedores con la deuda total en el título, el recuadro por centro de costo, las tarjetas, la antigüedad de la deuda y la tabla por proveedor](images/manual/70-finanzas/79-02-pantalla-deuda-con-proveedores.png)
+
 1. En el menú de la izquierda, tocá **Compras y pagos**.
 2. Tocá **Deuda con proveedores**. Está debajo del título **Consultar**.
 

@@ -38,11 +38,15 @@ Arriba a la derecha tenés estos botones (cada uno aparece si tu usuario lo pued
 
 Debajo del título están las pestañas **Órdenes** y **Solicitudes**. **Solicitudes** abre [Solicitudes de compra](/user-guide/solicitudes-de-compra).
 
+![Pantalla Órdenes de compra con los botones Solicitar una compra, Nueva orden de compra y Para autorizar, las pestañas Órdenes y Solicitudes y el recuadro ¿Cómo venimos?](images/manual/50-compras/54-02-pantalla-ordenes-de-compra.png)
+
 ---
 
 ## 📊 Paso 2: Mirá cómo vienen las compras
 
 <div id="paso-2-mira-como-vienen-las-compras"></div>
+
+![Recuadro ¿Cómo venimos? con los números Por autorizar, Falta el gasto, Falta recibir, Falta pagar y Pagadas (últimos 30 días)](images/manual/50-compras/54-03-como-venimos.png)
 
 Arriba de la lista está el recuadro **¿Cómo venimos?**. Al lado del título dice cuántas órdenes están abiertas y por cuánta plata. Por ejemplo: *12 abiertas · $ 1.250.000*.
 
