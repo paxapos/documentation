@@ -23,6 +23,7 @@ pnpm lint
    **Renombrar un archivo cambia su URL**: agregar el 301 desde la URL vieja en `MANUAL_REDIRECTS` de `server/http-rules.mjs` (y el caso en `tests/fixtures/http-expectations.ts`).
 2. Empezar con un `# Título` (es el título de la página).
 3. Para anclas compartibles, poner `<div id="mi-ancla"></div>` debajo del header.
+   Si un artículo tiene pasos grandes con subpasos adentro, envolver el `##` del paso en `<div class="paso-grande">` para que se destaque (ejemplo: `125-Punto-de-venta.md`).
 4. Imágenes en `static/images/...` y referenciarlas como `images/...`.
 5. Contacto: usar `{{WHATSAPP_URL}}`, `{{WHATSAPP_NUMBER}}`, `{{WHATSAPP_DISPLAY}}` (valor en `src/lib/config/contact.js`).
 6. Ícono de la tarjeta (opcional): agregar el slug en `moduleIcons` de `src/lib/server/icons.ts` con un nombre de [Lucide](https://lucide.dev/icons/).

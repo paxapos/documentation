@@ -113,7 +113,7 @@ Para facturar, tu organización tiene que estar relacionada con PaxaPOS en ARCA.
 - **Todo bien:** debajo de **Número de Punto de Venta** aparece la lista **PDV disponibles en ARCA** con tu número.
 - **Falta algo:** arriba aparece el aviso rojo **Relación fiscal**, con el texto **No hay Puntos de Venta disponibles para el CUIT** y tu número de CUIT.
 
-Si ves el aviso, revisá que hayas hecho los tres pasos del trámite en ARCA. Están en [Trámite en ARCA](/user-guide/punto-de-venta#tramite-en-arca). Después avisá a soporte para que confirmemos la relación:
+Si ves el aviso, revisá que hayas hecho los dos pasos del trámite en ARCA. Están en [Trámite en ARCA](/user-guide/punto-de-venta#tramite-en-arca). Después avisá a soporte para que confirmemos la relación:
 
 - **WhatsApp:** <a href="{{WHATSAPP_URL}}?text=Hola!%20Ya%20cargu%C3%A9%20mi%20punto%20de%20venta%20en%20PaxaPOS.%20Mi%20CUIT%20es:%20__%20y%20el%20punto%20de%20venta%20es:%20__" target="_blank">{{WHATSAPP_DISPLAY}}</a>
 
@@ -128,7 +128,7 @@ Mandanos el **CUIT** de la organización y el **número de punto de venta**.
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
 | **Aparece el aviso Relación fiscal** | La relación de tu organización con PaxaPOS en ARCA todavía no está confirmada. | Revisá el [trámite en ARCA](/user-guide/punto-de-venta#tramite-en-arca) y avisá a soporte (Paso 4). |
-| **Mi número no aparece en PDV disponibles en ARCA** | En ARCA el punto de venta se creó con otro sistema, o todavía no está confirmado. | Revisá el **Sistema** en el PDF: tiene que ser de **Web Services**. Consultá a soporte. |
+| **Mi número no aparece en PDV disponibles en ARCA** | En ARCA el punto de venta se creó con otro sistema, o todavía no está confirmado. | Revisá el **Sistema** en el PDF: tiene que ser de **Web Services**. Si es otro, [creá uno nuevo](/user-guide/punto-de-venta#sistema-equivocado). |
 | **No me deja guardar** | Falta un dato obligatorio. | Completá **CUIT**, **Razón Social**, **Domicilio Fiscal** y **Número de Punto de Venta**. |
 | **No puedo cambiar el CUIT ni la Razón Social** | Una vez guardado el punto de venta, esos datos quedan bloqueados. | Pedile ayuda a soporte. |
 | **No veo la opción Puntos de Venta (PDVs)** | Tu usuario no tiene el permiso de **Facturación AFIP**. | Pedíselo a un administrador en [Permisos por Rol](/user-guide/permisos-por-rol). |

@@ -35,7 +35,11 @@
 			if (hash) {
 				tick().then(() => {
 					try {
-						const element = document.querySelector(hash);
+						const anchor = document.querySelector(hash);
+						// El ancla va debajo de su título: ir al título para que no quede cortado
+						let previous = anchor;
+						while (previous?.matches('div[id]:empty')) previous = previous.previousElementSibling;
+						const element = previous?.matches('h2, h3, h4') ? previous : anchor;
 						if (element) {
 							element.scrollIntoView({
 								behavior: 'smooth',
