@@ -14,6 +14,8 @@ Elegís qué pagar y registrás el pago. La deuda con ese proveedor baja.
 • Si pagás en efectivo con la plata del cajón, abrí antes tu caja. Mirá Cuál de las tres formas usar.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Compras y pagos con la opción Pagar resaltada debajo del título Gastos y pagos
+!Pantalla Pagar con los tres recuadros de importes, los botones Por vencimiento y Por proveedor, y la lista de gastos vencidos con sus casillas
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Pagar. Está debajo del título Gastos y pagos. El número al lado son los gastos vencidos.
 Arriba dice Pagar y, al lado: _lo que hay que pagar, por fecha de vencimiento_. A la derecha está Exportar a Excel.
@@ -32,9 +34,11 @@ Por vencimiento
 Los gastos están agrupados en Vencidos, Vencen esta semana, Próximos y Sin vencimiento. Cada renglón dice cuándo vence, el proveedor, el comprobante y lo que Falta pagar.
 1. Tildá la casilla de cada gasto que querés pagar.
 2. Abajo aparece una barra con el total. Tocá Pagar.
+!Barra de abajo con el proveedor elegido, la cantidad de gastos, el total y el botón verde Pagar
 Si un gasto ya tiene un pago preparado, lo dice debajo. Por ejemplo: Pago preparado · para autorizar.
 Si tu organización usa los controles de compras, algunos gastos dicen Todavía no se puede pagar: y el motivo. No tienen casilla.
 Por proveedor
+!Vista Por proveedor con un renglón por proveedor, sus columnas Vencido, Total a pagar y Primer vencimiento, y un botón para pagar todo lo de ese proveedor
 Hay un renglón por proveedor, con lo Vencido, el Total a pagar y el Primer vencimiento.
 • Pagar todo lo de este proveedor: abre el pago de todos sus gastos juntos.
 • Elegir gastos: muestra los gastos de ese proveedor, uno por uno, para tildar solo algunos.
@@ -42,6 +46,7 @@ Tocá el nombre del proveedor para ver solo lo suyo. Arriba dice Mostrando solo 
 ⚠️ Atención: un pago tiene un solo destinatario. Si tildás gastos de dos proveedores, PaxaPOS te pide que pagues a cada uno por separado.
 ---
 💸 Paso 4: Completá el pago
+!Pantalla Pagar con el encabezado Vas a pagarle a Distribuidora Ejemplo, el gasto con su importe y los casilleros de medio de pago, fecha, número de operación, comprobante e importe a pagar
 Se abre la pantalla Pagar. Arriba dice a quién le pagás, por ejemplo Vas a pagarle a Distribuidora Ejemplo, con cada gasto, su importe y el Total.
 • ¿Cómo se paga?: el medio. Por ejemplo: _Efectivo_ o _Transferencia_. Son los medios de Medios de cobro.
 • Fecha de pago: cuándo pagaste. Si tu organización usa Pagos a autorizar, dice Fecha de pago (solo si ya lo pagaste).
@@ -54,6 +59,7 @@ Si tu organización tiene retenciones, aparece el recuadro Retenciones con cada 
 Para terminar:
 • Registrar pago: registra el pago. Si tu organización usa Pagos a autorizar, en su lugar ves Preparar pago (queda para que otra persona lo autorice) y Registrar como ya pagado.
 • Cancelar: sale sin pagar.
+!Botones del final del pago: Preparar pago, Registrar como ya pagado y Cancelar
 ⚠️ Atención: Registrar pago y Registrar como ya pagado registran un pago de verdad y bajan la deuda. Revisá el medio y el importe antes de tocarlos.
 Después, el pago aparece en Pagos hechos. Ahí podés avisarle al proveedor por WhatsApp.
 ---

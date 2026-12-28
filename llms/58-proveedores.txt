@@ -12,9 +12,11 @@ Con cada proveedor guardás su CUIT, su contacto y su cuenta. En su ficha ves lo
 • Desde PaxaPOS 3.18 Proveedores está en Compras y pagos, debajo del título Consultar. Antes estaba en el menú Compras → Catálogo.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Pantalla Proveedores con el botón verde Nuevo Proveedor, el recuadro de búsqueda y la lista con los botones Ver proveedor y la flechita
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Proveedores. Está debajo del título Consultar.
-Arriba dice Proveedores. A la derecha está el botón verde Nuevo Proveedor. Si tu comercio usa Mi red, también ves Buscar proveedores en PaxaPos.
+!Menú Compras y pagos con la opción Proveedores resaltada, debajo del título Consultar
+Arriba dice Proveedores. A la derecha está el botón verde Nuevo Proveedor. Si tu organización usa Mi red, también ves Buscar proveedores en PaxaPos.
 Abajo está la lista con el Rubro, el Nombre, la Conexión, el CUIT, el Correo Electrónico, el Teléfono, el Domicilio y cuándo se Creó.
 La columna Conexión dice si el proveedor está en tu red: En mi red, Solicitud enviada o No está en mi red. Un proveedor en tu red te manda facturas y pagos por el sistema, sin cargarlos a mano.
 ---
@@ -31,6 +33,7 @@ En el recuadro de búsqueda tenés:
 ---
 ➕ Paso 3: Cargá un proveedor nuevo
 1. Tocá el botón verde Nuevo Proveedor, arriba a la derecha.
+!Botón verde Nuevo Proveedor
 2. Se abre el formulario. Tiene cinco recuadros.
 Información del Proveedor
 !Recuadro Información del Proveedor completo con los datos de Distribuidora Ejemplo SRL
@@ -64,12 +67,14 @@ A la derecha de cada proveedor hay dos botones: Ver proveedor abre su ficha (Pas
 ⚠️ Atención: Borrar no se puede deshacer. Si el proveedor tiene compras o facturas, conviene no borrarlo.
 ---
 👁️ Paso 5: Mirá la ficha del proveedor
+!Pantalla Detalles del Proveedor con los botones Editar Proveedor, Borrar Proveedor y Hacer un pedido, los datos del proveedor y las tarjetas de resumen
 1. Tocá Ver proveedor, a la derecha del proveedor.
 2. Se abre Detalles del Proveedor, con su nombre, su CUIT y sus datos.
 Arriba a la derecha tenés:
 • Hacer un pedido: abre Nueva orden de compra con este proveedor ya elegido. Aparece si podés crear órdenes de compra.
 • Editar Proveedor y Borrar Proveedor (PaxaPOS te pregunta antes de borrar).
 Las tarjetas
+!Tarjetas Cuenta corriente, Gastos, Compras y Recepción de la ficha del proveedor
 Según lo que tu usuario puede ver del proveedor (su deuda, sus gastos), aparecen estas tarjetas:
 • Cuenta corriente: cuánto le debés y cuántos comprobantes tienen saldo.
 • Gastos: cuánto te facturó y cuántos gastos tiene cargados.
@@ -77,12 +82,14 @@ Según lo que tu usuario puede ver del proveedor (su deuda, sus gastos), aparece
 • Recepción: a qué hora suele llegar y cuándo recibiste mercadería de él por última vez.
 Abajo están Lo más comprado, Señales operativas (la última orden, la última factura, lo vencido y el próximo vencimiento) y Tipos de factura usados.
 Las pestañas
+!Pestañas de la ficha: Órdenes de compra, Tabla historica de gastos del proveedor, Cuenta corriente, Lista de precios, Lista publicada y Lo que compartimos
 • Órdenes de compra: lo que le pediste, renglón por renglón.
 • Tabla historica de gastos del proveedor: sus facturas, cargadas como gastos.
 • Cuenta corriente: facturas y pagos, con el saldo.
 • Lista de precios: el último precio de cada cosa que le comprás.
 • Lista publicada y Lo que compartimos: lo que el proveedor comparte con vos si está en tu red.
 La cuenta corriente
+!Pestaña Cuenta corriente con las tarjetas Saldo a pagar, Vencido, Próximos 7 días y Saldo a favor, los filtros Año y Mostrar y el enlace Volver a Lista de Proveedores
 1. Tocá la pestaña Cuenta corriente.
 2. Arriba ves Saldo a pagar, Vencido, Próximos 7 días y Saldo a favor. Cuentan siempre todos los años.
 3. En Año, la lista arranca en el año actual. Elegí otro año, o Todos.
@@ -92,6 +99,7 @@ La cuenta corriente
 Para volver, tocá Volver a Lista de Proveedores, abajo de todo.
 ---
 🔗 Paso 6: Juntá dos proveedores repetidos (Unificar)
+!Pantalla Unificar proveedores con los campos Proveedor a eliminar y Proveedor destino y el botón azul Unificar
 ⚠️ Atención: Unificar borra un proveedor y pasa todo lo suyo al otro. No se puede deshacer.
 1. Tocá Unificar, en el recuadro de búsqueda (Paso 2).
 2. En Proveedor a eliminar, elegí el que está repetido.

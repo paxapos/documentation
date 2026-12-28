@@ -15,6 +15,8 @@ Desde acá llegás a las facturas que le faltan pagar a cada uno.
 • Antes de PaxaPOS 3.18 esta pantalla se llamaba Resumen de Deuda y estaba en Finanzas → Facturas y Pagos.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Compras y pagos con la opción Deuda con proveedores resaltada debajo del título Consultar
+!Pantalla Deuda con proveedores con la deuda total en el título, el recuadro por centro de costo, las tarjetas, la antigüedad de la deuda y la tabla por proveedor
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Deuda con proveedores. Está debajo del título Consultar.
 Arriba, al lado del título, está la deuda total. Por ejemplo: Deuda con proveedores: $1.500,00. Abajo dice _Lo que le debés a cada proveedor._

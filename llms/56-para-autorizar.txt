@@ -13,14 +13,17 @@ Ves lo que hace falta para decidir sin abrirla: el importe, el proveedor, quién
 • Desde PaxaPOS 3.18 esta pantalla reemplaza a Órdenes a aprobar, que estaba en el menú Compras.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Pantalla Para autorizar con las pestañas Órdenes de compra y Pagos y una orden con los botones Autorizar, Rechazar y Ver la orden
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Órdenes de compra. Está debajo del título Comprar. El número al lado son las órdenes que esperan autorización.
 3. Tocá el botón Para autorizar, arriba a la derecha.
+!Botón Para autorizar, con un ícono de tilde
 También llegás con Ver en la tarjeta Órdenes para autorizar de Mis pendientes.
 Arriba dice Para autorizar. Debajo hay dos pestañas: Órdenes de compra, con la cantidad, y Pagos, si también autorizás pagos. Pagos abre la pestaña Pagos a autorizar de Pagos hechos.
 Si no hay nada, dice No hay órdenes para autorizar y Todas las órdenes de compra ya están revisadas.
 ---
 👁️ Paso 2: Revisá cada orden
+!Recuadro de una orden de compra con el proveedor, quién la pidió, el importe, el renglón y los botones Autorizar, Rechazar y Ver la orden
 Cada orden es un recuadro con:
 • El título, por ejemplo Orden de compra 1234. Puede llevar la etiqueta Urgente o Prioridad alta.
 • El proveedor y, abajo, La pidió … para … el …: quién la pidió, para qué centro de costo y cuándo.
@@ -34,8 +37,10 @@ Arriba de los renglones pueden aparecer avisos:
 ---
 ✅ Paso 3: Autorizá la orden
 1. Tocá el botón azul Autorizar.
+!Botón azul Autorizar
 2. PaxaPOS te pregunta, por ejemplo, ¿Autorizar la Orden de compra 1234 por $ 48.000? Tocá Aceptar.
 3. Aparece el aviso Orden de compra N° … aprobada correctamente. Si tu organización envía las órdenes al autorizarlas, el aviso también lo dice.
+!Aviso verde de orden de compra aprobada correctamente y la pantalla con el mensaje No hay órdenes para autorizar
 4. La orden sale de esta lista. Ya se le puede mandar al proveedor desde Órdenes de compra.
 ⚡ Nota: si la orden la preparaste vos y tu organización pide que la autorice otra persona, en lugar del botón dice La preparaste vos: la tiene que autorizar otra persona.
 Autorizar varias juntas
@@ -46,6 +51,7 @@ Si tu organización fijó un monto, arriba aparece Las órdenes chicas se pueden
 ❌ Paso 4: Rechazá la orden
 1. Tocá Rechazar, a la derecha de la orden.
 2. Se abre el campo Motivo del rechazo (lo lee quien preparó la orden). Escribí por qué. Por ejemplo: El precio subió: pedir otro presupuesto.
+!Campo Motivo del rechazo vacío, con el botón rojo Rechazar la orden y el enlace No rechazar
 3. Tocá el botón rojo Rechazar la orden. Si te arrepentiste, tocá No rechazar.
 4. Aparece el aviso Orden de compra N° … rechazada.
 ⚠️ Atención: una orden rechazada no se puede mandar al proveedor. Si hace falta, hay que cargar una nueva.

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:16:41.360Z",
+  "generated_at": "2026-12-28T03:51:57.470Z",
   "version": "2025.1",
   "total_files": 189,
   "sections": {
@@ -110,7 +110,7 @@
             "tutorial",
             "glosario"
           ],
-          "last_modified": "2026-12-03T00:10:00Z"
+          "last_modified": "2026-12-26T19:47:12Z"
         },
         {
           "id": "101-Tablero-General",
@@ -174,7 +174,7 @@
             "precios",
             "compra"
           ],
-          "last_modified": "2026-12-03T00:10:00Z"
+          "last_modified": "2026-12-24T15:10:00-03:00"
         },
         {
           "id": "109-Compras-por-Mercaderia",
@@ -217,7 +217,7 @@
             "configuracion",
             "general"
           ],
-          "last_modified": "2026-12-19T21:04:29Z"
+          "last_modified": "2026-12-24T00:50:12Z"
         },
         {
           "id": "120-Impresoras",
@@ -323,7 +323,7 @@
             "punto",
             "venta"
           ],
-          "last_modified": "2026-12-19T21:04:29Z"
+          "last_modified": "2026-12-27T01:39:42Z"
         },
         {
           "id": "127-Permisos-por-Rol",
@@ -561,7 +561,7 @@
             "biblioteca",
             "drivers"
           ],
-          "last_modified": "2026-09-26T01:24:59Z"
+          "last_modified": "2026-12-24T00:50:12Z"
         },
         {
           "id": "142-Sam4s-Giant-100",
@@ -823,7 +823,7 @@
             "buchón",
             "bot"
           ],
-          "last_modified": "2026-12-19T21:18:49Z"
+          "last_modified": "2026-12-24T06:53:17Z"
         },
         {
           "id": "156-01-IA-Conectar-Claude",
@@ -1348,7 +1348,7 @@
             "mis",
             "pendientes"
           ],
-          "last_modified": "2026-12-03T00:10:00Z"
+          "last_modified": "2026-12-26T19:47:12Z"
         },
         {
           "id": "52-Solicitar-una-Compra",
@@ -1370,7 +1370,7 @@
             "una",
             "compra"
           ],
-          "last_modified": "2026-12-03T00:10:00Z"
+          "last_modified": "2026-12-24T15:10:00-03:00"
         },
         {
           "id": "53-Solicitudes-de-Compra",
@@ -1391,7 +1391,7 @@
             "solicitudes",
             "compra"
           ],
-          "last_modified": "2026-12-03T00:10:00Z"
+          "last_modified": "2026-12-24T15:10:00-03:00"
         },
         {
           "id": "54-Ordenes-de-Compra",
@@ -1412,7 +1412,7 @@
             "ordenes",
             "compra"
           ],
-          "last_modified": "2026-12-03T00:10:00Z"
+          "last_modified": "2026-12-24T15:18:09-03:00"
         },
         {
           "id": "55-Nueva-Orden-de-Compra",
@@ -1434,7 +1434,7 @@
             "orden",
             "compra"
           ],
-          "last_modified": "2026-12-03T00:10:00Z"
+          "last_modified": "2026-12-26T19:47:12Z"
         },
         {
           "id": "56-Para-Autorizar",
@@ -1455,7 +1455,7 @@
             "para",
             "autorizar"
           ],
-          "last_modified": "2026-12-03T00:10:00Z"
+          "last_modified": "2026-12-24T15:10:00-03:00"
         },
         {
           "id": "57-Recibir-Mercaderia",
@@ -1476,7 +1476,7 @@
             "recibir",
             "mercaderia"
           ],
-          "last_modified": "2026-12-03T00:10:00Z"
+          "last_modified": "2026-12-24T15:10:00-03:00"
         },
         {
           "id": "58-Proveedores",
@@ -1496,7 +1496,7 @@
             "tutorial",
             "proveedores"
           ],
-          "last_modified": "2026-12-03T00:10:00Z"
+          "last_modified": "2026-12-26T19:47:12Z"
         },
         {
           "id": "59-Mercaderias",
@@ -1516,7 +1516,7 @@
             "tutorial",
             "mercaderias"
           ],
-          "last_modified": "2026-12-03T00:10:00Z"
+          "last_modified": "2026-12-24T15:10:00-03:00"
         },
         {
           "id": "62-Stock-Mercaderias",
@@ -1663,7 +1663,7 @@
             "transacciones",
             "cobro"
           ],
-          "last_modified": "2026-12-19T21:04:29Z"
+          "last_modified": "2026-12-24T02:02:56Z"
         },
         {
           "id": "75-Cargar-Gasto",
@@ -1684,7 +1684,7 @@
             "cargar",
             "gasto"
           ],
-          "last_modified": "2026-11-26T15:39:21Z"
+          "last_modified": "2026-12-24T15:10:00-03:00"
         },
         {
           "id": "76-Gastos",
@@ -1704,7 +1704,7 @@
             "tutorial",
             "gastos"
           ],
-          "last_modified": "2026-11-26T15:39:21Z"
+          "last_modified": "2026-12-24T15:10:00-03:00"
         },
         {
           "id": "77-Pagar",
@@ -1724,7 +1724,7 @@
             "tutorial",
             "pagar"
           ],
-          "last_modified": "2026-12-23T07:09:51-03:00"
+          "last_modified": "2026-12-24T15:18:09-03:00"
         },
         {
           "id": "78-Pagos-Hechos",
@@ -1745,7 +1745,7 @@
             "pagos",
             "hechos"
           ],
-          "last_modified": "2026-12-23T07:09:51-03:00"
+          "last_modified": "2026-12-24T15:10:00-03:00"
         },
         {
           "id": "79-Deuda-con-Proveedores",
@@ -1767,7 +1767,7 @@
             "con",
             "proveedores"
           ],
-          "last_modified": "2026-12-23T07:09:51-03:00"
+          "last_modified": "2026-12-24T15:18:09-03:00"
         },
         {
           "id": "81-Historico-de-Mesas",
@@ -1810,7 +1810,7 @@
             "venta",
             "pdv"
           ],
-          "last_modified": "2026-12-19T21:04:29Z"
+          "last_modified": "2026-12-26T19:12:42Z"
         },
         {
           "id": "81-Comandero",
@@ -2028,7 +2028,7 @@
             "del",
             "dominio.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/scripts/ai-domain-glossary.json"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/scripts/ai-domain-glossary.json"
         },
         {
           "id": "11-introduccion",
@@ -2047,7 +2047,7 @@
             "búsqueda",
             "introduccion.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/10-Comenzamos/11-Introduccion.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/10-Comenzamos/11-Introduccion.md"
         },
         {
           "id": "12-iniciar-sesion",
@@ -2067,7 +2067,7 @@
             "iniciar",
             "sesion.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/10-Comenzamos/12-Iniciar-sesión.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/10-Comenzamos/12-Iniciar-sesión.md"
         },
         {
           "id": "13-recuperar-contrasena",
@@ -2087,7 +2087,7 @@
             "recuperar",
             "contrasena.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/10-Comenzamos/13-Recuperar-contrasena.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/10-Comenzamos/13-Recuperar-contrasena.md"
         },
         {
           "id": "14-guia-de-inicio-rapido",
@@ -2108,7 +2108,7 @@
             "inicio",
             "rapido.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/10-Comenzamos/14-Guia-de-Inicio-Rapido.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/10-Comenzamos/14-Guia-de-Inicio-Rapido.md"
         },
         {
           "id": "15-glosario",
@@ -2127,7 +2127,7 @@
             "búsqueda",
             "glosario.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/10-Comenzamos/15-Glosario.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/10-Comenzamos/15-Glosario.md"
         },
         {
           "id": "101-tablero-general",
@@ -2147,7 +2147,7 @@
             "tablero",
             "general.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/100-Reportes/101-Tablero-General.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/100-Reportes/101-Tablero-General.md"
         },
         {
           "id": "106-productos-mas-vendidos",
@@ -2168,7 +2168,7 @@
             "mas",
             "vendidos.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/100-Reportes/106-Productos-Mas-Vendidos.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/100-Reportes/106-Productos-Mas-Vendidos.md"
         },
         {
           "id": "108-precios-de-compra",
@@ -2188,7 +2188,7 @@
             "precios",
             "compra.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/100-Reportes/108-Precios-de-Compra.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/100-Reportes/108-Precios-de-Compra.md"
         },
         {
           "id": "109-compras-por-mercaderia",
@@ -2209,7 +2209,7 @@
             "por",
             "mercaderia.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/100-Reportes/109-Compras-por-Mercaderia.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/100-Reportes/109-Compras-por-Mercaderia.md"
         },
         {
           "id": "111-configuracion-general",
@@ -2229,7 +2229,7 @@
             "configuracion",
             "general.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/110-Configuracion/111-Configuracion-General.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/110-Configuracion/111-Configuracion-General.md"
         },
         {
           "id": "120-impresoras",
@@ -2248,7 +2248,7 @@
             "búsqueda",
             "impresoras.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/110-Configuracion/120-Impresoras.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/110-Configuracion/120-Impresoras.md"
         },
         {
           "id": "122-perfiles-de-impresion",
@@ -2268,7 +2268,7 @@
             "perfiles",
             "impresion.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/110-Configuracion/122-Perfiles-de-Impresion.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/110-Configuracion/122-Perfiles-de-Impresion.md"
         },
         {
           "id": "123-usuarios-del-sistema",
@@ -2289,7 +2289,7 @@
             "del",
             "sistema.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/110-Configuracion/123-Usuarios-del-Sistema.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/110-Configuracion/123-Usuarios-del-Sistema.md"
         },
         {
           "id": "124-usuarios-con-pin",
@@ -2310,7 +2310,7 @@
             "con",
             "pin.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/110-Configuracion/124-Usuarios-con-PIN.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/110-Configuracion/124-Usuarios-con-PIN.md"
         },
         {
           "id": "125-punto-de-venta",
@@ -2330,7 +2330,7 @@
             "punto",
             "venta.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/110-Configuracion/125-Punto-de-venta.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/110-Configuracion/125-Punto-de-venta.md"
         },
         {
           "id": "127-permisos-por-rol",
@@ -2351,7 +2351,7 @@
             "por",
             "rol.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/110-Configuracion/127-Permisos-por-Rol.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/110-Configuracion/127-Permisos-por-Rol.md"
         },
         {
           "id": "130-turnos-mesa",
@@ -2371,7 +2371,7 @@
             "turnos",
             "mesa.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/110-Configuracion/130-Turnos-Mesa.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/110-Configuracion/130-Turnos-Mesa.md"
         },
         {
           "id": "132-medios-de-cobro",
@@ -2391,7 +2391,7 @@
             "medios",
             "cobro.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/110-Configuracion/132-Medios-de-Cobro.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/110-Configuracion/132-Medios-de-Cobro.md"
         },
         {
           "id": "134-clasificacion-de-gastos",
@@ -2411,7 +2411,7 @@
             "clasificacion",
             "gastos.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/110-Configuracion/134-Clasificacion-de-Gastos.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/110-Configuracion/134-Clasificacion-de-Gastos.md"
         },
         {
           "id": "136-centros-de-costo",
@@ -2431,7 +2431,7 @@
             "centros",
             "costo.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/110-Configuracion/136-Centros-de-Costo.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/110-Configuracion/136-Centros-de-Costo.md"
         },
         {
           "id": "138-facturacion-del-servicio",
@@ -2452,7 +2452,7 @@
             "del",
             "servicio.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/110-Configuracion/138-Facturacion-del-Servicio.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/110-Configuracion/138-Facturacion-del-Servicio.md"
         },
         {
           "id": "121-omnibot-primeros-pasos",
@@ -2473,7 +2473,7 @@
             "primeros",
             "pasos.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/120-Omnibot/121-Omnibot-Primeros-Pasos.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/120-Omnibot/121-Omnibot-Primeros-Pasos.md"
         },
         {
           "id": "122-omnibot-conectar-whatsapp-con-meta",
@@ -2496,7 +2496,7 @@
             "con",
             "meta.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/120-Omnibot/122-Omnibot-Conectar-WhatsApp-con-Meta.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/120-Omnibot/122-Omnibot-Conectar-WhatsApp-con-Meta.md"
         },
         {
           "id": "123-omnibot-configurar-el-bot",
@@ -2517,7 +2517,7 @@
             "configurar",
             "bot.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/120-Omnibot/123-Omnibot-Configurar-el-Bot.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/120-Omnibot/123-Omnibot-Configurar-el-Bot.md"
         },
         {
           "id": "124-omnibot-facturacion-e-ia",
@@ -2538,7 +2538,7 @@
             "facturacion",
             "ia.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/120-Omnibot/124-Omnibot-Facturacion-e-IA.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/120-Omnibot/124-Omnibot-Facturacion-e-IA.md"
         },
         {
           "id": "141-biblioteca-de-drivers",
@@ -2558,7 +2558,7 @@
             "biblioteca",
             "drivers.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/140-Biblioteca-de-Drivers/141-Biblioteca-de-Drivers.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/140-Biblioteca-de-Drivers/141-Biblioteca-de-Drivers.md"
         },
         {
           "id": "142-sam4s-giant-100",
@@ -2579,7 +2579,7 @@
             "giant",
             "100.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/140-Biblioteca-de-Drivers/142-Sam4s-Giant-100.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/140-Biblioteca-de-Drivers/142-Sam4s-Giant-100.md"
         },
         {
           "id": "143-citizen-ct-s310ii",
@@ -2599,7 +2599,7 @@
             "citizen",
             "s310ii.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/140-Biblioteca-de-Drivers/143-citizen-ct-s310II.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/140-Biblioteca-de-Drivers/143-citizen-ct-s310II.md"
         },
         {
           "id": "144-epson-tm-t20",
@@ -2619,7 +2619,7 @@
             "epson",
             "t20.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/140-Biblioteca-de-Drivers/144-Epson-TM-T20.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/140-Biblioteca-de-Drivers/144-Epson-TM-T20.md"
         },
         {
           "id": "145-drivers-genericos",
@@ -2639,7 +2639,7 @@
             "drivers",
             "genericos.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/140-Biblioteca-de-Drivers/145-Drivers-Genericos.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/140-Biblioteca-de-Drivers/145-Drivers-Genericos.md"
         },
         {
           "id": "146-epson-tm-t88",
@@ -2659,7 +2659,7 @@
             "epson",
             "t88.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/140-Biblioteca-de-Drivers/146-Epson-TM-T88.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/140-Biblioteca-de-Drivers/146-Epson-TM-T88.md"
         },
         {
           "id": "147-fiscalberry-windows",
@@ -2679,7 +2679,7 @@
             "fiscalberry",
             "windows.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/140-Biblioteca-de-Drivers/147-Fiscalberry-Windows.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/140-Biblioteca-de-Drivers/147-Fiscalberry-Windows.md"
         },
         {
           "id": "148-fiscalberry-linux",
@@ -2699,7 +2699,7 @@
             "fiscalberry",
             "linux.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/140-Biblioteca-de-Drivers/148-Fiscalberry-Linux.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/140-Biblioteca-de-Drivers/148-Fiscalberry-Linux.md"
         },
         {
           "id": "149-fiscalberry-android",
@@ -2719,7 +2719,7 @@
             "fiscalberry",
             "android.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/140-Biblioteca-de-Drivers/149-Fiscalberry-Android.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/140-Biblioteca-de-Drivers/149-Fiscalberry-Android.md"
         },
         {
           "id": "151-03-faq-mozo-reabrir-mesa-anulada",
@@ -2742,7 +2742,7 @@
             "mesa",
             "anulada.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/150-Extra/151-03-FAQ-Mozo-Reabrir-Mesa-Anulada.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/150-Extra/151-03-FAQ-Mozo-Reabrir-Mesa-Anulada.md"
         },
         {
           "id": "151-06-faq-cajero-ingreso-egreso-cajon",
@@ -2765,7 +2765,7 @@
             "egreso",
             "cajon.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/150-Extra/151-06-FAQ-Cajero-Ingreso-Egreso-Cajon.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/150-Extra/151-06-FAQ-Cajero-Ingreso-Egreso-Cajon.md"
         },
         {
           "id": "151-08-faq-cajero-diferencia-facturado-vs-abiertas",
@@ -2788,7 +2788,7 @@
             "facturado",
             "abiertas.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/150-Extra/151-08-FAQ-Cajero-Diferencia-Facturado-vs-Abiertas.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/150-Extra/151-08-FAQ-Cajero-Diferencia-Facturado-vs-Abiertas.md"
         },
         {
           "id": "152-buchon-bot",
@@ -2808,7 +2808,7 @@
             "buchon",
             "bot.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/150-Extra/152-Buchón-Bot.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/150-Extra/152-Buchón-Bot.md"
         },
         {
           "id": "156-01-ia-conectar-claude",
@@ -2828,7 +2828,7 @@
             "conectar",
             "claude.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/150-Extra/156-01-IA-Conectar-Claude.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/150-Extra/156-01-IA-Conectar-Claude.md"
         },
         {
           "id": "156-02-ia-conectar-chatgpt",
@@ -2848,7 +2848,7 @@
             "conectar",
             "chatgpt.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/150-Extra/156-02-IA-Conectar-ChatGPT.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/150-Extra/156-02-IA-Conectar-ChatGPT.md"
         },
         {
           "id": "156-03-ia-conectar-gemini",
@@ -2868,7 +2868,7 @@
             "conectar",
             "gemini.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/150-Extra/156-03-IA-Conectar-Gemini.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/150-Extra/156-03-IA-Conectar-Gemini.md"
         },
         {
           "id": "156-04-ia-pedidos-desde-asistentes",
@@ -2889,7 +2889,7 @@
             "desde",
             "asistentes.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/150-Extra/156-04-IA-Pedidos-desde-Asistentes.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/150-Extra/156-04-IA-Pedidos-desde-Asistentes.md"
         },
         {
           "id": "156-06-ia-cargar-y-reorganizar-el-menu",
@@ -2910,7 +2910,7 @@
             "reorganizar",
             "menu.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/150-Extra/156-06-IA-Cargar-y-Reorganizar-el-Menu.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/150-Extra/156-06-IA-Cargar-y-Reorganizar-el-Menu.md"
         },
         {
           "id": "161-novedades",
@@ -2929,7 +2929,7 @@
             "búsqueda",
             "novedades.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/160-Novedades/161-Novedades.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/160-Novedades/161-Novedades.md"
         },
         {
           "id": "21-salon-de-ventas",
@@ -2949,7 +2949,7 @@
             "salon",
             "ventas.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/20-Ventas/21-Salon-de-Ventas.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/20-Ventas/21-Salon-de-Ventas.md"
         },
         {
           "id": "22-caja-rapida",
@@ -2969,7 +2969,7 @@
             "caja",
             "rapida.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/20-Ventas/22-Caja-Rapida.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/20-Ventas/22-Caja-Rapida.md"
         },
         {
           "id": "24-mozos",
@@ -2988,7 +2988,7 @@
             "búsqueda",
             "mozos.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/20-Ventas/24-Mozos.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/20-Ventas/24-Mozos.md"
         },
         {
           "id": "25-clientes",
@@ -3007,7 +3007,7 @@
             "búsqueda",
             "clientes.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/20-Ventas/25-Clientes.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/20-Ventas/25-Clientes.md"
         },
         {
           "id": "26-descuentos",
@@ -3026,7 +3026,7 @@
             "búsqueda",
             "descuentos.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/20-Ventas/26-Descuentos.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/20-Ventas/26-Descuentos.md"
         },
         {
           "id": "27-nueva-reserva",
@@ -3046,7 +3046,7 @@
             "nueva",
             "reserva.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/20-Ventas/27-Nueva-Reserva.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/20-Ventas/27-Nueva-Reserva.md"
         },
         {
           "id": "28-listado-de-reservas",
@@ -3066,7 +3066,7 @@
             "listado",
             "reservas.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/20-Ventas/28-Listado-de-Reservas.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/20-Ventas/28-Listado-de-Reservas.md"
         },
         {
           "id": "29-grilla-de-reservas",
@@ -3086,7 +3086,7 @@
             "grilla",
             "reservas.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/20-Ventas/29-Grilla-de-Reservas.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/20-Ventas/29-Grilla-de-Reservas.md"
         },
         {
           "id": "31-configuracion-procesadores",
@@ -3106,7 +3106,7 @@
             "configuracion",
             "procesadores.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/30-Medios-de-Pago/31-Configuracion-Procesadores.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/30-Medios-de-Pago/31-Configuracion-Procesadores.md"
         },
         {
           "id": "32-transacciones-mercadopago",
@@ -3126,7 +3126,7 @@
             "transacciones",
             "mercadopago.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/30-Medios-de-Pago/32-Transacciones-MercadoPago.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/30-Medios-de-Pago/32-Transacciones-MercadoPago.md"
         },
         {
           "id": "41-menu",
@@ -3145,7 +3145,7 @@
             "búsqueda",
             "menu.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/40-Productos/41-Menu.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/40-Productos/41-Menu.md"
         },
         {
           "id": "42-categorias",
@@ -3164,7 +3164,7 @@
             "búsqueda",
             "categorias.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/40-Productos/42-Categorias.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/40-Productos/42-Categorias.md"
         },
         {
           "id": "43-variantes-grupo-sabores",
@@ -3185,7 +3185,7 @@
             "grupo",
             "sabores.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/40-Productos/43-Variantes-Grupo-Sabores.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/40-Productos/43-Variantes-Grupo-Sabores.md"
         },
         {
           "id": "44-maestro-de-productos",
@@ -3205,7 +3205,7 @@
             "maestro",
             "productos.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/40-Productos/44-Maestro-de-Productos.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/40-Productos/44-Maestro-de-Productos.md"
         },
         {
           "id": "45-subproductos-elaborados",
@@ -3225,7 +3225,7 @@
             "subproductos",
             "elaborados.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/40-Productos/45-Subproductos-Elaborados.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/40-Productos/45-Subproductos-Elaborados.md"
         },
         {
           "id": "46-recetas",
@@ -3244,7 +3244,7 @@
             "búsqueda",
             "recetas.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/40-Productos/46-Recetas.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/40-Productos/46-Recetas.md"
         },
         {
           "id": "47-como-conectar-carta-digital-pedimelo-online",
@@ -3268,7 +3268,7 @@
             "pedimelo",
             "online.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/40-Productos/47-Como-Conectar-Carta-Digital-Pedimelo-Online.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/40-Productos/47-Como-Conectar-Carta-Digital-Pedimelo-Online.md"
         },
         {
           "id": "48-analisis-duplicados",
@@ -3288,7 +3288,7 @@
             "analisis",
             "duplicados.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/40-Productos/48-Analisis-Duplicados.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/40-Productos/48-Analisis-Duplicados.md"
         },
         {
           "id": "51-mis-pendientes",
@@ -3308,7 +3308,7 @@
             "mis",
             "pendientes.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/50-Compras/51-Mis-Pendientes.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/50-Compras/51-Mis-Pendientes.md"
         },
         {
           "id": "52-solicitar-una-compra",
@@ -3329,7 +3329,7 @@
             "una",
             "compra.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/50-Compras/52-Solicitar-una-Compra.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/50-Compras/52-Solicitar-una-Compra.md"
         },
         {
           "id": "53-solicitudes-de-compra",
@@ -3349,7 +3349,7 @@
             "solicitudes",
             "compra.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/50-Compras/53-Solicitudes-de-Compra.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/50-Compras/53-Solicitudes-de-Compra.md"
         },
         {
           "id": "54-ordenes-de-compra",
@@ -3369,7 +3369,7 @@
             "ordenes",
             "compra.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/50-Compras/54-Ordenes-de-Compra.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/50-Compras/54-Ordenes-de-Compra.md"
         },
         {
           "id": "55-nueva-orden-de-compra",
@@ -3390,7 +3390,7 @@
             "orden",
             "compra.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/50-Compras/55-Nueva-Orden-de-Compra.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/50-Compras/55-Nueva-Orden-de-Compra.md"
         },
         {
           "id": "56-para-autorizar",
@@ -3410,7 +3410,7 @@
             "para",
             "autorizar.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/50-Compras/56-Para-Autorizar.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/50-Compras/56-Para-Autorizar.md"
         },
         {
           "id": "57-recibir-mercaderia",
@@ -3430,7 +3430,7 @@
             "recibir",
             "mercaderia.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/50-Compras/57-Recibir-Mercaderia.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/50-Compras/57-Recibir-Mercaderia.md"
         },
         {
           "id": "58-proveedores",
@@ -3449,7 +3449,7 @@
             "búsqueda",
             "proveedores.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/50-Compras/58-Proveedores.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/50-Compras/58-Proveedores.md"
         },
         {
           "id": "59-mercaderias",
@@ -3468,7 +3468,7 @@
             "búsqueda",
             "mercaderias.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/50-Compras/59-Mercaderias.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/50-Compras/59-Mercaderias.md"
         },
         {
           "id": "62-stock-mercaderias",
@@ -3488,7 +3488,7 @@
             "stock",
             "mercaderias.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/60-Stock/62-Stock-Mercaderias.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/60-Stock/62-Stock-Mercaderias.md"
         },
         {
           "id": "63-stock-subproductos",
@@ -3508,7 +3508,7 @@
             "stock",
             "subproductos.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/60-Stock/63-Stock-Subproductos.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/60-Stock/63-Stock-Subproductos.md"
         },
         {
           "id": "64-movimientos-de-stock",
@@ -3528,7 +3528,7 @@
             "movimientos",
             "stock.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/60-Stock/64-Movimientos-de-Stock.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/60-Stock/64-Movimientos-de-Stock.md"
         },
         {
           "id": "65-stock-nuevo",
@@ -3548,7 +3548,7 @@
             "stock",
             "nuevo.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/60-Stock/65-Stock-Nuevo.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/60-Stock/65-Stock-Nuevo.md"
         },
         {
           "id": "71-arqueos-de-caja",
@@ -3568,7 +3568,7 @@
             "arqueos",
             "caja.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/70-Finanzas/71-Arqueos-de-Caja.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/70-Finanzas/71-Arqueos-de-Caja.md"
         },
         {
           "id": "73-listado-de-cajas",
@@ -3588,7 +3588,7 @@
             "listado",
             "cajas.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/70-Finanzas/73-Listado-de-Cajas.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/70-Finanzas/73-Listado-de-Cajas.md"
         },
         {
           "id": "74-transacciones-de-cobro",
@@ -3608,7 +3608,7 @@
             "transacciones",
             "cobro.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/70-Finanzas/74-Transacciones-de-Cobro.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/70-Finanzas/74-Transacciones-de-Cobro.md"
         },
         {
           "id": "75-cargar-gasto",
@@ -3628,7 +3628,7 @@
             "cargar",
             "gasto.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/70-Finanzas/75-Cargar-Gasto.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/70-Finanzas/75-Cargar-Gasto.md"
         },
         {
           "id": "76-gastos",
@@ -3647,7 +3647,7 @@
             "búsqueda",
             "gastos.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/70-Finanzas/76-Gastos.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/70-Finanzas/76-Gastos.md"
         },
         {
           "id": "77-pagar",
@@ -3666,7 +3666,7 @@
             "búsqueda",
             "pagar.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/70-Finanzas/77-Pagar.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/70-Finanzas/77-Pagar.md"
         },
         {
           "id": "78-pagos-hechos",
@@ -3686,7 +3686,7 @@
             "pagos",
             "hechos.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/70-Finanzas/78-Pagos-Hechos.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/70-Finanzas/78-Pagos-Hechos.md"
         },
         {
           "id": "79-deuda-con-proveedores",
@@ -3707,7 +3707,7 @@
             "con",
             "proveedores.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/70-Finanzas/79-Deuda-con-Proveedores.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/70-Finanzas/79-Deuda-con-Proveedores.md"
         },
         {
           "id": "81-historico-de-mesas",
@@ -3727,7 +3727,7 @@
             "historico",
             "mesas.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/70-Finanzas/81-Historico-de-Mesas.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/70-Finanzas/81-Historico-de-Mesas.md"
         },
         {
           "id": "83-puntos-de-venta-pdv",
@@ -3748,7 +3748,7 @@
             "venta",
             "pdv.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/70-Finanzas/83-Puntos-de-Venta-PDV.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/70-Finanzas/83-Puntos-de-Venta-PDV.md"
         },
         {
           "id": "81-comandero",
@@ -3767,7 +3767,7 @@
             "búsqueda",
             "comandero.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/80-Comandero/81-Comandero.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/80-Comandero/81-Comandero.md"
         },
         {
           "id": "91-empleados",
@@ -3786,7 +3786,7 @@
             "búsqueda",
             "empleados.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/90-RRHH/91-Empleados.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/90-RRHH/91-Empleados.md"
         },
         {
           "id": "92-empleados-trabajando",
@@ -3806,7 +3806,7 @@
             "empleados",
             "trabajando.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/90-RRHH/92-Empleados-Trabajando.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/90-RRHH/92-Empleados-Trabajando.md"
         },
         {
           "id": "93-registro-diario-fichaje",
@@ -3827,7 +3827,7 @@
             "diario",
             "fichaje.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/90-RRHH/93-Registro-Diario-Fichaje.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/90-RRHH/93-Registro-Diario-Fichaje.md"
         },
         {
           "id": "94-reporte-mensual-fichaje",
@@ -3848,7 +3848,7 @@
             "mensual",
             "fichaje.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/90-RRHH/94-Reporte-Mensual-Fichaje.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/90-RRHH/94-Reporte-Mensual-Fichaje.md"
         },
         {
           "id": "95-departamentos",
@@ -3867,7 +3867,7 @@
             "búsqueda",
             "departamentos.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/90-RRHH/95-Departamentos.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/90-RRHH/95-Departamentos.md"
         },
         {
           "id": "96-turnos-y-horarios-fichaje",
@@ -3888,7 +3888,7 @@
             "horarios",
             "fichaje.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/90-RRHH/96-Turnos-y-Horarios-Fichaje.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/90-RRHH/96-Turnos-y-Horarios-Fichaje.md"
         },
         {
           "id": "97-sueldos-y-jornales",
@@ -3908,7 +3908,7 @@
             "sueldos",
             "jornales.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/90-RRHH/97-Sueldos-y-Jornales.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/90-RRHH/97-Sueldos-y-Jornales.md"
         },
         {
           "id": "98-datos-de-acceso-app",
@@ -3929,7 +3929,7 @@
             "acceso",
             "app.txt"
           ],
-          "generated_from": "/home/alevilar/Works/_wt/docs-245/src/routes/user-guide/Manual-Usuario/90-RRHH/98-Datos-de-Acceso-App.md"
+          "generated_from": "/home/alevilar/Works/_wt/doc-nov/src/routes/user-guide/Manual-Usuario/90-RRHH/98-Datos-de-Acceso-App.md"
         }
       ]
     }

@@ -36,7 +36,7 @@ Acá tenés cada una, cómo se llama en PaxaPOS y dónde está.
 ---
 📍 Punto de venta
 "Punto de venta" quiere decir tres cosas distintas:
-• El punto de venta de ARCA: el número que ARCA le da a tu comercio para hacer facturas electrónicas. Se carga en Puntos de Venta (PDVs), después del trámite en ARCA.
+• El punto de venta de ARCA: el número que ARCA le da a tu organización para hacer facturas electrónicas. Se carga en Puntos de Venta (PDVs), después del trámite en ARCA.
 • PDV / Centro de costo: un local o un sector de tu negocio, como _Sucursal Centro_ o _Cocina_. Separa gastos y deuda por área. Se crean en Centros de Costo y se ven en Deuda con proveedores.
 • El punto de venta de la factura de un proveedor: el primer número de esa factura. Por ejemplo, _0001_ en _0001-00000557_. Es del proveedor, no tuyo. Se escribe al cargar el gasto.
 ---

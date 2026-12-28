@@ -13,12 +13,15 @@ Lo ve quien compra, que arma la orden de compra. Vos seguís en qué quedó desd
 • Pedir no es comprar. Para hacerle el pedido directo a un proveedor, mirá Nueva orden de compra.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Compras y pagos con la opción Solicitar una compra resaltada, debajo del título Comprar
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Solicitar una compra. Está debajo del título Comprar.
 También llegás con el botón Solicitar una compra de Órdenes de compra, de Solicitudes de compra y de Mis solicitudes.
 Arriba dice Solicitar una compra y, abajo: Anotá lo que necesitás. Quien compra lo ve y arma la orden; vos vas a ver en qué quedó en Mis solicitudes.
+!Pantalla Solicitar una compra con el filtro Buscar por rubro, un renglón vacío con Qué, Cuánto, U.M. y Nota, el botón Agregar otro mercadería, el campo Para cuándo y el botón verde Solicitar
 ---
 📝 Paso 2: Anotá lo que falta
+!Tres renglones completos de la solicitud, con Qué, Cuánto, U.M. y Nota, y una X roja para borrar cada uno
 Cada renglón es una cosa que pedís.
 1. En Qué, escribí parte del nombre y tocalo en la lista. Por ejemplo: Harina 0000 x 25 kg.
 2. En Cuánto, poné la cantidad. Por ejemplo: 2. Es lo único obligatorio además del nombre.
@@ -27,15 +30,19 @@ Cada renglón es una cosa que pedís.
 5. Para pedir otra cosa, tocá Agregar otro (el botón dice el nombre que usa tu organización, por ejemplo Agregar otro mercadería).
 💡 Consejo útil: si no la encontrás, usá Buscar por rubro, arriba. En Filtrar por Rubro elegí, por ejemplo, Almacén: la lista te muestra primero lo de ese rubro.
 Para cuándo
+!Campo Para cuándo con un selector de fecha para elegir el día
 Si lo necesitás para un día, completá Para cuándo, abajo de los renglones. Vale para toda la solicitud. No se puede elegir un día que ya pasó.
 ---
 ✅ Paso 3: Mandá la solicitud
+!Botón verde Solicitar
 1. Tocá el botón verde Solicitar.
 2. Si escribiste algo que no está en el catálogo, primero aparece una ventana que te muestra los nombres nuevos (Paso 4).
 3. Aparece el aviso Listo, quedó anotado. Lo ve y el nombre de quien compra. Si pediste varias cosas, dice quedaron anotados.
+!Aviso verde Éxito arriba a la derecha de Mis solicitudes: Listo, quedaron anotados, y quién lo ve
 4. Se abre Mis solicitudes (Paso 5).
 ---
 🆕 Paso 4: Si escribiste algo que no está en el catálogo
+!Ventana Se van a crear mercaderías nuevas en el catálogo, con el nombre nuevo y los botones Cancelar y Sí, crearlas
 Antes de guardar, se abre la ventana Se van a crear mercaderías nuevas en el catálogo. Te muestra los nombres que no existen todavía.
 • Si es algo que comprás para el stock o para una receta, tocá Sí, crearlas. Si te lo vuelve a preguntar, tocá Sí, crear y guardar.
 • Si ya existe con otro nombre (por ejemplo, Coca y Coca Cola), tocá Cancelar y elegilo de la lista. Así no se repite.
@@ -43,6 +50,7 @@ Antes de guardar, se abre la ventana Se van a crear mercaderías nuevas en el ca
 ⚠️ Atención: cada nombre nuevo queda en el catálogo de compras. Revisá que esté bien escrito antes de confirmar.
 ---
 👀 Paso 5: Mirá en qué quedó (Mis solicitudes)
+!Pantalla Mis solicitudes con los filtros Todas, Anotadas, En una orden, Llegaron y No se van a comprar, y la lista con Qué, Cuánto, Para cuándo y En qué quedó
 Mis solicitudes muestra lo que pediste vos y en qué quedó cada cosa. Llegás desde el enlace Mis solicitudes de esta pantalla o desde la tarjeta Mis solicitudes de compra de Mis pendientes.
 Arriba hay botones para filtrar, cada uno con su cantidad: Todas, Anotadas, En una orden, Llegaron y No se van a comprar.
 Cada renglón muestra Qué, Cuánto, Para cuándo y En qué quedó:

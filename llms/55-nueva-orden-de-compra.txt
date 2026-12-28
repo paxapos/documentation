@@ -17,15 +17,19 @@ Queda guardada para controlar después si llegó todo y si la factura del provee
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Órdenes de compra. Está debajo del título Comprar.
 3. Tocá el botón azul Nueva orden de compra, arriba a la derecha.
+!Botón azul Nueva orden de compra, arriba a la derecha de la lista de órdenes
 También llegás con el botón Hacer un pedido de la ficha de un proveedor. Mirá Proveedores. Ahí el proveedor ya viene elegido.
 Arriba dice Nueva orden de compra.
+!Pantalla Nueva orden de compra con el campo Proveedor, la sección Qué se compra con su primer renglón, Para cuándo y Centro de costo
 ---
 🏢 Paso 2: Elegí el proveedor
+!Campo Proveedor con un proveedor elegido y sus datos debajo: teléfono, email, CUIT y rubros
 1. En Proveedor, escribí parte del nombre o el CUIT.
 2. Tocalo en la lista que aparece. Abajo se ven sus datos.
 ⚠️ Atención: elegí siempre el proveedor de la lista. Si escribís un nombre que no está, PaxaPOS crea un proveedor nuevo.
 ---
 📦 Paso 3: Cargá qué se compra
+!Sección Qué se compra con un renglón cargado: Qué se pide, Mercadería, Cantidad, U.M., Precio Total s/Imp. y Observación
 En Qué se compra, cada renglón es una cosa que pedís. De izquierda a derecha:
 • Qué se pide: dejá Mercadería. Si es un servicio (un abono) o un equipo (un horno), elegí Servicio o Bien de uso. Esos no entran al catálogo ni al stock.
 • Mercadería: escribí el nombre y tocala en la lista. Por ejemplo: Harina 0000 x 25 kg. Lo de este proveedor aparece primero.
@@ -44,10 +48,11 @@ Al elegir una mercadería puede aparecer el recuadro Sugerencia IA, con el Stock
 • Centro de costo: aparece si tu organización usa centros de costo. A veces es obligatorio.
 • Nota: algo que el proveedor tenga que saber. Por ejemplo: Entregar antes de las 11.
 En Más opciones, plegado, tenés:
-• Recepción de esta orden: si esta orden necesita que alguien reciba la mercadería, o no. Por defecto, Como lo tiene el comercio.
+• Recepción de esta orden: si esta orden necesita que alguien reciba la mercadería, o no. Por defecto, Como lo tiene la organización.
 • Compartir por WhatsApp o copiar la orden: si el proveedor tiene teléfono, abre WhatsApp con la orden escrita. Si no, la copia para que la pegues.
 ---
 💾 Paso 5: Guardá la orden
+!Botones Cancelar y Guardar y pedir autorización, con la línea que explica que la orden queda esperando autorización
 El botón azul de abajo a la derecha dice qué va a pasar. Debajo tiene una línea que lo explica. Según tu organización, dice:
 • Guardar orden: queda guardada. La mandás después desde su detalle.
 • Guardar y enviar al proveedor: se guarda y le llega al proveedor. Al lado tenés Guardar orden, para guardarla sin mandarla.

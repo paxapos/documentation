@@ -15,6 +15,8 @@ Podés buscar un pago, verlo como recibo, avisarle al proveedor y corregirlo si 
 • Antes de PaxaPOS 3.18 esta pantalla se llamaba Pagos y estaba en Finanzas → Facturas y Pagos.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Compras y pagos con la opción Pagos hechos resaltada debajo del título Gastos y pagos
+!Pantalla Pagos con las pestañas Pagos hechos, Pagos a autorizar, Cheques y pagarés y Retenciones, el buscador y la lista de pagos
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Pagos hechos. Está debajo del título Gastos y pagos.
 Arriba dice Pagos y, al lado: _A quién se le pagó, cuánto y cómo._ A la derecha, Exportar baja la lista a Excel.
@@ -57,6 +59,7 @@ La flechita ▾ abre el resto, según tus permisos y el estado del pago:
 ⚠️ Atención: Eliminar saca el pago y la factura vuelve a figurar como deuda. Usalo solo si lo cargaste por error.
 Editar, Cambiar quién lo cargó, Cambiar de caja y Eliminar no aparecen en un pago cargado antes del cierre del último arqueo de caja. Un administrador siempre los ve.
 Avisale al proveedor por WhatsApp
+!Pago abierto como recibo, con a quién se pagó, cuánto, cómo, cuándo y qué gasto canceló, y el botón verde Avisar por WhatsApp
 Cuando le pagás a un proveedor, podés avisarle por WhatsApp con el mensaje ya escrito.
 1. Tocá Ver en el pago.
 2. Tocá el botón verde Avisar por WhatsApp.
@@ -67,12 +70,15 @@ El mensaje dice cuánto se pagó, cómo, cuándo y por qué factura u orden de c
 ---
 🗂️ Paso 5: Recorré las pestañas
 Pagos a autorizar
+!Pestaña Pagos a autorizar, solapa Para autorizar, con un pago preparado y los botones Ver detalle, Rechazar y Autorizar
 Son los pagos que alguien preparó y todavía no se hicieron. Arriba hay tres pestañas más: Para autorizar, Autorizados, para hacer y Rechazados, cada una con su cantidad.
 • En cada pago ves el proveedor, las facturas, el medio y el vencimiento.
 • Ver detalle abre el pago.
 • Autorizar y Rechazar: para quien autoriza pagos.
 • Hacer el pago: en un pago autorizado. Recién ahí se paga de verdad.
 • Ir a Pagar: te lleva a Pagar.
+!Solapa Autorizados, para hacer con un pago autorizado y los botones Ver detalle y Hacer el pago
+!Ventana Hacer el pago con el resumen del pago, la Fecha de Pago Efectivo y el botón Confirmar Pago Ejecutado
 Si hay cheques o pagarés que vencen en los próximos 7 días, arriba aparece el aviso Cheques y pagarés próximos a vencer.
 ⚠️ Atención: Autorizar deja el pago listo para hacer. Confirmá el importe y el proveedor antes de tocarlo. Un pago autorizado se paga con Hacer el pago.
 Quien autoriza o hace estos pagos también la tiene en el menú: Pagos a autorizar, debajo de Pagar, con un número de los que esperan.

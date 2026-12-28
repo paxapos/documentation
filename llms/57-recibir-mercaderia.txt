@@ -15,10 +15,12 @@ Lo que recibís entra al stock. Lo que falta queda anotado para comprarlo de nue
 📍 Paso 1: Entrá a la pantalla
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Recibir mercadería. Está debajo del título Comprar. El número al lado son las órdenes que esperan mercadería.
+!Menú Compras y pagos con la opción Recibir mercadería resaltada, debajo del título Comprar
 También llegás con Ver en la tarjeta Mercadería por recibir de Mis pendientes, o con el botón Recibir de una orden en Órdenes de compra.
 Si no hay nada, dice No hay mercadería esperando.
 ---
 📋 Paso 2: Elegí la orden que llegó
+!Pantalla Recibir mercadería con una orden de compra esperando y el botón verde Recibir
 Arriba dice cuántas órdenes esperan mercadería. Las más atrasadas van primero.
 Cada orden muestra:
 • El número de la orden y el proveedor.
@@ -26,22 +28,28 @@ Cada orden muestra:
 • Cuántos renglones tiene.
 1. Buscá la orden del proveedor que llegó.
 2. Tocá el botón verde Recibir.
+!Orden de compra por recibir, con el proveedor y el botón verde Recibir
 ---
 📦 Paso 3: Confirmá lo que llegó
+!Pantalla de recepción de la orden, con la pregunta ¿Llegó todo lo pedido?, el renglón con su cantidad y el botón Llegó algo que no estaba en la orden
 Se abre la orden con lo que se pidió, renglón por renglón. Si el proveedor ya avisó que entregó, arriba dice El proveedor marcó la orden como entregada. y las cantidades vienen cargadas con lo que informó.
 Si llegó todo
 1. En ¿Llegó todo lo pedido?, tocá el botón verde Sí, llegó todo.
+!Botón verde Sí, llegó todo
 2. Aparece el aviso Recibimos la orden de compra … llegó todo lo pedido.
 Si llegó otra cantidad
 1. En cada renglón ves lo que se pidió. Por ejemplo: Pedido: 4 Bolsa.
 2. En Llegó, poné cuánto llegó. Usá − y + para bajar o subir de a uno.
+!Renglón con lo pedido, el campo Llegó con los botones menos y más, el aviso de lo que falta y los enlaces Agregar una nota y El precio cambió
 3. En el renglón también tenés:
 • Agregar una nota: por ejemplo, llegó con un golpe.
 • El precio cambió: si te lo dejan, corregís el precio total del renglón.
 4. Tocá Guardar recepción, abajo.
+!Botones Guardar recepción y Guardar y cargar el gasto
 💡 Consejo útil: si la orden ya se había recibido en parte, el renglón dice Ya habías recibido … ; ahora llegaron…. Poné solo lo que llegó ahora.
 Si falta mercadería
 Si ponés menos de lo pedido, aparece el recuadro Falta mercadería:
+!Recuadro naranja Falta mercadería que avisa que lo que falte queda anotado como solicitud de compra
 • Lo que falte queda anotado como solicitud de compra. En cada renglón podés destildar Anotar lo que falta como solicitud de compra.
 • Avisarle al proveedor lo que faltó: viene tildado. Destildalo si no querés que le llegue el aviso.
 Lo anotado aparece en Solicitudes de compra, para pedirlo de nuevo.

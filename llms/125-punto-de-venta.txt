@@ -1,139 +1,105 @@
 ﻿# Punto de venta
 
 🏛️ Trámite en ARCA (con clave fiscal)
-Para facturar, primero tenés que hacer un trámite en el sitio de ARCA. Se hace una sola vez. No se hace dentro de PaxaPOS: las fotos de abajo son del sitio de ARCA.
-🎯 ¿Para qué sirve esto?
-Para poder comenzar a facturar necesitamos que nos conectes con ARCA. Seguí estos pasos una única vez y ya queda configurado.
+Para usar la facturación electrónica en PaxaPOS, primero tenés que hacer un trámite en el sitio de ARCA (ex AFIP). Se hace una sola vez y son 2 pasos: primero vinculás tu CUIT con PaxaPOS y después creás el punto de venta. Hacelos en ese orden.
+🔑 Antes de empezar: necesitás tu clave fiscal nivel 3 de ARCA. Todas las fotos de esta página son del sitio de ARCA, no de PaxaPOS.
+PASO 1 — Vincular tu CUIT con PaxaPOS
+Autorizás a PaxaPOS a hacer la facturación electrónica en tu nombre.
+Lo que vas a hacer: Entrar a ARCA → Crear la relación → Elegir el servicio → Buscar al representante → Confirmar
+Entrá a ARCA
+🔹 Entrá a https://auth.afip.gob.ar/contribuyente/. También podés entrar desde www.afip.gob.ar, con el botón de acceso con clave fiscal.
+!Ingreso a ARCA con clave fiscal: el campo CUIT/CUIL marcado y el botón Siguiente
+🔹 Escribí tu CUIT y tocá Siguiente. Después escribí tu clave y tocá Ingresar.
+🔹 Abrí Administrador de relaciones. En algunas cuentas se llama "Administrador de Relaciones de Clave Fiscal".
+!Menú principal de ARCA con el botón Administrador de relaciones marcado
+🔹 Si tenés más de un CUIT, ARCA te pide que elijas uno. Elegí el CUIT con el que vas a facturar.
+Creá la relación
+🔹 Tocá Nueva Relación, el botón del medio. No toques "Adherir Servicio": ese se usa recién en el Paso 2.
+!Administrador de Relaciones con el botón Nueva Relación marcado
+🔹 Revisá que en Representado figure el CUIT con el que vas a facturar.
+🔹 En el renglón Servicio, tocá Buscar.
+!Pantalla Incorporar nueva Relación con el botón Buscar en el renglón Servicio
+Elegí el servicio Facturación Electrónica
+🔹 Tocá ARCA y después WebServices. No toques "Servicios Interactivos": ese se usa recién en el Paso 2.
+!Menú ARCA desplegado con la opción WebServices marcada
+🔹 En la lista, elegí Facturación Electrónica. Es la que sirve para las facturas A, B, C y M.
+Si hacés otro tipo de factura, el servicio es otro:
+• Facturas de exportación: elegí Facturación electrónica de exportación.
+• Facturas T de turismo: elegí Web Service Comprobantes T.
+💡 Si hacés más de un tipo de factura (por ejemplo A y de exportación), terminá esta relación y después repetí desde Creá la relación con el otro servicio.
+Buscá al representante
+🔹 En el renglón Representante, tocá Buscar.
+!Pantalla Incorporar nueva Relación con el botón Buscar en el renglón Representante
+🔹 Escribí este CUIT, sin guiones, y tocá Buscar: 20303683268
+!CUIT del representante escrito, con el nombre Vilar Alejandro Ernesto al lado
+🔹 Revisá que al lado aparezca VILAR ALEJANDRO ERNESTO, el representante de PaxaPOS. Si aparece otro nombre, volvé a escribir el CUIT.
+🔹 Tocá Confirmar.
+⚠️ No te asustes con el cartel rojo. ARCA avisa que no tenés "Computadores Fiscales" y más abajo muestra una "Advertencia del Sistema". Ignorá los dos y seguí.
+Confirmá la relación
+🔹 Revisá que en Representante diga VILAR ALEJANDRO ERNESTO y tocá Confirmar otra vez.
+!Relación completa, con el servicio Facturación Electrónica, el representante y el botón Confirmar
+✅ Terminaste el Paso 1: tu CUIT ya está vinculado con PaxaPOS. Todavía no podés facturar, falta el Paso 2 →
+PASO 2 — Crear el punto de venta
+Creás el punto de venta que PaxaPOS va a usar para hacer tus facturas.
+Lo que vas a hacer: Activar el servicio → Volver a entrar a ARCA → Agregar el punto de venta → Elegir el Sistema correcto → Aceptar y revisar
+Activá el servicio de puntos de venta
+🔹 Volvé a Administrador de relaciones.
+!Menú principal de ARCA con el botón Administrador de relaciones marcado
+🔹 Tocá Adherir Servicio, el primer botón. Esta vez no es "Nueva Relación".
+!Administrador de Relaciones con el botón Adherir Servicio marcado
+🔹 Tocá ARCA y después Servicios Interactivos. Esta vez no es "WebServices".
+!Menú ARCA desplegado con la opción Servicios Interactivos marcada
+🔹 En la lista, elegí Administración de puntos de venta y domicilios.
+!Lista de Servicios Interactivos con Administración de puntos de venta y domicilios marcado
+🔹 Tocá Confirmar.
+Salí y volvé a entrar a ARCA
+🔹 Cerrá la sesión de ARCA y volvé a entrar en https://auth.afip.gob.ar/contribuyente/. Si no salís, el servicio nuevo no aparece.
+!Ingreso a ARCA con clave fiscal: el campo CUIT/CUIL marcado y el botón Siguiente
+🔹 En el buscador, escribí Administración de puntos de venta y domicilios y abrí el resultado.
+!Buscador de ARCA con el servicio Administración de puntos de venta y domicilios
+🔹 Tocá el nombre de tu empresa.
+!Pantalla Seleccione la Empresa a representar
+🔹 Entrá a A/B/M de puntos de venta / emisión.
+!Menú Principal con el botón A/B/M de puntos de venta / emisión
+🔹 Si aparece un cartel, tocá Cerrar.
+Agregá el punto de venta
+🔹 Tocá Agregar…, debajo de la lista. Se abre un formulario.
+!Lista de puntos de venta con el botón Agregar abajo
+🔹 Completá estos datos, pero todavía no toques Aceptar:
+• Número: uno que no uses en otro punto de venta. Por ejemplo: _3_.
+• Nombre Fantasía: un nombre para reconocerlo. Por ejemplo: _Factura Electrónica_.
+• Nuevo domicilio: el domicilio fiscal de ese punto de venta.
+• Sistema: es el dato más importante. Está explicado acá abajo.
+Elegí el Sistema correcto
+🛑 Frená acá: este es el error más común. Con otro Sistema, PaxaPOS no puede facturar. Y después no se puede cambiar: hay que crear otro punto de venta.
+🔹 Abrí la lista Sistema y elegí la opción que te corresponde:
+| Tu caso | Elegí exactamente esta opción |
+| ------------------------------------ | ------------------------------------------------------- |
+| Sos Responsable Inscripto | ✅ RECE para aplicativo y web services |
+| Sos Monotributista | ✅ Factura Electrónica - Monotributo - Web Services |
+| Hacés facturas de exportación | ✅ Comprobantes de Exportación - Web Services |
+💡 Para saber si elegiste bien: la opción correcta termina en web services. Si no dice web services, no es.
+❌ No elijas ninguna que diga Factura en Línea ni Bonos Fiscales. Tienen nombres muy parecidos, pero no funcionan con PaxaPOS. "Factura en Línea" es para hacer las facturas a mano en la página de ARCA.
+!Formulario Alta de Punto de Venta con el campo Sistema marcado en rojo y el cartel No la dejes así
+_La opción que se ve en esta foto no es la correcta. Cambiala por la de la tabla._
+¿Tu caso no está en la tabla? Consultá a tu contador antes de crear el punto de venta.
+Aceptá y revisá
+🔹 Antes de aceptar, leé otra vez el campo Sistema: tiene que decir web services.
+🔹 Tocá Aceptar.
+🔹 ARCA te da un PDF con el alta. Guardalo y anotá el número del punto de venta: los vas a necesitar.
+✅ ¡Terminaste los 2 pasos en ARCA! Ahora cargá el punto de venta en PaxaPOS →
+¿Ya lo creaste con otro Sistema?
+Tiene arreglo. El Sistema no se puede cambiar, así que hay que crear otro punto de venta. El Paso 1 no hace falta repetirlo.
+🔹 Volvé a Agregá el punto de venta y usá un número distinto.
+🔹 Esta vez, elegí el Sistema de la tabla.
+🔹 En PaxaPOS, cargá el número nuevo, no el anterior.
 ---
-⚠️ REQUISITO OBLIGATORIO
-Recordá que para realizar este trámite debés poseer clave fiscal de nivel 3 en ARCA.
-🗺️ Hoja de ruta: el trámite tiene 2 partes
-| Parte | ¿Qué hacés? | ¿Qué lográs? |
-| ---------------------------------------- | ------------------------------------------------------------ | -------------------------------------------------------------- |
-| 🟦 PARTE 1 | Habilitar el servicio de factura electrónica por web service | Autorizás a PaxaPOS a emitir facturas en tu nombre |
-| 🟩 PARTE 2 | Crear un nuevo punto de venta electrónico | Tenés el número de punto de venta desde el que vas a facturar |
-| 📞 PASO FINAL | Avisarnos por WhatsApp | Configuramos tu punto de venta en PaxaPOS |
-💡 Hacé las partes en orden. No empieces la Parte 2 hasta terminar la Parte 1.
----
----
-🟦 PARTE 1 de 2 — Habilitar el servicio de factura electrónica por web service
-🎯 Qué vas a lograr: autorizar a PaxaPOS a emitir facturas electrónicas en tu nombre.
-📋 Subpasos: 1.1 Ingreso a ARCA · 1.2 Nueva relación · 1.3 Elegir servicio · 1.4 Asignar representante · 1.5 Confirmar
-🌐 1.1 Ingreso a ARCA y acceso a Administrador
-🔹 1.1.1 Ingresar en el sitio de ARCA (www.afip.gob.ar) y ubicar el botón de acceso directo con la Clave Fiscal, o ingresar a https://auth.afip.gob.ar/contribuyente/
-!Ingreso a ARCA
-_Pantalla de ingreso a ARCA con Clave Fiscal_
-🔹 1.1.2 Ingresar el CUIT, presionar "Siguiente" luego ingresar la clave y seleccionar "Ingresar"
-🔹 1.1.3 Seleccionar la opción "Administrador de Relaciones de Clave Fiscal"
-!Administrador de Relaciones
-_Menú principal con opción de Administrador de Relaciones_
-🔹 1.1.4 En el caso que tengas más de un CUIT asociado a tu cuenta de ARCA, aparecerá una pantalla donde tendrás que seleccionar el CUIT con el que deseas emitir facturas electrónicas
-🔗 1.2 Crear nueva relación y seleccionar servicio
-🔹 1.2.1 Seleccionar "Nueva Relación"
-!Nueva Relación
-_Botón para crear una nueva relación_
-🔹 1.2.2 Seleccionar "Buscar" en la opción "Servicio"
-!Buscar Servicio
-_Campo de búsqueda de servicios_
-🔹 1.2.3 Asegurate que en el campo "Representado" figure el CUIT al que le estás habilitando el servicio
-🔹 1.2.4 Luego abrir la opción "ARCA" y seleccionar la opción "WebServices"
-!WebServices ARCA
-_Menú desplegable de ARCA mostrando WebServices_
-📑 1.3 Elegir servicio según tipo de factura
-| Tipo de Factura | Servicio que debés buscar |
-| ---------------------------------------- | ---------------------------------------- |
-| Facturas electrónicas A, B, C o M | "Facturación Electrónica" |
-| Facturas electrónicas de exportación | "Facturación electrónica de exportación" |
-| Facturas electrónicas T de turismo | "Web Service Comprobantes T" |
-⚠️ Importante: si necesitás realizar distintos tipos de facturas (por ej. A y E), repetí los subpasos 1.2 a 1.5 seleccionando en cada caso el servicio que corresponda al tipo de factura.
-👤 1.4 Buscar y asignar representante
-🔹 1.4.1 Seleccionar "Buscar" en la opción "Representante"
-!Buscar Representante
-_Campo para buscar representante_
-🔹 1.4.2 Ingresar el CUIT 20303683268 y presionar "Buscar"
-!Ingresar CUIT Representante
-_Ingreso del CUIT del representante autorizado_
-🔹 1.4.3 Se le indicará que el CUIT pertenece a VILAR ALEJANDRO ERNESTO
-⚠️ Nota importante: ignorá el mensaje de ARCA en rojo sobre el computador fiscal y la "Advertencia del Sistema" que aparece debajo sobre la delegación del servicio.
-✅ 1.5 Confirmar la relación
-🔹 1.5.1 Presioná "Confirmar" nuevamente
-!Confirmar Relación
-_Botón de confirmación final de la relación_
-✅ ¡Terminaste la PARTE 1!
-Ya habilitaste el servicio de factura electrónica. Ahora seguí con la PARTE 2 →
----
----
-🟩 PARTE 2 de 2 — Crear un nuevo punto de venta electrónico
-🎯 Qué vas a lograr: crear el punto de venta desde el que PaxaPOS va a emitir tus facturas.
-📋 Subpasos: 2.1 Adherir servicio · 2.2 Reingresar a ARCA · 2.3 Crear punto de venta · 2.4 Confirmar
-⚙️ 2.1 Adherir el servicio desde administrador
-🔹 2.1.1 Ingresar a "Administrador de Relaciones de Clave Fiscal"
-!Administrador Relaciones
-_Acceso al administrador de relaciones_
-🔹 2.1.2 Seleccionar "Adherir Servicio"
-!Adherir Servicio
-_Opción para adherir nuevo servicio_
-🔹 2.1.3 Abrir la opción "ARCA", luego la opción "Servicios Interactivos" y buscar el servicio "Administración de puntos de venta y domicilios"
-!Servicios Interactivos
-_Navegación hacia servicios interactivos_
-!Puntos de Venta
-_Servicio de administración de puntos de venta_
-🔹 2.1.4 Confirmar la operación
-!Confirmar Adherir
-_Confirmación de adhesión al servicio_
-🔄 2.2 Reingresar y acceder a administración
-🔹 2.2.1 Para que este nuevo servicio quede habilitado deberás salir del sitio de ARCA e ingresar nuevamente en www.afip.gob.ar y ubicar el botón de acceso directo con la Clave Fiscal, o ingresar a https://auth.afip.gob.ar/contribuyente/
-!Reingresar ARCA
-_Reingreso necesario para activar el nuevo servicio_
-🔹 2.2.2 En el buscador, ingresar la opción "Administración de puntos de venta y domicilios"
-!Servicios Habilitados
-_Lista de servicios habilitados mostrando la nueva opción_
-🔹 2.2.3 Seleccionar la empresa e ingresar a "A/B/M de Puntos de Venta"
-🔹 2.2.4 Si se presenta un mensaje, presionar "Cerrar"
-➕ 2.3 Crear nuevo punto de venta
-🔹 2.3.1 Seleccionar "Agregar…"
-🔹 2.3.2 Ingresar los siguientes datos:
-!Formulario Punto Venta
-_Formulario completo para crear punto de venta_
-| Campo | Descripción | Ejemplo |
-| ------------------- | ----------------------------------------------------------------------------------------------------- | ------------------------- |
-| Número | Código único del punto de venta, debe ser diferente a otros puntos de venta que ya tengas registrados | 3 |
-| Nombre Fantasía | Nombre descriptivo del punto de venta | "Factura Electrónica" |
-| Sistema | Ver tabla de opciones abajo | Según tu condición fiscal |
-| Nuevo domicilio | Seleccionar el domicilio fiscal asociado al punto de venta | Tu domicilio fiscal |
-🏛️ Opciones para el campo "Sistema":
-| Tu condición fiscal | Opción que debés seleccionar |
-| -------------------------- | -------------------------------------------------- |
-| MONOTRIBUTISTA | "Factura Electrónica - Monotributo - Web Services" |
-| RESPONSABLE INSCRIPTO | "RECE para aplicativos y Web Services" |
-| FACTURA DE EXPORTACIÓN | "Comprobantes de Exportación - Web Services" |
-⚠️ Revisá bien esta opción: si elegís un "Sistema" incorrecto, no vas a poder facturar desde PaxaPOS.
-✅ 2.4 Confirmar punto de venta
-🔹 2.4.1 Seleccionar "Aceptar" para confirmar la operación
-✅ ¡Terminaste la PARTE 2!
-Ya creaste tu punto de venta. Anotá el número y seguí con el PASO FINAL →
----
----
-📞 PASO FINAL — Avisarnos para configurar tu punto de venta
-🔹 IMPORTANTE: Una vez completadas la Parte 1 y la Parte 2, deberás notificarnos inmediatamente para que podamos configurar el PVD (Punto de Venta) en tu organización.
-📧 ¿Cómo notificar?
-• WhatsApp: +54 2254 62-9000 _¡Click para chatear directamente en nueva pestaña!_
-📋 Información que debés proporcionar:
-• ✅ CUIT de la organización
-• ✅ Número del punto de venta creado (ej: 3)
-• ✅ Nombre fantasía asignado (ej: "Factura Electrónica")
-• ✅ Tipo de sistema seleccionado (Monotributo/Responsable Inscripto/Exportación)
-⏱️ Tiempo de configuración:
-Una vez recibida la notificación, nuestro equipo técnico configurará tu PVD en 24-48 horas hábiles.
-⚠️ Recordá:
-Sin esta notificación, no podrás comenzar a facturar electrónicamente, aunque hayas completado todos los pasos en ARCA.
----
-🚨 ¿Problemas comunes?
-• "No tengo clave fiscal nivel 3" → Debés tramitarla en ARCA primero
-• "No aparece el servicio" → Verificá que estés en la sección correcta de WebServices
-• "Error al asignar representante" → Verificá que el CUIT 20303683268 esté bien escrito
-📞 ¿Necesitás ayuda?
-Este proceso es técnico y específico de ARCA. Si tenés dudas, consultá con:
-• Contador: Para aspectos fiscales
-• Soporte técnico: Para la integración
-• ARCA: Para problemas con la plataforma oficial
+🚨 Problemas comunes
+• "No tengo clave fiscal nivel 3" → Primero tenés que tramitarla en ARCA.
+• "No me aparece el servicio" → Revisá en qué lista estás. En el Paso 1 se busca en WebServices. En el Paso 2, en Servicios Interactivos.
+• "Me da error al buscar al representante" → Copiá el CUIT tal cual está en Buscá al representante, sin guiones ni espacios.
+• "Hice todo y no puedo facturar" → Revisá el Sistema del punto de venta en el PDF de ARCA. Si no dice web services, mirá ¿Ya lo creaste con otro Sistema?
+¿Necesitás ayuda?
+• Dudas fiscales (tu condición, qué facturas hacés): consultá a tu contador.
+• Dudas con estos pasos o con PaxaPOS: consultá a soporte.
+• Problemas con la página o la clave fiscal: consultá a ARCA.

@@ -13,12 +13,15 @@ Cada cosa pendiente es una tarjeta con un número. Tocás Ver y llegás a la lis
 • Cada persona ve tarjetas distintas. Depende de su rol y de lo que usa la organización. Por ejemplo, quien recibe la mercadería no ve los pagos para autorizar.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Compras y pagos desplegado con la opción Mis pendientes resaltada, arriba de las opciones del grupo Comprar
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Mis pendientes. Es la primera opción. El número al lado es la suma de todo lo que tenés pendiente.
 Arriba dice Mis pendientes. Si podés cargar gastos, a la derecha tenés el botón Cargar gasto. Mirá Cargar gasto.
+!Pantalla Mis pendientes con tarjetas de números, un botón Ver en cada una, el botón Cargar gasto arriba a la derecha y el enlace Ver todos los pasos de compras al pie
 Si no tenés nada pendiente, la pantalla dice No tenés nada pendiente.
 ---
 🗂️ Paso 2: Leé las tarjetas
+!Tarjeta de Mis pendientes con su título, un número grande, la descripción y el botón azul Ver
 Cada tarjeta tiene un título, un número grande y el botón Ver. Solo aparecen las que tienen algo: una tarjeta en cero no se muestra.
 1. Mirá el número de cada tarjeta.
 2. Tocá Ver para abrir la lista con eso mismo. El número de la tarjeta es la cantidad de renglones que vas a ver.
@@ -39,9 +42,10 @@ Las tarjetas que podés ver
 | Mis solicitudes de compra | Lo que pediste vos y todavía no está en una orden de compra. | Mis solicitudes, en Anotadas |
 ⚡ Nota: algunas tarjetas dependen de cómo trabaja tu organización. Por ejemplo, Mercadería por recibir solo aparece si la mercadería se recibe a mano, y Órdenes para autorizar solo si la organización pide autorizar las órdenes de compra.
 ---
-⚙️ Paso 3: Mostrá los pasos que tu comercio no usa
+⚙️ Paso 3: Mostrá los pasos que tu organización no usa
 El menú Compras y pagos esconde lo que tu organización no usó en los últimos 12 meses. Por ejemplo, si nunca hiciste una orden de compra, no ves el grupo Comprar.
 1. Al pie de Mis pendientes, tocá Ver todos los pasos de compras.
+!Enlace Ver todos los pasos de compras, al pie de la pantalla Mis pendientes
 2. Se abre la configuración de la organización, en la parte de compras y stock. Ahí lo prendés.
 3. Para volver a esconderlos, el mismo enlace dice Ver solo lo que uso.
 ⚡ Nota: el enlace solo lo ve quien puede cambiar la configuración de la organización, y solo si hay algo escondido.

@@ -279,7 +279,7 @@ Acá tenés cada una, cómo se llama en PaxaPOS y dónde está.
 ---
 📍 Punto de venta
 "Punto de venta" quiere decir tres cosas distintas:
-• El punto de venta de ARCA: el número que ARCA le da a tu comercio para hacer facturas electrónicas. Se carga en Puntos de Venta (PDVs), después del trámite en ARCA.
+• El punto de venta de ARCA: el número que ARCA le da a tu organización para hacer facturas electrónicas. Se carga en Puntos de Venta (PDVs), después del trámite en ARCA.
 • PDV / Centro de costo: un local o un sector de tu negocio, como _Sucursal Centro_ o _Cocina_. Separa gastos y deuda por área. Se crean en Centros de Costo y se ven en Deuda con proveedores.
 • El punto de venta de la factura de un proveedor: el primer número de esa factura. Por ejemplo, _0001_ en _0001-00000557_. Es del proveedor, no tuyo. Se escribe al cargar el gasto.
 ---
@@ -555,11 +555,14 @@ Te sirve para ver cómo cambió el precio de una mercadería o a quién se la co
 • Si tu usuario ve solo algunos centros de costo, el reporte muestra solo las compras de esos centros.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Reportes con la opción Precios de compra resaltada debajo del título Gastos y Compras
+!Pantalla Precios de compra con el buscador, Desde, Hasta, Más filtros y la tabla de renglones comprados
 1. En el menú de la izquierda, tocá Reportes.
 2. Tocá Precios de compra. Está debajo del título Gastos y Compras.
 Arriba dice Precios de compra y, al lado: Lo que se pagó en cada compra.
 ---
 🔎 Paso 2: Buscá lo que querés ver
+!Buscador con Desde, Hasta, el botón Buscar y Más filtros abierto con las listas Mercadería y Proveedor
 • Buscar por mercadería, proveedor o número de orden: escribí, por ejemplo, Harina o el número de una orden de compra.
 • Desde y Hasta: el período de las compras.
 • Más filtros: abre dos listas más, Mercadería (por defecto, Todas) y Proveedor (por defecto, Todos).
@@ -569,6 +572,7 @@ Arriba dice Precios de compra y, al lado: Lo que se pagó en cada compra.
 4. Para volver a ver todo, tocá Quitar filtros.
 ---
 📊 Paso 3: Leé la tabla
+!Tabla con las columnas Fecha, Proveedor, Mercadería, Orden, Cantidad, Precio de compra y Costo unitario
 Cada renglón es una cosa comprada. Las columnas son:
 | Columna | Qué muestra |
 |---|---|
@@ -808,8 +812,9 @@ Fiscalberry es el programa que corre en tu local y recibe lo que hay que imprimi
 !Cuadros Descargar Fiscalberry con los botones de descarga y Perfiles de impresión con la lista y sus botones
 Descargar Fiscalberry
 • Windows (con interfaz), Windows sin interfaz (consola), Linux (con interfaz) y Linux sin interfaz (consola / Raspberry): cada botón baja el programa para ese equipo.
+• Android (celular o tablet): baja el instalador (.apk). En Android solo se puede imprimir en impresoras de red (ver Fiscalberry en Android).
 • verificar integridad (SHA256SUMS) y Todas las versiones: para técnicos.
-• Se descarga, se ejecuta en la PC del local y aparece con el punto verde en la lista de arriba.
+• En Windows y Linux se descarga, se ejecuta en la PC del local y aparece con el punto verde en la lista de arriba. En Android se instala en la tablet o el celular.
 Perfiles de impresión
 Cada perfil dice qué impresora usar para fiscal, remito, cajón y compras. Se puede asignar a un mozo, a un usuario o a un terminal.
 • La tabla lista los perfiles con su Nombre, si es Default (la estrella) y sus Impresoras. Editar abre el perfil.
@@ -1344,142 +1349,108 @@ En cada tarjeta de la lista del Paso 1 hay dos botones juntos, a la derecha:
 === Punto de venta ===
 
 🏛️ Trámite en ARCA (con clave fiscal)
-Para facturar, primero tenés que hacer un trámite en el sitio de ARCA. Se hace una sola vez. No se hace dentro de PaxaPOS: las fotos de abajo son del sitio de ARCA.
-🎯 ¿Para qué sirve esto?
-Para poder comenzar a facturar necesitamos que nos conectes con ARCA. Seguí estos pasos una única vez y ya queda configurado.
+Para usar la facturación electrónica en PaxaPOS, primero tenés que hacer un trámite en el sitio de ARCA (ex AFIP). Se hace una sola vez y son 2 pasos: primero vinculás tu CUIT con PaxaPOS y después creás el punto de venta. Hacelos en ese orden.
+🔑 Antes de empezar: necesitás tu clave fiscal nivel 3 de ARCA. Todas las fotos de esta página son del sitio de ARCA, no de PaxaPOS.
+PASO 1 — Vincular tu CUIT con PaxaPOS
+Autorizás a PaxaPOS a hacer la facturación electrónica en tu nombre.
+Lo que vas a hacer: Entrar a ARCA → Crear la relación → Elegir el servicio → Buscar al representante → Confirmar
+Entrá a ARCA
+🔹 Entrá a https://auth.afip.gob.ar/contribuyente/. También podés entrar desde www.afip.gob.ar, con el botón de acceso con clave fiscal.
+!Ingreso a ARCA con clave fiscal: el campo CUIT/CUIL marcado y el botón Siguiente
+🔹 Escribí tu CUIT y tocá Siguiente. Después escribí tu clave y tocá Ingresar.
+🔹 Abrí Administrador de relaciones. En algunas cuentas se llama "Administrador de Relaciones de Clave Fiscal".
+!Menú principal de ARCA con el botón Administrador de relaciones marcado
+🔹 Si tenés más de un CUIT, ARCA te pide que elijas uno. Elegí el CUIT con el que vas a facturar.
+Creá la relación
+🔹 Tocá Nueva Relación, el botón del medio. No toques "Adherir Servicio": ese se usa recién en el Paso 2.
+!Administrador de Relaciones con el botón Nueva Relación marcado
+🔹 Revisá que en Representado figure el CUIT con el que vas a facturar.
+🔹 En el renglón Servicio, tocá Buscar.
+!Pantalla Incorporar nueva Relación con el botón Buscar en el renglón Servicio
+Elegí el servicio Facturación Electrónica
+🔹 Tocá ARCA y después WebServices. No toques "Servicios Interactivos": ese se usa recién en el Paso 2.
+!Menú ARCA desplegado con la opción WebServices marcada
+🔹 En la lista, elegí Facturación Electrónica. Es la que sirve para las facturas A, B, C y M.
+Si hacés otro tipo de factura, el servicio es otro:
+• Facturas de exportación: elegí Facturación electrónica de exportación.
+• Facturas T de turismo: elegí Web Service Comprobantes T.
+💡 Si hacés más de un tipo de factura (por ejemplo A y de exportación), terminá esta relación y después repetí desde Creá la relación con el otro servicio.
+Buscá al representante
+🔹 En el renglón Representante, tocá Buscar.
+!Pantalla Incorporar nueva Relación con el botón Buscar en el renglón Representante
+🔹 Escribí este CUIT, sin guiones, y tocá Buscar: 20303683268
+!CUIT del representante escrito, con el nombre Vilar Alejandro Ernesto al lado
+🔹 Revisá que al lado aparezca VILAR ALEJANDRO ERNESTO, el representante de PaxaPOS. Si aparece otro nombre, volvé a escribir el CUIT.
+🔹 Tocá Confirmar.
+⚠️ No te asustes con el cartel rojo. ARCA avisa que no tenés "Computadores Fiscales" y más abajo muestra una "Advertencia del Sistema". Ignorá los dos y seguí.
+Confirmá la relación
+🔹 Revisá que en Representante diga VILAR ALEJANDRO ERNESTO y tocá Confirmar otra vez.
+!Relación completa, con el servicio Facturación Electrónica, el representante y el botón Confirmar
+✅ Terminaste el Paso 1: tu CUIT ya está vinculado con PaxaPOS. Todavía no podés facturar, falta el Paso 2 →
+PASO 2 — Crear el punto de venta
+Creás el punto de venta que PaxaPOS va a usar para hacer tus facturas.
+Lo que vas a hacer: Activar el servicio → Volver a entrar a ARCA → Agregar el punto de venta → Elegir el Sistema correcto → Aceptar y revisar
+Activá el servicio de puntos de venta
+🔹 Volvé a Administrador de relaciones.
+!Menú principal de ARCA con el botón Administrador de relaciones marcado
+🔹 Tocá Adherir Servicio, el primer botón. Esta vez no es "Nueva Relación".
+!Administrador de Relaciones con el botón Adherir Servicio marcado
+🔹 Tocá ARCA y después Servicios Interactivos. Esta vez no es "WebServices".
+!Menú ARCA desplegado con la opción Servicios Interactivos marcada
+🔹 En la lista, elegí Administración de puntos de venta y domicilios.
+!Lista de Servicios Interactivos con Administración de puntos de venta y domicilios marcado
+🔹 Tocá Confirmar.
+Salí y volvé a entrar a ARCA
+🔹 Cerrá la sesión de ARCA y volvé a entrar en https://auth.afip.gob.ar/contribuyente/. Si no salís, el servicio nuevo no aparece.
+!Ingreso a ARCA con clave fiscal: el campo CUIT/CUIL marcado y el botón Siguiente
+🔹 En el buscador, escribí Administración de puntos de venta y domicilios y abrí el resultado.
+!Buscador de ARCA con el servicio Administración de puntos de venta y domicilios
+🔹 Tocá el nombre de tu empresa.
+!Pantalla Seleccione la Empresa a representar
+🔹 Entrá a A/B/M de puntos de venta / emisión.
+!Menú Principal con el botón A/B/M de puntos de venta / emisión
+🔹 Si aparece un cartel, tocá Cerrar.
+Agregá el punto de venta
+🔹 Tocá Agregar…, debajo de la lista. Se abre un formulario.
+!Lista de puntos de venta con el botón Agregar abajo
+🔹 Completá estos datos, pero todavía no toques Aceptar:
+• Número: uno que no uses en otro punto de venta. Por ejemplo: _3_.
+• Nombre Fantasía: un nombre para reconocerlo. Por ejemplo: _Factura Electrónica_.
+• Nuevo domicilio: el domicilio fiscal de ese punto de venta.
+• Sistema: es el dato más importante. Está explicado acá abajo.
+Elegí el Sistema correcto
+🛑 Frená acá: este es el error más común. Con otro Sistema, PaxaPOS no puede facturar. Y después no se puede cambiar: hay que crear otro punto de venta.
+🔹 Abrí la lista Sistema y elegí la opción que te corresponde:
+| Tu caso | Elegí exactamente esta opción |
+| ------------------------------------ | ------------------------------------------------------- |
+| Sos Responsable Inscripto | ✅ RECE para aplicativo y web services |
+| Sos Monotributista | ✅ Factura Electrónica - Monotributo - Web Services |
+| Hacés facturas de exportación | ✅ Comprobantes de Exportación - Web Services |
+💡 Para saber si elegiste bien: la opción correcta termina en web services. Si no dice web services, no es.
+❌ No elijas ninguna que diga Factura en Línea ni Bonos Fiscales. Tienen nombres muy parecidos, pero no funcionan con PaxaPOS. "Factura en Línea" es para hacer las facturas a mano en la página de ARCA.
+!Formulario Alta de Punto de Venta con el campo Sistema marcado en rojo y el cartel No la dejes así
+_La opción que se ve en esta foto no es la correcta. Cambiala por la de la tabla._
+¿Tu caso no está en la tabla? Consultá a tu contador antes de crear el punto de venta.
+Aceptá y revisá
+🔹 Antes de aceptar, leé otra vez el campo Sistema: tiene que decir web services.
+🔹 Tocá Aceptar.
+🔹 ARCA te da un PDF con el alta. Guardalo y anotá el número del punto de venta: los vas a necesitar.
+✅ ¡Terminaste los 2 pasos en ARCA! Ahora cargá el punto de venta en PaxaPOS →
+¿Ya lo creaste con otro Sistema?
+Tiene arreglo. El Sistema no se puede cambiar, así que hay que crear otro punto de venta. El Paso 1 no hace falta repetirlo.
+🔹 Volvé a Agregá el punto de venta y usá un número distinto.
+🔹 Esta vez, elegí el Sistema de la tabla.
+🔹 En PaxaPOS, cargá el número nuevo, no el anterior.
 ---
-⚠️ REQUISITO OBLIGATORIO
-Recordá que para realizar este trámite debés poseer clave fiscal de nivel 3 en ARCA.
-🗺️ Hoja de ruta: el trámite tiene 2 partes
-| Parte | ¿Qué hacés? | ¿Qué lográs? |
-| ---------------------------------------- | ------------------------------------------------------------ | -------------------------------------------------------------- |
-| 🟦 PARTE 1 | Habilitar el servicio de factura electrónica por web service | Autorizás a PaxaPOS a emitir facturas en tu nombre |
-| 🟩 PARTE 2 | Crear un nuevo punto de venta electrónico | Tenés el número de punto de venta desde el que vas a facturar |
-| 📞 PASO FINAL | Avisarnos por WhatsApp | Configuramos tu punto de venta en PaxaPOS |
-💡 Hacé las partes en orden. No empieces la Parte 2 hasta terminar la Parte 1.
----
----
-🟦 PARTE 1 de 2 — Habilitar el servicio de factura electrónica por web service
-🎯 Qué vas a lograr: autorizar a PaxaPOS a emitir facturas electrónicas en tu nombre.
-📋 Subpasos: 1.1 Ingreso a ARCA · 1.2 Nueva relación · 1.3 Elegir servicio · 1.4 Asignar representante · 1.5 Confirmar
-🌐 1.1 Ingreso a ARCA y acceso a Administrador
-🔹 1.1.1 Ingresar en el sitio de ARCA (www.afip.gob.ar) y ubicar el botón de acceso directo con la Clave Fiscal, o ingresar a https://auth.afip.gob.ar/contribuyente/
-!Ingreso a ARCA
-_Pantalla de ingreso a ARCA con Clave Fiscal_
-🔹 1.1.2 Ingresar el CUIT, presionar "Siguiente" luego ingresar la clave y seleccionar "Ingresar"
-🔹 1.1.3 Seleccionar la opción "Administrador de Relaciones de Clave Fiscal"
-!Administrador de Relaciones
-_Menú principal con opción de Administrador de Relaciones_
-🔹 1.1.4 En el caso que tengas más de un CUIT asociado a tu cuenta de ARCA, aparecerá una pantalla donde tendrás que seleccionar el CUIT con el que deseas emitir facturas electrónicas
-🔗 1.2 Crear nueva relación y seleccionar servicio
-🔹 1.2.1 Seleccionar "Nueva Relación"
-!Nueva Relación
-_Botón para crear una nueva relación_
-🔹 1.2.2 Seleccionar "Buscar" en la opción "Servicio"
-!Buscar Servicio
-_Campo de búsqueda de servicios_
-🔹 1.2.3 Asegurate que en el campo "Representado" figure el CUIT al que le estás habilitando el servicio
-🔹 1.2.4 Luego abrir la opción "ARCA" y seleccionar la opción "WebServices"
-!WebServices ARCA
-_Menú desplegable de ARCA mostrando WebServices_
-📑 1.3 Elegir servicio según tipo de factura
-| Tipo de Factura | Servicio que debés buscar |
-| ---------------------------------------- | ---------------------------------------- |
-| Facturas electrónicas A, B, C o M | "Facturación Electrónica" |
-| Facturas electrónicas de exportación | "Facturación electrónica de exportación" |
-| Facturas electrónicas T de turismo | "Web Service Comprobantes T" |
-⚠️ Importante: si necesitás realizar distintos tipos de facturas (por ej. A y E), repetí los subpasos 1.2 a 1.5 seleccionando en cada caso el servicio que corresponda al tipo de factura.
-👤 1.4 Buscar y asignar representante
-🔹 1.4.1 Seleccionar "Buscar" en la opción "Representante"
-!Buscar Representante
-_Campo para buscar representante_
-🔹 1.4.2 Ingresar el CUIT 20303683268 y presionar "Buscar"
-!Ingresar CUIT Representante
-_Ingreso del CUIT del representante autorizado_
-🔹 1.4.3 Se le indicará que el CUIT pertenece a VILAR ALEJANDRO ERNESTO
-⚠️ Nota importante: ignorá el mensaje de ARCA en rojo sobre el computador fiscal y la "Advertencia del Sistema" que aparece debajo sobre la delegación del servicio.
-✅ 1.5 Confirmar la relación
-🔹 1.5.1 Presioná "Confirmar" nuevamente
-!Confirmar Relación
-_Botón de confirmación final de la relación_
-✅ ¡Terminaste la PARTE 1!
-Ya habilitaste el servicio de factura electrónica. Ahora seguí con la PARTE 2 →
----
----
-🟩 PARTE 2 de 2 — Crear un nuevo punto de venta electrónico
-🎯 Qué vas a lograr: crear el punto de venta desde el que PaxaPOS va a emitir tus facturas.
-📋 Subpasos: 2.1 Adherir servicio · 2.2 Reingresar a ARCA · 2.3 Crear punto de venta · 2.4 Confirmar
-⚙️ 2.1 Adherir el servicio desde administrador
-🔹 2.1.1 Ingresar a "Administrador de Relaciones de Clave Fiscal"
-!Administrador Relaciones
-_Acceso al administrador de relaciones_
-🔹 2.1.2 Seleccionar "Adherir Servicio"
-!Adherir Servicio
-_Opción para adherir nuevo servicio_
-🔹 2.1.3 Abrir la opción "ARCA", luego la opción "Servicios Interactivos" y buscar el servicio "Administración de puntos de venta y domicilios"
-!Servicios Interactivos
-_Navegación hacia servicios interactivos_
-!Puntos de Venta
-_Servicio de administración de puntos de venta_
-🔹 2.1.4 Confirmar la operación
-!Confirmar Adherir
-_Confirmación de adhesión al servicio_
-🔄 2.2 Reingresar y acceder a administración
-🔹 2.2.1 Para que este nuevo servicio quede habilitado deberás salir del sitio de ARCA e ingresar nuevamente en www.afip.gob.ar y ubicar el botón de acceso directo con la Clave Fiscal, o ingresar a https://auth.afip.gob.ar/contribuyente/
-!Reingresar ARCA
-_Reingreso necesario para activar el nuevo servicio_
-🔹 2.2.2 En el buscador, ingresar la opción "Administración de puntos de venta y domicilios"
-!Servicios Habilitados
-_Lista de servicios habilitados mostrando la nueva opción_
-🔹 2.2.3 Seleccionar la empresa e ingresar a "A/B/M de Puntos de Venta"
-🔹 2.2.4 Si se presenta un mensaje, presionar "Cerrar"
-➕ 2.3 Crear nuevo punto de venta
-🔹 2.3.1 Seleccionar "Agregar…"
-🔹 2.3.2 Ingresar los siguientes datos:
-!Formulario Punto Venta
-_Formulario completo para crear punto de venta_
-| Campo | Descripción | Ejemplo |
-| ------------------- | ----------------------------------------------------------------------------------------------------- | ------------------------- |
-| Número | Código único del punto de venta, debe ser diferente a otros puntos de venta que ya tengas registrados | 3 |
-| Nombre Fantasía | Nombre descriptivo del punto de venta | "Factura Electrónica" |
-| Sistema | Ver tabla de opciones abajo | Según tu condición fiscal |
-| Nuevo domicilio | Seleccionar el domicilio fiscal asociado al punto de venta | Tu domicilio fiscal |
-🏛️ Opciones para el campo "Sistema":
-| Tu condición fiscal | Opción que debés seleccionar |
-| -------------------------- | -------------------------------------------------- |
-| MONOTRIBUTISTA | "Factura Electrónica - Monotributo - Web Services" |
-| RESPONSABLE INSCRIPTO | "RECE para aplicativos y Web Services" |
-| FACTURA DE EXPORTACIÓN | "Comprobantes de Exportación - Web Services" |
-⚠️ Revisá bien esta opción: si elegís un "Sistema" incorrecto, no vas a poder facturar desde PaxaPOS.
-✅ 2.4 Confirmar punto de venta
-🔹 2.4.1 Seleccionar "Aceptar" para confirmar la operación
-✅ ¡Terminaste la PARTE 2!
-Ya creaste tu punto de venta. Anotá el número y seguí con el PASO FINAL →
----
----
-📞 PASO FINAL — Avisarnos para configurar tu punto de venta
-🔹 IMPORTANTE: Una vez completadas la Parte 1 y la Parte 2, deberás notificarnos inmediatamente para que podamos configurar el PVD (Punto de Venta) en tu organización.
-📧 ¿Cómo notificar?
-• WhatsApp: +54 2254 62-9000 _¡Click para chatear directamente en nueva pestaña!_
-📋 Información que debés proporcionar:
-• ✅ CUIT de la organización
-• ✅ Número del punto de venta creado (ej: 3)
-• ✅ Nombre fantasía asignado (ej: "Factura Electrónica")
-• ✅ Tipo de sistema seleccionado (Monotributo/Responsable Inscripto/Exportación)
-⏱️ Tiempo de configuración:
-Una vez recibida la notificación, nuestro equipo técnico configurará tu PVD en 24-48 horas hábiles.
-⚠️ Recordá:
-Sin esta notificación, no podrás comenzar a facturar electrónicamente, aunque hayas completado todos los pasos en ARCA.
----
-🚨 ¿Problemas comunes?
-• "No tengo clave fiscal nivel 3" → Debés tramitarla en ARCA primero
-• "No aparece el servicio" → Verificá que estés en la sección correcta de WebServices
-• "Error al asignar representante" → Verificá que el CUIT 20303683268 esté bien escrito
-📞 ¿Necesitás ayuda?
-Este proceso es técnico y específico de ARCA. Si tenés dudas, consultá con:
-• Contador: Para aspectos fiscales
-• Soporte técnico: Para la integración
-• ARCA: Para problemas con la plataforma oficial
+🚨 Problemas comunes
+• "No tengo clave fiscal nivel 3" → Primero tenés que tramitarla en ARCA.
+• "No me aparece el servicio" → Revisá en qué lista estás. En el Paso 1 se busca en WebServices. En el Paso 2, en Servicios Interactivos.
+• "Me da error al buscar al representante" → Copiá el CUIT tal cual está en Buscá al representante, sin guiones ni espacios.
+• "Hice todo y no puedo facturar" → Revisá el Sistema del punto de venta en el PDF de ARCA. Si no dice web services, mirá ¿Ya lo creaste con otro Sistema?
+¿Necesitás ayuda?
+• Dudas fiscales (tu condición, qué facturas hacés): consultá a tu contador.
+• Dudas con estos pasos o con PaxaPOS: consultá a soporte.
+• Problemas con la página o la clave fiscal: consultá a ARCA.
 
 === Permisos por Rol ===
 
@@ -2445,8 +2416,6 @@ Nuestro equipo técnico está disponible para asistirte con cualquier problema d
 📞 Contacto Directo
 💬 WhatsApp Business
 • Número: +54 2254 62-9000
-• Horario: Lunes a Viernes de 9:00 a 18:00 hs
-• Respuesta: Inmediata durante horario de atención
 🚀 Tip: _¡Hacé clic en WhatsApp para chatear directamente en una nueva pestaña!_
 
 === Sam4s Giant 100 ===
@@ -2866,7 +2835,7 @@ Buchón Bot
 ¿Dónde está en el sistema?: Menú principal → Configuración → Configuración general → Mensajería y notificaciones → Alertas del Buchón
 ¿Quién lo usa?: Propietario / Administrador de la organización
 🎯 ¿Para qué sirve esto?
-Es tu "espía digital" que te avisa por Telegram cuando pasa algo raro en tu negocio. Desde que se acaba el stock hasta si alguien hace movimientos sospechosos. ¡Tus ojos cuando no estás!
+Es tu "espía digital" que te avisa por Telegram cuando pasa algo raro en tu negocio. Desde que se acaba el stock hasta si alguien elimina una comanda. ¡Tus ojos cuando no estás!
 ---
 ⚠️ IMPORTANTE: Solo para el dueño
 Este módulo es exclusivo del propietario. Los empleados NO pueden acceder a esta función.
@@ -2891,21 +2860,17 @@ Este módulo es exclusivo del propietario. Los empleados NO pueden acceder a est
 🔹 Stock agotado
 📨 _Ejemplo de mensaje:_ "🚨 Se acabó el Asado!"
 💡 _Por qué es importante:_ Para avisar a los mozos que no lo ofrezcan
-🔹 Movimiento raro
-📨 _Ejemplo de mensaje:_ "👀 Se descontaron 50 empanadas sin venta"
-💡 _Por qué es importante:_ Posible error o irregularidad
 ---
 ⚙️ ¿Cómo configurarlo?
 📲 Paso 1: Conectar Telegram
 1. Abrir Telegram en tu celular
 2. Buscar el bot de PaxaPOS (te lo da soporte técnico)
 3. Escribir /start para activarlo
-4. Copiar tu Chat ID (aparece automáticamente)
+4. Escribir /login y tocar Iniciar sesión en PaxaPos: se abre el sitio oficial, donde ingresás con tu usuario y contraseña y confirmás la vinculación. El enlace vence en 10 minutos.
 🔧 Paso 2: Configurar alertas
 1. Entrá al sistema con tu usuario de propietario.
 2. Dirigite a: Menú principal → Configuración → Configuración general → Mensajería y notificaciones → Alertas del Buchón.
-3. Pegar tu Chat ID de Telegram.
-4. Elegir qué alertas querés:
+3. Elegir qué alertas querés:
 ⚙️ Alertas que podés tildar:
 • Notifica cierre de caja (si usás arqueo de caja).
 • Notifica cada mesa abierta.
@@ -2914,17 +2879,8 @@ Este módulo es exclusivo del propietario. Los empleados NO pueden acceder a est
 • Notifica cada vez que eliminan una comanda.
 • Notifica cada vez que el stock alcanza el mínimo (si usás Stock).
 • Notifica OC pendientes de aprobación y cuando se aprueban/rechazan (si usás Compras).
-🎯 Paso 3: Ajustar umbrales
-⚙️ Configuraciones importantes:
-🔹 Stock mínimo
-📝 _Qué significa:_ Cuando avisar que se acaba
-📋 _Ejemplo:_ 5 unidades
-🔹 Descuento máximo
-📝 _Qué significa:_ % máximo sin alerta
-📋 _Ejemplo:_ 50%
-🔹 Horario permitido
-📝 _Qué significa:_ Cuándo puede haber movimiento
-📋 _Ejemplo:_ 8 AM a 12 AM
+🎯 Paso 3: Definir el stock mínimo
+Para la alerta de stock, cargá el stock mínimo de cada producto: es la cantidad a partir de la cual te avisa que se está acabando.
 ---
 💡 Casos de uso prácticos
 🏪 Para un restaurante:
@@ -2939,10 +2895,9 @@ Este módulo es exclusivo del propietario. Los empleados NO pueden acceder a est
 ``
 ---
 🚨 ¿Problemas comunes?
-• "No me llegan mensajes" → Verificá el Chat ID y que el bot esté activo
-• "Llegan demasiados mensajes" → Ajustá los umbrales y filtros
+• "No me llegan mensajes" → Escribile /comercios al bot y fijate que tu organización aparezca vinculada; si no, escribí /login
+• "Llegan demasiados mensajes" → Destildá las alertas que no quieras recibir
 • "Alertas falsas de stock" → Revisá que el inventario esté bien configurado
-• "No funciona fuera del horario" → Verificá la configuración de horarios permitidos
 📞 ¿Necesitás ayuda?
 Contactá a soporte técnico - ellos te ayudan a configurar todo perfectamente según tu tipo de negocio.
 
@@ -3495,7 +3450,52 @@ Novedades de PaxaPos
 🎯 ¿Para qué sirve esto?
 Acá ves qué cambió en cada versión, con la pantalla y el artículo donde se explica. La lista completa de cambios está en Novedades.
 ---
-🆕 Versión 3.34.0 (22 de diciembre de 2026)
+🆕 Versión 3.35.5 (23 de diciembre de 2026)
+💡 Las novedades llegan por etapas
+Si todavía no ves alguna de estas mejoras, va a aparecer sola cuando tu organización reciba la versión. No tenés que instalar nada.
+Salón
+• Abrir una mesa y enviar una comanda responden más rápido.
+• En el salón nuevo, la mesa recuerda su menú: la comanda abre en el del último producto cargado.
+• Si ya elegiste qué se imprime al cerrar, la mesa se cierra de un toque. Salvo que emita factura, podés deshacerlo desde el aviso.
+• Desde el celular, Cerrar queda a la vista al pie de la mesa.
+• Si tu organización no trabaja con cocina, la comanda ya no la nombra. Se cambia con Las comandas van a cocina, en Configuración › Ventas y salón › Salón nuevo.
+• En la ficha del mozo, Dónde atiende separa a quienes atienden mesas del plano de los que agrupan pedidos, como delivery o take away.
+Cómo se usa: Salón de Ventas y Mozos.
+Cocina
+• En el monitor de cocina, el nombre o número de la mesa se ve entero en la tarjeta.
+• Las pantallas que quedan abiertas muchas horas renuevan solas su conexión en tiempo real.
+Cómo se usa: Comandero.
+Hoteles y reservas
+• El calendario muestra quién se va y quién llega cada día, y qué falta cobrar. Tocá un día de la cabecera para ver el de otra fecha.
+• El nombre que cambiás en una reserva vale solo para esa reserva.
+Cómo se usa: Grilla de Reservas.
+Caja y cobros
+• El cierre de caja pide cargar el efectivo y, si hay una diferencia, el motivo. También respeta la caja ciega.
+• Con Ver estos cobros pasás de la caja o de la mesa a sus cobros.
+• Si te falta un permiso para cobrar, el mensaje lo dice.
+Cómo se usa: Arqueos de Caja y Transacciones de Cobro.
+Impresión
+• La cuenta impresa muestra cuánto queda el total con cada medio de pago que tiene descuento o recargo.
+• Podés dar de alta impresoras conectadas por USB directo o por puerto COM en Windows.
+• Mandar a imprimir una comanda, una cuenta o un remito demora menos.
+Cómo se usa: Impresoras.
+Facturación
+• Los datos fiscales de ARCA se completan solos al salir del campo CUIT.
+• Si falta o hay que corregir el documento del cliente, la pantalla dice qué cambiar antes de facturar.
+• Podés emitir Recibo C en lugar de Factura C. La opción viene apagada.
+• La liquidación mensual de PaxaPos muestra los datos para pagar por transferencia, en el mail y en el PDF.
+• El dueño puede ver su plan y elegir otro cuando haya planes habilitados.
+Cómo se usa: Puntos de Venta y Facturación del Servicio.
+Compras y Mi red
+• Al eliminar una orden de compra que tiene gastos, elegís si se borran también los gastos o solo la orden.
+• En Mi red, cada cliente, o cada local de un cliente, puede tener su vendedor y su repartidor de siempre. El Panel de ventas dice dónde entregar.
+• En el inicio hay una sola tarjeta Pedidos de clientes.
+Cómo se usa: Órdenes de Compra.
+Usuarios
+• La pantalla de roles muestra tildado y bloqueado lo que ya incluye otro permiso.
+Cómo se usa: Permisos por Rol.
+---
+Versión 3.34.0 (22 de diciembre de 2026)
 Fichaje
 !Reporte mensual de fichaje con la columna Egresos sin ingreso
 • El reporte mensual suma la columna Egresos sin ingreso.
@@ -5429,12 +5429,15 @@ Cada cosa pendiente es una tarjeta con un número. Tocás Ver y llegás a la lis
 • Cada persona ve tarjetas distintas. Depende de su rol y de lo que usa la organización. Por ejemplo, quien recibe la mercadería no ve los pagos para autorizar.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Compras y pagos desplegado con la opción Mis pendientes resaltada, arriba de las opciones del grupo Comprar
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Mis pendientes. Es la primera opción. El número al lado es la suma de todo lo que tenés pendiente.
 Arriba dice Mis pendientes. Si podés cargar gastos, a la derecha tenés el botón Cargar gasto. Mirá Cargar gasto.
+!Pantalla Mis pendientes con tarjetas de números, un botón Ver en cada una, el botón Cargar gasto arriba a la derecha y el enlace Ver todos los pasos de compras al pie
 Si no tenés nada pendiente, la pantalla dice No tenés nada pendiente.
 ---
 🗂️ Paso 2: Leé las tarjetas
+!Tarjeta de Mis pendientes con su título, un número grande, la descripción y el botón azul Ver
 Cada tarjeta tiene un título, un número grande y el botón Ver. Solo aparecen las que tienen algo: una tarjeta en cero no se muestra.
 1. Mirá el número de cada tarjeta.
 2. Tocá Ver para abrir la lista con eso mismo. El número de la tarjeta es la cantidad de renglones que vas a ver.
@@ -5455,9 +5458,10 @@ Las tarjetas que podés ver
 | Mis solicitudes de compra | Lo que pediste vos y todavía no está en una orden de compra. | Mis solicitudes, en Anotadas |
 ⚡ Nota: algunas tarjetas dependen de cómo trabaja tu organización. Por ejemplo, Mercadería por recibir solo aparece si la mercadería se recibe a mano, y Órdenes para autorizar solo si la organización pide autorizar las órdenes de compra.
 ---
-⚙️ Paso 3: Mostrá los pasos que tu comercio no usa
+⚙️ Paso 3: Mostrá los pasos que tu organización no usa
 El menú Compras y pagos esconde lo que tu organización no usó en los últimos 12 meses. Por ejemplo, si nunca hiciste una orden de compra, no ves el grupo Comprar.
 1. Al pie de Mis pendientes, tocá Ver todos los pasos de compras.
+!Enlace Ver todos los pasos de compras, al pie de la pantalla Mis pendientes
 2. Se abre la configuración de la organización, en la parte de compras y stock. Ahí lo prendés.
 3. Para volver a esconderlos, el mismo enlace dice Ver solo lo que uso.
 ⚡ Nota: el enlace solo lo ve quien puede cambiar la configuración de la organización, y solo si hay algo escondido.
@@ -5485,12 +5489,15 @@ Lo ve quien compra, que arma la orden de compra. Vos seguís en qué quedó desd
 • Pedir no es comprar. Para hacerle el pedido directo a un proveedor, mirá Nueva orden de compra.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Compras y pagos con la opción Solicitar una compra resaltada, debajo del título Comprar
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Solicitar una compra. Está debajo del título Comprar.
 También llegás con el botón Solicitar una compra de Órdenes de compra, de Solicitudes de compra y de Mis solicitudes.
 Arriba dice Solicitar una compra y, abajo: Anotá lo que necesitás. Quien compra lo ve y arma la orden; vos vas a ver en qué quedó en Mis solicitudes.
+!Pantalla Solicitar una compra con el filtro Buscar por rubro, un renglón vacío con Qué, Cuánto, U.M. y Nota, el botón Agregar otro mercadería, el campo Para cuándo y el botón verde Solicitar
 ---
 📝 Paso 2: Anotá lo que falta
+!Tres renglones completos de la solicitud, con Qué, Cuánto, U.M. y Nota, y una X roja para borrar cada uno
 Cada renglón es una cosa que pedís.
 1. En Qué, escribí parte del nombre y tocalo en la lista. Por ejemplo: Harina 0000 x 25 kg.
 2. En Cuánto, poné la cantidad. Por ejemplo: 2. Es lo único obligatorio además del nombre.
@@ -5499,15 +5506,19 @@ Cada renglón es una cosa que pedís.
 5. Para pedir otra cosa, tocá Agregar otro (el botón dice el nombre que usa tu organización, por ejemplo Agregar otro mercadería).
 💡 Consejo útil: si no la encontrás, usá Buscar por rubro, arriba. En Filtrar por Rubro elegí, por ejemplo, Almacén: la lista te muestra primero lo de ese rubro.
 Para cuándo
+!Campo Para cuándo con un selector de fecha para elegir el día
 Si lo necesitás para un día, completá Para cuándo, abajo de los renglones. Vale para toda la solicitud. No se puede elegir un día que ya pasó.
 ---
 ✅ Paso 3: Mandá la solicitud
+!Botón verde Solicitar
 1. Tocá el botón verde Solicitar.
 2. Si escribiste algo que no está en el catálogo, primero aparece una ventana que te muestra los nombres nuevos (Paso 4).
 3. Aparece el aviso Listo, quedó anotado. Lo ve y el nombre de quien compra. Si pediste varias cosas, dice quedaron anotados.
+!Aviso verde Éxito arriba a la derecha de Mis solicitudes: Listo, quedaron anotados, y quién lo ve
 4. Se abre Mis solicitudes (Paso 5).
 ---
 🆕 Paso 4: Si escribiste algo que no está en el catálogo
+!Ventana Se van a crear mercaderías nuevas en el catálogo, con el nombre nuevo y los botones Cancelar y Sí, crearlas
 Antes de guardar, se abre la ventana Se van a crear mercaderías nuevas en el catálogo. Te muestra los nombres que no existen todavía.
 • Si es algo que comprás para el stock o para una receta, tocá Sí, crearlas. Si te lo vuelve a preguntar, tocá Sí, crear y guardar.
 • Si ya existe con otro nombre (por ejemplo, Coca y Coca Cola), tocá Cancelar y elegilo de la lista. Así no se repite.
@@ -5515,6 +5526,7 @@ Antes de guardar, se abre la ventana Se van a crear mercaderías nuevas en el ca
 ⚠️ Atención: cada nombre nuevo queda en el catálogo de compras. Revisá que esté bien escrito antes de confirmar.
 ---
 👀 Paso 5: Mirá en qué quedó (Mis solicitudes)
+!Pantalla Mis solicitudes con los filtros Todas, Anotadas, En una orden, Llegaron y No se van a comprar, y la lista con Qué, Cuánto, Para cuándo y En qué quedó
 Mis solicitudes muestra lo que pediste vos y en qué quedó cada cosa. Llegás desde el enlace Mis solicitudes de esta pantalla o desde la tarjeta Mis solicitudes de compra de Mis pendientes.
 Arriba hay botones para filtrar, cada uno con su cantidad: Todas, Anotadas, En una orden, Llegaron y No se van a comprar.
 Cada renglón muestra Qué, Cuánto, Para cuándo y En qué quedó:
@@ -5548,12 +5560,14 @@ Tildás lo que vas a comprar y armás la orden con un solo botón. Lo que no se 
 • Si tu usuario solo ve sus centros de costo, arriba dice Mostrando solo lo que pidieron en tus centros de costo.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Compras y pagos con la opción Solicitudes de compra resaltada, debajo del título Comprar
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Solicitudes de compra. Está debajo del título Comprar.
 También llegás desde Órdenes de compra: arriba de la lista hay dos pestañas, Órdenes y Solicitudes.
 Si no hay nada pendiente, la pantalla dice No hay nada para comprar: todo lo que se pidió ya está en una orden.
 ---
 📋 Paso 2: Mirá lo que pidieron
+!Pantalla Solicitudes de compra con las pestañas Órdenes y Solicitudes y la lista de pedidos agrupada, con casillas y el botón No comprar en cada renglón
 Las solicitudes están agrupadas por proveedor. Es el proveedor habitual de cada mercadería. Lo que no tiene proveedor habitual va al final, en Sin proveedor sugerido.
 Cada renglón muestra:
 • Qué: la mercadería. Tocá el nombre para corregir sus datos.
@@ -5564,7 +5578,9 @@ Cada renglón muestra:
 ---
 🛒 Paso 3: Armá la orden con lo que tildaste
 1. Tildá la casilla de cada cosa que vas a comprar. La casilla del título del grupo tilda todo lo de ese proveedor.
+!Renglón de una solicitud con su casilla tildada y el botón No comprar a la derecha
 2. Tocá Armar orden con los seleccionados. Está arriba y también abajo de la lista.
+!Botón azul Armar orden con los seleccionados, con un 1 que indica cuántas solicitudes están tildadas
 3. Se abre Nueva orden de compra con los renglones ya cargados y el proveedor sugerido.
 4. Si alguien pidió para un día, la fecha de Para cuándo de la orden viene con la más próxima.
 5. Revisá la orden, completá los precios y guardala.
@@ -5573,7 +5589,9 @@ Cuando la orden se guarda, esas solicitudes salen de esta lista. Quien las pidi�
 ---
 🚫 Paso 4: Descartá lo que no se va a comprar
 1. Tocá No comprar, a la derecha del renglón.
+!Botón No comprar, a la derecha de un renglón
 2. Se abre la ventana No se va a comprar. En ¿Por qué no se compra?, escribí el motivo. Por ejemplo: ya hay de sobra.
+!Ventana No se va a comprar con el campo ¿Por qué no se compra? completo y los botones Cancelar y No se va a comprar
 3. Tocá el botón rojo No se va a comprar. Si te arrepentiste, tocá Cancelar.
 4. Aparece el aviso Listo. Quien la pidió va a ver que no se compra, y por qué.
 💡 Consejo útil: el motivo es obligatorio. Quien pidió lo lee en Mis solicitudes y no tiene que preguntarte.
@@ -5602,6 +5620,7 @@ Cada orden te dice en qué paso está y qué sigue: autorizarla, mandarla, recib
 • La factura del proveedor se carga como un gasto. Eso es recibir una factura, no emitirla. Para facturarle a tu cliente, mirá Salón de Ventas.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Compras y pagos con la opción Órdenes de compra resaltada, debajo del título Comprar
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Órdenes de compra. Está debajo del título Comprar. El número al lado son las órdenes que esperan autorización.
 Arriba a la derecha tenés estos botones (cada uno aparece si tu usuario lo puede usar):
@@ -5609,8 +5628,10 @@ Arriba a la derecha tenés estos botones (cada uno aparece si tu usuario lo pued
 • Nueva orden de compra: el botón azul. Abre Nueva orden de compra.
 • Para autorizar: las órdenes que esperan autorización, con su cantidad. Mirá Para autorizar.
 Debajo del título están las pestañas Órdenes y Solicitudes. Solicitudes abre Solicitudes de compra.
+!Pantalla Órdenes de compra con los botones Solicitar una compra, Nueva orden de compra y Para autorizar, las pestañas Órdenes y Solicitudes y el recuadro ¿Cómo venimos?
 ---
 📊 Paso 2: Mirá cómo vienen las compras
+!Recuadro ¿Cómo venimos? con los números Por autorizar, Falta el gasto, Falta recibir, Falta pagar y Pagadas (últimos 30 días)
 Arriba de la lista está el recuadro ¿Cómo venimos?. Al lado del título dice cuántas órdenes están abiertas y por cuánta plata. Por ejemplo: 12 abiertas · $ 1.250.000.
 Cada número cuenta órdenes según lo que les falta. Tocalo y la lista de abajo muestra solo esas:
 • Por autorizar: esperan que alguien las autorice.
@@ -5624,6 +5645,7 @@ Con un número tocado, arriba de la lista dice Mostrando y el nombre del filtro.
 💡 Consejo útil: los números que ves dependen de cómo trabaja tu organización. Por ejemplo, Falta recibir aparece solo si recibís la mercadería a mano. Si usás centros de costo, a la derecha podés elegir el Área.
 ---
 🔎 Paso 3: Buscá una orden
+!Buscador de órdenes con el botón Buscar y los Más filtros desplegados: estado, solo con un problema, necesita mi aprobación, fechas y Centro de Costo
 1. En el buscador, escribí el proveedor, el número de la orden o el número de la factura. Por ejemplo: Distribuidora Ejemplo.
 2. Tocá Buscar.
 Para buscar con más detalle, tocá Más filtros:
@@ -5635,6 +5657,7 @@ Para buscar con más detalle, tocá Más filtros:
 💡 Consejo útil: si tu organización trabaja con RAFAM, el número principal de la orden es el N° de RAFAM. El número de PaxaPOS queda al lado, como referencia.
 ---
 🚦 Paso 4: Entendé cada renglón
+!Renglón de una orden con su número, la fila de puntos de Estado, el proveedor, el importe, la columna Gasto, el resumen y el botón Cargar gasto con la flechita de más acciones
 La lista tiene estas columnas: OC N°, Estado, Proveedor, la fecha, el importe, Gasto, Resumen y Qué sigue. En el celular se ven solo el número, el proveedor y Qué sigue.
 Estado
 Es una fila de puntos, uno por paso: OC, Enviado, Recibido, Facturado y Pagado. Cada punto se pinta cuando ese paso se hizo.
@@ -5654,6 +5677,7 @@ Es el botón con el paso que falta. Puede decir Autorizar, Enviar, Elegir provee
 Si el proveedor ya abrió la orden, al lado aparece un ojo 👁️. Si se la mandaste y todavía no la vio, aparece un avioncito.
 ---
 ⚙️ Paso 5: Usá el botón de más acciones
+!Menú de más acciones de una orden con Ver OC, Editar, Imprimir, Cargar el gasto, Enviar a proveedor, Unificar con otra OC, Avisar un problema, Cerrar orden y Eliminar OC
 1. Tocá la flechita ▾ a la derecha de la orden.
 2. Se abre una lista. Ves solo lo que tu usuario puede hacer:
 • Ver OC: abre la orden completa (Paso 6).
@@ -5682,9 +5706,12 @@ Al cerrarla:
 💡 Consejo útil: si la orden ya tiene su gasto y está pagada (y recibida, si tu organización recibe a mano), se cierra sola.
 ---
 📄 Paso 6: Mirá la orden completa
+!Pantalla de una orden de compra con el proveedor y el estado, los botones Copiar link para el proveedor y Más, el recuadro de lo que falta y la lista Lo que se compró
 1. Tocá el número de la orden, o ▾ → Ver OC.
 2. Arriba ves el proveedor y el estado. El recuadro Qué sigue te dice qué falta y tiene el botón para hacerlo. Por ejemplo: Autorizar, Enviar al proveedor, Confirmar lo que llegó, Cargar el gasto o Pagar.
+!Recuadro celeste del detalle de la orden que dice Falta el gasto, con el botón Cargar el gasto
 3. Arriba a la derecha está el botón Más ▾, con el resto de las acciones:
+!Menú Más del detalle de la orden con Editar la orden, Imprimir, Guía para el proveedor, Avisar un problema, Cargar el gasto, Pagar un anticipo, Cerrar orden y Eliminar la orden
 • Editar la orden e Imprimir.
 • Enviar por mail (o Volver a enviar por mail), Enviar por WhatsApp y Guía para el proveedor.
 • Autorizar y enviar al proveedor: si espera autorización y podés hacer las dos cosas.
@@ -5693,6 +5720,7 @@ Al cerrarla:
 • Esta orden no necesita recepción (o necesita): cambia, solo para esta orden, si hay que recibir la mercadería.
 • Cerrar orden o Reabrir la orden, y Eliminar la orden.
 Link para el proveedor
+!Botón Copiar link para el proveedor
 • Al lado de Más ▾ está el botón Copiar link para el proveedor. Copia el link de un toque y avisa Link copiado. No aparece si la orden todavía no se autorizó.
 • Con ese link el proveedor ve la orden. Cuando la mercadería ya llegó y falta la factura, ve Recibida · falta tu factura y el botón Subir factura.
 • Cuando la sube, te llega un aviso en la campanita 🔔 del encabezado. Tocalo para abrir la orden. El aviso les llega a quienes pueden cargar gastos. Si la factura te llegó por otro lado, cargala vos en Cargar gasto.
@@ -5725,15 +5753,19 @@ Queda guardada para controlar después si llegó todo y si la factura del provee
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Órdenes de compra. Está debajo del título Comprar.
 3. Tocá el botón azul Nueva orden de compra, arriba a la derecha.
+!Botón azul Nueva orden de compra, arriba a la derecha de la lista de órdenes
 También llegás con el botón Hacer un pedido de la ficha de un proveedor. Mirá Proveedores. Ahí el proveedor ya viene elegido.
 Arriba dice Nueva orden de compra.
+!Pantalla Nueva orden de compra con el campo Proveedor, la sección Qué se compra con su primer renglón, Para cuándo y Centro de costo
 ---
 🏢 Paso 2: Elegí el proveedor
+!Campo Proveedor con un proveedor elegido y sus datos debajo: teléfono, email, CUIT y rubros
 1. En Proveedor, escribí parte del nombre o el CUIT.
 2. Tocalo en la lista que aparece. Abajo se ven sus datos.
 ⚠️ Atención: elegí siempre el proveedor de la lista. Si escribís un nombre que no está, PaxaPOS crea un proveedor nuevo.
 ---
 📦 Paso 3: Cargá qué se compra
+!Sección Qué se compra con un renglón cargado: Qué se pide, Mercadería, Cantidad, U.M., Precio Total s/Imp. y Observación
 En Qué se compra, cada renglón es una cosa que pedís. De izquierda a derecha:
 • Qué se pide: dejá Mercadería. Si es un servicio (un abono) o un equipo (un horno), elegí Servicio o Bien de uso. Esos no entran al catálogo ni al stock.
 • Mercadería: escribí el nombre y tocala en la lista. Por ejemplo: Harina 0000 x 25 kg. Lo de este proveedor aparece primero.
@@ -5752,10 +5784,11 @@ Al elegir una mercadería puede aparecer el recuadro Sugerencia IA, con el Stock
 • Centro de costo: aparece si tu organización usa centros de costo. A veces es obligatorio.
 • Nota: algo que el proveedor tenga que saber. Por ejemplo: Entregar antes de las 11.
 En Más opciones, plegado, tenés:
-• Recepción de esta orden: si esta orden necesita que alguien reciba la mercadería, o no. Por defecto, Como lo tiene el comercio.
+• Recepción de esta orden: si esta orden necesita que alguien reciba la mercadería, o no. Por defecto, Como lo tiene la organización.
 • Compartir por WhatsApp o copiar la orden: si el proveedor tiene teléfono, abre WhatsApp con la orden escrita. Si no, la copia para que la pegues.
 ---
 💾 Paso 5: Guardá la orden
+!Botones Cancelar y Guardar y pedir autorización, con la línea que explica que la orden queda esperando autorización
 El botón azul de abajo a la derecha dice qué va a pasar. Debajo tiene una línea que lo explica. Según tu organización, dice:
 • Guardar orden: queda guardada. La mandás después desde su detalle.
 • Guardar y enviar al proveedor: se guarda y le llega al proveedor. Al lado tenés Guardar orden, para guardarla sin mandarla.
@@ -5794,14 +5827,17 @@ Ves lo que hace falta para decidir sin abrirla: el importe, el proveedor, quién
 • Desde PaxaPOS 3.18 esta pantalla reemplaza a Órdenes a aprobar, que estaba en el menú Compras.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Pantalla Para autorizar con las pestañas Órdenes de compra y Pagos y una orden con los botones Autorizar, Rechazar y Ver la orden
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Órdenes de compra. Está debajo del título Comprar. El número al lado son las órdenes que esperan autorización.
 3. Tocá el botón Para autorizar, arriba a la derecha.
+!Botón Para autorizar, con un ícono de tilde
 También llegás con Ver en la tarjeta Órdenes para autorizar de Mis pendientes.
 Arriba dice Para autorizar. Debajo hay dos pestañas: Órdenes de compra, con la cantidad, y Pagos, si también autorizás pagos. Pagos abre la pestaña Pagos a autorizar de Pagos hechos.
 Si no hay nada, dice No hay órdenes para autorizar y Todas las órdenes de compra ya están revisadas.
 ---
 👁️ Paso 2: Revisá cada orden
+!Recuadro de una orden de compra con el proveedor, quién la pidió, el importe, el renglón y los botones Autorizar, Rechazar y Ver la orden
 Cada orden es un recuadro con:
 • El título, por ejemplo Orden de compra 1234. Puede llevar la etiqueta Urgente o Prioridad alta.
 • El proveedor y, abajo, La pidió … para … el …: quién la pidió, para qué centro de costo y cuándo.
@@ -5815,8 +5851,10 @@ Arriba de los renglones pueden aparecer avisos:
 ---
 ✅ Paso 3: Autorizá la orden
 1. Tocá el botón azul Autorizar.
+!Botón azul Autorizar
 2. PaxaPOS te pregunta, por ejemplo, ¿Autorizar la Orden de compra 1234 por $ 48.000? Tocá Aceptar.
 3. Aparece el aviso Orden de compra N° … aprobada correctamente. Si tu organización envía las órdenes al autorizarlas, el aviso también lo dice.
+!Aviso verde de orden de compra aprobada correctamente y la pantalla con el mensaje No hay órdenes para autorizar
 4. La orden sale de esta lista. Ya se le puede mandar al proveedor desde Órdenes de compra.
 ⚡ Nota: si la orden la preparaste vos y tu organización pide que la autorice otra persona, en lugar del botón dice La preparaste vos: la tiene que autorizar otra persona.
 Autorizar varias juntas
@@ -5827,6 +5865,7 @@ Si tu organización fijó un monto, arriba aparece Las órdenes chicas se pueden
 ❌ Paso 4: Rechazá la orden
 1. Tocá Rechazar, a la derecha de la orden.
 2. Se abre el campo Motivo del rechazo (lo lee quien preparó la orden). Escribí por qué. Por ejemplo: El precio subió: pedir otro presupuesto.
+!Campo Motivo del rechazo vacío, con el botón rojo Rechazar la orden y el enlace No rechazar
 3. Tocá el botón rojo Rechazar la orden. Si te arrepentiste, tocá No rechazar.
 4. Aparece el aviso Orden de compra N° … rechazada.
 ⚠️ Atención: una orden rechazada no se puede mandar al proveedor. Si hace falta, hay que cargar una nueva.
@@ -5857,10 +5896,12 @@ Lo que recibís entra al stock. Lo que falta queda anotado para comprarlo de nue
 📍 Paso 1: Entrá a la pantalla
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Recibir mercadería. Está debajo del título Comprar. El número al lado son las órdenes que esperan mercadería.
+!Menú Compras y pagos con la opción Recibir mercadería resaltada, debajo del título Comprar
 También llegás con Ver en la tarjeta Mercadería por recibir de Mis pendientes, o con el botón Recibir de una orden en Órdenes de compra.
 Si no hay nada, dice No hay mercadería esperando.
 ---
 📋 Paso 2: Elegí la orden que llegó
+!Pantalla Recibir mercadería con una orden de compra esperando y el botón verde Recibir
 Arriba dice cuántas órdenes esperan mercadería. Las más atrasadas van primero.
 Cada orden muestra:
 • El número de la orden y el proveedor.
@@ -5868,22 +5909,28 @@ Cada orden muestra:
 • Cuántos renglones tiene.
 1. Buscá la orden del proveedor que llegó.
 2. Tocá el botón verde Recibir.
+!Orden de compra por recibir, con el proveedor y el botón verde Recibir
 ---
 📦 Paso 3: Confirmá lo que llegó
+!Pantalla de recepción de la orden, con la pregunta ¿Llegó todo lo pedido?, el renglón con su cantidad y el botón Llegó algo que no estaba en la orden
 Se abre la orden con lo que se pidió, renglón por renglón. Si el proveedor ya avisó que entregó, arriba dice El proveedor marcó la orden como entregada. y las cantidades vienen cargadas con lo que informó.
 Si llegó todo
 1. En ¿Llegó todo lo pedido?, tocá el botón verde Sí, llegó todo.
+!Botón verde Sí, llegó todo
 2. Aparece el aviso Recibimos la orden de compra … llegó todo lo pedido.
 Si llegó otra cantidad
 1. En cada renglón ves lo que se pidió. Por ejemplo: Pedido: 4 Bolsa.
 2. En Llegó, poné cuánto llegó. Usá − y + para bajar o subir de a uno.
+!Renglón con lo pedido, el campo Llegó con los botones menos y más, el aviso de lo que falta y los enlaces Agregar una nota y El precio cambió
 3. En el renglón también tenés:
 • Agregar una nota: por ejemplo, llegó con un golpe.
 • El precio cambió: si te lo dejan, corregís el precio total del renglón.
 4. Tocá Guardar recepción, abajo.
+!Botones Guardar recepción y Guardar y cargar el gasto
 💡 Consejo útil: si la orden ya se había recibido en parte, el renglón dice Ya habías recibido … ; ahora llegaron…. Poné solo lo que llegó ahora.
 Si falta mercadería
 Si ponés menos de lo pedido, aparece el recuadro Falta mercadería:
+!Recuadro naranja Falta mercadería que avisa que lo que falte queda anotado como solicitud de compra
 • Lo que falte queda anotado como solicitud de compra. En cada renglón podés destildar Anotar lo que falta como solicitud de compra.
 • Avisarle al proveedor lo que faltó: viene tildado. Destildalo si no querés que le llegue el aviso.
 Lo anotado aparece en Solicitudes de compra, para pedirlo de nuevo.
@@ -5924,9 +5971,11 @@ Con cada proveedor guardás su CUIT, su contacto y su cuenta. En su ficha ves lo
 • Desde PaxaPOS 3.18 Proveedores está en Compras y pagos, debajo del título Consultar. Antes estaba en el menú Compras → Catálogo.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Pantalla Proveedores con el botón verde Nuevo Proveedor, el recuadro de búsqueda y la lista con los botones Ver proveedor y la flechita
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Proveedores. Está debajo del título Consultar.
-Arriba dice Proveedores. A la derecha está el botón verde Nuevo Proveedor. Si tu comercio usa Mi red, también ves Buscar proveedores en PaxaPos.
+!Menú Compras y pagos con la opción Proveedores resaltada, debajo del título Consultar
+Arriba dice Proveedores. A la derecha está el botón verde Nuevo Proveedor. Si tu organización usa Mi red, también ves Buscar proveedores en PaxaPos.
 Abajo está la lista con el Rubro, el Nombre, la Conexión, el CUIT, el Correo Electrónico, el Teléfono, el Domicilio y cuándo se Creó.
 La columna Conexión dice si el proveedor está en tu red: En mi red, Solicitud enviada o No está en mi red. Un proveedor en tu red te manda facturas y pagos por el sistema, sin cargarlos a mano.
 ---
@@ -5943,6 +5992,7 @@ En el recuadro de búsqueda tenés:
 ---
 ➕ Paso 3: Cargá un proveedor nuevo
 1. Tocá el botón verde Nuevo Proveedor, arriba a la derecha.
+!Botón verde Nuevo Proveedor
 2. Se abre el formulario. Tiene cinco recuadros.
 Información del Proveedor
 !Recuadro Información del Proveedor completo con los datos de Distribuidora Ejemplo SRL
@@ -5976,12 +6026,14 @@ A la derecha de cada proveedor hay dos botones: Ver proveedor abre su ficha (Pas
 ⚠️ Atención: Borrar no se puede deshacer. Si el proveedor tiene compras o facturas, conviene no borrarlo.
 ---
 👁️ Paso 5: Mirá la ficha del proveedor
+!Pantalla Detalles del Proveedor con los botones Editar Proveedor, Borrar Proveedor y Hacer un pedido, los datos del proveedor y las tarjetas de resumen
 1. Tocá Ver proveedor, a la derecha del proveedor.
 2. Se abre Detalles del Proveedor, con su nombre, su CUIT y sus datos.
 Arriba a la derecha tenés:
 • Hacer un pedido: abre Nueva orden de compra con este proveedor ya elegido. Aparece si podés crear órdenes de compra.
 • Editar Proveedor y Borrar Proveedor (PaxaPOS te pregunta antes de borrar).
 Las tarjetas
+!Tarjetas Cuenta corriente, Gastos, Compras y Recepción de la ficha del proveedor
 Según lo que tu usuario puede ver del proveedor (su deuda, sus gastos), aparecen estas tarjetas:
 • Cuenta corriente: cuánto le debés y cuántos comprobantes tienen saldo.
 • Gastos: cuánto te facturó y cuántos gastos tiene cargados.
@@ -5989,12 +6041,14 @@ Según lo que tu usuario puede ver del proveedor (su deuda, sus gastos), aparece
 • Recepción: a qué hora suele llegar y cuándo recibiste mercadería de él por última vez.
 Abajo están Lo más comprado, Señales operativas (la última orden, la última factura, lo vencido y el próximo vencimiento) y Tipos de factura usados.
 Las pestañas
+!Pestañas de la ficha: Órdenes de compra, Tabla historica de gastos del proveedor, Cuenta corriente, Lista de precios, Lista publicada y Lo que compartimos
 • Órdenes de compra: lo que le pediste, renglón por renglón.
 • Tabla historica de gastos del proveedor: sus facturas, cargadas como gastos.
 • Cuenta corriente: facturas y pagos, con el saldo.
 • Lista de precios: el último precio de cada cosa que le comprás.
 • Lista publicada y Lo que compartimos: lo que el proveedor comparte con vos si está en tu red.
 La cuenta corriente
+!Pestaña Cuenta corriente con las tarjetas Saldo a pagar, Vencido, Próximos 7 días y Saldo a favor, los filtros Año y Mostrar y el enlace Volver a Lista de Proveedores
 1. Tocá la pestaña Cuenta corriente.
 2. Arriba ves Saldo a pagar, Vencido, Próximos 7 días y Saldo a favor. Cuentan siempre todos los años.
 3. En Año, la lista arranca en el año actual. Elegí otro año, o Todos.
@@ -6004,6 +6058,7 @@ La cuenta corriente
 Para volver, tocá Volver a Lista de Proveedores, abajo de todo.
 ---
 🔗 Paso 6: Juntá dos proveedores repetidos (Unificar)
+!Pantalla Unificar proveedores con los campos Proveedor a eliminar y Proveedor destino y el botón azul Unificar
 ⚠️ Atención: Unificar borra un proveedor y pasa todo lo suyo al otro. No se puede deshacer.
 1. Tocá Unificar, en el recuadro de búsqueda (Paso 2).
 2. En Proveedor a eliminar, elegí el que está repetido.
@@ -6037,8 +6092,10 @@ Acá cargás cómo lo comprás y cómo lo contás en el depósito, para que el s
 • Conviene tener cargado el proveedor. Mirá Proveedores.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Pantalla Mercaderías con el botón Nuevo Mercadería, el botón de ayuda, Descargar Excel, el recuadro de búsqueda y la lista
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Mercaderías. Está debajo del título Catálogo.
+!Menú Compras y pagos con la opción Mercaderías resaltada, debajo del título Catálogo de compras
 Arriba dice Mercaderías y, al lado: Todo lo que se compra: ingredientes e insumos con sus costos. A la derecha tenés:
 • ?: muestra una explicación corta de la pantalla.
 • Descargar Excel: baja la lista a una planilla.
@@ -6093,11 +6150,13 @@ Cuando cargás la factura de un proveedor con foto, la IA lee cada renglón. Si 
 3. En Resolver, buscá la mercadería en Buscar mercadería… y tocá Vincular.
 4. Si no era mercadería, tocá No es mercadería y elegí qué era: Servicio, Activo / bien de uso, Impuesto o cargo u Otro.
 Si no hay nada, dice No hay ítems pendientes de vincular.
+!Pantalla Ítems por vincular con el aviso verde No hay ítems pendientes de vincular
 💡 Consejo útil: si la mercadería no existe todavía, creala en esta pantalla (Paso 3) y después volvé a vincularla.
 ---
 🏷️ Paso 6: Poneles rubro a las que no tienen (Mercaderías sin rubro)
 1. En el menú, debajo de Catálogo, tocá Mercaderías sin rubro.
 2. Arriba dice cuántas quedan. Se abre una mercadería por vez.
+!Pantalla Mercaderías sin rubro con el cartel Quedan, el formulario con Unidad De Medida, Rubro y Default Proveedor y el botón Guardar
 3. Elegí el rubro y, si querés, la unidad y el proveedor habitual.
 4. Tocá Guardar. Pasa a la siguiente.
 Cuando no queda ninguna, dice No hay Mercaderias para Asignar Rubro.
@@ -6908,85 +6967,66 @@ A la derecha de cada caja hay tres botones:
 
 === Transacciones de Cobro ===
 
-Transacciones de Cobro
-¿Dónde está en el sistema?: Menú principal → Finanzas → Ingresos y Cobros → Transacciones de Cobro
-¿Quién lo usa?: Cajeros, encargados y contadores
+Cobros: buscá un cobro y mirá quién lo cobró
+¿Dónde está en el sistema?: Menú principal → Finanzas → Cobros (debajo del título Ingresos y Cobros)
+¿Quién lo usa?: Cajeros, encargados, dueños y contadores
 🎯 ¿Para qué sirve esto?
-Acá ves todos los cobros que entraron a la organización, uno por renglón. Podés buscar por fecha, por medio de pago o por mesa.
-También podés abrir un cobro para ver el detalle, o corregir con qué pagó el cliente.
+Acá ves los cobros de la organización, uno por renglón. Buscás por fecha, número de mesa o nombre del cliente, ves quién cobró y con qué, y exportás lo que filtraste a una planilla.
 ---
 🔑 Antes de empezar
-• Tu usuario tiene que tener alguno de estos dos permisos en Permisos por Rol: Configuración de Cobros (módulo Sistema) o Contabilidad / Gastos (módulo Finanzas).
-• Para corregir el medio de un cobro, también necesitás el permiso de cajero.
-• Esta pantalla no reimprime tickets. Para eso mirá Histórico de Mesas.
+• Para abrir los cobros, tu usuario tiene que poder ver Configuración de Cobros (módulo Sistema) o Contabilidad / Gastos (módulo Finanzas), en Permisos por Rol.
+• Para ver Cobros en el menú necesitás Configuración de Cobros y además poder entrar a la sección Finanzas (con permiso de arqueos, contabilidad o AFIP).
+• Si no tenés el permiso del menú pero sí el de Contabilidad / Gastos, podés entrar con el botón Ver estos cobros de una caja o de una mesa.
+• Para corregir el medio de un cobro, también necesitás el permiso de cajero para cambiar el medio de pago.
 ---
 📍 Paso 1: Entrá a la pantalla
 !Menú lateral con el grupo Finanzas marcado en rojo
 1. En el menú de la izquierda, tocá Finanzas.
-!Opción Transacciones de Cobro marcada en rojo, debajo del título Ingresos y Cobros
-2. Tocá Transacciones de Cobro. Está debajo del título INGRESOS Y COBROS.
-!Pantalla Listado de Cobros con el panel de filtros arriba y la lista de cobros abajo
-Se abre el Listado de Cobros con los cobros de los Últimos 7 días. Arriba tenés los filtros. Abajo, un renglón por cada cobro. Las columnas dicen:
+2. Tocá Cobros. Está debajo del título INGRESOS Y COBROS.
+Se abre la pantalla Cobros con los cobros de los Últimos 7 días. Arriba están los botones de período y los filtros. Abajo, un renglón por cada cobro. Las columnas dicen:
 • Fecha: cuándo se cobró.
 • Arqueo: en qué caja quedó. Tocá el número para abrirla.
-• Mesa: de qué mesa es. Tocá el número para verla.
-• Tipo de Pago: con qué pagó el cliente. Por ejemplo: Tarjeta Amex.
-• Instrumento, Procesador y Canal: datos técnicos del medio de pago.
+• Mesa: el número de mesa. Tocalo para verla.
+• Medio: con qué pagó el cliente. Por ejemplo: Tarjeta Amex.
 • Monto: cuánto se cobró.
 • Estado: por ejemplo, Aprobado.
-• Creado por: quién cargó el cobro. Si lo hizo el sistema, dice paxapos@paxapos.com.
-• Acciones: los botones del renglón (Paso 3 y Paso 5).
-💡 Consejo útil: tocá el título de una columna para ordenar la lista por esa columna.
+• Creado por: quién cargó el cobro (un usuario, un mozo, o automático si lo hizo el sistema).
+• Acciones: el ojo 👁 abre el detalle. El lápiz ✏️ corrige el medio y aparece solo en algunos cobros (Paso 5).
+La lista muestra hasta 50 cobros por página. Tocá el título de una columna para ordenar por ella.
 ---
 🔎 Paso 2: Buscá un cobro
-Arriba de los filtros hay cuatro botones de período: Hoy, Ayer, Últimos 7 días y Este mes. Al entrar está marcado Últimos 7 días. Tocá otro para cambiar el período. Los demás filtros que hayas puesto se mantienen.
-!Panel de filtros completo con fechas, estado Aprobado, montos y los botones Filtrar y Limpiar
-En el panel de arriba tenés estos casilleros:
-• Desde y Hasta (las dos primeras fechas): elegí el período que querés ver. Si las completás, mandan estas fechas y no los botones de período.
-• Todos los estados: mostrá solo los cobros Aprobado, Rechazado, Pendiente, etc.
-• ID Mesa: escribí el número interno de la mesa.
-• Todos los instrumentos: tarjeta, alias, efectivo, etc.
-• Todos los procesadores: el banco o la empresa que procesó el pago.
-• Todos los canales: por dónde entró el cobro (link de pago, QR, carga manual).
-• Todos los tipos de pago: por ejemplo Tarjeta Visa o Transferencia bancaria.
-• Monto desde y Monto hasta: buscá cobros entre dos importes. Por ejemplo, de 100 a 5000.
-• Filtrar: el botón azul. Aplica lo que completaste.
-• Limpiar: borra todos los filtros y vuelve a mostrar los Últimos 7 días.
-1. Completá solo lo que necesites. Lo que dejás sin tocar no filtra.
-2. Tocá Filtrar.
-3. La lista muestra solo los cobros que coinciden.
+Arriba hay cuatro botones de período: Hoy, Ayer, Últimos 7 días y Este mes. Al tocar uno, los demás filtros que hayas puesto se mantienen.
+En el panel de filtros tenés:
+• Las dos fechas (desde y hasta): elegí un período particular. Si las completás, mandan estas fechas y no los botones de período.
+• Todos los estados: mostrá solo un estado, o Anulados o cancelados. Esos cobros no aparecen en la lista común si fueron borrados, así que buscalos acá.
+• Mesa o cliente: escribí el número de mesa, o al menos 3 letras del nombre del cliente.
+• Todos los instrumentos, Todos los procesadores, Todos los canales y Todos los tipos de pago: filtros por medio de pago.
+• Monto desde y Monto hasta: buscá cobros entre dos importes.
+• Filtrar: aplica lo que completaste.
+• Limpiar: borra los filtros y vuelve a los Últimos 7 días.
+Por ejemplo, para saber si la mesa 12 pagó esta semana: escribí 12 en Mesa o cliente, tocá Filtrar y mirá el Medio y el Estado.
 ---
-👁 Paso 3: Abrí el detalle de un cobro
-!Lista de cobros con los botones del ojo y del lápiz del primer renglón marcados en rojo, en la columna Acciones
-A la derecha de cada cobro, en Acciones, hay dos botones:
-• Ojo 👁: abre el detalle del cobro.
-• Lápiz ✏️: corrige con qué pagó el cliente (Paso 5). Aparece solo en algunos cobros.
+📤 Paso 3: Exportá lo que filtraste
+1. Elegí el período y los filtros, y tocá Filtrar.
+2. Tocá Exportar XLSX, a la derecha de los botones del panel.
+Se descarga una planilla con esos cobros: fecha, mesa, cliente, medio, procesador, monto, moneda, estado, número de arqueo y quién cobró.
+Cada archivo admite hasta 5000 cobros. Si hay más, el sistema te avisa: acotá las fechas y exportá de nuevo.
+---
+👁 Paso 4: Abrí el detalle de un cobro
 1. Tocá el ojo 👁 del cobro que querés ver.
-!Detalle de la transacción con los recuadros de información general, monto, método de pago y relaciones
-Se abre la pantalla Transacción de Pago. Arriba a la derecha tiene dos botones:
-• Corregir el medio: el naranja. Corrige con qué pagó el cliente (Paso 5).
-• Volver al listado: vuelve a la lista de cobros.
-Debajo del título hay una línea de resumen con el monto, la mesa, el estado, el medio de pago y la fecha. En la línea siguiente dice Cobró: y el nombre de quien cobró (si lo hizo el sistema, dice Automático). Si el cobro se anuló o se canceló, se suma Anulado por o Cancelado por, con el nombre y el motivo.
-Y abajo, estos recuadros:
-• Información General: el número del cobro, el estado, la fecha y la referencia.
-• Detalles de Monto: el monto base, la comisión si hay y el monto total.
+Se abre la pantalla Cobro. Arriba hay una línea de resumen con el monto, la mesa, el estado, el medio y la fecha. Debajo dice Cobró: y el nombre. Si el cobro se anuló o se canceló, se suma Anulado por o Cancelado por, con el nombre y el motivo.
+Más abajo:
+• Información General y Detalles de Monto: números del cobro, fechas e importes.
 • Método de Pago: procesador, canal e instrumento.
 • Relaciones: la mesa, la caja (arqueo) y quién cargó el cobro.
-• Correcciones del medio: aparece solo si alguien ya cambió el medio de este cobro.
-En cobros con tarjeta, QR o link de pago, abajo aparecen también dos recuadros con datos técnicos (Datos de Request y Datos de Response). Son para soporte técnico: no hace falta leerlos.
----
-🔗 Paso 4: Andá a la mesa o a la caja del cobro
-Usá la misma pantalla del Paso 3.
-1. En el recuadro Relaciones, tocá el botón azul de Mesa. Por ejemplo: #13rf.
-2. Se abre la mesa con todo lo que se consumió.
-3. Volvé y tocá el botón verde Arqueo #99. El número puede ser otro.
-4. Se abre la caja donde quedó este cobro. Más en Arqueos de Caja.
-5. Para regresar a la lista, tocá Volver al listado, arriba a la derecha.
+• Rastro de cambios: aparece si el cobro tuvo cambios (anulación, cancelación, aprobación, cambio de medio o de caja), con quién y cuándo.
+• Datos técnicos: para soporte. Solo lo ve quien puede configurar los cobros.
+Desde Relaciones podés abrir la mesa o la caja (más en Arqueos de Caja). Para reimprimir el ticket, abrí la mesa y tocá Imprimir Ticket. Para regresar, tocá Volver al listado.
 ---
 ✏️ Paso 5: Corregí con qué pagó el cliente
 Sirve cuando se cargó mal el medio. Por ejemplo, se anotó Tarjeta Amex y pagó con Tarjeta Visa.
-Solo se puede corregir un cobro cargado a mano y cuya caja sigue abierta. Los cobros de Mercado Pago, QR o link de pago no se tocan: los fijó el procesador.
-1. Si el cobro se puede corregir, en la lista ves un lápiz ✏️ al lado del ojo (Paso 3). Tocalo.
+Solo se puede corregir un cobro cargado a mano, que no esté anulado ni cancelado, y cuya caja sigue abierta (o que todavía no tenga caja). Los cobros de Mercado Pago, QR o link de pago no se tocan: los fijó el procesador.
+1. Si el cobro se puede corregir, en la lista ves un lápiz ✏️ al lado del ojo, en Acciones. Tocalo.
 2. También podés abrir el detalle y tocar el botón naranja Corregir el medio, arriba a la derecha.
 3. Se abre la pantalla Corregir el medio de cobro.
 !Pantalla completa con los datos del cobro, la lista de medios y los botones Corregir el medio y Cancelar
@@ -6994,7 +7034,7 @@ Solo se puede corregir un cobro cargado a mano y cuya caja sigue abierta. Los co
 • ¿Con qué pagó realmente?: elegí el medio correcto. El que ya tiene está en gris y no se puede elegir.
 • Corregir el medio: el botón azul que confirma el cambio.
 • Cancelar: sale sin cambiar nada.
-⚠️ Atención: al tocar Corregir el medio el cobro queda con el medio nuevo. El cambio se anota en el detalle y cambia lo que se espera en la caja. Verificá bien antes de confirmar.
+⚠️ Atención: al tocar Corregir el medio el cobro queda con el medio nuevo. El cambio se anota en el detalle, en Rastro de cambios, y cambia lo que se espera en la caja. Verificá bien antes de confirmar.
 4. Elegí el medio correcto.
 5. Tocá Corregir el medio para guardar, o Cancelar para salir.
 Si el cobro no se puede corregir, ves un aviso amarillo y solo el botón Volver.
@@ -7002,11 +7042,13 @@ Si el cobro no se puede corregir, ves un aviso amarillo y solo el botón Volver.
 ⚠️ ¿Qué hacer si algo no sale bien?
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
-| No veo el lápiz en un cobro. | El cobro es electrónico o su caja ya está cerrada. | Solo se corrigen cobros manuales con la caja abierta. |
-| La pantalla dice que no se puede cambiar el medio. | El cobro lo procesó Mercado Pago, un QR o un link de pago. | Pedile ayuda a soporte si el dato está mal. |
-| La lista sale vacía. | Los filtros no coinciden con ningún cobro, o no hubo cobros en el período elegido. | Tocá Limpiar y probá con menos filtros, o elegí otro período: Ayer, Este mes o fechas en Desde y Hasta. |
-| Busco el botón Reimprimir y no está. | Esta pantalla no imprime. | Reimprimí el ticket desde Histórico de Mesas. |
-| No encuentro un cobro por mesa. | En ID Mesa hay que escribir el número interno. | Buscá por fecha y monto, y fijate en la columna Mesa. |
+| No veo Cobros en el menú. | Te falta un permiso, o la organización no usa salón, caja rápida ni reservas. | Pedile a un administrador que revise tus permisos. |
+| Dice que no tenés permiso para ver los cobros. | Tu rol no puede ver Configuración de Cobros ni Contabilidad / Gastos. | Pedile el permiso a un administrador. |
+| La lista sale vacía. | No hubo cobros en el período, o los filtros no coinciden. | Tocá Limpiar, o probá Este mes. |
+| No encuentro un cobro anulado. | La lista común no muestra los borrados. | En el estado elegí Anulados o cancelados. |
+| No veo el lápiz en un cobro. | Es electrónico, está anulado o cancelado, su caja está cerrada, o te falta el permiso. | Solo se corrigen cobros manuales con la caja abierta. |
+| La pantalla dice que no se puede cambiar el medio. | El cobro es electrónico o su caja ya se cerró. | Pedile ayuda a soporte si el dato está mal. |
+| Busco Reimprimir y no está. | Esta pantalla no imprime. | Abrí la mesa y tocá Imprimir Ticket, o usá Histórico de Mesas. |
 
 === Cargar Gasto ===
 
@@ -7026,24 +7068,29 @@ Si ya lo pagaste, registrás el pago en el mismo paso. Si no, queda como deuda c
 • Desde PaxaPOS 3.18 esta pantalla reemplaza a Factura Manual, Subir factura y Nuevo gasto, que estaban en Finanzas → Facturas y Pagos.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Compras y pagos con la opción Cargar gasto resaltada debajo del título Gastos y pagos
+!Pantalla Cargar gasto con la pregunta ¿Tenés el comprobante? y los botones Subir foto o PDF, Cargar a mano y Sin comprobante
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Cargar gasto. Está debajo del título Gastos y pagos.
 También llegás con el botón verde Cargar gasto de la lista de Gastos.
 Arriba dice Cargar gasto y, abajo del título: _Lo esencial es el proveedor, la fecha y el total. El resto se puede completar después._
 ---
 🧾 Paso 2: Elegí si tenés el comprobante
+!Recuadro ¿Tenés el comprobante? con los tres botones Subir foto o PDF, Cargar a mano y Sin comprobante
 La pantalla pregunta ¿Tenés el comprobante? y ofrece tres botones:
 • Subir foto o PDF: tenés la foto o el PDF de la factura. Aparece un recuadro para adjuntarla.
 • Cargar a mano: tenés la factura de papel y copiás los datos.
 • Sin comprobante: el gasto no tiene factura. No te pide el tipo ni el número.
 Recién al elegir uno aparecen los demás casilleros.
 Si elegiste Subir foto o PDF
+!Recuadro punteado con la nube de subida y el texto Arrastrá la foto o el PDF, o hacé clic, para PDF, JPG o PNG de hasta 10 MB
 • Arrastrá la foto o el PDF hasta el recuadro que dice Arrastrá la foto o el PDF, o hacé clic, o tocalo y elegí el archivo.
 • Sirve un PDF, JPG o PNG de hasta 10 MB.
 • Si tu organización tiene la lectura con inteligencia artificial, PaxaPOS puede leer los datos de la factura. Si no, los completás vos.
 💡 Consejo útil: el archivo queda guardado con el gasto. Después no tenés que buscar el papel.
 ---
 📝 Paso 3: Completá lo esencial
+!Casilleros de lo esencial: Proveedor, Fecha, Total, Comprobante, Punto de venta, Número y Vence, con un aviso que ofrece vincular la factura a una orden de compra
 • Proveedor: escribí parte del nombre o el CUIT y elegí el proveedor de la lista. Por ejemplo: _Distribuidora Ejemplo_.
 • Fecha: la fecha de la factura. Viene con la de hoy.
 • Total: el total que dice la factura. Por ejemplo: _1500_.
@@ -7059,6 +7106,7 @@ La nota descuenta (crédito) o suma (débito) al saldo de esa factura.
 Si el proveedor te reconoce un saldo a favor sin una nota de crédito fiscal, elegí Comprobante X (la "nota de crédito X"). Cargá el importe en negativo y contá en Observaciones, dentro de Más datos, de dónde sale. No va al libro de IVA.
 ---
 💸 Paso 4: Contestá si ya lo pagaste
+!Pregunta ¿Ya lo pagaste? con las opciones No, queda a pagar, Sí, ya lo pagué y Preparar el pago para que lo autorice otra persona
 La pantalla pregunta ¿Ya lo pagaste?:
 • No, queda a pagar: se guarda como deuda con el proveedor. Después la pagás desde Pagar.
 • Sí, ya lo pagué: registra el pago junto con el gasto.
@@ -7108,6 +7156,7 @@ En el panel Ítems de la factura cargás el detalle de lo que compraste. Sirve s
 💡 Consejo útil: si no elegís una mercadería de la lista, el renglón se guarda igual y queda pendiente de vincular. Desde una factura nunca se crea una mercadería nueva.
 ---
 💾 Paso 6: Guardá
+!Botón azul Guardar gasto al final de la pantalla
 El botón azul de abajo cambia según lo que contestaste en ¿Ya lo pagaste?:
 • Guardar gasto: queda como deuda con el proveedor.
 • Guardar y registrar el pago: guarda el gasto y el pago juntos.
@@ -7143,6 +7192,8 @@ Buscás un gasto, ves cuánto falta pagar, lo corregís, lo pagás o lo ponés e
 • Desde PaxaPOS 3.18 esta lista reemplaza a Historial de Facturas, Pendientes de pago y las facturas por digitalizar. Hoy son chips de esta lista.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Compras y pagos con la opción Gastos resaltada debajo del título Gastos y pagos
+!Pantalla Gastos con los botones Exportar y Cargar gasto, la fila de chips, el buscador, los totales y la lista de gastos
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Gastos. Está debajo del título Gastos y pagos.
 Arriba dice Gastos y, al lado: _Lo que se compró y lo que se debe._ A la derecha están los botones:
@@ -7150,6 +7201,7 @@ Arriba dice Gastos y, al lado: _Lo que se compró y lo que se debe._ A la derech
 • Cargar gasto: abre Cargar gasto. Al guardar, volvés a esta lista.
 ---
 🏷️ Paso 2: Elegí un chip
+!Fila de chips: A pagar, Vencidos, Vence esta semana, Por revisar, Recién cargadas, Leídos por IA sin QR, Sin orden de compra, Del mes y Todos
 Debajo del título hay una fila de botones, los chips. Cada uno muestra una parte de los gastos. El número del chip es cuántos gastos piden que hagas algo.
 • A pagar: los que tienen saldo. Ordenados por vencimiento.
 • Vencidos: pasó el vencimiento y todavía no se ordenó pagarlos.
@@ -7164,6 +7216,7 @@ Solo ves los chips que corresponden a tus permisos. Por ejemplo, A pagar, Vencid
 💡 Consejo útil: si un proveedor sube hoy una factura con fecha del mes pasado, la encontrás en Recién cargadas.
 ---
 🔎 Paso 3: Buscá una factura de un proveedor
+!Buscador de gastos con Desde, Hasta, Cargada desde, Cargada hasta, el botón Buscar y los Más filtros abiertos
 Completá lo que sepas y tocá Buscar:
 • Buscar por proveedor o número de comprobante: parte del nombre o del CUIT del proveedor, o del número de la factura. Por ejemplo: _557_ o _0001-00000557_.
 • Desde y Hasta: el rango de fechas de la factura.
@@ -7182,6 +7235,8 @@ Arriba de la lista, tres números suman todos los gastos que coinciden, no solo 
 • Total: lo que suman con impuestos.
 • Sin IVA: lo que suman sin IVA.
 • Falta pagar: lo que todavía no pagaste. En rojo si hay deuda, en verde si no.
+!Recuadro con los tres totales de la búsqueda: Total, Sin IVA y Falta pagar en rojo
+!Renglón de un gasto con casilla, fecha, proveedor, comprobante, total, falta pagar, vencimiento, estado A pagar y el botón Pagar con su flechita
 Las columnas de la lista son:
 • Casilla: para elegir gastos (Paso 6). Un candado indica que el gasto está en un cierre.
 • Fecha, Proveedor y Comprobante: cuándo, de quién y qué factura. Si es de una orden de compra, abajo dice el número de la orden.
@@ -7192,6 +7247,7 @@ Las columnas de la lista son:
 Con Columnas podés sumar Clasificación, Bien de uso, Imagen, Impuestos, Observación y Cargado el. La elección queda guardada en tu navegador.
 ---
 ⚙️ Paso 5: Usá el botón de cada gasto
+!Menú desplegable de un gasto con las opciones Ver, Editar, Duplicar y Borrar
 Cada renglón tiene un botón con lo que hay que hacer:
 • Pagar: si falta pagar y tenés permiso. Abre el formulario de pago. Mirá Pagar.
 • Revisar: si el gasto está Por revisar. Abre el gasto para completar los datos.
@@ -7251,6 +7307,8 @@ Elegís qué pagar y registrás el pago. La deuda con ese proveedor baja.
 • Si pagás en efectivo con la plata del cajón, abrí antes tu caja. Mirá Cuál de las tres formas usar.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Compras y pagos con la opción Pagar resaltada debajo del título Gastos y pagos
+!Pantalla Pagar con los tres recuadros de importes, los botones Por vencimiento y Por proveedor, y la lista de gastos vencidos con sus casillas
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Pagar. Está debajo del título Gastos y pagos. El número al lado son los gastos vencidos.
 Arriba dice Pagar y, al lado: _lo que hay que pagar, por fecha de vencimiento_. A la derecha está Exportar a Excel.
@@ -7269,9 +7327,11 @@ Por vencimiento
 Los gastos están agrupados en Vencidos, Vencen esta semana, Próximos y Sin vencimiento. Cada renglón dice cuándo vence, el proveedor, el comprobante y lo que Falta pagar.
 1. Tildá la casilla de cada gasto que querés pagar.
 2. Abajo aparece una barra con el total. Tocá Pagar.
+!Barra de abajo con el proveedor elegido, la cantidad de gastos, el total y el botón verde Pagar
 Si un gasto ya tiene un pago preparado, lo dice debajo. Por ejemplo: Pago preparado · para autorizar.
 Si tu organización usa los controles de compras, algunos gastos dicen Todavía no se puede pagar: y el motivo. No tienen casilla.
 Por proveedor
+!Vista Por proveedor con un renglón por proveedor, sus columnas Vencido, Total a pagar y Primer vencimiento, y un botón para pagar todo lo de ese proveedor
 Hay un renglón por proveedor, con lo Vencido, el Total a pagar y el Primer vencimiento.
 • Pagar todo lo de este proveedor: abre el pago de todos sus gastos juntos.
 • Elegir gastos: muestra los gastos de ese proveedor, uno por uno, para tildar solo algunos.
@@ -7279,6 +7339,7 @@ Tocá el nombre del proveedor para ver solo lo suyo. Arriba dice Mostrando solo 
 ⚠️ Atención: un pago tiene un solo destinatario. Si tildás gastos de dos proveedores, PaxaPOS te pide que pagues a cada uno por separado.
 ---
 💸 Paso 4: Completá el pago
+!Pantalla Pagar con el encabezado Vas a pagarle a Distribuidora Ejemplo, el gasto con su importe y los casilleros de medio de pago, fecha, número de operación, comprobante e importe a pagar
 Se abre la pantalla Pagar. Arriba dice a quién le pagás, por ejemplo Vas a pagarle a Distribuidora Ejemplo, con cada gasto, su importe y el Total.
 • ¿Cómo se paga?: el medio. Por ejemplo: _Efectivo_ o _Transferencia_. Son los medios de Medios de cobro.
 • Fecha de pago: cuándo pagaste. Si tu organización usa Pagos a autorizar, dice Fecha de pago (solo si ya lo pagaste).
@@ -7291,6 +7352,7 @@ Si tu organización tiene retenciones, aparece el recuadro Retenciones con cada 
 Para terminar:
 • Registrar pago: registra el pago. Si tu organización usa Pagos a autorizar, en su lugar ves Preparar pago (queda para que otra persona lo autorice) y Registrar como ya pagado.
 • Cancelar: sale sin pagar.
+!Botones del final del pago: Preparar pago, Registrar como ya pagado y Cancelar
 ⚠️ Atención: Registrar pago y Registrar como ya pagado registran un pago de verdad y bajan la deuda. Revisá el medio y el importe antes de tocarlos.
 Después, el pago aparece en Pagos hechos. Ahí podés avisarle al proveedor por WhatsApp.
 ---
@@ -7333,6 +7395,8 @@ Podés buscar un pago, verlo como recibo, avisarle al proveedor y corregirlo si 
 • Antes de PaxaPOS 3.18 esta pantalla se llamaba Pagos y estaba en Finanzas → Facturas y Pagos.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Compras y pagos con la opción Pagos hechos resaltada debajo del título Gastos y pagos
+!Pantalla Pagos con las pestañas Pagos hechos, Pagos a autorizar, Cheques y pagarés y Retenciones, el buscador y la lista de pagos
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Pagos hechos. Está debajo del título Gastos y pagos.
 Arriba dice Pagos y, al lado: _A quién se le pagó, cuánto y cómo._ A la derecha, Exportar baja la lista a Excel.
@@ -7375,6 +7439,7 @@ La flechita ▾ abre el resto, según tus permisos y el estado del pago:
 ⚠️ Atención: Eliminar saca el pago y la factura vuelve a figurar como deuda. Usalo solo si lo cargaste por error.
 Editar, Cambiar quién lo cargó, Cambiar de caja y Eliminar no aparecen en un pago cargado antes del cierre del último arqueo de caja. Un administrador siempre los ve.
 Avisale al proveedor por WhatsApp
+!Pago abierto como recibo, con a quién se pagó, cuánto, cómo, cuándo y qué gasto canceló, y el botón verde Avisar por WhatsApp
 Cuando le pagás a un proveedor, podés avisarle por WhatsApp con el mensaje ya escrito.
 1. Tocá Ver en el pago.
 2. Tocá el botón verde Avisar por WhatsApp.
@@ -7385,12 +7450,15 @@ El mensaje dice cuánto se pagó, cómo, cuándo y por qué factura u orden de c
 ---
 🗂️ Paso 5: Recorré las pestañas
 Pagos a autorizar
+!Pestaña Pagos a autorizar, solapa Para autorizar, con un pago preparado y los botones Ver detalle, Rechazar y Autorizar
 Son los pagos que alguien preparó y todavía no se hicieron. Arriba hay tres pestañas más: Para autorizar, Autorizados, para hacer y Rechazados, cada una con su cantidad.
 • En cada pago ves el proveedor, las facturas, el medio y el vencimiento.
 • Ver detalle abre el pago.
 • Autorizar y Rechazar: para quien autoriza pagos.
 • Hacer el pago: en un pago autorizado. Recién ahí se paga de verdad.
 • Ir a Pagar: te lleva a Pagar.
+!Solapa Autorizados, para hacer con un pago autorizado y los botones Ver detalle y Hacer el pago
+!Ventana Hacer el pago con el resumen del pago, la Fecha de Pago Efectivo y el botón Confirmar Pago Ejecutado
 Si hay cheques o pagarés que vencen en los próximos 7 días, arriba aparece el aviso Cheques y pagarés próximos a vencer.
 ⚠️ Atención: Autorizar deja el pago listo para hacer. Confirmá el importe y el proveedor antes de tocarlo. Un pago autorizado se paga con Hacer el pago.
 Quien autoriza o hace estos pagos también la tiene en el menú: Pagos a autorizar, debajo de Pagar, con un número de los que esperan.
@@ -7434,6 +7502,8 @@ Desde acá llegás a las facturas que le faltan pagar a cada uno.
 • Antes de PaxaPOS 3.18 esta pantalla se llamaba Resumen de Deuda y estaba en Finanzas → Facturas y Pagos.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Compras y pagos con la opción Deuda con proveedores resaltada debajo del título Consultar
+!Pantalla Deuda con proveedores con la deuda total en el título, el recuadro por centro de costo, las tarjetas, la antigüedad de la deuda y la tabla por proveedor
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Deuda con proveedores. Está debajo del título Consultar.
 Arriba, al lado del título, está la deuda total. Por ejemplo: Deuda con proveedores: $1.500,00. Abajo dice _Lo que le debés a cada proveedor._
@@ -7677,7 +7747,7 @@ No existe un botón para borrar un punto de venta. Para dejar de usarlo, destild
 Para facturar, tu organización tiene que estar relacionada con PaxaPOS en ARCA. La pantalla lo controla por vos:
 • Todo bien: debajo de Número de Punto de Venta aparece la lista PDV disponibles en ARCA con tu número.
 • Falta algo: arriba aparece el aviso rojo Relación fiscal, con el texto No hay Puntos de Venta disponibles para el CUIT y tu número de CUIT.
-Si ves el aviso, revisá que hayas hecho los tres pasos del trámite en ARCA. Están en Trámite en ARCA. Después avisá a soporte para que confirmemos la relación:
+Si ves el aviso, revisá que hayas hecho los dos pasos del trámite en ARCA. Están en Trámite en ARCA. Después avisá a soporte para que confirmemos la relación:
 • WhatsApp: +54 2254 62-9000
 Mandanos el CUIT de la organización y el número de punto de venta.
 ---
@@ -7685,7 +7755,7 @@ Mandanos el CUIT de la organización y el número de punto de venta.
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
 | Aparece el aviso Relación fiscal | La relación de tu organización con PaxaPOS en ARCA todavía no está confirmada. | Revisá el trámite en ARCA y avisá a soporte (Paso 4). |
-| Mi número no aparece en PDV disponibles en ARCA | En ARCA el punto de venta se creó con otro sistema, o todavía no está confirmado. | Revisá el Sistema en el PDF: tiene que ser de Web Services. Consultá a soporte. |
+| Mi número no aparece en PDV disponibles en ARCA | En ARCA el punto de venta se creó con otro sistema, o todavía no está confirmado. | Revisá el Sistema en el PDF: tiene que ser de Web Services. Si es otro, creá uno nuevo. |
 | No me deja guardar | Falta un dato obligatorio. | Completá CUIT, Razón Social, Domicilio Fiscal y Número de Punto de Venta. |
 | No puedo cambiar el CUIT ni la Razón Social | Una vez guardado el punto de venta, esos datos quedan bloqueados. | Pedile ayuda a soporte. |
 | No veo la opción Puntos de Venta (PDVs) | Tu usuario no tiene el permiso de Facturación AFIP. | Pedíselo a un administrador en Permisos por Rol. |

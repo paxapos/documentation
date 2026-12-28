@@ -16,24 +16,29 @@ Si ya lo pagaste, registrás el pago en el mismo paso. Si no, queda como deuda c
 • Desde PaxaPOS 3.18 esta pantalla reemplaza a Factura Manual, Subir factura y Nuevo gasto, que estaban en Finanzas → Facturas y Pagos.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Compras y pagos con la opción Cargar gasto resaltada debajo del título Gastos y pagos
+!Pantalla Cargar gasto con la pregunta ¿Tenés el comprobante? y los botones Subir foto o PDF, Cargar a mano y Sin comprobante
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Cargar gasto. Está debajo del título Gastos y pagos.
 También llegás con el botón verde Cargar gasto de la lista de Gastos.
 Arriba dice Cargar gasto y, abajo del título: _Lo esencial es el proveedor, la fecha y el total. El resto se puede completar después._
 ---
 🧾 Paso 2: Elegí si tenés el comprobante
+!Recuadro ¿Tenés el comprobante? con los tres botones Subir foto o PDF, Cargar a mano y Sin comprobante
 La pantalla pregunta ¿Tenés el comprobante? y ofrece tres botones:
 • Subir foto o PDF: tenés la foto o el PDF de la factura. Aparece un recuadro para adjuntarla.
 • Cargar a mano: tenés la factura de papel y copiás los datos.
 • Sin comprobante: el gasto no tiene factura. No te pide el tipo ni el número.
 Recién al elegir uno aparecen los demás casilleros.
 Si elegiste Subir foto o PDF
+!Recuadro punteado con la nube de subida y el texto Arrastrá la foto o el PDF, o hacé clic, para PDF, JPG o PNG de hasta 10 MB
 • Arrastrá la foto o el PDF hasta el recuadro que dice Arrastrá la foto o el PDF, o hacé clic, o tocalo y elegí el archivo.
 • Sirve un PDF, JPG o PNG de hasta 10 MB.
 • Si tu organización tiene la lectura con inteligencia artificial, PaxaPOS puede leer los datos de la factura. Si no, los completás vos.
 💡 Consejo útil: el archivo queda guardado con el gasto. Después no tenés que buscar el papel.
 ---
 📝 Paso 3: Completá lo esencial
+!Casilleros de lo esencial: Proveedor, Fecha, Total, Comprobante, Punto de venta, Número y Vence, con un aviso que ofrece vincular la factura a una orden de compra
 • Proveedor: escribí parte del nombre o el CUIT y elegí el proveedor de la lista. Por ejemplo: _Distribuidora Ejemplo_.
 • Fecha: la fecha de la factura. Viene con la de hoy.
 • Total: el total que dice la factura. Por ejemplo: _1500_.
@@ -49,6 +54,7 @@ La nota descuenta (crédito) o suma (débito) al saldo de esa factura.
 Si el proveedor te reconoce un saldo a favor sin una nota de crédito fiscal, elegí Comprobante X (la "nota de crédito X"). Cargá el importe en negativo y contá en Observaciones, dentro de Más datos, de dónde sale. No va al libro de IVA.
 ---
 💸 Paso 4: Contestá si ya lo pagaste
+!Pregunta ¿Ya lo pagaste? con las opciones No, queda a pagar, Sí, ya lo pagué y Preparar el pago para que lo autorice otra persona
 La pantalla pregunta ¿Ya lo pagaste?:
 • No, queda a pagar: se guarda como deuda con el proveedor. Después la pagás desde Pagar.
 • Sí, ya lo pagué: registra el pago junto con el gasto.
@@ -98,6 +104,7 @@ En el panel Ítems de la factura cargás el detalle de lo que compraste. Sirve s
 💡 Consejo útil: si no elegís una mercadería de la lista, el renglón se guarda igual y queda pendiente de vincular. Desde una factura nunca se crea una mercadería nueva.
 ---
 💾 Paso 6: Guardá
+!Botón azul Guardar gasto al final de la pantalla
 El botón azul de abajo cambia según lo que contestaste en ¿Ya lo pagaste?:
 • Guardar gasto: queda como deuda con el proveedor.
 • Guardar y registrar el pago: guarda el gasto y el pago juntos.

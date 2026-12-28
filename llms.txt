@@ -1,5 +1,5 @@
 # PaxaPOS LLM Index
-# Updated: 2026-12-23T11:16:41.360Z
+# Updated: 2026-12-28T03:51:57.470Z
 https://doc.paxapos.com/llms/index.txt
 https://doc.paxapos.com/llms/glosario-del-dominio.txt
 https://doc.paxapos.com/llms/11-introduccion.txt

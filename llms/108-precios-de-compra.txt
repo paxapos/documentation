@@ -13,11 +13,14 @@ Te sirve para ver cómo cambió el precio de una mercadería o a quién se la co
 • Si tu usuario ve solo algunos centros de costo, el reporte muestra solo las compras de esos centros.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Reportes con la opción Precios de compra resaltada debajo del título Gastos y Compras
+!Pantalla Precios de compra con el buscador, Desde, Hasta, Más filtros y la tabla de renglones comprados
 1. En el menú de la izquierda, tocá Reportes.
 2. Tocá Precios de compra. Está debajo del título Gastos y Compras.
 Arriba dice Precios de compra y, al lado: Lo que se pagó en cada compra.
 ---
 🔎 Paso 2: Buscá lo que querés ver
+!Buscador con Desde, Hasta, el botón Buscar y Más filtros abierto con las listas Mercadería y Proveedor
 • Buscar por mercadería, proveedor o número de orden: escribí, por ejemplo, Harina o el número de una orden de compra.
 • Desde y Hasta: el período de las compras.
 • Más filtros: abre dos listas más, Mercadería (por defecto, Todas) y Proveedor (por defecto, Todos).
@@ -27,6 +30,7 @@ Arriba dice Precios de compra y, al lado: Lo que se pagó en cada compra.
 4. Para volver a ver todo, tocá Quitar filtros.
 ---
 📊 Paso 3: Leé la tabla
+!Tabla con las columnas Fecha, Proveedor, Mercadería, Orden, Cantidad, Precio de compra y Costo unitario
 Cada renglón es una cosa comprada. Las columnas son:
 | Columna | Qué muestra |
 |---|---|

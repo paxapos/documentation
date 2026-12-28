@@ -15,6 +15,8 @@ Buscás un gasto, ves cuánto falta pagar, lo corregís, lo pagás o lo ponés e
 • Desde PaxaPOS 3.18 esta lista reemplaza a Historial de Facturas, Pendientes de pago y las facturas por digitalizar. Hoy son chips de esta lista.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Compras y pagos con la opción Gastos resaltada debajo del título Gastos y pagos
+!Pantalla Gastos con los botones Exportar y Cargar gasto, la fila de chips, el buscador, los totales y la lista de gastos
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Gastos. Está debajo del título Gastos y pagos.
 Arriba dice Gastos y, al lado: _Lo que se compró y lo que se debe._ A la derecha están los botones:
@@ -22,6 +24,7 @@ Arriba dice Gastos y, al lado: _Lo que se compró y lo que se debe._ A la derech
 • Cargar gasto: abre Cargar gasto. Al guardar, volvés a esta lista.
 ---
 🏷️ Paso 2: Elegí un chip
+!Fila de chips: A pagar, Vencidos, Vence esta semana, Por revisar, Recién cargadas, Leídos por IA sin QR, Sin orden de compra, Del mes y Todos
 Debajo del título hay una fila de botones, los chips. Cada uno muestra una parte de los gastos. El número del chip es cuántos gastos piden que hagas algo.
 • A pagar: los que tienen saldo. Ordenados por vencimiento.
 • Vencidos: pasó el vencimiento y todavía no se ordenó pagarlos.
@@ -36,6 +39,7 @@ Solo ves los chips que corresponden a tus permisos. Por ejemplo, A pagar, Vencid
 💡 Consejo útil: si un proveedor sube hoy una factura con fecha del mes pasado, la encontrás en Recién cargadas.
 ---
 🔎 Paso 3: Buscá una factura de un proveedor
+!Buscador de gastos con Desde, Hasta, Cargada desde, Cargada hasta, el botón Buscar y los Más filtros abiertos
 Completá lo que sepas y tocá Buscar:
 • Buscar por proveedor o número de comprobante: parte del nombre o del CUIT del proveedor, o del número de la factura. Por ejemplo: _557_ o _0001-00000557_.
 • Desde y Hasta: el rango de fechas de la factura.
@@ -54,6 +58,8 @@ Arriba de la lista, tres números suman todos los gastos que coinciden, no solo 
 • Total: lo que suman con impuestos.
 • Sin IVA: lo que suman sin IVA.
 • Falta pagar: lo que todavía no pagaste. En rojo si hay deuda, en verde si no.
+!Recuadro con los tres totales de la búsqueda: Total, Sin IVA y Falta pagar en rojo
+!Renglón de un gasto con casilla, fecha, proveedor, comprobante, total, falta pagar, vencimiento, estado A pagar y el botón Pagar con su flechita
 Las columnas de la lista son:
 • Casilla: para elegir gastos (Paso 6). Un candado indica que el gasto está en un cierre.
 • Fecha, Proveedor y Comprobante: cuándo, de quién y qué factura. Si es de una orden de compra, abajo dice el número de la orden.
@@ -64,6 +70,7 @@ Las columnas de la lista son:
 Con Columnas podés sumar Clasificación, Bien de uso, Imagen, Impuestos, Observación y Cargado el. La elección queda guardada en tu navegador.
 ---
 ⚙️ Paso 5: Usá el botón de cada gasto
+!Menú desplegable de un gasto con las opciones Ver, Editar, Duplicar y Borrar
 Cada renglón tiene un botón con lo que hay que hacer:
 • Pagar: si falta pagar y tenés permiso. Abre el formulario de pago. Mirá Pagar.
 • Revisar: si el gasto está Por revisar. Abre el gasto para completar los datos.

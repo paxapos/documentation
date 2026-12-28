@@ -13,6 +13,7 @@ Cada orden te dice en qué paso está y qué sigue: autorizarla, mandarla, recib
 • La factura del proveedor se carga como un gasto. Eso es recibir una factura, no emitirla. Para facturarle a tu cliente, mirá Salón de Ventas.
 ---
 📍 Paso 1: Entrá a la pantalla
+!Menú Compras y pagos con la opción Órdenes de compra resaltada, debajo del título Comprar
 1. En el menú de la izquierda, tocá Compras y pagos.
 2. Tocá Órdenes de compra. Está debajo del título Comprar. El número al lado son las órdenes que esperan autorización.
 Arriba a la derecha tenés estos botones (cada uno aparece si tu usuario lo puede usar):
@@ -20,8 +21,10 @@ Arriba a la derecha tenés estos botones (cada uno aparece si tu usuario lo pued
 • Nueva orden de compra: el botón azul. Abre Nueva orden de compra.
 • Para autorizar: las órdenes que esperan autorización, con su cantidad. Mirá Para autorizar.
 Debajo del título están las pestañas Órdenes y Solicitudes. Solicitudes abre Solicitudes de compra.
+!Pantalla Órdenes de compra con los botones Solicitar una compra, Nueva orden de compra y Para autorizar, las pestañas Órdenes y Solicitudes y el recuadro ¿Cómo venimos?
 ---
 📊 Paso 2: Mirá cómo vienen las compras
+!Recuadro ¿Cómo venimos? con los números Por autorizar, Falta el gasto, Falta recibir, Falta pagar y Pagadas (últimos 30 días)
 Arriba de la lista está el recuadro ¿Cómo venimos?. Al lado del título dice cuántas órdenes están abiertas y por cuánta plata. Por ejemplo: 12 abiertas · $ 1.250.000.
 Cada número cuenta órdenes según lo que les falta. Tocalo y la lista de abajo muestra solo esas:
 • Por autorizar: esperan que alguien las autorice.
@@ -35,6 +38,7 @@ Con un número tocado, arriba de la lista dice Mostrando y el nombre del filtro.
 💡 Consejo útil: los números que ves dependen de cómo trabaja tu organización. Por ejemplo, Falta recibir aparece solo si recibís la mercadería a mano. Si usás centros de costo, a la derecha podés elegir el Área.
 ---
 🔎 Paso 3: Buscá una orden
+!Buscador de órdenes con el botón Buscar y los Más filtros desplegados: estado, solo con un problema, necesita mi aprobación, fechas y Centro de Costo
 1. En el buscador, escribí el proveedor, el número de la orden o el número de la factura. Por ejemplo: Distribuidora Ejemplo.
 2. Tocá Buscar.
 Para buscar con más detalle, tocá Más filtros:
@@ -46,6 +50,7 @@ Para buscar con más detalle, tocá Más filtros:
 💡 Consejo útil: si tu organización trabaja con RAFAM, el número principal de la orden es el N° de RAFAM. El número de PaxaPOS queda al lado, como referencia.
 ---
 🚦 Paso 4: Entendé cada renglón
+!Renglón de una orden con su número, la fila de puntos de Estado, el proveedor, el importe, la columna Gasto, el resumen y el botón Cargar gasto con la flechita de más acciones
 La lista tiene estas columnas: OC N°, Estado, Proveedor, la fecha, el importe, Gasto, Resumen y Qué sigue. En el celular se ven solo el número, el proveedor y Qué sigue.
 Estado
 Es una fila de puntos, uno por paso: OC, Enviado, Recibido, Facturado y Pagado. Cada punto se pinta cuando ese paso se hizo.
@@ -65,6 +70,7 @@ Es el botón con el paso que falta. Puede decir Autorizar, Enviar, Elegir provee
 Si el proveedor ya abrió la orden, al lado aparece un ojo 👁️. Si se la mandaste y todavía no la vio, aparece un avioncito.
 ---
 ⚙️ Paso 5: Usá el botón de más acciones
+!Menú de más acciones de una orden con Ver OC, Editar, Imprimir, Cargar el gasto, Enviar a proveedor, Unificar con otra OC, Avisar un problema, Cerrar orden y Eliminar OC
 1. Tocá la flechita ▾ a la derecha de la orden.
 2. Se abre una lista. Ves solo lo que tu usuario puede hacer:
 • Ver OC: abre la orden completa (Paso 6).
@@ -93,9 +99,12 @@ Al cerrarla:
 💡 Consejo útil: si la orden ya tiene su gasto y está pagada (y recibida, si tu organización recibe a mano), se cierra sola.
 ---
 📄 Paso 6: Mirá la orden completa
+!Pantalla de una orden de compra con el proveedor y el estado, los botones Copiar link para el proveedor y Más, el recuadro de lo que falta y la lista Lo que se compró
 1. Tocá el número de la orden, o ▾ → Ver OC.
 2. Arriba ves el proveedor y el estado. El recuadro Qué sigue te dice qué falta y tiene el botón para hacerlo. Por ejemplo: Autorizar, Enviar al proveedor, Confirmar lo que llegó, Cargar el gasto o Pagar.
+!Recuadro celeste del detalle de la orden que dice Falta el gasto, con el botón Cargar el gasto
 3. Arriba a la derecha está el botón Más ▾, con el resto de las acciones:
+!Menú Más del detalle de la orden con Editar la orden, Imprimir, Guía para el proveedor, Avisar un problema, Cargar el gasto, Pagar un anticipo, Cerrar orden y Eliminar la orden
 • Editar la orden e Imprimir.
 • Enviar por mail (o Volver a enviar por mail), Enviar por WhatsApp y Guía para el proveedor.
 • Autorizar y enviar al proveedor: si espera autorización y podés hacer las dos cosas.
@@ -104,6 +113,7 @@ Al cerrarla:
 • Esta orden no necesita recepción (o necesita): cambia, solo para esta orden, si hay que recibir la mercadería.
 • Cerrar orden o Reabrir la orden, y Eliminar la orden.
 Link para el proveedor
+!Botón Copiar link para el proveedor
 • Al lado de Más ▾ está el botón Copiar link para el proveedor. Copia el link de un toque y avisa Link copiado. No aparece si la orden todavía no se autorizó.
 • Con ese link el proveedor ve la orden. Cuando la mercadería ya llegó y falta la factura, ve Recibida · falta tu factura y el botón Subir factura.
 • Cuando la sube, te llega un aviso en la campanita 🔔 del encabezado. Tocalo para abrir la orden. El aviso les llega a quienes pueden cargar gastos. Si la factura te llegó por otro lado, cargala vos en Cargar gasto.
