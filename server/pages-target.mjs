@@ -2,7 +2,7 @@
  * Diferencias del sitio estático de GitHub Pages (`MANUAL_TARGET=pages`, script `build:pages`)
  * con el server de Node: Pages no puede servir `/mcp` ni responder 301.
  */
-import { MANUAL_REDIRECTS } from './http-rules.mjs';
+import { MANUAL_REDIRECTS, manualRedirect } from './http-rules.mjs';
 
 /** ¿Se está armando el sitio para GitHub Pages? */
 export const PARA_PAGES = process.env.MANUAL_TARGET === 'pages';
@@ -20,13 +20,31 @@ export function sePublica(archivo, paraPages = PARA_PAGES) {
 }
 
 /**
- * URLs viejas con un solo origen posible (las que llevan grupos no se pueden enumerar).
+ * URLs viejas con un solo origen posible. Las reglas con grupos (FAQ e IA) se enumeran a partir
+ * de los artículos: ver `redireccionesConPrefijo`.
  * @returns {{ desde: string, hacia: string }[]}
  */
 export function redireccionesEstaticas() {
 	return MANUAL_REDIRECTS.flatMap(([patron, hacia]) => {
 		const literal = /^\^\\\/user-guide\\\/([a-z0-9-]+)\\\/\?\$$/.exec(patron.source);
 		return literal ? [{ desde: `/user-guide/${literal[1]}`, hacia }] : [];
+	});
+}
+
+/**
+ * Formas numeradas de cada artículo (`151-06-faq-x` y `06-faq-x`) que el server redirige con una
+ * regla de patrón. Decide `manualRedirect`, así las dos publicaciones usan las mismas reglas.
+ * @param {{ archivo: string, slug: string }[]} articulos nombre del .md y su slug
+ * @returns {{ desde: string, hacia: string }[]}
+ */
+export function redireccionesConPrefijo(articulos) {
+	return articulos.flatMap(({ archivo, slug }) => {
+		const numeros = /^(?:\d+-)+/.exec(archivo)?.[0].match(/\d+-/g) ?? [];
+		const hacia = `/user-guide/${slug}`;
+		return numeros
+			.map((_, i) => `/user-guide/${numeros.slice(i).join('')}${slug}`)
+			.filter((desde) => manualRedirect(desde) === hacia)
+			.map((desde) => ({ desde, hacia }));
 	});
 }
 
