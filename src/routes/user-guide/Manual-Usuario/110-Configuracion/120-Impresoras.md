@@ -20,7 +20,7 @@
 - Si tu impresora es USB y usás Windows, instalá antes el driver. Buscalo en la [Biblioteca de Drivers](/user-guide/biblioteca-de-drivers).
 - Tener el permiso de impresoras en [Permisos por Rol](/user-guide/permisos-por-rol).
 
-> ⚠️ Una impresora **USB** necesita que Fiscalberry esté en una computadora (Windows o Linux). En **Android** solo funcionan impresoras de red.
+> ⚠️ Una impresora **USB** necesita que Fiscalberry esté en una computadora (Windows o Linux). En **Android** se usan impresoras de red o **Bluetooth**.
 
 ---
 

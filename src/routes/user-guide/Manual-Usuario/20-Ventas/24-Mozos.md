@@ -117,7 +117,7 @@ En la lista vas a ver, para cada mozo: si está **Activo**, su **Punto de Venta*
 
 ![Parte Visibilidad por Usuarios con la lista de usuarios](images/manual/20-ventas/24-25-campo-usuarios.png)
 
-12. En **Visibilidad por Usuarios**, tildá los usuarios que pueden usar este mozo. Si no tildás ninguno, nadie podrá usarlo.
+12. En **Visibilidad por Usuarios**, tildá los usuarios que pueden usar este mozo. Quien tiene mozos tildados ve **solo esos**; si no tildás a nadie, al mozo lo ven el dueño y los encargados que no tengan ningún mozo tildado. En hoteles con habitaciones, en cambio, todos ven a todos los mozos.
 
 > 💡 **Consejo útil:** Tildá el usuario con PIN del propio mozo. Así cada mozo ve solo sus mesas.
 
@@ -182,7 +182,7 @@ A la derecha de cada mozo hay tres botones.
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
 | **El mozo no aparece al abrir una mesa** | Está desactivado. | Tocá el **ojo** 👁️ en la lista para activarlo. |
-| **Un usuario no ve al mozo** | En **Visibilidad por Usuarios** hay otros usuarios tildados y ese no. | Editá el mozo y tildá también ese usuario. |
+| **Un usuario no ve al mozo** | Ese usuario tiene otros mozos tildados y este no; o no tiene ninguno y no es dueño ni encargado. | Editá el mozo y tildá a ese usuario en **Visibilidad por Usuarios**. |
 | **No aparece Mozos en el menú Ventas** | Tu usuario no tiene el permiso **Mozos**, o la organización no tiene activas las reservas hoteleras. | Pedile al administrador que lo revise en [Permisos por Rol](/user-guide/permisos-por-rol). |
 | **Sale una pantalla de error al crear el mozo** | Quedó **-- Sin centro de costo --** en **Centro de Costo**. | Volvé atrás, elegí un centro de costo y guardá de nuevo. |
 | **No me deja guardar** | Falta el **Alias / Identificador**. | Escribí un alias y probá de nuevo. |

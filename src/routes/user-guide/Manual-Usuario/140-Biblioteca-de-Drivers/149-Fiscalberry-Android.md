@@ -2,7 +2,7 @@
 
 <div id="instalar-fiscalberry-en-android"></div>
 
-> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Impresión** → bloque **Descargar Fiscalberry**  
+> **¿Dónde está en el sistema?:** Menú principal → **Configuración** → **Configuración general** → sección **Impresión** → bloque **Descargar Fiscalberry**  
 > **¿Quién lo usa?:** Dueños, encargados o quien configura la tablet o el celular del local
 
 ---
@@ -17,7 +17,7 @@ Sin Fiscalberry **no sale impreso nada**: ni comandas, ni remitos, ni facturas.
 
 > ⚠️ **MUY IMPORTANTE:**
 > - Fiscalberry tiene que estar **siempre abierto**. Si lo cerrás, **no imprime**.
-> - En Android, Fiscalberry funciona **solo con impresoras de red** (conectadas por **Ethernet** a la misma red del local).
+> - En Android, Fiscalberry funciona con impresoras de **red** (por **Ethernet**, a la misma red del local) o **Bluetooth**.
 
 ---
 
@@ -27,7 +27,7 @@ Sin Fiscalberry **no sale impreso nada**: ni comandas, ni remitos, ni facturas.
 
 - Una tablet o celular **Android**, conectado al **mismo WiFi / red** que la impresora.
 - Tu usuario y contraseña de PaxaPOS.
-- Una impresora **de red** (Ethernet) encendida y conectada. Ver [Gestión de Impresoras](/user-guide/impresoras).
+- Una impresora encendida: de **red** (Ethernet, en la misma red) o **Bluetooth**. Ver [Gestión de Impresoras](/user-guide/impresoras).
 
 ---
 
@@ -40,7 +40,7 @@ Sin Fiscalberry **no sale impreso nada**: ni comandas, ni remitos, ni facturas.
 <div id="paso-1-descarga-fiscalberry"></div>
 
 1. Desde la tablet o el celular, entrá a PaxaPOS.
-2. Andá a **Configuración** → **Impresión**.
+2. Andá a **Configuración** → **Configuración general**, sección **Impresión**.
 <!-- FOTO: 149-01-menu-configuracion-impresion -->
 3. Buscá el bloque **Descargar Fiscalberry** (está debajo de **Servidor de impresión**).
 <!-- FOTO: 149-02-bloque-descargar-fiscalberry -->
@@ -84,12 +84,12 @@ Sin Fiscalberry **no sale impreso nada**: ni comandas, ni remitos, ni facturas.
 
 <div id="paso-5-elegi-este-fiscalberry"></div>
 
-1. En PaxaPOS, andá a **Configuración** → **Impresión**.
+1. En PaxaPOS, andá a **Configuración** → **Configuración general**, sección **Impresión**.
 2. En **Servidor de impresión**, elegí el Fiscalberry que acabás de adoptar.
 <!-- FOTO: 149-10-servidor-de-impresion -->
 3. Guardá los cambios.
 
-> ➡️ **Siguiente paso:** dá de alta tu impresora de red en PaxaPOS. Ver [Gestión de Impresoras](/user-guide/impresoras).
+> ➡️ **Siguiente paso:** dá de alta tu impresora (de red o Bluetooth) en PaxaPOS. Ver [Gestión de Impresoras](/user-guide/impresoras).
 
 ---
 
@@ -100,6 +100,6 @@ Sin Fiscalberry **no sale impreso nada**: ni comandas, ni remitos, ni facturas.
 | ¿Qué te pasa? | ¿Por qué puede ser? | ¿Cómo se soluciona? |
 |---|---|---|
 | No imprime nada. | La aplicación Fiscalberry está **cerrada**. | Abrila de nuevo (Paso 3). |
-| No imprime en una impresora USB. | En Android solo funcionan **impresoras de red**. | Usá una impresora conectada por Ethernet, o instalá Fiscalberry en una computadora ([Windows](/user-guide/fiscalberry-windows) o [Linux](/user-guide/fiscalberry-linux)). |
+| No imprime en una impresora USB. | En Android no se usan impresoras **USB**. | Usá una impresora de **red** o **Bluetooth**, o instalá Fiscalberry en una computadora ([Windows](/user-guide/fiscalberry-windows) o [Linux](/user-guide/fiscalberry-linux)). |
 | No imprime en la impresora de red. | La tablet y la impresora no están en la misma red. | Conectá la tablet al WiFi del local y revisá la IP de la impresora en [Gestión de Impresoras](/user-guide/impresoras). |
 | Android no me deja instalar el archivo. | Falta dar permiso para instalar aplicaciones descargadas. | Aceptá el permiso que te pide Android y volvé a abrir el **.apk**. |

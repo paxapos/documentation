@@ -46,6 +46,15 @@ Cuando ya hay puntos de venta, cada uno es un renglón. Las columnas dicen:
 - **Habilitado**: dice **Si** o **No**.
 - **Acciones**: el link **Editar**.
 
+### Traé tus puntos de venta de ARCA
+
+<div id="trae-tus-puntos-de-venta-de-arca"></div>
+
+Más abajo está la sección **Puntos de venta en ARCA**: PaxaPOS le pregunta a ARCA qué puntos de venta tenés y los muestra (mientras consulta dice **Consultando a ARCA…**).
+
+- Los que todavía no trajiste muestran el botón **Adoptar**: tocalo para traerlo a PaxaPOS sin cargarlo a mano (si falta algún dato fiscal, se abre el formulario con lo demás completo). Los que ya están dicen **Ya en PaxaPOS**. Si uno no tiene **Adoptar**, el renglón te dice por qué (está bloqueado o dado de baja en ARCA, es de CAEA, o tu usuario no hace facturas electrónicas).
+- Si en lugar de tus puntos de venta ves **ARCA todavía no autoriza a PaxaPOS**, hiciste el trámite pero falta que soporte acepte la relación en ARCA (lo explica el **Paso 4**). Otros avisos (falta la CUIT, no tenés puntos de venta en ARCA, o ARCA no respondió) te dicen qué hacer.
+
 ---
 
 ## ➕ Paso 2: Agregá un punto de venta
@@ -59,7 +68,7 @@ Cuando ya hay puntos de venta, cada uno es un renglón. Las columnas dicen:
 
 ![Parte de arriba de la pantalla Punto de Venta: el aviso Relación fiscal y los casilleros Nombre, CUIT, Razón Social, Domicilio Fiscal, Responsabilidad IVA, Nombre Fantasia, Concepto de la Factura, Ingresos brutos y Fecha de inicio de actividades](images/manual/70-finanzas/83-02-formulario-parte-1.png)
 
-Arriba puede aparecer el aviso rojo **Relación fiscal**. Se explica en el Paso 4.
+Arriba puede aparecer un aviso sobre la relación con ARCA. Se explica en el Paso 4.
 
 El primer casillero es el nombre. Después vienen los **Datos de la Empresa**:
 
@@ -104,20 +113,19 @@ No existe un botón para borrar un punto de venta. Para dejar de usarlo, destild
 
 ---
 
-## 📨 Paso 4: Revisá la relación fiscal
+## 📨 Paso 4: Revisá la relación con ARCA
 
 <div id="paso-4-revisa-la-relacion-fiscal"></div>
 
-Para facturar, tu organización tiene que estar relacionada con PaxaPOS en ARCA. La pantalla lo controla por vos:
+Para facturar, ARCA tiene que autorizar a PaxaPOS a facturar en tu nombre. En la sección **Puntos de venta en ARCA** la pantalla te dice cómo venís:
 
-- **Todo bien:** debajo de **Número de Punto de Venta** aparece la lista **PDV disponibles en ARCA** con tu número.
-- **Falta algo:** arriba aparece el aviso rojo **Relación fiscal**, con el texto **No hay Puntos de Venta disponibles para el CUIT** y tu número de CUIT.
+- **Todo bien:** aparecen tus puntos de venta. Los que todavía no trajiste tienen el botón **Adoptar**; los que ya están dicen **Ya en PaxaPOS**. En el formulario, debajo del **Número de Punto de Venta**, también se ven los **Habilitados en ARCA**.
+- **ARCA todavía no autoriza a PaxaPOS:** hiciste el trámite pero la relación todavía no quedó. Repasá los dos pasos del [trámite en ARCA](/user-guide/punto-de-venta#tramite-en-arca) y avisá a soporte para que la aceptemos. Recién después aparecen tus puntos de venta para adoptar.
+- **Otros avisos** (falta la CUIT, no tenés puntos de venta en ARCA, o no se pudo conectar con ARCA): el mismo aviso te dice qué hacer.
 
-Si ves el aviso, revisá que hayas hecho los dos pasos del trámite en ARCA. Están en [Trámite en ARCA](/user-guide/punto-de-venta#tramite-en-arca). Después avisá a soporte para que confirmemos la relación:
+Si ya hiciste todo y necesitás que confirmemos la relación, avisá a soporte con el **CUIT** de la organización y el **número de punto de venta**:
 
-- **WhatsApp:** <a href="{{WHATSAPP_URL}}?text=Hola!%20Ya%20cargu%C3%A9%20mi%20punto%20de%20venta%20en%20PaxaPOS.%20Mi%20CUIT%20es:%20__%20y%20el%20punto%20de%20venta%20es:%20__" target="_blank">{{WHATSAPP_DISPLAY}}</a>
-
-Mandanos el **CUIT** de la organización y el **número de punto de venta**.
+- **WhatsApp:** <a href="{{WHATSAPP_URL}}?text=Hola!%20Ya%20hice%20el%20tr%C3%A1mite%20en%20ARCA.%20Mi%20CUIT%20es:%20__%20y%20el%20punto%20de%20venta%20es:%20__" target="_blank">{{WHATSAPP_DISPLAY}}</a>
 
 ---
 
@@ -127,9 +135,9 @@ Mandanos el **CUIT** de la organización y el **número de punto de venta**.
 
 | Problema | Causa más frecuente | Solución recomendada |
 |---|---|---|
-| **Aparece el aviso Relación fiscal** | La relación de tu organización con PaxaPOS en ARCA todavía no está confirmada. | Revisá el [trámite en ARCA](/user-guide/punto-de-venta#tramite-en-arca) y avisá a soporte (Paso 4). |
-| **Mi número no aparece en PDV disponibles en ARCA** | En ARCA el punto de venta se creó con otro sistema, o todavía no está confirmado. | Revisá el **Sistema** en el PDF: tiene que ser de **Web Services**. Si es otro, [creá uno nuevo](/user-guide/punto-de-venta#sistema-equivocado). |
+| **Aparece «ARCA todavía no autoriza a PaxaPOS»** | La relación de tu organización con PaxaPOS en ARCA todavía no está aceptada. | Revisá el [trámite en ARCA](/user-guide/punto-de-venta#tramite-en-arca) y avisá a soporte (Paso 4). |
+| **Mi número no aparece en Habilitados en ARCA** | En ARCA el punto de venta se creó con otro sistema, o la relación todavía no está aceptada. | Revisá el **Sistema** en el PDF: tiene que ser de **Web Services**. Si es otro, [creá uno nuevo](/user-guide/punto-de-venta#sistema-equivocado). |
 | **No me deja guardar** | Falta un dato obligatorio. | Completá **CUIT**, **Razón Social**, **Domicilio Fiscal** y **Número de Punto de Venta**. |
 | **No puedo cambiar el CUIT ni la Razón Social** | Una vez guardado el punto de venta, esos datos quedan bloqueados. | Pedile ayuda a soporte. |
 | **No veo la opción Puntos de Venta (PDVs)** | Tu usuario no tiene el permiso de **Facturación AFIP**. | Pedíselo a un administrador en [Permisos por Rol](/user-guide/permisos-por-rol). |
-| **No encuentro el botón Sincronizar PDVs** | Ese botón no existe. | Cargá cada punto de venta con **Agregar Punto de Venta** (Paso 2). |
+| **No encuentro el botón Sincronizar PDVs** | No hay un botón con ese nombre. | Para traer un PDV de ARCA, en **Puntos de venta en ARCA** tocá **Adoptar**. Para cargarlo a mano, usá **Agregar Punto de Venta** (Paso 2). |

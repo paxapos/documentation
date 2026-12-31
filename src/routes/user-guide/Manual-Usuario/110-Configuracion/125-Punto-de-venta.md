@@ -201,7 +201,7 @@ _La opción que se ve en esta foto **no** es la correcta. Cambiala por la de la 
 
 🔹 ARCA te da un PDF con el alta. Guardalo y anotá el **número** del punto de venta: los vas a necesitar.
 
-> ✅ **¡Terminaste los 2 pasos en ARCA!** Ahora **[cargá el punto de venta en PaxaPOS →](/user-guide/puntos-de-venta-pdv)**
+> ✅ **¡Terminaste los 2 pasos en ARCA!** Ahora **[traé el punto de venta a PaxaPOS →](/user-guide/puntos-de-venta-pdv)**
 
 ### ¿Ya lo creaste con otro Sistema?
 
@@ -213,7 +213,7 @@ Tiene arreglo. El Sistema no se puede cambiar, así que hay que crear otro punto
 
 🔹 Esta vez, elegí el Sistema de [la tabla](#elegir-sistema).
 
-🔹 En PaxaPOS, [cargá el número](/user-guide/puntos-de-venta-pdv) **nuevo**, no el anterior.
+🔹 En PaxaPOS, [adoptá el número](/user-guide/puntos-de-venta-pdv) **nuevo**, no el anterior.
 
 ---
 

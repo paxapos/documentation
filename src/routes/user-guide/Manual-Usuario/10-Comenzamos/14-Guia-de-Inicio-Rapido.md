@@ -22,9 +22,9 @@ Entrá a [www.paxapos.com](https://www.paxapos.com) con el usuario y contraseña
 
 Para poder facturar necesitás tus datos fiscales y un **punto de venta** de ARCA cargados en PaxaPOS:
 
-1. Cargá el CUIT, la razón social y el domicilio fiscal en **Configuración** → **Fiscal y ARCA**.
+1. Cargá el CUIT, la razón social y el domicilio fiscal en **Configuración** → **Configuración general** → sección **Fiscal y ARCA**.
 2. Hacé el trámite en ARCA y creá tu punto de venta: [Trámite en ARCA](/user-guide/punto-de-venta#tramite-en-arca).
-3. Con el PDF del alta del punto de venta, cargalo en **Configuración** → **Fiscal y ARCA** → **Puntos de venta** y avisá a soporte.
+3. Con el PDF del alta, avisá a soporte para que aceptemos la relación en ARCA. Cuando esté, traé el punto de venta en **Finanzas** → **Puntos de Venta (PDVs)** con **Adoptar**.
 
 > 🔗 Guías completas: [Puntos de Venta](/user-guide/puntos-de-venta-pdv) · [Fiscal y ARCA](/user-guide/configuracion-general#fiscal-y-arca)
 
@@ -50,9 +50,9 @@ Tu organización ya arranca con un menú creado: solo tenés que cargarle los pr
 
 <div id="paso-4-configurar-tus-impresoras"></div>
 
-1. Conectá cada impresora por **USB** (con su driver) o por **Ethernet** (a la misma red).
+1. Conectá cada impresora por **red** (cable Ethernet, a la misma red), por **USB** (en una computadora, con su driver) o por **Bluetooth** (en Android).
 2. Instalá **Fiscalberry**, el programa que imprime, y dejalo **siempre abierto**: [Windows](/user-guide/fiscalberry-windows) · [Linux](/user-guide/fiscalberry-linux) · [Android](/user-guide/fiscalberry-android).
-3. Dá de alta cada impresora (cocina, barra, caja) en **Configuración** → **Tablas maestras** → **Impresión y multimedia** → **Impresoras**.
+3. Dá de alta cada impresora (cocina, barra, caja) en **Configuración** → **Impresoras** → **Impresoras**.
 
 > 🔗 Guía completa: [Gestión de Impresoras](/user-guide/impresoras)
 
@@ -62,7 +62,7 @@ Tu organización ya arranca con un menú creado: solo tenés que cargarle los pr
 
 <div id="paso-5-activar-tus-medios-de-pago"></div>
 
-Vinculá las credenciales de tus pasarelas de pago (Prisma Payway, Mercado Pago, Macro Click) en **Medios de Pago** → **Configuración de Procesadores**.
+Vinculá las credenciales de tus pasarelas de pago (Prisma Payway, Mercado Pago, Macro Click) en **Cobros electrónicos** → **Configuración › Cobros**.
 
 > 🔗 Guías completas: [Configuración de Procesadores de Pago](/user-guide/configuracion-procesadores)
 
