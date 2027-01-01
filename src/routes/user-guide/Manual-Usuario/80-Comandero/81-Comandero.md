@@ -212,18 +212,21 @@ Si elegiste un puesto, solo podés tocar los platos de tu puesto. Los demás se 
 
 <div id="la-comanda-entera"></div>
 
-- Abajo de la tarjeta está el botón con el paso siguiente. Por ejemplo: **Pasar a Marchando ▸**. Tocalo para avanzar la comanda.
+- Abajo de la tarjeta está el botón con lo que sigue: **Marchar ▸** si la comanda tiene ese paso y todavía no se marchó, y después **Listo ▸**.
 - Si elegiste un puesto, el botón dice, por ejemplo, **Todo lo de Parrilla listo ▸**. Termina de una vez todos los platos de ese puesto.
-- Cuando se termina el último plato, la comanda se entrega sola y sale de la pantalla. Es lo que viene configurado, y también podés tocar **Deshacer**.
-- Si apagaste la entrega automática, aparece la barra verde **TODOS LISTOS — MARCAR COMO** y el paso. Tocala para pasar la comanda a ese paso.
+- Marcar un plato marca ese plato y nada más. Aunque sea el último, la comanda sigue en pantalla, con **Listo** en verde.
 
-### Cuando el mozo retira
+### Sacar la comanda
 
 <div id="cuando-el-mozo-retira"></div>
 
-1. Con la comanda en el último paso antes de **Entregada**, tocá el botón de abajo.
-2. La comanda pasa a **Entregada** y sale de la pantalla. No pregunta nada.
+1. Tocá **Listo ▸**. Se le avisa al mozo y la comanda sale de la pantalla. No pregunta nada.
+2. Si faltaba marcar algún plato, queda listo también.
 3. Si te equivocaste, tocá **Deshacer** en el aviso que aparece. Dura unos segundos.
+
+Si en Configuración elegiste **Dejar en pantalla lo que está listo hasta confirmar la entrega**, la comanda se queda después de **Listo**. Sale cuando tocás **Entregado ▸**.
+
+En la vista de ítems, las comandas con todo listo aparecen arriba, cada una con su mesa: tocá **Listo** para sacarla.
 
 > ⚠️ **Atención:** si mantenés apretada la parte de arriba de una tarjeta 3 segundos, la comanda pasa directo a **Entregada** y sale de la pantalla.
 
