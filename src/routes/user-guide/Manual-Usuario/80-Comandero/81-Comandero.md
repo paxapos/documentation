@@ -226,7 +226,7 @@ Si elegiste un puesto, solo podés tocar los platos de tu puesto. Los demás se 
 
 Si en Configuración elegiste **Dejar en pantalla lo que está listo hasta confirmar la entrega**, la comanda se queda después de **Listo**. Sale cuando tocás **Entregado ▸**.
 
-En la vista de ítems no hay un botón por comanda: para sacarla, pasá a la vista de comandas.
+En la vista de ítems, las comandas con todo listo aparecen arriba, cada una con su mesa: tocá **Listo** para sacarla.
 
 > ⚠️ **Atención:** si mantenés apretada la parte de arriba de una tarjeta 3 segundos, la comanda pasa directo a **Entregada** y sale de la pantalla.
 
